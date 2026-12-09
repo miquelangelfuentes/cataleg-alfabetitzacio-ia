@@ -62,7 +62,7 @@ function setOptions(values = {}) {
 }
 
 function entryLink(entry) {
-  const title = `${entry.code} · ${entry.title}`;
+  const title = `${entry.code} - ${entry.title}`;
   return link(title, `#fitxa=${encodeURIComponent(entry.code)}`);
 }
 
@@ -162,7 +162,7 @@ function render(focusFirst = false) {
   results.replaceChildren(...rows.slice(start, start + size).map(makeEntry));
   const label = rows.length === 1 ? {tasca: "activitat", competencia: "descriptor", material: "material"}[view] : views[view];
   get("status").textContent = rows.length
-    ? `${rows.length} ${label} · ${start + 1}–${Math.min(start + size, rows.length)}`
+    ? `${rows.length} ${label} - ${start + 1}–${Math.min(start + size, rows.length)}`
     : "Cap resultat. Proveu una altra cerca o esborreu els filtres.";
   get("page").textContent = `${pageNumber} de ${max}`;
   get("prev").disabled = pageNumber === 1;

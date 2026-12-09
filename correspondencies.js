@@ -21,7 +21,7 @@ etapes.forEach(([prefix, local, original, notes, href], index) => {
   const stage = node("section", "");
   stage.id = `etapa-${index}`;
   stage.className = "stage-match";
-  stage.append(node("h3", local), node("p", `Origen: ${original} · Codis: ${prefix}`), node("p", notes));
+  stage.append(node("h3", local), node("p", `Origen: ${original} - Codis: ${prefix}`), node("p", notes));
   if (href) stage.append(enllac("Currículum i orientacions a XTEC", href));
   etapesContainer.append(stage);
 });
@@ -48,9 +48,9 @@ function actualitzaResultats() {
     files.length ? `${files.length} ${files.length === 1 ? "coincidència" : "coincidències"}` : "Cap coincidència.";
   for (const entry of files.slice(0, limit)) {
     const item = node("li", "");
-    const original = entry.ref ? ` · Codi original ${entry.ref}` : ` · Pàgina ${entry.p} del document original`;
-    item.append(enllac(`${entry.code} · ${entry.title}`, `index.html#fitxa=${encodeURIComponent(entry.code)}`),
-      node("span", `${tipusRecurs[entry.type][1]} · ${etapes[entry.level][1]}${original}`));
+    const original = entry.ref ? ` - Codi original ${entry.ref}` : ` - Pàgina ${entry.p} del document original`;
+    item.append(enllac(`${entry.code} - ${entry.title}`, `index.html#fitxa=${encodeURIComponent(entry.code)}`),
+      node("span", `${tipusRecurs[entry.type][1]} - ${etapes[entry.level][1]}${original}`));
     resultats.append(item);
   }
 }

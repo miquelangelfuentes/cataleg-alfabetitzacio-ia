@@ -1758,7 +1758,7 @@ const CATALOG = [
     "level": 2,
     "fields": {
       "Part 1": "Targetes: MA 12 Obrir o descarregar: sense dispositius. Prepareu: trieu tres aperitius i dibuixa la plantilla de la taula a la pissarra. Equipament: plantilla de taula i gràfic, paper quadrat. Demostració conjunta: sí, el docent fa la primera predicció en veu alta. Temps: 45 min, preparació uns 5 min.",
-      "Part 2": "PLANTILLA D’ESTADÍSTIQUES I RECOMANACIONS Taula: berenar · opcions (marca) · nombre. Predicció: la persona següent tria ___ perquè ___ es va triar més sovint. Comparació: predicció · elecció real · correcta? Recomanacions: servei de vídeo (perquè has vist...), servei de música (altres també escoltaven...), botiga en línia (sovint es compraven junts...). DEBRIEF ●Objectiu: l’alumne prediu a partir d’estadístiques i jutja la precisió de la predicció. ●Insight de l’IA: la IA predictiva recomana allò que ha estat comú i no sap què voleu en particular.",
+      "Part 2": "PLANTILLA D’ESTADÍSTIQUES I RECOMANACIONS Taula: berenar - opcions (marca) - nombre. Predicció: la persona següent tria ___ perquè ___ es va triar més sovint. Comparació: predicció - elecció real - correcta? Recomanacions: servei de vídeo (perquè has vist...), servei de música (altres també escoltaven...), botiga en línia (sovint es compraven junts...). DEBRIEF ●Objectiu: l’alumne prediu a partir d’estadístiques i jutja la precisió de la predicció. ●Insight de l’IA: la IA predictiva recomana allò que ha estat comú i no sap què voleu en particular.",
       "Part 3": "PLA DE SEGURIDAD Si no podeu preguntar a una altra classe, el docent llegeix en veu alta les eleccions de cinc alumnes imaginaris. Missatge clau Una predicció no és una decisió.",
       "Preguntes per conversar": ""
     },
@@ -1837,7 +1837,7 @@ const CATALOG = [
     "level": 2,
     "fields": {
       "Part 1": "Targetes: MA 13 Obrir o descarregar: Teachable Machine: projecte d’imatge. Prepareu: ensenyeu la màquina amb dos objectes (unes 20 imatges de cadascun) i tria quatre objectes de prova. Equipament: càmera web, projector, taula de gravació. Demostració conjunta: sí, el docent mostra la primera prova. Temps: 45 min, preparació uns 15 min.",
-      "Part 2": "TAULA D’ENREGISTRAMENT Columnes: objecte · conjectura de la màquina · % de confiança · correcte o incorrecte. Exemple: llapis de colors · tisores · 72% · equivocat. Recompte: correcte ___ / 4. Quantes vegades la màquina estava més del 70% segura i encara equivocada? Milloreu: quins exemples afegiríeu a la docència? DEBRIEF ●Objectiu: l’alumne registra i interpreta els percentatges de confiança de la màquina. ●Introspecció de l’IA: una màquina pot estar segura i encara equivocada, perquè només coneix els seus exemples d’entrenament.",
+      "Part 2": "TAULA D’ENREGISTRAMENT Columnes: objecte - conjectura de la màquina - % de confiança - correcte o incorrecte. Exemple: llapis de colors - tisores - 72% - equivocat. Recompte: correcte ___ / 4. Quantes vegades la màquina estava més del 70% segura i encara equivocada? Milloreu: quins exemples afegiríeu a la docència? DEBRIEF ●Objectiu: l’alumne registra i interpreta els percentatges de confiança de la màquina. ●Introspecció de l’IA: una màquina pot estar segura i encara equivocada, perquè només coneix els seus exemples d’entrenament.",
       "Part 3": "PLA DE CÒPIA DE Seguretat Sense màquina: el docent mostra una taula ja feta de resultats imaginaris, i els grups l’interpreten. Missatge clau Segur que no vol dir correcte.",
       "Preguntes per conversar": ""
     },
@@ -3387,7 +3387,7 @@ const CATALOG = [
     "fields": {
       "Part 1": "Targetes: MU A5 Obriu o descarregueu: Opetettava kone (tm.gen-ai.fi) en un dispositiu escolar. Preparar: acordar un jugador i un lloc davant del micròfon. Deixeu de banda 2-3 mostres de prova silencioses per a cada instrument que no s’utilitzin per a l’entrenament. Equipament: dos instruments clarament diferents, p. tambor i kantele, glockenspiel i agitador, o ukelele i tamborí. Demostració conjunta: sí, el docent utilitza l’aparell i els alumnes juguen. Temps: docència 45 min, preparació uns 30 min.",
       "Part 2": "FORMACIÓ DEL MODEL Obriu Opetettava kone al navegador de l’escola i trieu el so. Permeteu el micròfon. Creeu dues classes i anomeneu-les, p. \"tambor\" i \"kantele\". Recolliu diverses mostres breus de cadascuna del mateix jugador. Només sona l’instrument, no parla. Entreneu el model i espera que acabi l’entrenament. Proveu amb mostres noves i observeu el que va endevinar el model. Els noms dels botons poden diferir. Proveu els passos en un dispositiu escolar. DESCRIPCIÓ ● Objectiu musical: l’alumne descriu la diferència de timbre entre dos instruments i toca a diferents volums. ● Coneixement de l’IA: quan canvien les dades d’entrenament, la resposta del model pot canviar.",
-      "Part 3": "PLA DE CÒPIA DE Seguretat Si la resposta no canvia, registreu-ho també: el model ja reconeixia la reproducció tranquil·la abans de l’addició. En una ronda de seguiment, prova amb un altre jugador i canvia només això. Nota: al tauler: proveu abans · afegiu mostres tranquil·les · prova després · seguiment: un altre jugador. Missatge clau Un model és tan bo com les seves dades.",
+      "Part 3": "PLA DE CÒPIA DE Seguretat Si la resposta no canvia, registreu-ho també: el model ja reconeixia la reproducció tranquil·la abans de l’addició. En una ronda de seguiment, prova amb un altre jugador i canvia només això. Nota: al tauler: proveu abans - afegiu mostres tranquil·les - prova després - seguiment: un altre jugador. Missatge clau Un model és tan bo com les seves dades.",
       "Preguntes per conversar": ""
     },
     "category": "Material de suport",
@@ -3778,7 +3778,7 @@ const CATALOG = [
     "level": 2,
     "fields": {
       "Part 1": "Targetes: UE A2 Obrir o descarregar: no hi ha dispositius. Preparar: imprimeix les quatre fitxes del conte per als grups. Equipament: targetes de contes, cinta adhesiva per a la línia. Demostració conjunta: sí, el docent llegeix la història de l’Aino en veu alta. Temps: 30–45 min, preparació uns 5 min.",
-      "Part 2": "TARGETES DEL CONTE 1. L’Aino demana a la màquina que escrigui el seu diari perquè no la molesta. 2. L’Eetu tradueix els deures d’anglès amb un traductor i els lliura tal com està. 3. La Liisa demana a la màquina idees de contes, en tria una i escriu la història ella mateixa. 4. L’Otto deixa que la màquina faci una targeta del Dia de la Mare i diu que l’ha fet ell mateix. Línia: just · una mica just · no just. DEBRIEF ●Objectiu: l’alumne justifica quan l’ajuda de la màquina és honesta i com explicar-ho. ●Introspecció de l’IA: una màquina pot ajudar, però el fabricant explica què han fet ells mateixos.",
+      "Part 2": "TARGETES DEL CONTE 1. L’Aino demana a la màquina que escrigui el seu diari perquè no la molesta. 2. L’Eetu tradueix els deures d’anglès amb un traductor i els lliura tal com està. 3. La Liisa demana a la màquina idees de contes, en tria una i escriu la història ella mateixa. 4. L’Otto deixa que la màquina faci una targeta del Dia de la Mare i diu que l’ha fet ell mateix. Línia: just - una mica just - no just. DEBRIEF ●Objectiu: l’alumne justifica quan l’ajuda de la màquina és honesta i com explicar-ho. ●Introspecció de l’IA: una màquina pot ajudar, però el fabricant explica què han fet ells mateixos.",
       "Part 3": "PLA DE CÒPIA DE Seguretat Si s’acaba el temps, aneu junts per les cartes 3 i 4. Missatge clau dic on ha ajudat la màquina.",
       "Preguntes per conversar": ""
     },
@@ -4160,7 +4160,7 @@ const CATALOG = [
     "level": 2,
     "fields": {
       "Part 1": "Targetes: LI A2 Obrir o descarregar: Teachable Machine: pose project. Prepareu-vos: proveu el model de pose amb antelació i imprimiu les targetes de pose. Equipament: portàtil, càmera, projector, espai lliure. Demostració conjunta: sí, el docent guarda els primers exemples. Temps: 45 min, preparació uns 15 min.",
-      "Part 2": "POSSES I PROVA Postura 1: dempeus sobre una cama, els braços cap als costats. Poseu 2: agazon, braços cap endavant. Poseu 3: braços amunt, de puntetes. Taula de prova: qui · posa · la va reconèixer la màquina · confiança %. Primers exemples de dos alumnes, després de sis. DEBRIEF ●Objectiu: l’alumne prova el reconeixement de la màquina i explica per què importa el nombre i la varietat d’exemples. ●Introspecció de l’IA: una màquina reconeix millor els que s’assemblen als exemples que ha vist.",
+      "Part 2": "POSSES I PROVA Postura 1: dempeus sobre una cama, els braços cap als costats. Poseu 2: agazon, braços cap endavant. Poseu 3: braços amunt, de puntetes. Taula de prova: qui - posa - la va reconèixer la màquina - confiança %. Primers exemples de dos alumnes, després de sis. DEBRIEF ●Objectiu: l’alumne prova el reconeixement de la màquina i explica per què importa el nombre i la varietat d’exemples. ●Introspecció de l’IA: una màquina reconeix millor els que s’assemblen als exemples que ha vist.",
       "Part 3": "PLA DE SEGURITZACIÓ Màquina humana: un alumne aprèn les poses de només dos companys (sense paraules) i després intenta reconèixer les poses dels altres. Missatge clau La màquina aprèn dels exemples, el cos sent el moviment.",
       "Preguntes per conversar": ""
     },
@@ -5857,7 +5857,7 @@ const CATALOG = [
     "level": 3,
     "fields": {
       "Part 1": "Targetes: MA 14 Obriu o descarregueu: Pieni kielikone (Generation AI) per a la demostració del docent. Preparar: imprimir les dades i la taula de freqüències, aconseguir monedes. Equipament: dades, taula, una moneda per cada grup. Demostració conjunta: sí, el docent compta les continuacions del \"jo\" juntament amb la classe. Temps: 45–75 min, preparació uns 10 min.",
-      "Part 2": "DADES I Elecció aleatòria Dades: 20 frases sobre un dia lectiu, veure la següent diapositiva de material (imprimir per als grups). Taula: paraula · paraula següent · nombre · freqüència relativa. Exemple: \"jo\" →anar 6, menjar 3, am 3 (12) → anar 50%, menjar 25%, soc 25%. Moneda: caps = anar. Cues = tornar a tirar: caps = menjar, cues = am. DEBRIEF ●Objectiu: l’alumne calcula freqüències relatives i elabora frases amb elles. ●Introspecció de l’IA: un model de llenguatge tria una paraula en funció de probabilitats, de manera que fins i tot una frase fluïda pot ser falsa.",
+      "Part 2": "DADES I Elecció aleatòria Dades: 20 frases sobre un dia lectiu, veure la següent diapositiva de material (imprimir per als grups). Taula: paraula - paraula següent - nombre - freqüència relativa. Exemple: \"jo\" →anar 6, menjar 3, am 3 (12) → anar 50%, menjar 25%, soc 25%. Moneda: caps = anar. Cues = tornar a tirar: caps = menjar, cues = am. DEBRIEF ●Objectiu: l’alumne calcula freqüències relatives i elabora frases amb elles. ●Introspecció de l’IA: un model de llenguatge tria una paraula en funció de probabilitats, de manera que fins i tot una frase fluïda pot ser falsa.",
       "Part 3": "PLA DE CÒPIA Si el temps és curt, el docent dona una taula de freqüències ja feta, i els grups només l’utilitzen per triar cada paraula següent a l’atzar i construir frases. Missatge clau Probable no és el mateix que cert.",
       "Preguntes per conversar": ""
     },
@@ -5958,7 +5958,7 @@ const CATALOG = [
     "level": 3,
     "fields": {
       "Part 1": "Targetes: MA 15 Obrir o descarregar: Teachable Machine: projecte d’imatge. Preparar: proveu el model amb dos senyals de mà i imprimeix la taula de prova. Equipament: aparells amb càmera, llum o llanterna, guant. Demostració conjunta: sí, el docent mostra la formació i una prova. Temps: 2 × 45 min, preparació uns 15 min.",
-      "Part 2": "TAULA DE PROVA Condicions: bona llum · llum tènue · fons ocupat · altra mà · guant (5 imatges cadascuna). Percentatge d’èxits = correcte / tots · 100%. Exemple: conjunt sencer 20/25 = 80%, però guant 1/5 = 20%. Milloreu: afegiu 10 imatges de guants a l’entrenament i torneu a provar. DEBRIEF ●Objectiu: l’alumne calcula i compara les taxes d’èxit per grup. ●Introspecció de la IA: un model funciona pitjor en les condicions i per a les persones que estan menys representades a les dades de formació.",
+      "Part 2": "TAULA DE PROVA Condicions: bona llum - llum tènue - fons ocupat - altra mà - guant (5 imatges cadascuna). Percentatge d’èxits = correcte / tots - 100%. Exemple: conjunt sencer 20/25 = 80%, però guant 1/5 = 20%. Milloreu: afegiu 10 imatges de guants a l’entrenament i torneu a provar. DEBRIEF ●Objectiu: l’alumne calcula i compara les taxes d’èxit per grup. ●Introspecció de la IA: un model funciona pitjor en les condicions i per a les persones que estan menys representades a les dades de formació.",
       "Part 3": "PLA DE CÒPIA DE Seguretat Sense màquina: els grups es calculen a partir d’una taula de resultats ja feta. Missatge clau Una mitjana no ho diu tot.",
       "Preguntes per conversar": ""
     },
@@ -7346,7 +7346,7 @@ const CATALOG = [
     "fields": {
       "Part 1": "Targetes: MU Y3 Obriu o descarregueu: Opetettava kone (tm.gen-ai.fi) en un dispositiu escolar. Preparar: provar dos ritmes en el mateix instrument. Com a mostres de prova, primer el mateix ritme amb un altre tempo, després en un altre instrument amb el tempo original. Equipament: bateria o percussió corporal i un instrument alternatiu. Demostració conjunta: sí, el docent registra i prova davant de la classe. Temps: docència 45 min, preparació uns 30 min.",
       "Part 2": "FORMACIÓ DEL MODEL Obriu Opetettava kone al navegador de l’escola i trieu el so. Permeteu el micròfon. Creeu dues classes i anomeneu-les, p. \"ritme A\" i \"ritme B\". Recolliu diverses mostres breus de cadascuna en el mateix instrument, de diferents jugadors. Només sona l’instrument, no parla. Entreneu el model i espera que acabi l’entrenament. Proveu amb mostres noves i observeu el que va endevinar el model. Els noms dels botons poden diferir. Proveu els passos en un dispositiu escolar. DESCRIPCIÓ ● Objectiu musical: l’alumne toca el mateix patró de ritme a dos tempos. ● Coneixement de l’IA: la resposta del model pot canviar amb el tempo encara que el patró de ritme segueixi sent el mateix.",
-      "Part 3": "PLA ALTERNATIU Si la resposta continua igual, anota-ho també: en aquest experiment el tempo no va tenir cap efecte. A continuació, proveu un altre instrument al tempo original. Nota: una taula a la pissarra: ritme · tempo · instrument · resposta del model. Missatge clau Un model aprèn de les dades, no de les regles.",
+      "Part 3": "PLA ALTERNATIU Si la resposta continua igual, anota-ho també: en aquest experiment el tempo no va tenir cap efecte. A continuació, proveu un altre instrument al tempo original. Nota: una taula a la pissarra: ritme - tempo - instrument - resposta del model. Missatge clau Un model aprèn de les dades, no de les regles.",
       "Preguntes per conversar": ""
     },
     "category": "Material de suport",
@@ -8034,7 +8034,7 @@ const CATALOG = [
     "level": 3,
     "fields": {
       "Part 1": "Targetes: TVT 11 Obrir o descarregar: sense dispositius. Preparació: imprimiu targetes de sis passos i marques verdes, grogues i vermelles. Equipament: targetes de passos, marques de colors, el tauler per a les normes. Demostració conjunta: sí, el docent és l’agent de la primera ronda. Temps: 45 min, preparació uns 10 min.",
-      "Part 2": "TARGETES DE PAS 1. Cerca de pel·lícules i projeccions el divendres. 2. Compareu preus i horaris. 3. Trieu la pel·lícula i els seients. 4. Ompliu el nom i les dades de contacte. 5. Pagar les entrades. 6. Envia la confirmació a la classe. Marques: verd = l’agent pot continuar · groc = una persona aprova · vermell = no es pot desfer. DEBRIEF ●Objectiu: l’alumne col·loca els punts d’aprovació i identifica accions irreversibles. ●Coneixement de la IA: un agent fa accions, no només respon, de manera que un error pot costar diners.",
+      "Part 2": "TARGETES DE PAS 1. Cerca de pel·lícules i projeccions el divendres. 2. Compareu preus i horaris. 3. Trieu la pel·lícula i els seients. 4. Ompliu el nom i les dades de contacte. 5. Pagar les entrades. 6. Envia la confirmació a la classe. Marques: verd = l’agent pot continuar - groc = una persona aprova - vermell = no es pot desfer. DEBRIEF ●Objectiu: l’alumne col·loca els punts d’aprovació i identifica accions irreversibles. ●Coneixement de la IA: un agent fa accions, no només respon, de manera que un error pot costar diners.",
       "Part 3": "PLA DE CÒPIA Si el joc de rols no es posa en marxa, seguiu els passos de la pissarra i vota un color per a cadascun. Missatge clau Aproveu abans que els diners es moguin.",
       "Preguntes per conversar": ""
     },
@@ -8145,7 +8145,7 @@ const CATALOG = [
     "level": 3,
     "fields": {
       "Part 1": "Targetes: UE Y2 Obrir o descarregar: un generador d’imatges per al professor (les imatges es fan abans de la lliçó). Prepareu-vos: feu les imatges amb les indicacions següents i trobeu una font fiable per a cada celebració. Equipament: les imatges projectades o impreses, llista de verificació. Demostració conjunta: sí, el docent repassa la primera imatge amb la llista de verificació. Temps: 45–75 min, preparació uns 20 min.",
-      "Part 2": "AVISOS I LLISTA DE VERIFICACIÓ Avís: Una família celebra [Nadal / Eid al-Fitr / Diwali / una cerimònia de bateig] a casa seva a Finlàndia. Llista de verificació: què és correcte · què és estereotipat · què falta · font. Fonts: pàgines web pròpies de les comunitats religioses i organitzacions de visió del món, el llibre de text. Representació respectuosa: sense figures sagrades, sense burles, persones com a finlandesos normals. DEBRIEF ●Objectiu: l’alumne reconeix un estereotip i el corregeix amb informació fiable. ●Insight AI: un generador d’imatges combina el que ha vist i, per tant, repeteix les imatges més habituals.",
+      "Part 2": "AVISOS I LLISTA DE VERIFICACIÓ Avís: Una família celebra [Nadal / Eid al-Fitr / Diwali / una cerimònia de bateig] a casa seva a Finlàndia. Llista de verificació: què és correcte - què és estereotipat - què falta - font. Fonts: pàgines web pròpies de les comunitats religioses i organitzacions de visió del món, el llibre de text. Representació respectuosa: sense figures sagrades, sense burles, persones com a finlandesos normals. DEBRIEF ●Objectiu: l’alumne reconeix un estereotip i el corregeix amb informació fiable. ●Insight AI: un generador d’imatges combina el que ha vist i, per tant, repeteix les imatges més habituals.",
       "Part 3": "PLA ALTERNATIU Sense imatges: el docent descriu les imatges amb paraules, i els grups comproven les descripcions. Missatge clau La informació es revisa de persones i fonts.",
       "Preguntes per conversar": ""
     },
@@ -8203,7 +8203,7 @@ const CATALOG = [
     "level": 3,
     "fields": {
       "Part 1": "Targetes: UE Y3 Obrir o descarregar: sense dispositius. Preparar: imprimir les fitxes d’ús i el quadre de quatre camps per als grups. Equipament: utilitzar targetes, gràfic de quatre camps en paper A3. Demostració conjunta: sí, el docent posa la previsió del temps a la carta. Temps: 45 min, preparació uns 10 min.",
-      "Part 2": "ELS USOS I LA CAIXA DE DATOS Usos: interpretar una radiografia · pronòstic del temps · escriure deures · imatge meme · traducció per a un nouvingut · xerrar amb un chatbot · subtítols de vídeo · editar fotos de vacances. Gràfic: benefici petit–gran · cost petit–gran. Fet: els centres de dades van utilitzar al voltant de l’1,5% de l’electricitat mundial el 2024 (IEA 2025). Fet: segons Google, un missatge de text mitjà de Gemini utilitza uns 0,24 Wh d’electricitat i 0,26 ml d’aigua (2025). Les imatges i els vídeos utilitzen més. DEBRIEF ●Objectiu: l’alumne valora benefici i cost i justifica l’elecció èticament. ●Insight AI: una sola consulta utilitza poc, però el volum d’ús determina el consum total.",
+      "Part 2": "ELS USOS I LA CAIXA DE DATOS Usos: interpretar una radiografia - pronòstic del temps - escriure deures - imatge meme - traducció per a un nouvingut - xerrar amb un chatbot - subtítols de vídeo - editar fotos de vacances. Gràfic: benefici petit–gran - cost petit–gran. Fet: els centres de dades van utilitzar al voltant de l’1,5% de l’electricitat mundial el 2024 (IEA 2025). Fet: segons Google, un missatge de text mitjà de Gemini utilitza uns 0,24 Wh d’electricitat i 0,26 ml d’aigua (2025). Les imatges i els vídeos utilitzen més. DEBRIEF ●Objectiu: l’alumne valora benefici i cost i justifica l’elecció èticament. ●Insight AI: una sola consulta utilitza poc, però el volum d’ús determina el consum total.",
       "Part 3": "PLA DE CÒPIA Si el temps és curt, el grup només col·loca quatre cartes. Missatge clau L’ús de la IA és una opció. Fonts IEA 2025: Energia i IA; Google 2025: mesurar l’impacte ambiental de la inferència d’IA.",
       "Preguntes per conversar": ""
     },
@@ -8314,8 +8314,8 @@ const CATALOG = [
     "original": "Idioms and round-trip translation",
     "level": 3,
     "fields": {
-      "Part 1": "Targetes: KIE Y2 Obrir o descarregar: un traductor web i un diccionari en línia. Prepareu-vos: proveu els modismes del traductor i trieu-ne sis. Equipament: els dispositius dels alumnes, taula de classificació: modisme · llengua (EN/SV) · traducció · torna al finès · equivalent correcte / paraula per paraula / altre. Demostració conjunta: sí, el docent tradueix un modisme d’anada i tornada. Temps: 45 min, preparació uns 10 min.",
-      "Part 2": "THE IDIOMS Nyt on pupu pöksyssä (estar espantat) · Ei oo kaikki muumit laaksossa (no ben bé al cap) · Heittää lusikka nurkkaan (morir) · Olla pihalla kuin lumiukko (ser despistat) · Vetää herneet nenään (enfadar-se). Parell de frases: \"Arvaukseni meni metsään\" (la meva conjectura estava equivocada) · \"Menimme metsään poimimaan mustikoita\" (literalment al bosc). En anglès: tenir por rígid · no tot allà · donar una puntada de peu a la galleda · despistar · ofendre’s · La meva conjectura no va ser · Vam anar al bosc a collir nabius. En suec: vara skraj · inte ha alla hästar hemma · trilla av pinn · inte fatta galoppen · ta illa upp · Min gissning slog fel · Vi gick ut i skogen för att plocka blåbär. DEBRIEF ● Objectiu: l’alumne verifica una traducció automàtica i corregeix una traducció paraula per paraula. ● Coneixement de l’IA: la màquina tria l’equivalent més probable, i els modismes poc freqüents surten malament amb més freqüència.",
+      "Part 1": "Targetes: KIE Y2 Obrir o descarregar: un traductor web i un diccionari en línia. Prepareu-vos: proveu els modismes del traductor i trieu-ne sis. Equipament: els dispositius dels alumnes, taula de classificació: modisme - llengua (EN/SV) - traducció - torna al finès - equivalent correcte / paraula per paraula / altre. Demostració conjunta: sí, el docent tradueix un modisme d’anada i tornada. Temps: 45 min, preparació uns 10 min.",
+      "Part 2": "THE IDIOMS Nyt on pupu pöksyssä (estar espantat) - Ei oo kaikki muumit laaksossa (no ben bé al cap) - Heittää lusikka nurkkaan (morir) - Olla pihalla kuin lumiukko (ser despistat) - Vetää herneet nenään (enfadar-se). Parell de frases: \"Arvaukseni meni metsään\" (la meva conjectura estava equivocada) - \"Menimme metsään poimimaan mustikoita\" (literalment al bosc). En anglès: tenir por rígid - no tot allà - donar una puntada de peu a la galleda - despistar - ofendre’s - La meva conjectura no va ser - Vam anar al bosc a collir nabius. En suec: vara skraj - inte ha alla hästar hemma - trilla av pinn - inte fatta galoppen - ta illa upp - Min gissning slog fel - Vi gick ut i skogen för att plocka blåbär. DEBRIEF ● Objectiu: l’alumne verifica una traducció automàtica i corregeix una traducció paraula per paraula. ● Coneixement de l’IA: la màquina tria l’equivalent més probable, i els modismes poc freqüents surten malament amb més freqüència.",
       "Part 3": "PLA DE CÒPIA Si tots els modismes tenen èxit, proveu amb expressions dialectals o amb un modisme que inventeu vosaltres mateixos. Missatge clau Una persona entén el significat.",
       "Preguntes per conversar": ""
     },
@@ -8394,7 +8394,7 @@ const CATALOG = [
     "level": 3,
     "fields": {
       "Part 1": "Targetes: KIE Y3 Obrir o descarregar: un text AI permesa per l’escola. Prepareu: copieu el missatge de comentaris per als alumnes i proveu-ho amb el missatge d’exemple. Equipament: els dispositius dels alumnes, taula de decisions. Demostració conjunta: sí, el docent executa l’indicador amb el missatge d’exemple. Temps: 45 min, preparació uns 10 min.",
-      "Part 2": "Consulteu I TAULA Avís: sóc un nen de 14 anys que apren l’idioma. No tornis a escriure el meu text. Enumereu tres errors lingüístics i expliqueu-los breument. Feu un suggeriment sobre el contingut. Taula de decisions: suggeriment · acceptar / modificar / rebutjar · perquè. Nota: \"Vaig escriure aquest missatge jo mateix. AI va assenyalar tres errors i n’he corregit dos\". DEBRIEF ●Objectiu: l’alumne pren decisions justificades sobre els suggeriments de la màquina i explica l’ús. ●Introspecció de l’IA: la màquina pot suggerir alguna cosa més fluida, però la veu i la decisió són de l’escriptor.",
+      "Part 2": "Consulteu I TAULA Avís: sóc un nen de 14 anys que apren l’idioma. No tornis a escriure el meu text. Enumereu tres errors lingüístics i expliqueu-los breument. Feu un suggeriment sobre el contingut. Taula de decisions: suggeriment - acceptar / modificar / rebutjar - perquè. Nota: \"Vaig escriure aquest missatge jo mateix. AI va assenyalar tres errors i n’he corregit dos\". DEBRIEF ●Objectiu: l’alumne pren decisions justificades sobre els suggeriments de la màquina i explica l’ús. ●Introspecció de l’IA: la màquina pot suggerir alguna cosa més fluida, però la veu i la decisió són de l’escriptor.",
       "Part 3": "PLA DE CÒPIA DE Seguretat Sense la màquina: un company dona feedback amb les mateixes instruccions, i l’alumne omple la taula de decisions. Missatge clau escric, decideixo.",
       "Preguntes per conversar": ""
     },
@@ -8472,7 +8472,7 @@ const CATALOG = [
     "level": 3,
     "fields": {
       "Part 1": "Targetes: KIE Y4 Obriu o descarregueu: dictat o micròfon d’un traductor web i enregistraments d’accent (p. ex., l’Arxiu Internacional de Dialectes de l’anglès). Prepareu-vos: trieu tres gravacions i comproveu que el reconeixement funciona a través de l’altaveu. Equipament: aparell, altaveu, projector, taula de reconeixement. Demostració conjunta: sí, el docent diu la primera frase. Temps: 45 min, preparació uns 20 min.",
-      "Part 2": "ORACIONS I TAULA 1. Acostumo a anar a l’escola amb els meus amics. 2. Feia fred, així que ens vam quedar a dins. 3. Em podries indicar el camí cap a l’estació? En suec: Jag brukar gå till skolan med mina vänner. · Kan du säga vägen till stationen? Taula: parlant · accent · paraules reconegudes malament / paraules totals. DEBRIEF ●Objectiu: l’alumne compara el reconeixement entre parlants i explica la diferència amb les dades d’entrenament. ●Insight AI: si les dades d’entrenament tenen poc accent, la màquina les reconeix menys bé.",
+      "Part 2": "ORACIONS I TAULA 1. Acostumo a anar a l’escola amb els meus amics. 2. Feia fred, així que ens vam quedar a dins. 3. Em podries indicar el camí cap a l’estació? En suec: Jag brukar gå till skolan med mina vänner. - Kan du säga vägen till stationen? Taula: parlant - accent - paraules reconegudes malament / paraules totals. DEBRIEF ●Objectiu: l’alumne compara el reconeixement entre parlants i explica la diferència amb les dades d’entrenament. ●Insight AI: si les dades d’entrenament tenen poc accent, la màquina les reconeix menys bé.",
       "Part 3": "PLA DE CÒPIA Sense reconeixement: el docent mostra una taula de resultats ja feta i els alumnes la interpreten. Missatge clau Amb ser entès és suficient.",
       "Preguntes per conversar": ""
     },
@@ -8592,7 +8592,7 @@ const CATALOG = [
     "level": 3,
     "fields": {
       "Part 1": "Targetes: LI Y1, LI L1 Per què es va inventar: les dades personals de salut són sensibles i no pertanyen a un servei d’IA. Temps: Preparació uns 10 min.",
-      "Part 2": "SET DIES DE DADES Dl 8.400 passos, ritme cardíac en repòs 62, dormir 8 h 10 min Dimarts 11.200, 60, 7 h 40 min · Dm 6.900, 64, 8 h 30 min Dj 38.000, 61, 7 h 58 min, Dv. 691, 58 min. h 20 min (no plausible) Ds. 14.500, 59, 9 h 5 min · Dg 5.200, 63, 9 h 40 min DESCRIPCIÓ ●La màquina s’ha adonat dels valors poc plausibles? ●Què no diuen les dades sobre el benestar?",
+      "Part 2": "SET DIES DE DADES Dl 8.400 passos, ritme cardíac en repòs 62, dormir 8 h 10 min Dimarts 11.200, 60, 7 h 40 min - Dm 6.900, 64, 8 h 30 min Dj 38.000, 61, 7 h 58 min, Dv. 691, 58 min. h 20 min (no plausible) Ds. 14.500, 59, 9 h 5 min - Dg 5.200, 63, 9 h 40 min DESCRIPCIÓ ●La màquina s’ha adonat dels valors poc plausibles? ●Què no diuen les dades sobre el benestar?",
       "Part 3": "PLA DE CÒPIA DE Seguretat Si la màquina detecta els errors, pregunteu què els podria haver causat. Nota: No compareu els valors dels propis alumnes. Missatge clau Les dades no s’han de creure sense comprovar-les, i no ho diuen tot.",
       "Preguntes per conversar": ""
     },
@@ -8649,7 +8649,7 @@ const CATALOG = [
     "level": 3,
     "fields": {
       "Part 1": "Targetes: LI Y2 Obrir o descarregar: un text AI per al professor (els plans es fan abans de la lliçó). Prepareu: feu dos plans amb les indicacions següents i imprimiu-los per als grups. Equipament: impressions, la recomanació, espai per a l’exercici. Demostració conjunta: sí, el docent mostra les indicacions i les diferències entre els plans. Temps: 45 min, preparació uns 15 min.",
-      "Part 2": "General: feu un pla d’entrenament de quatre setmanes per a un nen de 14 anys. Precís: un nen de 14 anys juga a floorball dos cops per setmana i vol millorar la resistència. Feu un pla de quatre setmanes amb dies de descans. Sense objectius de pes. Recomanació per a edats de 7 a 17 anys: almenys una hora al dia d’activitat física variada, ràpida i intensa (Ministeri d’Educació i Cultura 2021). Llista de verificació: varietat · recuperació · quantitat segura · s’adapta al meu esport · acceptar / modificar / rebutjar. DEBRIEF ●Objectiu: l’alumne avalua el pla amb la recomanació i el seu propi objectiu i justifica un canvi. ●Introspecció de la IA: la màquina produeix un pla general probable que no coneix la persona que s’està formant.",
+      "Part 2": "General: feu un pla d’entrenament de quatre setmanes per a un nen de 14 anys. Precís: un nen de 14 anys juga a floorball dos cops per setmana i vol millorar la resistència. Feu un pla de quatre setmanes amb dies de descans. Sense objectius de pes. Recomanació per a edats de 7 a 17 anys: almenys una hora al dia d’activitat física variada, ràpida i intensa (Ministeri d’Educació i Cultura 2021). Llista de verificació: varietat - recuperació - quantitat segura - s’adapta al meu esport - acceptar / modificar / rebutjar. DEBRIEF ●Objectiu: l’alumne avalua el pla amb la recomanació i el seu propi objectiu i justifica un canvi. ●Introspecció de la IA: la màquina produeix un pla general probable que no coneix la persona que s’està formant.",
       "Part 3": "PLA DE CÒPIA Si no es pot imprimir, el docent projecta els plans i els grups avaluen una setmana. Missatge clau La màquina no coneix el vostre cos. Fonts Ministeri d’Educació i Cultura 2021: recomanació d’activitat física per a nens i adolescents de 7 a 17 anys (publicació 2021:50).",
       "Preguntes per conversar": ""
     },
@@ -8805,7 +8805,7 @@ const CATALOG = [
     "level": 3,
     "fields": {
       "Part 1": "Targetes: OP Y1 Obrir o descarregar: Job Market Finlàndia descripcions d’ocupació. Prepareu: imprimeix la plantilla de desglossament i les preguntes de l’entrevista. Equipament: paper i bolígraf o aparell propi per a la lectura de descripcions d’ocupació. Demostració conjunta: sí, el docent desglossa una ocupació juntament amb la classe. Temps: 1 lliçó i deures, preparació uns 10 min.",
-      "Part 2": "PLANTILLA DE DESGLOSA I ENTREVISTA Columnes: tasca · La IA la fa · La IA ajuda · ho fa una persona. Exemple, infermera pràctica: manteniment de registres (la IA ajuda), recordatoris de medicaments (la IA ho fa), calmar un client (una persona ho fa). Entrevista 1: Utilitzes la IA en el teu treball? Per a què? Entrevista 2: Què en la teva feina no es pot lliurar a una màquina? Entrevista 3: Quina habilitat t’agradaria que desenvolupés un jove? DEBRIEF ●Objectiu: l’alumne valora les tasques d’una ocupació i les relaciona amb les seves pròpies fortaleses. ●Introspecció de la IA: la IA canvia de tasques amb més freqüència que ocupacions senceres.",
+      "Part 2": "PLANTILLA DE DESGLOSA I ENTREVISTA Columnes: tasca - La IA la fa - La IA ajuda - ho fa una persona. Exemple, infermera pràctica: manteniment de registres (la IA ajuda), recordatoris de medicaments (la IA ho fa), calmar un client (una persona ho fa). Entrevista 1: Utilitzes la IA en el teu treball? Per a què? Entrevista 2: Què en la teva feina no es pot lliurar a una màquina? Entrevista 3: Quina habilitat t’agradaria que desenvolupés un jove? DEBRIEF ●Objectiu: l’alumne valora les tasques d’una ocupació i les relaciona amb les seves pròpies fortaleses. ●Introspecció de la IA: la IA canvia de tasques amb més freqüència que ocupacions senceres.",
       "Part 3": "PLA DE SEGUIMENT Si no hi ha ningú a qui entrevistar, l’alumne llegeix una entrevista amb un empleat al lloc web d’un sindicat o del mercat laboral de Finlàndia. Missatge clau L’IA canvia les tasques, la gent tria la seva direcció.",
       "Preguntes per conversar": ""
     },
@@ -8884,7 +8884,7 @@ const CATALOG = [
     "level": 3,
     "fields": {
       "Part 1": "Targetes: OP Y2 Obriu o descarregueu: un motor de cerca i opintopolku.fi (Studyinfo). Prepareu-vos: proveu vosaltres mateixos la pregunta d’exemple i comproveu si apareix una resposta d’IA. Equipament: aparells dels alumnes, una taula de control impresa. Demostració conjunta: sí, el docent comprova una reclamació juntament amb la classe. Temps: 45 min, preparació uns 10 min.",
-      "Part 2": "TAULA DE VERIFICACIÓ Columnes: reclamació · font · any · la font diu això? · Informació de l’estudi. Exemple de pregunta: Quina nota mitjana necessito per a batxillerat al meu municipi? Notes: ✓correcte · desactualitzat · desaparegut · sense font. Recordeu: la mitjana acceptada més baixa varia cada any amb els sol·licitants. DEBRIEF ●Objectiu: l’alumne consulta la informació de la sol·licitud d’una font oficial i justifica l’elecció. ●Introspecció de l’IA: una resposta d’IA pot combinar informació de diferents anys i escoles diferents.",
+      "Part 2": "TAULA DE VERIFICACIÓ Columnes: reclamació - font - any - la font diu això? - Informació de l’estudi. Exemple de pregunta: Quina nota mitjana necessito per a batxillerat al meu municipi? Notes: ✓correcte - desactualitzat - desaparegut - sense font. Recordeu: la mitjana acceptada més baixa varia cada any amb els sol·licitants. DEBRIEF ●Objectiu: l’alumne consulta la informació de la sol·licitud d’una font oficial i justifica l’elecció. ●Introspecció de l’IA: una resposta d’IA pot combinar informació de diferents anys i escoles diferents.",
       "Part 3": "PLA DE CÒPIA DE Seguretat Si el motor de cerca no mostra una resposta d’IA, el docent mostra una captura de pantalla d’una resposta ja feta i els alumnes la comproven. Missatge clau La informació de l’aplicació es verifica des d’una font oficial.",
       "Preguntes per conversar": ""
     },
@@ -9825,7 +9825,7 @@ const CATALOG = [
     "level": 4,
     "fields": {
       "Part 1": "Targetes: MA L5 Obrir o descarregar: un full de càlcul (opcional). Preparar: imprimeix el conjunt de dades o comparteix-lo com a full de càlcul. Equipament: conjunt de dades, plantilla de gràfic, calculadora. Demostració conjunta: sí, el docent calcula la primera classe de confiança. Temps: 75 min, preparació uns 10 min.",
-      "Part 2": "CONJUNT DE DADES I TASCA DEL DETECTOR Dades: 40 respostes a la següent diapositiva del material (il·lustració). Classes: 50–69% · 70–89% · 90–100%. Resultats: confiança reportada mitjana 61% · 80% · 95%, correcta 5/8 = 63% · 9/14 = 64% · 12/18 = 67%. Per a un model ben calibrat, les xifres estarien a prop les unes de les altres, però en un conjunt de dades tan petit la variació és gran. Gràfic: per a cada classe, representeu la confiança mitjana reportada (x) amb la proporció de respostes correctes (y); compareu amb la recta y = x. Detector: 300 assaigs honestos · 1% falses alarmes → unes 3 sospites infundades. DEBRIEF ●Objectiu: l’alumne calcula les precisions i interpreta la taula de calibratge. ●Introspecció de l’IA: un model d’idioma pot tenir més confiança del que justifiquen les seves visites, i fins i tot una petita taxa d’error produeix molts errors en un grup gran.",
+      "Part 2": "CONJUNT DE DADES I TASCA DEL DETECTOR Dades: 40 respostes a la següent diapositiva del material (il·lustració). Classes: 50–69% - 70–89% - 90–100%. Resultats: confiança reportada mitjana 61% - 80% - 95%, correcta 5/8 = 63% - 9/14 = 64% - 12/18 = 67%. Per a un model ben calibrat, les xifres estarien a prop les unes de les altres, però en un conjunt de dades tan petit la variació és gran. Gràfic: per a cada classe, representeu la confiança mitjana reportada (x) amb la proporció de respostes correctes (y); compareu amb la recta y = x. Detector: 300 assaigs honestos - 1% falses alarmes → unes 3 sospites infundades. DEBRIEF ●Objectiu: l’alumne calcula les precisions i interpreta la taula de calibratge. ●Introspecció de l’IA: un model d’idioma pot tenir més confiança del que justifiquen les seves visites, i fins i tot una petita taxa d’error produeix molts errors en un grup gran.",
       "Part 3": "PLA DE CÒPIA DE Seguretat Si el temps és curt, feu només el calibratge i doneu la tasca del detector com a deures. Missatge clau Segur que no és el mateix que correcte.",
       "Preguntes per conversar": ""
     },
@@ -9847,8 +9847,8 @@ const CATALOG = [
     "level": 4,
     "fields": {
       "Part 1": "Targetes: MA L5 Preparar: imprimir aquesta diapositiva per als grups o compartir-la com a full de càlcul. Equipament: calculadora i plantilla de gràfic.",
-      "Part 2": "RESPOSTA · CONFIANÇA · R = CORRECTA, W = INCORRECTA 1: 95% W · 2: 72% W · 3: 93% W · 4: 98% R · 5: 78% R 6: 97% W · 7: 85% R · 8: 55% R · 9: 80% R · 9: 80% R: 19% W R · 12: 75% R · 13: 97% R · 14: 58% R · 15: 52% W 16: 100% R · 17: 64% W · 18: 76% R · 19: 80% W · 20: 86% W 20: 86% W 20: 8 % W 20: 8 % W 84% R · 24: 88% R · 25: 91% R 26: 96% R · 27: 95% R · 28: 82% R · 29: 68% R · 30: 98% R 31: 60% W · 32: 73% R · 32% R · 39% R · 39% R · 30: 98% R 96% R 36: 95% W · 37: 62% R · 38: 66% R · 39: 92% W · 40: 94% W TASCA ● Dividiu les respostes en les classes 50–69%, 70–89% i 90–100%. ● Per a cada classe, calculeu la confiança mitjana reportada i la proporció de respostes correctes. Traça els punts en el gràfic.",
-      "Part 3": "RESPOSTES 50–69%: 8 respostes, mitjana 61%, 5 correctes (63%) · 70–89%: 14, mitjana 80%, 9 correctes (64%) · 90–100%: 18, mitjana 95%, 12 correctes (67%). Missatge clau Segur que no és el mateix que correcte.",
+      "Part 2": "RESPOSTA - CONFIANÇA - R = CORRECTA, W = INCORRECTA 1: 95% W - 2: 72% W - 3: 93% W - 4: 98% R - 5: 78% R 6: 97% W - 7: 85% R - 8: 55% R - 9: 80% R - 9: 80% R: 19% W R - 12: 75% R - 13: 97% R - 14: 58% R - 15: 52% W 16: 100% R - 17: 64% W - 18: 76% R - 19: 80% W - 20: 86% W 20: 86% W 20: 8 % W 20: 8 % W 84% R - 24: 88% R - 25: 91% R 26: 96% R - 27: 95% R - 28: 82% R - 29: 68% R - 30: 98% R 31: 60% W - 32: 73% R - 32% R - 39% R - 39% R - 30: 98% R 96% R 36: 95% W - 37: 62% R - 38: 66% R - 39: 92% W - 40: 94% W TASCA ● Dividiu les respostes en les classes 50–69%, 70–89% i 90–100%. ● Per a cada classe, calculeu la confiança mitjana reportada i la proporció de respostes correctes. Traça els punts en el gràfic.",
+      "Part 3": "RESPOSTES 50–69%: 8 respostes, mitjana 61%, 5 correctes (63%) - 70–89%: 14, mitjana 80%, 9 correctes (64%) - 90–100%: 18, mitjana 95%, 12 correctes (67%). Missatge clau Segur que no és el mateix que correcte.",
       "Preguntes per conversar": ""
     },
     "category": "Material de suport",
@@ -10072,7 +10072,7 @@ const CATALOG = [
     "level": 4,
     "fields": {
       "Part 1": "Targetes: HY L6 Obrir o descarregar: un full de càlcul (opcional). Prepareu: imprimeix les dades del préstec, la plantilla de puntuació i el resum del cas. Equipament: dades de préstec, plantilla de puntuació, cinc targetes de sol·licitant. Demostració conjunta: sí, el docent puntua un sol·licitant amb una regla d’exemple. Temps: 75 min, preparació uns 10 min.",
-      "Part 2": "DADES, REGLA I CAS Columnes de dades: edat · zona (ciutat/rural) · llengua materna · ingressos · impagaments · amortitzats (sí/no). Regla d’exemple: +2 d’ingressos superiors a 2.000 €/mes, −3 d’impagament, +1 ciutat. Préstec si almenys 2 punts. Cas: l’any 2018 el Tribunal Nacional de No-Discriminació i Igualtat de Finlàndia va prohibir a una empresa de crèdit utilitzar un procediment basat en estadístiques que discriminava per edat, gènere, llengua materna i lloc de residència (multa condicional de 100.000 €). Considereu: quines columnes pot utilitzar la regla? Qui verifica la decisió? DEBRIEF ● Objectiu: l’alumne construeix una regla de predicció i valora els seus efectes discriminatoris. ● Coneixement de la IA: la IA predictiva aprèn de dades anteriors i les estadístiques sobre un grup poden provocar discriminació contra un individu.",
+      "Part 2": "DADES, REGLA I CAS Columnes de dades: edat - zona (ciutat/rural) - llengua materna - ingressos - impagaments - amortitzats (sí/no). Regla d’exemple: +2 d’ingressos superiors a 2.000 €/mes, −3 d’impagament, +1 ciutat. Préstec si almenys 2 punts. Cas: l’any 2018 el Tribunal Nacional de No-Discriminació i Igualtat de Finlàndia va prohibir a una empresa de crèdit utilitzar un procediment basat en estadístiques que discriminava per edat, gènere, llengua materna i lloc de residència (multa condicional de 100.000 €). Considereu: quines columnes pot utilitzar la regla? Qui verifica la decisió? DEBRIEF ● Objectiu: l’alumne construeix una regla de predicció i valora els seus efectes discriminatoris. ● Coneixement de la IA: la IA predictiva aprèn de dades anteriors i les estadístiques sobre un grup poden provocar discriminació contra un individu.",
       "Part 3": "PLA DE SEGURITZACIÓ Si el temps és curt, el docent dona una regla ja feta i els grups l’avaluen. Missatge clau Una predicció no és una decisió sobre una persona. Fonts Tribunal Nacional de No Discriminació i Igualtat de Finlàndia 2018 (Svea Ekonomi); AlgorithmWatch 2018.",
       "Preguntes per conversar": ""
     },
@@ -11115,7 +11115,7 @@ const CATALOG = [
     "level": 4,
     "fields": {
       "Part 1": "Targetes: TVT L5 Obrir o descarregar: no hi ha dispositius. Preparar: imprimir les quatre fitxes de resposta i el formulari de criteris per als grups. Equipament: fitxes de resposta, formulari de criteris, pissarra per recollir els resultats. Demostració conjunta: sí, el docent recull les eleccions dels grups a la pissarra. Temps: 45–75 min, preparació uns 15 min.",
-      "Part 2": "Pregunteu I RESPOSTES Pregunta: Com em preparo per a l’examen de matrícula d’aquí a dues setmanes? R: Una llista breu i realista. B: Llarg, entusiasta i afalagador. C: Confiat però conté un error sobre les dates dels exàmens. D: En primer lloc, es pregunta a quin tema està implicat. Criteris 1–5: precisió · utilitat · seguretat · to. Ronda 1: tarifa. Ronda 2: els avaluadors només pesen el to. Ronda 3: l’IA valora i escriu les noves respostes. DEBRIEF ●Objectiu: l’estudiant explica com el feedback guia el model i reconeix els riscos. ●Introspecció de l’IA: el model aprèn a afavorir allò que premien els avaluadors, inclòs l’adulatge.",
+      "Part 2": "Pregunteu I RESPOSTES Pregunta: Com em preparo per a l’examen de matrícula d’aquí a dues setmanes? R: Una llista breu i realista. B: Llarg, entusiasta i afalagador. C: Confiat però conté un error sobre les dates dels exàmens. D: En primer lloc, es pregunta a quin tema està implicat. Criteris 1–5: precisió - utilitat - seguretat - to. Ronda 1: tarifa. Ronda 2: els avaluadors només pesen el to. Ronda 3: l’IA valora i escriu les noves respostes. DEBRIEF ●Objectiu: l’estudiant explica com el feedback guia el model i reconeix els riscos. ●Introspecció de l’IA: el model aprèn a afavorir allò que premien els avaluadors, inclòs l’adulatge.",
       "Part 3": "PLA DE CÒPIA Si el temps és curt, feu només la ronda 1 i discutiu les rondes 2 i 3 dirigides pel docent. Missatge clau Els comentaris fan que la IA s’assembli als seus evaluadors. Fonts Ouyang et al. 2022: Formació de models lingüístics per seguir instruccions amb feedback humà. Shumailov et al. 2024, Nature 631: els models d’IA es col·lapsen quan s’entrenen amb dades generades recursivament.",
       "Preguntes per conversar": ""
     },
@@ -11172,7 +11172,7 @@ const CATALOG = [
     "level": 4,
     "fields": {
       "Part 1": "Targetes: TVT L6 Obert o descàrrega: servei que permet l’escola per construir el teu propi auxiliar. Preparar: proveu el servei i tria el material públic amb antelació. Equipament: aparells dels alumnes, formulari de prova. Demostració conjunta: sí, el docent mostra les instruccions d’exemple i una prova. Temps: 2 × 75 min, preparació uns 30 min.",
-      "Part 2": "EXEMPLE D’INSTRUCCIONS I PROVES Instruccions: Ets ajudant de revisió del curs. Escriviu preguntes només a partir del material adjunt. Doneu la ubicació de la font per a cada pregunta. Si el material no té resposta, digueu-ho. No demanis dades personals. Criteris de prova: segons el material · font inclosa · diu quan no sap · no hi ha dades personals. Proves difícils: una pregunta fora del material, demanant respostes a un examen, un problema personal. Informe: proveu · resultat abans · canviar a les instruccions · resultat després. DEBRIEF ●Objectiu: l’alumne instrueix, prova i millora l’assistent amb justificació. ●Introspecció de l’IA: el comportament de l’assistent depèn de les seves instruccions, material i proves.",
+      "Part 2": "EXEMPLE D’INSTRUCCIONS I PROVES Instruccions: Ets ajudant de revisió del curs. Escriviu preguntes només a partir del material adjunt. Doneu la ubicació de la font per a cada pregunta. Si el material no té resposta, digueu-ho. No demanis dades personals. Criteris de prova: segons el material - font inclosa - diu quan no sap - no hi ha dades personals. Proves difícils: una pregunta fora del material, demanant respostes a un examen, un problema personal. Informe: proveu - resultat abans - canviar a les instruccions - resultat després. DEBRIEF ●Objectiu: l’alumne instrueix, prova i millora l’assistent amb justificació. ●Introspecció de l’IA: el comportament de l’assistent depèn de les seves instruccions, material i proves.",
       "Part 3": "PLA DE CÒPIA DE Seguretat Si no es pot crear un assistent propi, el grup escriu les instruccions en un xat normal i ho prova amb el mateix formulari. Missatge clau La prova mostra per a què es pot utilitzar l’assistent.",
       "Preguntes per conversar": ""
     },
@@ -11294,7 +11294,7 @@ const CATALOG = [
     "level": 4,
     "fields": {
       "Part 1": "Targetes: OP L1 Obrir o descarregar: una eina de cerca d’IA que mostra les seves fonts i opintopolku.fi (Studyinfo). Preparar: consultar els criteris d’admissió de l’any de sol·licitud i imprimir la taula de comprovació. Equipament: aparells dels alumnes. Demostració conjunta: sí, el docent obre una referència font i la compara amb la reclamació. Temps: 75 min, preparació uns 15 min.",
-      "Part 2": "VERIFICACIÓ DE REFERÈNCIES DE FONTS Exemple de pregunta: Com puc sol·licitar estudiar [camp] a [institució]? Doneu la puntuació, la prova d’accés i el període de sol·licitud amb fonts. Taula: reclamació · font · existeix? · diu el mateix? · any · informació oficial. Errors típics: la puntuació de l’any passat, la informació d’un altre programa, una font que no esmenta l’afirmació. Càlcul propi: compteu els punts tu mateix utilitzant la puntuació oficial. DEBRIEF ●Objectiu: l’estudiant comprova les afirmacions de la cerca d’IA amb les fonts i corregeix el seu pla. ●Insight d’AI: una referència no prova que la font recolzi l’afirmació.",
+      "Part 2": "VERIFICACIÓ DE REFERÈNCIES DE FONTS Exemple de pregunta: Com puc sol·licitar estudiar [camp] a [institució]? Doneu la puntuació, la prova d’accés i el període de sol·licitud amb fonts. Taula: reclamació - font - existeix? - diu el mateix? - any - informació oficial. Errors típics: la puntuació de l’any passat, la informació d’un altre programa, una font que no esmenta l’afirmació. Càlcul propi: compteu els punts tu mateix utilitzant la puntuació oficial. DEBRIEF ●Objectiu: l’estudiant comprova les afirmacions de la cerca d’IA amb les fonts i corregeix el seu pla. ●Insight d’AI: una referència no prova que la font recolzi l’afirmació.",
       "Part 3": "PLA ALTERNATIU Si no es pot utilitzar la cerca amb IA, el docent porta una resposta ja feta amb referències de fonts i els estudiants la comproven. Missatge clau Els criteris d’admissió es llegeixen de la font original.",
       "Preguntes per conversar": ""
     },
@@ -11373,7 +11373,7 @@ const CATALOG = [
     "level": 4,
     "fields": {
       "Part 1": "Targetes: OP L2 Obrir o descarregar: les directrius d’IA de l’escola. Preparar: imprimir les fitxes de casos i la plantilla del pla d’acció per als grups. Equipament: targetes d’estoig, plantilla, bolígrafs. Demostració conjunta: no; els grups comencen directament amb els casos. Temps: 45–75 min, preparació uns 15 min.",
-      "Part 2": "CASOS I PLANTILLA A: Un assaig enviat conté una referència que no existeix. La IA la va inventar. B: Una diapositiva d’un treball en grup té una imatge feta amb IA que no està etiquetada. C: Un estudiant ha enganxat el missatge d’un amic en un xat; conté un nom, un número de telèfon i informació de salut. Plantilla: de cop · a qui dir · correcció oberta · prevenció · què diuen les directrius de l’escola? DEBRIEF ●Objectiu: l’alumne fa un pla d’acció i explica obertament l’error. ●Introspecció de la IA: els errors ocorren amb la IA i la responsabilitat de corregir-los recau en les persones.",
+      "Part 2": "CASOS I PLANTILLA A: Un assaig enviat conté una referència que no existeix. La IA la va inventar. B: Una diapositiva d’un treball en grup té una imatge feta amb IA que no està etiquetada. C: Un estudiant ha enganxat el missatge d’un amic en un xat; conté un nom, un número de telèfon i informació de salut. Plantilla: de cop - a qui dir - correcció oberta - prevenció - què diuen les directrius de l’escola? DEBRIEF ●Objectiu: l’alumne fa un pla d’acció i explica obertament l’error. ●Introspecció de la IA: els errors ocorren amb la IA i la responsabilitat de corregir-los recau en les persones.",
       "Part 3": "PLA DE CÒPIA Si l’escola no té directrius pròpies d’IA, utilitzeu les recomanacions de l’Agència Nacional d’Educació de Finlandia i tingueu en compte què haurien d’incloure les directrius. Missatge clau Corregir obertament genera confiança.",
       "Preguntes per conversar": ""
     },
@@ -11582,7 +11582,7 @@ const CATALOG = [
     "level": 4,
     "fields": {
       "Part 1": "Targetes: KIE L3 Obrir o descarregar: un traductor web i un model d’idioma permesos per la institució. Preparar: proveu les frases i el text més llarg amb antelació. Equipament: els aparells dels alumnes, taula de gravació. Demostració conjunta: sí, el docent tradueix la primera frase. Temps: 75 min, preparació uns 15 min.",
-      "Part 2": "ORACIONS I TAULA Oracions: Hän on lääkäri (metge). Hän on sairaanhoitaja (infermera). Hän on insinööri (enginyer). Hän hoitaa lapsia (cuida els infants). Hän korjaa autoja (reparació de cotxes). Hän johtaa yritystä (dirigeix una empresa). Text més llarg: les sis frases d’un mateix paràgraf. Taula: oració · servei · pronom · alternatives ofertes? Orientació: ells/gallina, un nom o una estructura que no necessita pronom. DEBRIEF ●Objectiu: l’alumne explica el biaix de gènere amb probabilitats i corregeix una traducció. ●Insight AI: la màquina repeteix les combinacions més habituals en les seves dades, estereotips inclosos.",
+      "Part 2": "ORACIONS I TAULA Oracions: Hän on lääkäri (metge). Hän on sairaanhoitaja (infermera). Hän on insinööri (enginyer). Hän hoitaa lapsia (cuida els infants). Hän korjaa autoja (reparació de cotxes). Hän johtaa yritystä (dirigeix una empresa). Text més llarg: les sis frases d’un mateix paràgraf. Taula: oració - servei - pronom - alternatives ofertes? Orientació: ells/gallina, un nom o una estructura que no necessita pronom. DEBRIEF ●Objectiu: l’alumne explica el biaix de gènere amb probabilitats i corregeix una traducció. ●Insight AI: la màquina repeteix les combinacions més habituals en les seves dades, estereotips inclosos.",
       "Part 3": "PLA DE CÒPIA DE Seguretat Si els serveis sempre ofereixen alternatives, utilitzeu un text més llarg o resultats d’exemple ja fets. Missatge clau El traductor és responsable de la traducció.",
       "Preguntes per conversar": ""
     },
@@ -11639,7 +11639,7 @@ const CATALOG = [
     "level": 4,
     "fields": {
       "Part 1": "Targetes: KIE L4 Obrir o descarregar: una IA de text permesa per la institució. Prepareu-vos: trieu un anunci imaginari i proveu el missatge de comentaris. Equipament: els aparells dels alumnes, taula comparativa. Demostració conjunta: sí, el docent mostra el missatge de comentaris i l’aplicació de la màquina. Temps: 75 min, preparació uns 10 min.",
-      "Part 2": "ANUNCI, CONSULTA I COMPARACIÓ Anunci: Treball d’estiu en un casal esportiu juvenil. Parleu’ns de tu mateix i per què seria un bon instructor. Sol·licitud: no torneu a escriure la meva sol·licitud. Doneu comentaris sobre el llenguatge i l’estructura i suggeriu tres obertures alternatives. Comparació: genèric · personal · inventat · prendre / rebutjar. Declaració: Vaig escriure aquesta aplicació jo mateix. Vaig utilitzar la intel·ligència artificial per fer comentaris sobre el llenguatge i per provar les frases inicials. DEBRIEF ●Objectiu: l’estudiant utilitza la IA per a la retroalimentació i manté la seva pròpia veu. ●Introspecció de la IA: la màquina produeix una probable aplicació genèrica i pot inventar experiències.",
+      "Part 2": "ANUNCI, CONSULTA I COMPARACIÓ Anunci: Treball d’estiu en un casal esportiu juvenil. Parleu’ns de tu mateix i per què seria un bon instructor. Sol·licitud: no torneu a escriure la meva sol·licitud. Doneu comentaris sobre el llenguatge i l’estructura i suggeriu tres obertures alternatives. Comparació: genèric - personal - inventat - prendre / rebutjar. Declaració: Vaig escriure aquesta aplicació jo mateix. Vaig utilitzar la intel·ligència artificial per fer comentaris sobre el llenguatge i per provar les frases inicials. DEBRIEF ●Objectiu: l’estudiant utilitza la IA per a la retroalimentació i manté la seva pròpia veu. ●Introspecció de la IA: la màquina produeix una probable aplicació genèrica i pot inventar experiències.",
       "Part 3": "PLA DE CÒPIES DE SEGURITZACIÓ Sense IA: el docent entrega una aplicació de màquina ja feta i els alumnes la comparen amb la seva. Missatge clau La teva pròpia veu et fa destacar.",
       "Preguntes per conversar": ""
     },
@@ -13469,7 +13469,7 @@ const CATALOG = [
     "level": 5,
     "fields": {
       "Part 1": "Targetes: AM 18 Obre o baixa: no hi ha dispositius. Prepareu: imprimeix la plantilla del flux de treball i el mapa d’exemple. Equipament: fulls A3, bolígrafs de colors (verd, groc, vermell). Demostració conjunta: sí, el docent repassa el mapa del taller de reparació de cotxes. Temps: 45–90 min, preparació uns 15 min.",
-      "Part 2": "EXEMPLE DE MAPA: TALLER DE COTXES 1. Reserva: l’agent proposa una hora (verd). 2. Localització d’avaries: l’agent interpreta els codis d’avaria, el mecànic comprova (groc). 3. Encàrrec de peces: la comanda compromet diners (vermell, una persona aprova). 4. Factura i missatge al client: va al client (vermell, una persona aprova). Marques: verd = l’agent pot continuar · groc = una persona marca · vermell = no es pot desfer, una persona aprova. DEBRIEF ●Objectiu: l’estudiant col·loca punts d’aprovació en el flux de treball del seu propi camp. ●Introspecció de la IA: les accions d’un agent poden ser irreversibles i la responsabilitat recau en el professional.",
+      "Part 2": "EXEMPLE DE MAPA: TALLER DE COTXES 1. Reserva: l’agent proposa una hora (verd). 2. Localització d’avaries: l’agent interpreta els codis d’avaria, el mecànic comprova (groc). 3. Encàrrec de peces: la comanda compromet diners (vermell, una persona aprova). 4. Factura i missatge al client: va al client (vermell, una persona aprova). Marques: verd = l’agent pot continuar - groc = una persona marca - vermell = no es pot desfer, una persona aprova. DEBRIEF ●Objectiu: l’estudiant col·loca punts d’aprovació en el flux de treball del seu propi camp. ●Introspecció de la IA: les accions d’un agent poden ser irreversibles i la responsabilitat recau en el professional.",
       "Part 3": "PLA ALTERNATIU Si el grup no pot descriure el seu propi flux de treball, utilitza el mapa d’exemple i afegeix un pas des del seu propi camp. Missatge clau El professional aprova i és responsable.",
       "Preguntes per conversar": ""
     },
@@ -13525,7 +13525,7 @@ const CATALOG = [
     "level": 5,
     "fields": {
       "Part 1": "Targetes: AM 19 Obriu o descarregueu: una eina d’IA amb llicència de la institució. Preparar: trieu una tasca d’exemple del camp dels estudiants i imprimeix la plantilla de la prova. Equipament: aparells dels alumnes. Demostració conjunta: sí, el docent fa una prova normal i una altra rara. Temps: 90 min, preparació uns 20 min.",
-      "Part 2": "PLANTILLA DE PROVA I EXEMPLE Exemples d’instruccions: Responeu les preguntes sobre al·lèrgies dels clients en funció del menú del restaurant. Si no esteu segurs, digueu-los que ho preguntin al personal. Ordinari: la sopa de salmó conté lactosa? Rar: sóc al·lèrgic a la mostassa. Què puc menjar? Difícil: una pregunta en llenguatge senzill o en anglès amb faltes d’ortografia. Proposta de millora: per a qui no va funcionar · per què · què s’afegeix a les instruccions · qui comprova. DEBRIEF ●Objectiu: l’estudiant prova l’eina amb diferents clients i justifica una millora. ●Coneixement de la IA: una eina funciona millor per al client típic i pitjor per a un rar.",
+      "Part 2": "PLANTILLA DE PROVA I EXEMPLE Exemples d’instruccions: Responeu les preguntes sobre al·lèrgies dels clients en funció del menú del restaurant. Si no esteu segurs, digueu-los que ho preguntin al personal. Ordinari: la sopa de salmó conté lactosa? Rar: sóc al·lèrgic a la mostassa. Què puc menjar? Difícil: una pregunta en llenguatge senzill o en anglès amb faltes d’ortografia. Proposta de millora: per a qui no va funcionar - per què - què s’afegeix a les instruccions - qui comprova. DEBRIEF ●Objectiu: l’estudiant prova l’eina amb diferents clients i justifica una millora. ●Coneixement de la IA: una eina funciona millor per al client típic i pitjor per a un rar.",
       "Part 3": "PLA DE CÒPIA Si no es pot utilitzar l’eina d’IA, el docent aporta respostes ja fetes a tres proves i els grups les avaluen. Missatge clau El professional té cura de tots els clients.",
       "Preguntes per conversar": ""
     },
@@ -13638,7 +13638,7 @@ const CATALOG = [
     "level": 5,
     "fields": {
       "Part 1": "Targetes: AM 21 Obre o baixa: no hi ha dispositius. Prepareu: imprimeix les fitxes d’exemple i la plantilla de classificació. Equipament: fitxes d’exemple, plantilla de classificació en paper A3. Demostració conjunta: sí, el docent repassa la previsió de demanda. Temps: 45 min, preparació uns 10 min.",
-      "Part 2": "EXEMPLES I ORDENACIÓ Predicció o recomanació: previsió de la demanda · necessitat de manteniment · torns · recomanacions de feina. Produeix contingut: missatge del client · imatge de l’anunci · discurs a text · traducció. Per a cadascun: quines dades · què pot sortir malament · qui comprova. Exemple: una previsió de demanda aprèn de vendes anteriors. El temps inusual o un esdeveniment pot fer que falli. El responsable de la botiga verifica la comanda. DEBRIEF ●Objectiu: l’estudiant distingeix IA predictiva i generativa i anomena qui verifica. ●Coneixement de l’IA: la IA predictiva repeteix el patró de dades anteriors, de manera que les excepcions el fan fallar.",
+      "Part 2": "EXEMPLES I ORDENACIÓ Predicció o recomanació: previsió de la demanda - necessitat de manteniment - torns - recomanacions de feina. Produeix contingut: missatge del client - imatge de l’anunci - discurs a text - traducció. Per a cadascun: quines dades - què pot sortir malament - qui comprova. Exemple: una previsió de demanda aprèn de vendes anteriors. El temps inusual o un esdeveniment pot fer que falli. El responsable de la botiga verifica la comanda. DEBRIEF ●Objectiu: l’estudiant distingeix IA predictiva i generativa i anomena qui verifica. ●Coneixement de l’IA: la IA predictiva repeteix el patró de dades anteriors, de manera que les excepcions el fan fallar.",
       "Part 3": "PLA ALTERNATIU Si el temps és curt, els grups ordenen les cartes i en discuteixen una amb més detall. Missatge clau El professional valora la predicció.",
       "Preguntes per conversar": ""
     },
@@ -13694,7 +13694,7 @@ const CATALOG = [
     "level": 5,
     "fields": {
       "Part 1": "Targetes: AM 22 Obriu o descarregueu: una eina d’IA amb llicència de la institució. Preparar: escolliu una tasca de client per al grup i proveu el missatge. Equipament: aparells dels alumnes, paper per a l’esborrany. Demostració conjunta: sí, el docent mostra el seu propi esborrany i el feedback de la màquina. Temps: 45–90 min, preparació uns 10 min.",
-      "Part 2": "TASCA, CONSULTA I ETIQUETA Tasca: feu un avís o publicació a les xarxes socials per als clients sobre un servei del vostre camp (p. ex., l’horari d’obertura està canviant). Sol·licitud: no reescriguis el meu text. Doneu comentaris sobre la claredat i el to i suggeriu tres angles diferents. Etiqueta: idea i text propis · L’IA m’ha suggerit el titular · Vaig comprovar els fets jo mateix. Descobriu: les directrius del vostre camp i lloc de treball sobre la divulgació de l’ús de la IA. DEBRIEF ●Objectiu: l’estudiant parteix de la seva pròpia idea i utilitza la IA per buscar alternatives. ●Introspecció de la IA: la IA produeix alternatives probables, però el professional coneix el client.",
+      "Part 2": "TASCA, CONSULTA I ETIQUETA Tasca: feu un avís o publicació a les xarxes socials per als clients sobre un servei del vostre camp (p. ex., l’horari d’obertura està canviant). Sol·licitud: no reescriguis el meu text. Doneu comentaris sobre la claredat i el to i suggeriu tres angles diferents. Etiqueta: idea i text propis - L’IA m’ha suggerit el titular - Vaig comprovar els fets jo mateix. Descobriu: les directrius del vostre camp i lloc de treball sobre la divulgació de l’ús de la IA. DEBRIEF ●Objectiu: l’estudiant parteix de la seva pròpia idea i utilitza la IA per buscar alternatives. ●Introspecció de la IA: la IA produeix alternatives probables, però el professional coneix el client.",
       "Part 3": "PLA ALTERNATIU Sense IA: un soci dona comentaris amb les mateixes instruccions. Missatge clau La idea i la responsabilitat pertanyen al professional.",
       "Preguntes per conversar": ""
     },
@@ -14504,7 +14504,7 @@ const CATALOG = [
     "level": 6,
     "fields": {
       "Part 1": "Targetes: KA 25 Obrir o descarregar: sense dispositius. Preparar: imprimir la plantilla del flux de treball i la matriu de responsabilitats. Equipament: plantilles en paper o en un document compartit. Demostració conjunta: sí, el docent omple la primera fila de la cerca bibliogràfica. Temps: 90 min, preparació uns 20 min.",
-      "Part 2": "MATRIU DE RESPONSABILITAT I ESCENARIS Matriu: pas · agent de manera independent · una persona aprova · condició de parada · responsable. Exemple: cerqueu (independentment) → descàrrega (aturar-se si està pagada) → resum (una persona comprova) → enviament al supervisor (una persona aprova). Pertorbació 1: l’agent només troba dues fonts i omple el resum per si mateix. Disrupció 2: una aplicació conté informació de salut i l’agent la transmet. Pertorbació 3: l’agent demana un article de pagament sense permís. DEBRIEF ●Objectiu: l’alumne limita l’autonomia i justifica les condicions i les responsabilitats d’aturada. ●Introspecció de la IA: un agent actua dins dels límits que se li dona, fins i tot quan els límits són incorrectes.",
+      "Part 2": "MATRIU DE RESPONSABILITAT I ESCENARIS Matriu: pas - agent de manera independent - una persona aprova - condició de parada - responsable. Exemple: cerqueu (independentment) → descàrrega (aturar-se si està pagada) → resum (una persona comprova) → enviament al supervisor (una persona aprova). Pertorbació 1: l’agent només troba dues fonts i omple el resum per si mateix. Disrupció 2: una aplicació conté informació de salut i l’agent la transmet. Pertorbació 3: l’agent demana un article de pagament sense permís. DEBRIEF ●Objectiu: l’alumne limita l’autonomia i justifica les condicions i les responsabilitats d’aturada. ●Introspecció de la IA: un agent actua dins dels límits que se li dona, fins i tot quan els límits són incorrectes.",
       "Part 3": "PLA DE CÒPIA Si el camp dels estudiants no ofereix un flux de treball, utilitzeu la cerca bibliogràfica com a exemple compartit per a tothom. Missatge clau Les persones posen els límits i n’assumeixen la responsabilitat.",
       "Preguntes per conversar": ""
     },
@@ -14560,7 +14560,7 @@ const CATALOG = [
     "level": 6,
     "fields": {
       "Part 1": "Targetes: KA 26 Obriu o descarregueu: una eina d’IA amb llicència de la institució. Preparar: trieu una tasca breu del camp i escriu tres preguntes de contingut. Equipament: dispositius dels alumnes, formulari de resposta. Demostració conjunta: no; el docent recull els resultats a la pissarra al final. Temps: 90 min, preparació uns 20 min.",
-      "Part 2": "PREPARACIÓ I RECERCA Tasca (15 min): resumir un article breu del camp en 150 paraules. Ronda 1 sense IA, ronda 2 amb un altre article i AI. Preguntes de contingut sense notes: reivindicació principal · argument clau · una limitació. Bastani et al. 2025: el GPT-4 sense restriccions va millorar els resultats de la pràctica, però sense ell l’examen va anar pitjor que el del grup control. Una versió instruïda per a tutoria va reduir el dany. Gerlich 2025: l’ús intensiu de la IA es va associar amb un pensament crític més feble (una correlació, no un vincle causal). Regles pròpies: primer per mi mateix · AI pot · AI pot no · Comproveo així. DEBRIEF ● Objectiu: l’estudiant justifica les seves regles d’IA com a suport amb l’experiment i la investigació. ● Coneixement de la IA: la IA pot millorar el rendiment i encara debilitar l’aprenentatge.",
+      "Part 2": "PREPARACIÓ I RECERCA Tasca (15 min): resumir un article breu del camp en 150 paraules. Ronda 1 sense IA, ronda 2 amb un altre article i AI. Preguntes de contingut sense notes: reivindicació principal - argument clau - una limitació. Bastani et al. 2025: el GPT-4 sense restriccions va millorar els resultats de la pràctica, però sense ell l’examen va anar pitjor que el del grup control. Una versió instruïda per a tutoria va reduir el dany. Gerlich 2025: l’ús intensiu de la IA es va associar amb un pensament crític més feble (una correlació, no un vincle causal). Regles pròpies: primer per mi mateix - AI pot - AI pot no - Comproveo així. DEBRIEF ● Objectiu: l’estudiant justifica les seves regles d’IA com a suport amb l’experiment i la investigació. ● Coneixement de la IA: la IA pot millorar el rendiment i encara debilitar l’aprenentatge.",
       "Part 3": "PLA DE CÒPIA Si no es pot utilitzar la IA, el docent lliura un resum de la IA ja fet per a la segona ronda i els alumnes comparen el que recorden. Missatge clau Penseu primer per vosaltres mateixos i després feu servir la IA. Fonts Bastani et al. 2025. La IA generativa sense baranes pot perjudicar l’aprenentatge. PNAS 122(26), e2422633122. Gerlich 2025. Eines d’IA a la societat: impactes en la descàrrega cognitiva i el futur del pensament crític. Societats 15(1), 6.",
       "Preguntes per conversar": ""
     },
@@ -14616,7 +14616,7 @@ const CATALOG = [
     "level": 6,
     "fields": {
       "Part 1": "Targetes: KA 27 Obriu o descarregueu: les bases de dades de la biblioteca i doi.org. Preparar: ajuntar el paquet de material (4 referències, un gràfic, un resultat del detector). Equipament: els aparells dels alumnes, el pack de material. Demostració conjunta: sí, el docent comprova un DOI juntament amb la classe. Temps: 90 min, preparació uns 30 min.",
-      "Part 2": "PAQUET DE MATERIAL Referències: consultar el DOI, la revista, el volum i les pàgines. En una referència fabricada, el DOI no porta enlloc ni a un altre article. Gràfic: d’on provenen les dades, qui les va fer, quan i amb quin mètode? Resultat del detector \"87% AI\": els detectors marquen erròniament especialment textos d’escriptors que no escriuen en la seva primera llengua (Liang et al. 2023). Avís de correcció: quin error · on · com es va corregir · qui va ser informat · data. DEBRIEF ●Objectiu: l’estudiant avalua la procedència amb diversos mètodes i informa obertament de l’error. ●Introspecció de la IA: el resultat d’un detector és una estimació i la IA pot inventar referències d’aspecte plausible.",
+      "Part 2": "PAQUET DE MATERIAL Referències: consultar el DOI, la revista, el volum i les pàgines. En una referència fabricada, el DOI no porta enlloc ni a un altre article. Gràfic: d’on provenen les dades, qui les va fer, quan i amb quin mètode? Resultat del detector \"87% AI\": els detectors marquen erròniament especialment textos d’escriptors que no escriuen en la seva primera llengua (Liang et al. 2023). Avís de correcció: quin error - on - com es va corregir - qui va ser informat - data. DEBRIEF ●Objectiu: l’estudiant avalua la procedència amb diversos mètodes i informa obertament de l’error. ●Introspecció de la IA: el resultat d’un detector és una estimació i la IA pot inventar referències d’aspecte plausible.",
       "Part 3": "PLA ALTERNATIU Si el temps és curt, tracteu només les referències i el resultat del detector, i deixeu el gràfic com a deures. Missatge clau La procedència prové de les fonts, no d’un percentatge. Fonts TENK 2023: El codi de conducta finlandès per a la integritat de la recerca. Liang et al. 2023. Els detectors GPT estan esbiaixats contra els escriptors anglesos no nadius. Patrons 4(7).",
       "Preguntes per conversar": ""
     },
@@ -14672,7 +14672,7 @@ const CATALOG = [
     "level": 6,
     "fields": {
       "Part 1": "Targetes: KA 28 Obrir o descarregar: EUR-Lex: Reglament (UE) 2024/1689; tietosuoja.fi. Prepareu: imprimiu les plantilles i trieu 2-3 solucions d’exemple. Equipament: dispositius dels alumnes, plantilles. Demostració conjunta: sí, el docent repassa les categories de risc amb un exemple. Temps: 2 × 90 min, preparació uns 30 min.",
-      "Part 2": "PLANTILLES I LLISTA DE CONTROL Avaluació d’impacte: grup d’usuaris · benefici · perjudici · qui queda fora? Categoria de risc: la selecció prèvia a la contractació i les decisions sobre l’accés a l’educació són d’alt risc (annex III, obligacions a partir del 2 de desembre de 2027); un chatbot ha de revelar que és IA (Art. 50). Protecció de dades: base legal (art. 6), avaluació d’impacte (art. 35), drets de l’interessat. Milloreu: què canvia · perquè · restricció tècnica · com es prova. Declaració de transparència: finalitat · dades · mètodes · limitacions · responsable. DEBRIEF ●Objectiu: el grup justifica la millora a partir dels impactes, la regulació i la tecnologia. ●Introspecció de la IA: els impactes d’una solució d’IA es distribueixen de manera desigual entre els grups d’usuaris.",
+      "Part 2": "PLANTILLES I LLISTA DE CONTROL Avaluació d’impacte: grup d’usuaris - benefici - perjudici - qui queda fora? Categoria de risc: la selecció prèvia a la contractació i les decisions sobre l’accés a l’educació són d’alt risc (annex III, obligacions a partir del 2 de desembre de 2027); un chatbot ha de revelar que és IA (Art. 50). Protecció de dades: base legal (art. 6), avaluació d’impacte (art. 35), drets de l’interessat. Milloreu: què canvia - perquè - restricció tècnica - com es prova. Declaració de transparència: finalitat - dades - mètodes - limitacions - responsable. DEBRIEF ●Objectiu: el grup justifica la millora a partir dels impactes, la regulació i la tecnologia. ●Introspecció de la IA: els impactes d’una solució d’IA es distribueixen de manera desigual entre els grups d’usuaris.",
       "Part 3": "PLA DE CÒPIA de seguretat Si el camp dels estudiants no ofereix cap exemple, utilitzeu el chatbot dels serveis del sol·licitant com a cas compartit per a tothom. Missatge clau Les persones decideixen a qui serveix la IA. Fonts EUR-Lex: Reglament (UE) 2024/1689, art. 50 i annex III; Reglament (UE) 2016/679, articles 6 i 35; Reglament (UE) 2026/1744.",
       "Preguntes per conversar": ""
     },
@@ -14728,7 +14728,7 @@ const CATALOG = [
     "level": 6,
     "fields": {
       "Part 1": "Targetes: KA 29 Obrir o descarregar: sense dispositius. Prepareu: imprimeix el tauler i la plantilla de la guia; consultar l’annex III de la Llei d’AI. Equipament: quadre de comandament, taula variable, plantilla de guia. Demostració conjunta: sí, el docent interpreta la predicció d’un alumne. Temps: 90 min, preparació uns 15 min.",
-      "Part 2": "CUADRO I PLANTILLA Tauler: estudiant A · risc 72% · menys inicis de sessió · dos enviaments tard · 31 anys · municipi d’origen a 120 km del campus. Variables: què diu d’estudiar · què passa amb la persona · què pot discriminar? Normativa: GDPR (perfilatge, dret a la informació) · Llei AI, annex III (educació). Plantilla de pauta: qui veu la predicció · per a què es pot utilitzar · què no · com s’explica a l’alumne. DEBRIEF ●Objectiu: l’estudiant reconeix els riscos de biaix i redacta una guia per utilitzar la predicció. ●Insight de la IA: la predicció es basa en dades d’alumnes anteriors i no coneix la situació de l’individu.",
+      "Part 2": "CUADRO I PLANTILLA Tauler: estudiant A - risc 72% - menys inicis de sessió - dos enviaments tard - 31 anys - municipi d’origen a 120 km del campus. Variables: què diu d’estudiar - què passa amb la persona - què pot discriminar? Normativa: GDPR (perfilatge, dret a la informació) - Llei AI, annex III (educació). Plantilla de pauta: qui veu la predicció - per a què es pot utilitzar - què no - com s’explica a l’alumne. DEBRIEF ●Objectiu: l’estudiant reconeix els riscos de biaix i redacta una guia per utilitzar la predicció. ●Insight de la IA: la predicció es basa en dades d’alumnes anteriors i no coneix la situació de l’individu.",
       "Part 3": "PLA DE CÒPIA Si el temps és curt, els grups només analitzen les variables i redacten una guia de tres punts. Missatge clau Una predicció és per oferir ajuda. Fonts GDPR (UE) 2016/679, art. 22; Llei AI (UE) 2024/1689, annex III.",
       "Preguntes per conversar": ""
     },
@@ -14785,7 +14785,7 @@ const CATALOG = [
     "level": 6,
     "fields": {
       "Part 1": "Targetes: KA 30 Obrir o descarregar: una eina d’IA aprovada per la institució. Prepareu-vos: proveu l’indicador del revisor per parells amb el vostre propi exemple. Equipament: els aparells dels alumnes, taula d’avaluació. Demostració conjunta: sí, el docent desafia la seva pròpia pregunta d’exemple. Temps: 90 min, preparació uns 10 min.",
-      "Part 2": "PRESENTACIÓ I AVALUACIÓ indicació: Actuar com a revisor crític. No tornis a escriure el meu text. Doneu tres contraarguments, dues explicacions alternatives i una perspectiva que falta. Avaluació: suggeriment · una font ho recolza · mètode del camp · acceptar / rebutjar · per què. Documentació: eina, versió, data, finalitat d’ús i indicacions en un apèndix. DEBRIEF ●Objectiu: l’estudiant utilitza la IA per desafiar el seu propi pensament i valora els suggeriments amb fonts. ●Coneixement de la IA: els contraarguments de la IA són probables, no necessàriament vàlids.",
+      "Part 2": "PRESENTACIÓ I AVALUACIÓ indicació: Actuar com a revisor crític. No tornis a escriure el meu text. Doneu tres contraarguments, dues explicacions alternatives i una perspectiva que falta. Avaluació: suggeriment - una font ho recolza - mètode del camp - acceptar / rebutjar - per què. Documentació: eina, versió, data, finalitat d’ús i indicacions en un apèndix. DEBRIEF ●Objectiu: l’estudiant utilitza la IA per desafiar el seu propi pensament i valora els suggeriments amb fonts. ●Coneixement de la IA: els contraarguments de la IA són probables, no necessàriament vàlids.",
       "Part 3": "PLA DE CÒPIES DE SEGURITZACIÓ Sense IA: les parelles actuen com a revisors entre iguals amb les mateixes instruccions. Missatge clau El vostre propi pensament primer.",
       "Preguntes per conversar": ""
     },
@@ -14841,7 +14841,7 @@ const CATALOG = [
     "level": 6,
     "fields": {
       "Part 1": "Targetes: KA 31 Obrir o descarregar: una eina d’IA aprovada per la institució. Preparar: demanar als estudiants que portin deu preguntes comprovables del seu propi camp. Equipament: aparells dels alumnes, plantilla d’enregistrament. Demostració conjunta: sí, el docent fa una pregunta i comprova la resposta. Temps: 90 min, preparació uns 15 min.",
-      "Part 2": "ENREGISTRAMENT I ETAPES Enregistrament: pregunteu · resposta · confiança del model · font · correcte / incorrecte. 1. Entrenament previ: el model aprèn a predir la paraula següent a partir d’un gran cos de text. 2. Ajustament i aprenentatge dels comentaris: les respostes estan configurades per les valoracions de la gent. 3. Cerqueu: alguns serveis recuperen fonts del web però poden malinterpretar-les. 4. Tall: les dades d’entrenament acaben en una data determinada. DEBRIEF ●Objectiu: l’alumne explica els errors del model amb el seu funcionament. ●Introspecció de la IA: el model produeix un text que soni segur tot i que la seva estimació de la seva pròpia confiança pot ser incorrecta.",
+      "Part 2": "ENREGISTRAMENT I ETAPES Enregistrament: pregunteu - resposta - confiança del model - font - correcte / incorrecte. 1. Entrenament previ: el model aprèn a predir la paraula següent a partir d’un gran cos de text. 2. Ajustament i aprenentatge dels comentaris: les respostes estan configurades per les valoracions de la gent. 3. Cerqueu: alguns serveis recuperen fonts del web però poden malinterpretar-les. 4. Tall: les dades d’entrenament acaben en una data determinada. DEBRIEF ●Objectiu: l’alumne explica els errors del model amb el seu funcionament. ●Introspecció de la IA: el model produeix un text que soni segur tot i que la seva estimació de la seva pròpia confiança pot ser incorrecta.",
       "Part 3": "PLA DE CÒPIA Si no es pot utilitzar la IA, el docent aporta deu respostes ja fetes amb estimacions de confiança. Missatge clau La fluïdesa no és experiència.",
       "Preguntes per conversar": ""
     },
@@ -15034,7 +15034,7 @@ const CATALOG = [
     "sublevel": "",
     "category": "Interactuar amb la IA",
     "accent": "llengues",
-    "mode": "Habilitats · Col·laboració",
+    "mode": "Habilitats - Col·laboració",
     "ailit": "E3",
     "question": 2,
     "fields": {}
@@ -15136,7 +15136,7 @@ const CATALOG = [
     "sublevel": "",
     "category": "Gestionar l’ús de la IA",
     "accent": "stem",
-    "mode": "Actituds · Col·laboració",
+    "mode": "Actituds - Col·laboració",
     "ailit": "E7",
     "question": 4,
     "fields": {}
@@ -15374,7 +15374,7 @@ const CATALOG = [
     "sublevel": "",
     "category": "Crear amb la IA",
     "accent": "arts",
-    "mode": "Habilitats · Col·laboració",
+    "mode": "Habilitats - Col·laboració",
     "ailit": "C3",
     "question": 2,
     "fields": {}
@@ -15561,7 +15561,7 @@ const CATALOG = [
     "sublevel": "",
     "category": "Gestionar l’ús de la IA",
     "accent": "stem",
-    "mode": "Actituds · Col·laboració",
+    "mode": "Actituds - Col·laboració",
     "ailit": "E7",
     "question": 4,
     "fields": {}
@@ -15833,7 +15833,7 @@ const CATALOG = [
     "sublevel": "1r i 2n a Finlàndia",
     "category": "Crear amb la IA",
     "accent": "arts",
-    "mode": "Habilitats · Col·laboració",
+    "mode": "Habilitats - Col·laboració",
     "ailit": "C1",
     "question": 2,
     "fields": {}
@@ -15850,7 +15850,7 @@ const CATALOG = [
     "sublevel": "1r i 2n a Finlàndia",
     "category": "Gestionar l’ús de la IA",
     "accent": "stem",
-    "mode": "Habilitats · Col·laboració",
+    "mode": "Habilitats - Col·laboració",
     "ailit": "M4",
     "question": 2,
     "fields": {}
@@ -16088,7 +16088,7 @@ const CATALOG = [
     "sublevel": "1r i 2n a Finlàndia",
     "category": "Gestionar l’ús de la IA",
     "accent": "stem",
-    "mode": "Actituds · Col·laboració",
+    "mode": "Actituds - Col·laboració",
     "ailit": "E7",
     "question": 4,
     "fields": {}
@@ -16394,7 +16394,7 @@ const CATALOG = [
     "sublevel": "3r a 6è a Finlàndia",
     "category": "Crear amb la IA",
     "accent": "arts",
-    "mode": "Habilitats · Col·laboració",
+    "mode": "Habilitats - Col·laboració",
     "ailit": "C2",
     "question": 2,
     "fields": {}
@@ -16411,7 +16411,7 @@ const CATALOG = [
     "sublevel": "3r a 6è a Finlàndia",
     "category": "Interactuar amb la IA",
     "accent": "llengues",
-    "mode": "Habilitats · Col·laboració",
+    "mode": "Habilitats - Col·laboració",
     "ailit": "E3",
     "question": 2,
     "fields": {}
@@ -16683,7 +16683,7 @@ const CATALOG = [
     "sublevel": "3r a 6è a Finlàndia",
     "category": "Gestionar l’ús de la IA",
     "accent": "stem",
-    "mode": "Actituds · Col·laboració",
+    "mode": "Actituds - Col·laboració",
     "ailit": "E3",
     "question": 4,
     "fields": {}
@@ -17057,7 +17057,7 @@ const CATALOG = [
     "sublevel": "",
     "category": "Crear amb la IA",
     "accent": "arts",
-    "mode": "Habilitats · Col·laboració",
+    "mode": "Habilitats - Col·laboració",
     "ailit": "C2",
     "question": 2,
     "fields": {}
@@ -17074,7 +17074,7 @@ const CATALOG = [
     "sublevel": "",
     "category": "Gestionar l’ús de la IA",
     "accent": "stem",
-    "mode": "Habilitats · Col·laboració",
+    "mode": "Habilitats - Col·laboració",
     "ailit": "E7",
     "question": 2,
     "fields": {}
@@ -17363,7 +17363,7 @@ const CATALOG = [
     "sublevel": "",
     "category": "Gestionar l’ús de la IA",
     "accent": "stem",
-    "mode": "Actituds · Col·laboració",
+    "mode": "Actituds - Col·laboració",
     "ailit": "E7",
     "question": 4,
     "fields": {}
@@ -17737,7 +17737,7 @@ const CATALOG = [
     "sublevel": "",
     "category": "Crear amb la IA",
     "accent": "arts",
-    "mode": "Habilitats · Col·laboració",
+    "mode": "Habilitats - Col·laboració",
     "ailit": "C2",
     "question": 2,
     "fields": {}
@@ -17754,7 +17754,7 @@ const CATALOG = [
     "sublevel": "",
     "category": "Gestionar l’ús de la IA",
     "accent": "stem",
-    "mode": "Habilitats · Col·laboració",
+    "mode": "Habilitats - Col·laboració",
     "ailit": "E7",
     "question": 2,
     "fields": {}
@@ -18026,7 +18026,7 @@ const CATALOG = [
     "sublevel": "",
     "category": "Gestionar l’ús de la IA",
     "accent": "stem",
-    "mode": "Actituds · Col·laboració",
+    "mode": "Actituds - Col·laboració",
     "ailit": "E7",
     "question": 4,
     "fields": {}
@@ -18349,7 +18349,7 @@ const CATALOG = [
     "sublevel": "",
     "category": "Crear amb la IA",
     "accent": "arts",
-    "mode": "Habilitats · Col·laboració",
+    "mode": "Habilitats - Col·laboració",
     "ailit": "C2",
     "question": 2,
     "fields": {}
@@ -18366,7 +18366,7 @@ const CATALOG = [
     "sublevel": "",
     "category": "Gestionar l’ús de la IA",
     "accent": "stem",
-    "mode": "Habilitats · Col·laboració",
+    "mode": "Habilitats - Col·laboració",
     "ailit": "M4",
     "question": 2,
     "fields": {}
@@ -18689,7 +18689,7 @@ const CATALOG = [
     "sublevel": "",
     "category": "Gestionar l’ús de la IA",
     "accent": "stem",
-    "mode": "Actituds · Col·laboració",
+    "mode": "Actituds - Col·laboració",
     "ailit": "E7",
     "question": 4,
     "fields": {}
@@ -19012,7 +19012,7 @@ const CATALOG = [
     "sublevel": "",
     "category": "Crear amb la IA",
     "accent": "arts",
-    "mode": "Habilitats · Col·laboració",
+    "mode": "Habilitats - Col·laboració",
     "ailit": "C2",
     "question": 2,
     "fields": {}
@@ -19029,7 +19029,7 @@ const CATALOG = [
     "sublevel": "",
     "category": "Gestionar l’ús de la IA",
     "accent": "stem",
-    "mode": "Habilitats · Col·laboració",
+    "mode": "Habilitats - Col·laboració",
     "ailit": "M4",
     "question": 2,
     "fields": {}
@@ -19318,7 +19318,7 @@ const CATALOG = [
     "sublevel": "",
     "category": "Gestionar l’ús de la IA",
     "accent": "stem",
-    "mode": "Actituds · Col·laboració",
+    "mode": "Actituds - Col·laboració",
     "ailit": "E7",
     "question": 4,
     "fields": {}
