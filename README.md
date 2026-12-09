@@ -8,6 +8,8 @@ Descarrega el repositori i obre `index.html`. Tots els fitxers necessaris són l
 
 - `index.html` conté l’estructura, el context general i els crèdits.
 - `app.js` defineix el context per etapa, els accents, els filtres i la navegació entre fitxes.
+- `adaptacio.js` defineix les etapes i els àmbits que es mostren a Catalunya i assigna els identificadors del catàleg. Afegeix les entrades noves al final del fitxer de dades per conservar els codis.
+- `correspondencies.html` i `correspondencies.js` expliquen les correlacions curriculars i resolen els codis originals.
 - `style.css` conté la tipografia i la disposició responsiva.
 - `assets/catalog.js` conté l’inventari. Cada entrada té un identificador estable, un tipus, una pàgina de l’original i una etapa. A les activitats, els codis de `codes` han de coincidir amb els identificadors dels descriptors. `related` conté identificadors de fitxes relacionades.
 - `assets/*.pdf` són els documents originals. Alguns materials inclouen composicions amb taules o gràfics. La pàgina original n’ofereix la disposició completa.

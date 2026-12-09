@@ -105,3 +105,15 @@ footer { margin-top: 2rem; border-top: 1px solid var(--line); background: #f0f5e
   form button { align-self: end; margin-top: 0; }
   aside { padding-bottom: .2rem; }
 }
+
+.intro + .reading { margin-top: 0; }
+.correspondence-search { display: block; max-width: 35rem; }
+.correspondence-search label { display: block; margin-bottom: .35rem; }
+.code-results { padding-inline-start: 1.3rem; }
+.code-results li { margin-block: .6rem; }
+.code-results span { display: block; color: var(--muted); font-size: var(--sm); }
+.stage-match { padding-block: .75rem; border-top: 1px solid var(--line); }
+.stage-match h3, .stage-match p { margin: 0 0 .45rem; }
+.correspondence-pairs dt { font-weight: 690; margin-top: 1rem; }
+.correspondence-pairs dd { max-width: 67ch; margin-inline-start: 0; }
+.correspondences-title { font-size: clamp(2rem, 6.5vw, 4.5rem); overflow-wrap: anywhere; }

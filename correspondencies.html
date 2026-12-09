@@ -1,0 +1,81 @@
+<!doctype html>
+<html lang="ca">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Correspondències curriculars · Catàleg docent</title>
+  <link rel="stylesheet" href="style.css">
+  <script defer src="assets/catalog.js"></script>
+  <script defer src="adaptacio.js"></script>
+  <script defer src="correspondencies.js"></script>
+</head>
+<body>
+  <a class="skip" href="#contingut">Ves al contingut</a>
+  <header class="masthead">
+    <div class="wrap bar">
+      <a class="brand" href="index.html"><span aria-hidden="true" class="mark"></span> Catàleg docent</a>
+      <nav aria-label="Navegació principal">
+        <a href="index.html#cataleg">Catàleg</a>
+        <a href="correspondencies.html" aria-current="page">Correspondències curriculars</a>
+        <a href="index.html#credits">Fonts i crèdits</a>
+      </nav>
+    </div>
+  </header>
+  <main id="contingut" tabindex="-1" class="wrap">
+    <section class="intro" aria-labelledby="titular">
+      <h1 id="titular" class="correspondences-title">Correspondències curriculars</h1>
+      <p>Consulta com s’han adaptat les etapes i els àmbits de Faktabaari, i troba la fitxa del catàleg a partir del codi del PDF.</p>
+    </section>
+    <section class="reading" aria-labelledby="cercador-titol">
+      <h2 id="cercador-titol">Cerca un codi o un títol</h2>
+      <p>Per exemple, <strong>VK 1</strong> correspon a <a href="index.html#fitxa=INF-A01"><strong>INF-A01</strong>, «Quin dispositiu pot parlar?»</a>. També pots cercar descriptors com <strong>VA.1.1</strong>.</p>
+      <form class="correspondence-search" role="search" aria-label="Cerca de correspondències">
+        <label for="cerca">Codi original, codi del catàleg o títol</label>
+        <input id="cerca" type="search" placeholder="p. ex., VK 2, INF-A02, biaixos" autocomplete="off">
+      </form>
+      <p id="estat-cerca" role="status"></p>
+      <ul id="resultats-cerca" class="code-results"></ul>
+      <noscript><p>Activa el JavaScript per fer servir el cercador de codis.</p></noscript>
+    </section>
+    <section class="reading" aria-labelledby="etapes-titol">
+      <h2 id="etapes-titol">Etapes i cursos</h2>
+      <p>Les correspondències són orientatives i es basen en el tram educatiu, l’edat i el tipus de tasca. Per programar-la, selecciona el criteri del curs, l’àrea o la matèria. A FP, vincula-la al resultat d’aprenentatge del mòdul.</p>
+      <div id="etapes"></div>
+    </section>
+    <section class="reading" aria-labelledby="ambits-titol">
+      <h2 id="ambits-titol">Àrees, matèries i competència digital</h2>
+      <p>Els àmbits són punts de partida per trobar activitats. Si el contingut es pot abordar des de més d’una àrea, tria aquella des de la qual es recollirà l’evidència d’aprenentatge.</p>
+      <dl class="correspondence-pairs">
+        <dt>Medi, història i geografia</dt>
+        <dd>A primària, les fitxes de medi i història es poden treballar des de Coneixement del Medi Natural, Social i Cultural. A l’ESO, els continguts històrics i geogràfics s’agrupen dins de Ciències Socials: Geografia i Història.</dd>
+        <dt>Arts, música i treball manual</dt>
+        <dd>A primària s’agrupen dins d’Educació Artística. A l’ESO i al batxillerat es manté Música com a categoria i les activitats visuals o manuals es poden trobar a Educació Visual i Plàstica, amb adaptació a la matèria que correspongui.</dd>
+        <dt>Tecnologia i programació</dt>
+        <dd>A primària s’orienten a la competència digital i al pensament computacional. A l’ESO poden encaixar a Tecnologia i Digitalització. La programació de batxillerat depèn de l’oferta de matèries del centre.</dd>
+        <dt>Ètica, salut i consum</dt>
+        <dd>La religió i l’ètica secular de l’original es consulten sota Ètica, convivència i ciutadania. Les activitats sobre salut es poden abordar des de l’educació física o des de matèries científiques. Les de consum es poden treballar dins d’un projecte o des de la matèria que s’hi ajusti.</dd>
+      </dl>
+      <h3>Exemples d’evidències per a l’educació bàsica</h3>
+      <dl class="correspondence-pairs">
+        <dt>CD1 · Cerca i tria d’informació</dt>
+        <dd>L’alumnat compara una afirmació generada amb les fonts originals i explica quines proves la sostenen.</dd>
+        <dt>CD2 · Creació de continguts digitals</dt>
+        <dd>L’alumnat presenta una producció pròpia, identifica les parts en què ha fet servir IA i cita els materials que ha reutilitzat.</dd>
+        <dt>CD3 · Col·laboració en entorns digitals</dt>
+        <dd>El grup acorda com compartir el treball en una plataforma del centre i revisa què serà visible per a cada persona.</dd>
+        <dt>CD4 · Ús segur i responsable</dt>
+        <dd>L’alumnat identifica les dades personals d’un cas fictici i explica què exclouria abans de consultar una eina.</dd>
+        <dt>CD5 · Disseny de solucions digitals</dt>
+        <dd>L’alumnat defineix les regles d’un classificador, el prova amb exemples i ajusta una regla a partir dels errors.</dd>
+      </dl>
+      <p><a href="https://xtec.gencat.cat/web/.content/curriculum/CD_orientacions.pdf">Orientacions de XTEC sobre la competència digital a l’educació bàsica (PDF)</a></p>
+    </section>
+    <section class="reading" aria-labelledby="codis-titol">
+      <h2 id="codis-titol">Com es llegeixen els codis</h2>
+      <p>Els identificadors del catàleg combinen etapa, tipus i número de fitxa. <strong>INF-A01</strong> indica una activitat d’infantil. <strong>ESO-D01</strong> indica un descriptor d’ESO. La lletra <strong>M</strong> identifica els materials. Aquests identificadors pertanyen al catàleg.</p>
+      <p>Els codis curriculars finlandesos i els del marc AILit es poden consultar dins de «Referència original de Faktabaari». Un codi AILit descriu un element del marc de partida. Les referències CD1–CD5 corresponen a la competència digital de l’educació bàsica catalana i s’han de seleccionar segons què farà l’alumnat en cada activitat.</p>
+    </section>
+  </main>
+  <footer><div class="wrap footer">Alfabetització en IA <a href="#contingut">Torna a dalt ↑</a></div></footer>
+</body>
+</html>

@@ -7,6 +7,7 @@
   <title>Alfabetització en IA · Catàleg docent</title>
   <link rel="stylesheet" href="style.css">
   <script defer src="assets/catalog.js"></script>
+  <script defer src="adaptacio.js"></script>
   <script defer src="app.js"></script>
 </head>
 <body>
@@ -16,7 +17,7 @@
       <a class="brand" href="./index.html"><span aria-hidden="true" class="mark"></span> Catàleg docent</a>
       <nav aria-label="Navegació principal">
         <a href="#cataleg">Catàleg</a>
-        <a href="#context">Context català</a>
+        <a href="correspondencies.html">Correspondències curriculars</a>
         <a href="#credits">Fonts i crèdits</a>
       </nav>
     </div>
@@ -40,7 +41,7 @@
           <form id="filters" role="search" aria-label="Cerca al catàleg">
             <div class="filter-field" id="field-query">
               <label for="query">Cerca per tema, títol o codi</label>
-              <input id="query" type="search" placeholder="p. ex., biaixos, MA 12" autocomplete="off">
+              <input id="query" type="search" placeholder="p. ex., biaixos, INF-A01" autocomplete="off">
             </div>
             <div class="filter-field" id="field-level">
               <label for="level">Etapa orientativa</label>
@@ -70,13 +71,9 @@
       <noscript><p>Activa el JavaScript per consultar el catàleg. També pots obrir els PDF originals a l’apartat de fonts.</p></noscript>
     </section>
     <section class="reading" id="context" aria-labelledby="context-title">
-      <h2 id="context-title">Del currículum finlandès a l’aula catalana</h2>
-      <p>Les etapes indiquen on pot encaixar el recurs a Catalunya. Per programar una situació d’aprenentatge, tria la competència específica i el criteri d’avaluació de la teva àrea o matèria. Si la tasca es treballa en equip docent, podeu acordar quina evidència recollireu per valorar la competència digital.</p>
-      <div id="context-rows"></div>
-      <h3>Abans de portar una activitat a l’aula</h3>
+      <h2 id="context-title">Abans de portar una activitat a l’aula</h2>
       <p>Comprova si el centre autoritza l’eina i si les seves condicions permeten que l’alumnat la faci servir. Si cal, prepara’n exemples amb dades fictícies i feu l’activitat en grup, en paper o amb una demostració docent. Quan una resposta d’IA contingui afirmacions verificables, contrasta-les amb una font que puguis consultar.</p>
-      <h3>Com s’organitzen els descriptors</h3>
-      <p>Faktabaari els classifica en coneixements, habilitats i actituds. El primer número del codi indica la pregunta de treball: 1, què és la IA; 2, com es fa servir; 3, quins riscos i límits té; 4, per què importen el pensament crític i l’autonomia. Els codis E, C, M i S remeten al marc AILit.</p>
+      <p><a href="correspondencies.html">Consulta les correspondències curriculars i els codis del catàleg</a>.</p>
     </section>
     <section class="reading" id="credits" aria-labelledby="credits-title">
       <h2 id="credits-title">Fonts i crèdits</h2>
