@@ -79,7 +79,7 @@ const CATALOG = [
     "original": "AI tools for staff",
     "level": 0,
     "fields": {
-      "Part 1": "Fitxes relacionades: VK 2, VK 3, VK 9, VK 10, VK 12 Eines: Per a text, p. duck.ai (destinat a persones adultes, sense iniciar sessió). Per crear imatges i so, una eina aprovada per la vostra organització. Per avançat: proveu les sol·licituds abans de la sessió i deseu els resultats que funcionin. Temps de preparació: uns 20 min.",
+      "Part 1": "Fitxes relacionades: VK 2, VK 3, VK 9, VK 10, VK 12 Eines: per a text, per exemple Duck.ai (destinat a persones adultes, sense iniciar sessió). Per crear imatges i so, una eina aprovada per la vostra organització. Per avançat: proveu les sol·licituds abans de la sessió i deseu els resultats que funcionin. Temps de preparació: uns 20 min.",
       "Part 2": "Indicacions preparades: Dibuixa un ninot de neu feliç amb un barret vermell. Dibuixa una girafa sostenint un paraigua. Dibuixa un autobús groc que condueix per un bosc. Escriu un poema de quatre versos sobre la pluja per a nens de 4 anys. Escriu un breu conte de fades sobre un eriçó que busca casa. Inventa cinc endevinalles d’animals per a nens de 5 anys. Fes una breu cançó feliç sobre els ocells de primavera (so AI). Posada en comú: ●Qui va preguntar a la màquina? Què va fer la màquina? ●La màquina va fer el que vam demanar?",
       "Part 3": "Pla alternatiu: Si la màquina no funciona o el resultat no és adequat per a nens, mostreu un resultat desat. Nota: no introduïu noms, imatges o veus dels infants al servei. Missatge clau En aquest experiment, la màquina va fer el que una persona va demanar, però no sempre correctament.",
       "Preguntes per conversar": "",
@@ -688,7 +688,7 @@ const CATALOG = [
     "original": "Pre-primary tools and prompt pairs",
     "level": 1,
     "fields": {
-      "Part 1": "Fitxes relacionades: EK 2, EK 5, EK 6, EK 12, EK 14 Eines: Per a text, p. duck.ai (destinat a persones adultes). Per a les imatges, una IA d’imatge aprovada per la vostra organització. L’adult l’utilitza; els infants fan propostes. Per avançat: proveu els parells d’indicacions i deseu els resultats com a còpia de seguretat. Temps de preparació: uns 20 min.",
+      "Part 1": "Fitxes relacionades: EK 2, EK 5, EK 6, EK 12, EK 14 Eines: per a text, per exemple Duck.ai (destinat a persones adultes). Per a les imatges, una IA d’imatge aprovada per la vostra organització. L’adult l’utilitza; els infants fan propostes. Per avançat: proveu els parells d’indicacions i deseu els resultats com a còpia de seguretat. Temps de preparació: uns 20 min.",
       "Part 2": "PARELLES I PREGUNTES SIMPLE Vague: Dibuixeu un animal. Clar: dibuixeu un gos marró saltant a un bassal. Vague: Expliqueu una història. Clar: expliqueu una història de tres frases sobre un esquirol que troba pinyes. Sovint s’equivoca: quantes r hi ha a la paraula maduixa? La mateixa pregunta dues vegades: penseu en un nom per a un peluix. Pregunteu dues vegades. Hem rebut el mateix nom o dos noms diferents? Posada en comú: ●Quina petició ens va donar el que volíem? Per què? ●Com podem comprovar si la resposta de la màquina és correcta?",
       "Part 3": "PLA ALTERNATIU Si la màquina respon correctament, compteu-ho vosaltres mateixos i digueu: ho hem comprovat junts. Nota: no introduïu noms, imatges o veus dels infants al servei. Missatge clau Una sol·licitud clara ajuda, però encara cal comprovar la resposta de la màquina.",
       "Preguntes per conversar": "",
@@ -4295,7 +4295,7 @@ const CATALOG = [
     "original": "AI tools for the teacher",
     "level": 2,
     "fields": {
-      "Part 1": "Fitxes relacionades: PY 1, PY 2, PY 10, PY 12 Eines: Per a text, p. duck.ai (destinat a persones adultes). Per a imatges i so, una IA d’imatge o de so aprovada per l’escola. El docent l’utilitza; els alumnes fan propostes. Per avançat: feu tres sortides sobre el mateix tema i deseu-les com a còpia de seguretat. Temps de preparació: uns 20 min.",
+      "Part 1": "Fitxes relacionades: PY 1, PY 2, PY 10, PY 12 Eines: per a text, per exemple Duck.ai (destinat a persones adultes). Per a imatges i so, una IA d’imatge o de so aprovada per l’escola. El docent l’utilitza; els alumnes fan propostes. Per avançat: feu tres sortides sobre el mateix tema i deseu-les com a còpia de seguretat. Temps de preparació: uns 20 min.",
       "Part 2": "TRES SORTIDES SOBRE UN TEMA Imatge: Dibuixeu un ninot de neu amb un nas de pastanaga i una bufanda blava. Text: Escriviu un poema de quatre versos sobre un ninot de neu per a nens de 7 anys. So: feu una breu cançó feliç sobre un ninot de neu. Diferència entre llengües (AP 12): demaneu la mateixa història de tres frases en finès i en sami del nord. Posada en comú: ●Què podria fer cada màquina? Què no podia fer? ●El docent decideix quan s’utilitza la màquina.",
       "Part 3": "Pla alternatiu: Si una eina no funciona, mostreu un resultat desada. Nota: No hi ha noms, imatges o veus dels alumnes al servei. Missatge clau Les diferents IA poden fer coses diferents, i cap pot fer-ho tot.",
       "Preguntes per conversar": "",
@@ -5217,7 +5217,7 @@ const CATALOG = [
       "Què es pot observar o avaluar": "L’alumne justifica les seves decisions i quan s’utilitza la IA i quan no (objectiu: Reflexionar sobre l’autoria, la responsabilitat i els drets d’autoria)",
       "Currículum finlandès (OPS)": "S3 Elaboració de textos",
       "Competències transversals a Finlàndia": "L1 Pensar i aprendre a aprendre; L4 Multialfabetització; L7 Participació, implicació i construcció d’un futur sostenible",
-      "Activitat": "Dividiu els alumnes en petits grups per reflexionar sobre: \"Qui és l’autor d’un text si un humà dona la instrucció i una màquina l’escriu?\" Cada grup forma una posició raonada i la presenta als altres. Finalment, discutiu els drets d’autoria i la responsabilitat junts: qui és el responsable del contingut i es pot presentar la resultat d’IA com a pròpia?",
+      "Activitat": "Dividiu els alumnes en petits grups per reflexionar sobre: \"Qui és l’autor d’un text si un humà dona la instrucció i una màquina l’escriu?\" Cada grup forma una posició raonada i la presenta als altres. Finalment, discutiu els drets d’autoria i la responsabilitat junts: qui és el responsable del contingut i es pot presentar el resultat d’IA com a pròpia?",
       "Preguntes per conversar": "● Qui va fer el treball si la idea és de l’home i les paraules són de la màquina? ● L’autoria canvia en funció de quant l’ésser humà editi el resultat? ● Qui és el responsable si el text conté un error o alguna cosa ofensiu? ● Com s’ha de comunicar amb honestedat l’ús de la IA?",
       "Orientacions per al docent": "Utilitzeu exemples de casos reals o reals, de manera que la discussió es mantingui concreta. Podeu enllaçar el tema amb la guia de la vostra escola sobre l’ús de la IA. Preparació: Preparar 3 casos: un alumne envia un assaig de màquina com a propi; un autor fa una pluja d’idees amb una màquina i ho diu; una revista en línia publica un text de màquina amb un error. Consulteu la diapositiva de suport Casos de drets d’autoria.",
       "On encaixa": "Es pot incorporar al treball de la comunicació ètica i dels drets d’autoria i amb els temes de drets i deures en els estudis socials.",
@@ -5315,7 +5315,7 @@ const CATALOG = [
       "Orientacions per al docent": "Prohibeu reescriure a l’indicador, de manera que l’alumne hagi de fer els canvis ell mateix. Demaneu a l’alumne que justifiqui quins suggeriments han rebutjat. Preparació: Consulteu el límit d’edat del servei. No es deixen noms ni altres dades personals al text. Eina: utilitzeu una eina d’IA generativa de text aprovada per la vostra institució. Acordeu una plantilla de sol·licitud compartida per endavant, de manera que els comentaris s’orientin a l’estructura més que al contingut.",
       "On encaixa": "Es pot incorporar al treball de la producció de textos i el procés d’escriptura. Els vestits treballen en assaigs i altres textos més llargs.",
       "La IA al servei del pensament humà": "La IA actua com a donant de retroacció que ajuda l’alumne a veure el seu propi text d’una manera nova. Les correccions i decisions les fa l’alumne, de manera que l’aprenentatge quedi amb ells.",
-      "Edat i protecció de dades": "No permeteu l’ús autònom d’eines d’IA generativa de propòsit general per part de menors de 14 anys. Comproveu també les condicions del servei, l’autorització del centre i la protecció de dades. Si no es compleixen, feu una demostració docent amb dades fictícies."
+      "Edat i protecció de dades": "No permeteu l’ús autònom d’eines d’IA generativa de propòsit general per part de menors de 14 anys. Entre els 14 i els 18 anys cal una autorització per fer-les servir, d’acord amb les orientacions del Departament. Comproveu també les condicions del servei, l’autorització del centre i la protecció de dades. Si no es compleixen, feu una demostració docent amb dades fictícies."
     },
     "category": "Llengua i literatura",
     "accent": "llengues",
@@ -5382,7 +5382,7 @@ const CATALOG = [
       "Orientacions per al docent": "Demaneu a l’alumne que compare punt per punt l’original i el text convertit. Destaqueu que l’anàlisi és la part més important de la tasca, no la conversió en si. Preparació: Consulteu el límit d’edat del servei. No queden dades personals al text. Eina: utilitzeu una eina d’IA generativa de text aprovada per la vostra institució. L’alumne pot provar diversos gèneres en un mateix text i comparar els resultats.",
       "On encaixa": "Es pot incorporar al treball dels tipus i estils de text i amb la producció de textos. Els vestits treballen en l’anàlisi de gènere.",
       "La IA al servei del pensament humà": "La IA il·lustra ràpidament com un gènere canvia el llenguatge i el to, però l’aprenentatge sorgeix de l’anàlisi de l’alumne. La màquina és una eina d’investigació, no l’autor del resultat final.",
-      "Edat i protecció de dades": "No permeteu l’ús autònom d’eines d’IA generativa de propòsit general per part de menors de 14 anys. Comproveu també les condicions del servei, l’autorització del centre i la protecció de dades. Si no es compleixen, feu una demostració docent amb dades fictícies."
+      "Edat i protecció de dades": "No permeteu l’ús autònom d’eines d’IA generativa de propòsit general per part de menors de 14 anys. Entre els 14 i els 18 anys cal una autorització per fer-les servir, d’acord amb les orientacions del Departament. Comproveu també les condicions del servei, l’autorització del centre i la protecció de dades. Si no es compleixen, feu una demostració docent amb dades fictícies."
     },
     "category": "Llengua i literatura",
     "accent": "llengues",
@@ -5415,7 +5415,7 @@ const CATALOG = [
       "Orientacions per al docent": "Recordeu als alumnes que la posició de la màquina no és la resposta correcta sinó un oponent de pràctica. Podeu demanar als alumnes que identifiquin una inferència defectuosa entre els arguments de la màquina. Preparació: Limitar els temes (prohibició del telèfon, uniforme escolar, setmana escolar de quatre dies). Avís: argumenteu l’altre costat sobre X. Doneu un contraargument alhora i espereu la meva resposta. Eina: utilitzeu una eina d’IA generativa de text aprovada per la vostra institució i comproveu-ne el límit d’edat. Digueu a l’alumne que demani a la màquina que argumenti la visió contraria, no que confirmi la seva.",
       "On encaixa": "Es pot incorporar al treball de l’argumentació i la comunicació persuasiva. Connecta amb la justificació d’una opinió i amb les habilitats de discussió.",
       "La IA al servei del pensament humà": "La IA actua com un desafiador al pensament que t’obliga a argumentar millor, però no és una font d’opinió ni de veritat. L’alumne manté la seva pròpia agència i avalua críticament els arguments de la màquina.",
-      "Edat i protecció de dades": "No permeteu l’ús autònom d’eines d’IA generativa de propòsit general per part de menors de 14 anys. Comproveu també les condicions del servei, l’autorització del centre i la protecció de dades. Si no es compleixen, feu una demostració docent amb dades fictícies."
+      "Edat i protecció de dades": "No permeteu l’ús autònom d’eines d’IA generativa de propòsit general per part de menors de 14 anys. Entre els 14 i els 18 anys cal una autorització per fer-les servir, d’acord amb les orientacions del Departament. Comproveu també les condicions del servei, l’autorització del centre i la protecció de dades. Si no es compleixen, feu una demostració docent amb dades fictícies."
     },
     "category": "Llengua i literatura",
     "accent": "llengues",
@@ -5512,7 +5512,7 @@ const CATALOG = [
       "Orientacions per al docent": "Doneu als alumnes una situació i un objectiu ja preparats, perquè la pràctica es mantingui centrada. Recordeu-los que el llenguatge de la màquina pot ser incorrecte, per la qual cosa no s’hauria d’adoptar com a tal. Preparació: Avís: Sou un empleat de facturació a Londres. Parleu anglès al nivell A2–B1 i espera la meva resposta. Quan escric STOP, digueu-me tres dels meus errors d’idioma. Eina: utilitzeu una eina d’IA generativa de text aprovada per la vostra institució en què es puguin definir la funció i l’idioma, i comproveu-ne el límit d’edat. Podeu donar als alumnes plantilles de sol·licituds preparades per a diferents situacions.",
       "On encaixa": "Es pot incorporar al treball de les habilitats orals i la interacció en una llengua estrangera. Convé practicar diàlegs en situacions quotidianes.",
       "La IA al servei del pensament humà": "La IA és un company de pràctica incansable que fa possible la repetició segura, però l’aprenentatge real de l’idioma és tasca de l’alumne. La màquina admet la pràctica; no aprèn en nom de l’alumne.",
-      "Edat i protecció de dades": "No permeteu l’ús autònom d’eines d’IA generativa de propòsit general per part de menors de 14 anys. Comproveu també les condicions del servei, l’autorització del centre i la protecció de dades. Si no es compleixen, feu una demostració docent amb dades fictícies."
+      "Edat i protecció de dades": "No permeteu l’ús autònom d’eines d’IA generativa de propòsit general per part de menors de 14 anys. Entre els 14 i els 18 anys cal una autorització per fer-les servir, d’acord amb les orientacions del Departament. Comproveu també les condicions del servei, l’autorització del centre i la protecció de dades. Si no es compleixen, feu una demostració docent amb dades fictícies."
     },
     "category": "Llengua i literatura",
     "accent": "llengues",
@@ -5545,7 +5545,7 @@ const CATALOG = [
       "Orientacions per al docent": "Doneu un marc de preguntes ja fet (he preguntat, he rebut, he canviat, per què), perquè les presentacions quedin estructurades. Aquesta targeta s’adapta al final de qualsevol tasca d’IA. Eina: funciona amb qualsevol IA de text aprovada per la vostra institució; comproveu el límit d’edat del servei. Podeu demanar als alumnes que guardin les indicacions que han utilitzat per a la presentació.",
       "On encaixa": "Es pot incorporar al treball de la interacció i l’autoavaluació i amb el procés de producció de textos. Ús de vestits com a suport per a l’autoavaluació.",
       "La IA al servei del pensament humà": "La transparència sobre l’ús de la IA forma part de l’alfabetització responsable. Quan l’alumne expressa la seva pròpia contribució i la contribució de la màquina amb paraules, practiquen el cor de donar suport al pensament intel·ligent: l’ésser humà dirigeix, tria i respon pel resultat.",
-      "Edat i protecció de dades": "No permeteu l’ús autònom d’eines d’IA generativa de propòsit general per part de menors de 14 anys. Comproveu també les condicions del servei, l’autorització del centre i la protecció de dades. Si no es compleixen, feu una demostració docent amb dades fictícies."
+      "Edat i protecció de dades": "No permeteu l’ús autònom d’eines d’IA generativa de propòsit general per part de menors de 14 anys. Entre els 14 i els 18 anys cal una autorització per fer-les servir, d’acord amb les orientacions del Departament. Comproveu també les condicions del servei, l’autorització del centre i la protecció de dades. Si no es compleixen, feu una demostració docent amb dades fictícies."
     },
     "category": "Llengua i literatura",
     "accent": "llengues",
@@ -5767,7 +5767,7 @@ const CATALOG = [
       "Orientacions per al docent": "Prohibeu la resposta final a l’indicador, de manera que l’alumne ha de fer el raonament ell mateix. Demaneu a l’alumne que compare els passos de la màquina amb els seus. Eina: utilitzeu una eina d’IA generativa de text aprovada per l’escola les condicions d’ús de la qual permetin que els alumnes d’aquest grup d’edat l’utilitzin. Acordeu una plantilla de sol·licitud compartida que demani una explicació sense la resposta final.",
       "On encaixa": "Es pot incorporar al treball de la comprensió del procés de solució i el raonament matemàtic. Els vestits treballen en equacions i resolució de problemes.",
       "La IA al servei del pensament humà": "La IA pot obrir el procés de solució i donar suport a la comprensió, però el raonament i la resposta els produeix el mateix alumne. La màquina explica però no resol en nom de l’alumne.",
-      "Edat i protecció de dades": "No permeteu l’ús autònom d’eines d’IA generativa de propòsit general per part de menors de 14 anys. Comproveu també les condicions del servei, l’autorització del centre i la protecció de dades. Si no es compleixen, feu una demostració docent amb dades fictícies."
+      "Edat i protecció de dades": "No permeteu l’ús autònom d’eines d’IA generativa de propòsit general per part de menors de 14 anys. Entre els 14 i els 18 anys cal una autorització per fer-les servir, d’acord amb les orientacions del Departament. Comproveu també les condicions del servei, l’autorització del centre i la protecció de dades. Si no es compleixen, feu una demostració docent amb dades fictícies."
     },
     "category": "Matemàtiques",
     "accent": "stem",
@@ -5800,7 +5800,7 @@ const CATALOG = [
       "Orientacions per al docent": "Guieu l’alumne perquè expliqui l’error amb les seves pròpies paraules, no només per marcar-lo. Podeu demanar als alumnes que intercanviïn solucions incorrectes entre si per comprovar-les. Preparació: Avís: Resoldre [tasca] pas a pas i cometre un error en un pas que podria cometre un alumne de 8è. No diguis on és. Eina: utilitzeu una eina d’IA generativa de text aprovada per l’escola les condicions d’ús de la qual permeten que els alumnes d’aquest grup d’edat l’utilitzin. L’alumne demana a la màquina que produeixi una solució incorrecta.",
       "On encaixa": "Es pot incorporar al treball de l’anàlisi d’errors i el raonament matemàtic. Connecta amb la pràctica en comprovació i metacognició.",
       "La IA al servei del pensament humà": "Cercar un error i justificar-lo aprofundeix més en la comprensió matemàtica que no pas una resposta correcta ja feta. Per donar suport al pensament intel·ligent, l’alumne utilitza la màquina com una plataforma de pràctica el resultat de la qual s’ha d’avaluar críticament.",
-      "Edat i protecció de dades": "No permeteu l’ús autònom d’eines d’IA generativa de propòsit general per part de menors de 14 anys. Comproveu també les condicions del servei, l’autorització del centre i la protecció de dades. Si no es compleixen, feu una demostració docent amb dades fictícies."
+      "Edat i protecció de dades": "No permeteu l’ús autònom d’eines d’IA generativa de propòsit general per part de menors de 14 anys. Entre els 14 i els 18 anys cal una autorització per fer-les servir, d’acord amb les orientacions del Departament. Comproveu també les condicions del servei, l’autorització del centre i la protecció de dades. Si no es compleixen, feu una demostració docent amb dades fictícies."
     },
     "category": "Matemàtiques",
     "accent": "stem",
@@ -5867,7 +5867,7 @@ const CATALOG = [
       "Orientacions per al docent": "Utilitzeu xifres aproximades i posa l’accent en que la precisió varia d’una font a una altra. Adjunteu la tasca per treballar estadístiques i ordres de magnitud. Preparació: xifres de referència (cifres de l’empresa, 2025): uns 0,24–0,34 Wh per consulta de text. Compareu la figura de la màquina amb aquestes. Consulteu la diapositiva de suport sobre l’ús d’energia de la IA. Suggeriment: una eina d’IA generativa de text aprovada per l’escola les condicions d’ús de la qual permeten que els alumnes d’aquest grup d’edat l’utilitzin es pot utilitzar per buscar i comparar xifres, però l’alumne compara totes les xifres amb una font fiable.",
       "On encaixa": "Es pot incorporar al treball de l’estadística, els ordres de magnitud i el desenvolupament sostenible. Connecta amb el maneig de dades i la consciència ambiental.",
       "La IA al servei del pensament humà": "L’ús de la IA consumeix energia i un usuari conscient sopesa el benefici amb el cost. L’alumne pren una decisió raonada sobre quan val la pena utilitzar la màquina.",
-      "Edat i protecció de dades": "No permeteu l’ús autònom d’eines d’IA generativa de propòsit general per part de menors de 14 anys. Comproveu també les condicions del servei, l’autorització del centre i la protecció de dades. Si no es compleixen, feu una demostració docent amb dades fictícies."
+      "Edat i protecció de dades": "No permeteu l’ús autònom d’eines d’IA generativa de propòsit general per part de menors de 14 anys. Entre els 14 i els 18 anys cal una autorització per fer-les servir, d’acord amb les orientacions del Departament. Comproveu també les condicions del servei, l’autorització del centre i la protecció de dades. Si no es compleixen, feu una demostració docent amb dades fictícies."
     },
     "category": "Matemàtiques",
     "accent": "stem",
@@ -6031,7 +6031,7 @@ const CATALOG = [
       "Orientacions per al docent": "Fotografieu mans, no cares. El model d’imatge s’executa al navegador i les imatges no es desen. Preparació: consulteu la taula de prova de la diapositiva de suport per condició. Eina: Teachable Machine (model d’imatge), dispositius amb càmera.",
       "On encaixa": "Percentatges i gràfics. Enllaços a les targetes de biaix i a KIE Y4 i MA 13.",
       "La IA al servei del pensament humà": "Una bona mitjana pot amagar un mal resultat per a alguns. Les persones decideixen quines mesures s’utilitzen per avaluar un sistema.",
-      "Edat i protecció de dades": "No permeteu l’ús autònom d’eines d’IA generativa de propòsit general per part de menors de 14 anys. Comproveu també les condicions del servei, l’autorització del centre i la protecció de dades. Si no es compleixen, feu una demostració docent amb dades fictícies."
+      "Edat i protecció de dades": "No permeteu l’ús autònom d’eines d’IA generativa de propòsit general per part de menors de 14 anys. Entre els 14 i els 18 anys cal una autorització per fer-les servir, d’acord amb les orientacions del Departament. Comproveu també les condicions del servei, l’autorització del centre i la protecció de dades. Si no es compleixen, feu una demostració docent amb dades fictícies."
     },
     "category": "Matemàtiques",
     "accent": "stem",
@@ -6208,7 +6208,7 @@ const CATALOG = [
       "Orientacions per al docent": "Demaneu a l’alumne que marqui les parts de l’explicació que ha comprovat. Destaqueu la comparació amb el llibre de text. Eina: utilitzeu una eina d’IA generativa de text aprovada per l’escola les condicions d’ús de la qual permetin que els alumnes d’aquest grup d’edat l’utilitzin.",
       "On encaixa": "Es pot incorporar al treball de conceptes de ciències socials i economia. Connecta amb la comprensió conceptual i la avaluació avaluació crítica de les fonts.",
       "La IA al servei del pensament humà": "La IA pot explicar un concepte de manera vívida, però l’explicació pot ser imprecisa o incompleta. L’alumne compara l’explicació amb una font fiable i l’avalua ell mateix.",
-      "Edat i protecció de dades": "No permeteu l’ús autònom d’eines d’IA generativa de propòsit general per part de menors de 14 anys. Comproveu també les condicions del servei, l’autorització del centre i la protecció de dades. Si no es compleixen, feu una demostració docent amb dades fictícies."
+      "Edat i protecció de dades": "No permeteu l’ús autònom d’eines d’IA generativa de propòsit general per part de menors de 14 anys. Entre els 14 i els 18 anys cal una autorització per fer-les servir, d’acord amb les orientacions del Departament. Comproveu també les condicions del servei, l’autorització del centre i la protecció de dades. Si no es compleixen, feu una demostració docent amb dades fictícies."
     },
     "category": "Història i ciències socials",
     "accent": "social",
@@ -6275,7 +6275,7 @@ const CATALOG = [
       "Orientacions per al docent": "Orientar l’alumne a triar un concepte relacionat amb un tema actual. Poseu èmfasi en comprovar les xifres. Eina: utilitzeu una eina d’IA generativa de text aprovada per l’escola les condicions d’ús de la qual permetin que els alumnes d’aquest grup d’edat l’utilitzin.",
       "On encaixa": "Es pot incorporar al treball de l’economia en estudis socials. Es pot relacionar amb conceptes econòmics i la crítica de fonts.",
       "La IA al servei del pensament humà": "La IA pot il·lustrar conceptes econòmics amb exemples, però pot produir xifres incorrectes. Per donar suport al pensament intel·ligent, l’alumne comprova la informació abans d’utilitzar-la.",
-      "Edat i protecció de dades": "No permeteu l’ús autònom d’eines d’IA generativa de propòsit general per part de menors de 14 anys. Comproveu també les condicions del servei, l’autorització del centre i la protecció de dades. Si no es compleixen, feu una demostració docent amb dades fictícies."
+      "Edat i protecció de dades": "No permeteu l’ús autònom d’eines d’IA generativa de propòsit general per part de menors de 14 anys. Entre els 14 i els 18 anys cal una autorització per fer-les servir, d’acord amb les orientacions del Departament. Comproveu també les condicions del servei, l’autorització del centre i la protecció de dades. Si no es compleixen, feu una demostració docent amb dades fictícies."
     },
     "category": "Història i ciències socials",
     "accent": "social",
@@ -6364,7 +6364,7 @@ const CATALOG = [
       "Orientacions per al docent": "Doneu als alumnes informació de fons sobre el període anterior a la tasca. Poseu l’accent en la correcció d’anacronismes. Eina: utilitzeu una eina d’IA generativa de text aprovada per l’escola les condicions d’ús de la qual permetin que els alumnes d’aquest grup d’edat l’utilitzin.",
       "On encaixa": "Es pot incorporar al treball de l’empatia històrica i la producció de textos. Es pot relacionar amb la vida en diferents èpoques.",
       "La IA al servei del pensament humà": "La IA pot ajudar a redactar un text empàtic, però el coneixement històric i l’acabat són responsabilitat de l’alumne. La màquina dona suport a la ideació, però l’alumne és l’autor del text.",
-      "Edat i protecció de dades": "No permeteu l’ús autònom d’eines d’IA generativa de propòsit general per part de menors de 14 anys. Comproveu també les condicions del servei, l’autorització del centre i la protecció de dades. Si no es compleixen, feu una demostració docent amb dades fictícies."
+      "Edat i protecció de dades": "No permeteu l’ús autònom d’eines d’IA generativa de propòsit general per part de menors de 14 anys. Entre els 14 i els 18 anys cal una autorització per fer-les servir, d’acord amb les orientacions del Departament. Comproveu també les condicions del servei, l’autorització del centre i la protecció de dades. Si no es compleixen, feu una demostració docent amb dades fictícies."
     },
     "category": "Història i ciències socials",
     "accent": "social",
@@ -6397,7 +6397,7 @@ const CATALOG = [
       "Orientacions per al docent": "Trieu una font que sigui adequadament desafiant per als alumnes. Destaqueu la comparació amb la seva pròpia interpretació. Preparació: utilitzeu una font de domini públic, per exemple, un extracte del Manifest de febrer (1899) o el prefaci de l’Abckiria d’Agricola. Eina: utilitzeu una eina d’IA generativa de text aprovada per l’escola les condicions d’ús de la qual permetin que els alumnes d’aquest grup d’edat l’utilitzin.",
       "On encaixa": "Es pot incorporar al treball de la crítica de fonts i la interpretació de la història. Es connecta al treball en fonts primàries.",
       "La IA al servei del pensament humà": "La IA pot oferir una perspectiva per a l’anàlisi de la font, però la interpretació la fa l’alumne a partir de la seva pròpia comprensió històrica. La màquina és un punt de comparació, no l’intèrpret final.",
-      "Edat i protecció de dades": "No permeteu l’ús autònom d’eines d’IA generativa de propòsit general per part de menors de 14 anys. Comproveu també les condicions del servei, l’autorització del centre i la protecció de dades. Si no es compleixen, feu una demostració docent amb dades fictícies."
+      "Edat i protecció de dades": "No permeteu l’ús autònom d’eines d’IA generativa de propòsit general per part de menors de 14 anys. Entre els 14 i els 18 anys cal una autorització per fer-les servir, d’acord amb les orientacions del Departament. Comproveu també les condicions del servei, l’autorització del centre i la protecció de dades. Si no es compleixen, feu una demostració docent amb dades fictícies."
     },
     "category": "Història i ciències socials",
     "accent": "social",
@@ -6429,7 +6429,7 @@ const CATALOG = [
       "Orientacions per al docent": "Destaqueu que l’objectiu és entendre les relacions causa-efecte, no inventar una història. Demaneu a l’alumne que justifiqui la seva valoració. Eina: utilitzeu una eina d’IA generativa de text aprovada per l’escola les condicions d’ús de la qual permetin que els alumnes d’aquest grup d’edat l’utilitzin.",
       "On encaixa": "Es pot incorporar al treball de les relacions causa-efecte en la història i de la interpretació. Connecta amb el raonament històric.",
       "La IA al servei del pensament humà": "La història alternativa il·lustra les relacions causa-efecte, però la màquina també planteja especulacions infundades. L’alumne distingeix una conclusió ben fonamentada d’una conjectura.",
-      "Edat i protecció de dades": "No permeteu l’ús autònom d’eines d’IA generativa de propòsit general per part de menors de 14 anys. Comproveu també les condicions del servei, l’autorització del centre i la protecció de dades. Si no es compleixen, feu una demostració docent amb dades fictícies."
+      "Edat i protecció de dades": "No permeteu l’ús autònom d’eines d’IA generativa de propòsit general per part de menors de 14 anys. Entre els 14 i els 18 anys cal una autorització per fer-les servir, d’acord amb les orientacions del Departament. Comproveu també les condicions del servei, l’autorització del centre i la protecció de dades. Si no es compleixen, feu una demostració docent amb dades fictícies."
     },
     "category": "Història i ciències socials",
     "accent": "social",
@@ -6520,7 +6520,7 @@ const CATALOG = [
       "Orientacions per al docent": "Trieu un esdeveniment amb festes clarament diferents. Destaqueu que tots els comptes s’han de comprovar. Preparació: Trieu un esdeveniment històric, no una guerra en curs. Eina: utilitzeu una eina d’IA generativa de text aprovada per l’escola les condicions d’ús de la qual permetin que els alumnes d’aquest grup d’edat l’utilitzin.",
       "On encaixa": "Es pot incorporar al treball de la interpretació de la història i les perspectives. Connecta amb una pluralitat de veus i font crítiques.",
       "La IA al servei del pensament humà": "La IA pot il·lustrar com la perspectiva canvia una narració, però l’alumne avalua si els comptes són correctes. La màquina dona suport a l’examen d’una pluralitat de veus, que l’alumne estructura.",
-      "Edat i protecció de dades": "No permeteu l’ús autònom d’eines d’IA generativa de propòsit general per part de menors de 14 anys. Comproveu també les condicions del servei, l’autorització del centre i la protecció de dades. Si no es compleixen, feu una demostració docent amb dades fictícies."
+      "Edat i protecció de dades": "No permeteu l’ús autònom d’eines d’IA generativa de propòsit general per part de menors de 14 anys. Entre els 14 i els 18 anys cal una autorització per fer-les servir, d’acord amb les orientacions del Departament. Comproveu també les condicions del servei, l’autorització del centre i la protecció de dades. Si no es compleixen, feu una demostració docent amb dades fictícies."
     },
     "category": "Història i ciències socials",
     "accent": "social",
@@ -6651,7 +6651,7 @@ const CATALOG = [
       "Orientacions per al docent": "Demaneu als grups que anotin el seu acord d’IA abans de començar. Poseu l’accent en la transparència i la responsabilitat compartida. Preparació: Plantilla d’acord: Utilitzem la IA per... / No la fem servir per a... / L’usuari és... / Enregistrem les sol·licituds i els canvis... Suggeriment: Utilitzeu una eina d’IA generativa de text aprovada per l’escola les condicions d’ús de la qual permetin utilitzar-la als alumnes d’aquest grup d’edat.",
       "On encaixa": "Es pot incorporar al treball de la ciutadania activa i habilitats de cooperació. Connecta amb el treball per projectes i l’ús responsable de la IA.",
       "La IA al servei del pensament humà": "El paper de la IA en el treball en grup s’ha d’acordar i fer visible, de manera que la responsabilitat quedi en el grup. Els alumnes fan servir la màquina conscientment i en informen obertament.",
-      "Edat i protecció de dades": "No permeteu l’ús autònom d’eines d’IA generativa de propòsit general per part de menors de 14 anys. Comproveu també les condicions del servei, l’autorització del centre i la protecció de dades. Si no es compleixen, feu una demostració docent amb dades fictícies."
+      "Edat i protecció de dades": "No permeteu l’ús autònom d’eines d’IA generativa de propòsit general per part de menors de 14 anys. Entre els 14 i els 18 anys cal una autorització per fer-les servir, d’acord amb les orientacions del Departament. Comproveu també les condicions del servei, l’autorització del centre i la protecció de dades. Si no es compleixen, feu una demostració docent amb dades fictícies."
     },
     "category": "Història i ciències socials",
     "accent": "social",
@@ -6967,7 +6967,7 @@ const CATALOG = [
       "Orientacions per al docent": "Destaqueu que el docent comprova tots els plans abans de qualsevol experiment. Destaqueu l’avaluació de la seguretat. Eina: utilitzeu una eina d’IA generativa de text aprovada per l’escola les condicions d’ús de la qual permetin que els alumnes d’aquest grup d’edat l’utilitzin.",
       "On encaixa": "Es pot incorporar al treball del treball experimental i el disseny d’investigació. Connecta amb el mètode científic.",
       "La IA al servei del pensament humà": "La IA pot generar idees per a arranjaments experimentals, però un humà avalua la seguretat i la viabilitat. La màquina dona suport a la planificació, però l’alumne i el docent són els responsables de dur-la a terme.",
-      "Edat i protecció de dades": "No permeteu l’ús autònom d’eines d’IA generativa de propòsit general per part de menors de 14 anys. Comproveu també les condicions del servei, l’autorització del centre i la protecció de dades. Si no es compleixen, feu una demostració docent amb dades fictícies."
+      "Edat i protecció de dades": "No permeteu l’ús autònom d’eines d’IA generativa de propòsit general per part de menors de 14 anys. Entre els 14 i els 18 anys cal una autorització per fer-les servir, d’acord amb les orientacions del Departament. Comproveu també les condicions del servei, l’autorització del centre i la protecció de dades. Si no es compleixen, feu una demostració docent amb dades fictícies."
     },
     "category": "Biologia, física i química",
     "accent": "stem",
@@ -7000,7 +7000,7 @@ const CATALOG = [
       "Orientacions per al docent": "Prohibeu una resposta directa a l’indicador, perquè l’alumne faci el raonament ell mateix. Demaneu-los que justifiquin l’elecció de l’estratègia. Eina: utilitzeu una eina d’IA generativa de text aprovada per l’escola les condicions d’ús de la qual permetin que els alumnes d’aquest grup d’edat l’utilitzin.",
       "On encaixa": "Es pot incorporar al treball de la resolució de problemes de física i química. Connecta amb el pensament computacional.",
       "La IA al servei del pensament humà": "La IA pot obrir diferents maneres de resoldre una tasca, però el càlcul i el raonament els fa l’alumne. La màquina dona suport a l’elecció de l’estratègia; no substitueix la resolució de la tasca.",
-      "Edat i protecció de dades": "No permeteu l’ús autònom d’eines d’IA generativa de propòsit general per part de menors de 14 anys. Comproveu també les condicions del servei, l’autorització del centre i la protecció de dades. Si no es compleixen, feu una demostració docent amb dades fictícies."
+      "Edat i protecció de dades": "No permeteu l’ús autònom d’eines d’IA generativa de propòsit general per part de menors de 14 anys. Entre els 14 i els 18 anys cal una autorització per fer-les servir, d’acord amb les orientacions del Departament. Comproveu també les condicions del servei, l’autorització del centre i la protecció de dades. Si no es compleixen, feu una demostració docent amb dades fictícies."
     },
     "category": "Biologia, física i química",
     "accent": "stem",
@@ -7096,7 +7096,7 @@ const CATALOG = [
       "Orientacions per al docent": "Utilitzeu xifres aproximades i marcades. Adjunteu la tasca als temes d’un futur sostenible en química. Preparació: Font: IEA Energy and AI (2025): els centres de dades van utilitzar al voltant de l’1,5% de l’electricitat mundial el 2024. Compareu amb el consum d’electricitat del vostre municipi. Consulteu la diapositiva de suport sobre l’ús d’energia de la IA. Eina: utilitzeu una eina d’IA generativa de text aprovada per l’escola les condicions d’ús de la qual permetin que els alumnes d’aquest grup d’edat l’utilitzin. L’alumne comprova totes les xifres amb una font fiable.",
       "On encaixa": "Treballa amb l’ensenyament d’un futur sostenible i de l’energia en química. Connecta amb impactes ambientals i aritmètica.",
       "La IA al servei del pensament humà": "L’ús de la IA consumeix energia i aigua, i un usuari conscient sopesa el benefici amb el cost. L’alumne comprova les xifres i fa una valoració raonada.",
-      "Edat i protecció de dades": "No permeteu l’ús autònom d’eines d’IA generativa de propòsit general per part de menors de 14 anys. Comproveu també les condicions del servei, l’autorització del centre i la protecció de dades. Si no es compleixen, feu una demostració docent amb dades fictícies."
+      "Edat i protecció de dades": "No permeteu l’ús autònom d’eines d’IA generativa de propòsit general per part de menors de 14 anys. Entre els 14 i els 18 anys cal una autorització per fer-les servir, d’acord amb les orientacions del Departament. Comproveu també les condicions del servei, l’autorització del centre i la protecció de dades. Si no es compleixen, feu una demostració docent amb dades fictícies."
     },
     "category": "Biologia, física i química",
     "accent": "stem",
@@ -7222,7 +7222,7 @@ const CATALOG = [
       "Orientacions per al docent": "Demaneu a la màquina una descripció només amb paraules, perquè l’execució pròpia de l’alumne destaqui. Destaqueu que l’alumne avalua si la descripció de la màquina és correcta. Preparació: escolliu tres estils coneguts per endavant (per exemple, pop art, impressionisme, còmics) i mostra un exemple de treball de cadascun. Eina: utilitzeu una eina d’IA generativa de text aprovada per l’escola les condicions d’ús de la qual permetin que els alumnes d’aquest grup d’edat l’utilitzin. Les idees i descripcions basades en text són suficients, de manera que no cal cap generador d’imatges. Per als alumnes per sota del límit d’edat, dirigit pel docent: el docent demana les descripcions d’estil i les projecta, i l’alumne fa el treball.",
       "On encaixa": "Treballa amb l’ensenyament d’estils i expressió personal en arts plàstiques. Connecta amb la història de l’art i el treball creatiu.",
       "La IA al servei del pensament humà": "La IA pot recopilar informació sobre estils ràpidament, però la interpretació i l’execució les fa l’alumne. La màquina dona suport al treball de fons, però el treball en si és la solució creativa de l’alumne.",
-      "Edat i protecció de dades": "No permeteu l’ús autònom d’eines d’IA generativa de propòsit general per part de menors de 14 anys. Comproveu també les condicions del servei, l’autorització del centre i la protecció de dades. Si no es compleixen, feu una demostració docent amb dades fictícies."
+      "Edat i protecció de dades": "No permeteu l’ús autònom d’eines d’IA generativa de propòsit general per part de menors de 14 anys. Entre els 14 i els 18 anys cal una autorització per fer-les servir, d’acord amb les orientacions del Departament. Comproveu també les condicions del servei, l’autorització del centre i la protecció de dades. Si no es compleixen, feu una demostració docent amb dades fictícies."
     },
     "category": "Arts i oficis manuals",
     "accent": "arts",
@@ -7755,7 +7755,7 @@ const CATALOG = [
       "Orientacions per al docent": "El mapa mental de l’alumne és el primer, de manera que les idees de la màquina tenen alguna cosa per comparar. Pregunteu a tothom què han canviat en la idea de la màquina quan van provar el material a mà. Preparació: vegeu la plantilla del diari del procés de la diapositiva de suport i l’exemple d’indicació. Eina suggerida: una eina d’IA generativa de text aprovada per l’escola les condicions d’ús de la qual permeten que els alumnes d’aquest grup d’edat l’utilitzin. Per als alumnes per sota del límit d’edat, el docent demana les idees i les projecta per a la classe.",
       "On encaixa": "L’inici d’un procés artesanal, utilitzant materials reciclats i documentant el procés.",
       "La IA al servei del pensament humà": "La màquina produeix idees ràpidament, però la sensació del material, la força de l’estructura i el propi estil es resolen a mà. L’alumne tria i justifica.",
-      "Edat i protecció de dades": "No permeteu l’ús autònom d’eines d’IA generativa de propòsit general per part de menors de 14 anys. Comproveu també les condicions del servei, l’autorització del centre i la protecció de dades. Si no es compleixen, feu una demostració docent amb dades fictícies."
+      "Edat i protecció de dades": "No permeteu l’ús autònom d’eines d’IA generativa de propòsit general per part de menors de 14 anys. Entre els 14 i els 18 anys cal una autorització per fer-les servir, d’acord amb les orientacions del Departament. Comproveu també les condicions del servei, l’autorització del centre i la protecció de dades. Si no es compleixen, feu una demostració docent amb dades fictícies."
     },
     "category": "Oficis manuals",
     "accent": "arts",
@@ -7945,7 +7945,7 @@ const CATALOG = [
       "Orientacions per al docent": "Demaneu a l’alumne que proveu tots els suggeriments abans d’acceptar-los. Destaqueu la comprensió del codi en lloc de copiar-lo. Eina: utilitzeu una eina d’IA generativa de text aprovada per l’escola les condicions d’ús de la qual permetin que els alumnes d’aquest grup d’edat l’utilitzin. L’alumne prova i entén cada canvi al codi.",
       "On encaixa": "Es pot incorporar al treball de la programació i la qualitat del codi. Connecta amb projectes de programació i comprensió tècnica.",
       "La IA al servei del pensament humà": "La IA pot explicar i millorar el codi, però l’alumne prova i accepta els canvis. La màquina dona suport a la comprensió, però la responsabilitat de treballar el codi recau en l’alumne.",
-      "Edat i protecció de dades": "No permeteu l’ús autònom d’eines d’IA generativa de propòsit general per part de menors de 14 anys. Comproveu també les condicions del servei, l’autorització del centre i la protecció de dades. Si no es compleixen, feu una demostració docent amb dades fictícies."
+      "Edat i protecció de dades": "No permeteu l’ús autònom d’eines d’IA generativa de propòsit general per part de menors de 14 anys. Entre els 14 i els 18 anys cal una autorització per fer-les servir, d’acord amb les orientacions del Departament. Comproveu també les condicions del servei, l’autorització del centre i la protecció de dades. Si no es compleixen, feu una demostració docent amb dades fictícies."
     },
     "category": "Tecnologia i programació",
     "accent": "stem",
@@ -7977,7 +7977,8 @@ const CATALOG = [
       "Orientacions per al docent": "Demaneu a l’alumne que documenti els seus intents de manera sistemàtica. Destaqueu la comprensió de la causa de l’error, no només la solució. Preparació: prepareu un programa breu de Python o Scratch amb dos errors (per exemple, l’operador de comparació incorrecte i un límit de bucle). Eina: utilitzeu una eina d’IA generativa de text aprovada per l’escola les condicions d’ús de la qual permetin que els alumnes d’aquest grup d’edat l’utilitzin.",
       "On encaixa": "Es pot incorporar al treball de la programació i la resolució de problemes. Es connecta a la recerca sistemàtica d’errors.",
       "La IA al servei del pensament humà": "La IA pot suggerir estratègies de depuració, però trobar i corregir l’error és feina de l’alumne. La màquina ofereix enfocaments que l’alumne aplica.",
-      "Edat i protecció de dades": "No permeteu l’ús autònom d’eines d’IA generativa de propòsit general per part de menors de 14 anys. Comproveu també les condicions del servei, l’autorització del centre i la protecció de dades. Si no es compleixen, feu una demostració docent amb dades fictícies."
+      "Edat i protecció de dades": "No permeteu l’ús autònom d’eines d’IA generativa de propòsit general per part de menors de 14 anys. Entre els 14 i els 18 anys cal una autorització per fer-les servir, d’acord amb les orientacions del Departament. Comproveu també les condicions del servei, l’autorització del centre i la protecció de dades. Si no es compleixen, feu una demostració docent amb dades fictícies.",
+      "Condicions i orientacions dels recursos": "Scratch: segons les condicions del servei (https://mitscratch.freshdesk.com/en/support/solutions/articles/4000219182-scratch-terms-of-service), l’ús per menors de 18 anys exigeix l’acceptació prèvia dels pares o tutors legals. Consulteu també la política de privacitat (https://mitscratch.freshdesk.com/en/support/solutions/articles/4000219339-privacy-policy). No confongueu les condicions de Scratch amb les del web corporatiu de la Scratch Foundation."
     },
     "category": "Tecnologia i programació",
     "accent": "stem",
@@ -8010,7 +8011,7 @@ const CATALOG = [
       "On encaixa": "Es pot incorporar al treball de la comparació de programació i aprenentatge automàtic. Connecta amb com funciona la tecnologia.",
       "La IA al servei del pensament humà": "En comparar un enfocament basat en regles amb un d’aprenentatge, l’alumne arriba a comprendre la naturalesa de l’aprenentatge automàtic. L’alumne reconeix que l’ésser humà tria el mètode segons la tasca.",
       "Recursos de Generation AI": "Portal oficial en anglès: https://www.gen-ai.fi/en. Segons el projecte, les eines funcionen al navegador i l’aparellament és necessari en les activitats multiusuari. Comproveu les condicions i el tractament de dades abans de fer-les servir.",
-      "Condicions i orientacions dels recursos": "GenAI Teachable Machine: informació del projecte https://www.gen-ai.fi/en/tools/tm i avís de privacitat https://tm.gen-ai.fi/about. Utilitzeu objectes o exemples no identificables. ●Code.org: condicions https://code.org/en-US/terms-of-service i privacitat https://code.org/privacy. Els comptes de menors de 13 anys requereixen les garanties i autoritzacions corresponents segons les condicions. Utilitzeu el material educatiu sota les directrius del centre."
+      "Condicions i orientacions dels recursos": "GenAI Teachable Machine: informació del projecte https://www.gen-ai.fi/en/tools/tm i avís de privacitat https://tm.gen-ai.fi/about. Utilitzeu objectes o exemples no identificables. ●Code.org: condicions https://code.org/en-US/terms-of-service i privacitat https://code.org/privacy. Els comptes de menors de 13 anys requereixen les garanties i autoritzacions corresponents segons les condicions. Utilitzeu el material educatiu sota les directrius del centre. ●Scratch: segons les condicions del servei (https://mitscratch.freshdesk.com/en/support/solutions/articles/4000219182-scratch-terms-of-service), l’ús per menors de 18 anys exigeix l’acceptació prèvia dels pares o tutors legals. Consulteu també la política de privacitat (https://mitscratch.freshdesk.com/en/support/solutions/articles/4000219339-privacy-policy). No confongueu les condicions de Scratch amb les del web corporatiu de la Scratch Foundation."
     },
     "category": "Tecnologia i programació",
     "accent": "stem",
@@ -8080,7 +8081,7 @@ const CATALOG = [
       "Orientacions per al docent": "Examineu conjuntament les condicions d’ús dels serveis reals. Destaqueu la importància dels límits d’edat i la protecció de dades. Preparació: consulteu els límits d’edat actuals i els avisos de privadesa de 3-4 serveis abans de la lliçó. Eina: utilitzeu una eina d’IA generativa de text aprovada per l’escola les condicions d’ús de la qual permetin que els alumnes d’aquest grup d’edat l’utilitzin. Les condicions d’ús i els límits d’edat també es poden examinar sense registrar-se al servei.",
       "On encaixa": "Es pot incorporar al treball de la protecció de dades i l’ús responsable de les TIC. Connecta per actuar de manera segura en línia.",
       "La IA al servei del pensament humà": "Els serveis d’IA recullen dades dels usuaris i un usuari responsable coneix els seus drets i els riscos. L’alumne pren decisions conscients sobre les seves pròpies dades.",
-      "Edat i protecció de dades": "No permeteu l’ús autònom d’eines d’IA generativa de propòsit general per part de menors de 14 anys. Comproveu també les condicions del servei, l’autorització del centre i la protecció de dades. Si no es compleixen, feu una demostració docent amb dades fictícies."
+      "Edat i protecció de dades": "No permeteu l’ús autònom d’eines d’IA generativa de propòsit general per part de menors de 14 anys. Entre els 14 i els 18 anys cal una autorització per fer-les servir, d’acord amb les orientacions del Departament. Comproveu també les condicions del servei, l’autorització del centre i la protecció de dades. Si no es compleixen, feu una demostració docent amb dades fictícies."
     },
     "category": "Tecnologia i programació",
     "accent": "stem",
@@ -8400,7 +8401,7 @@ const CATALOG = [
       "Orientacions per al docent": "Compareu la traducció automàtica amb la producció pròpia de l’alumne. Destaqueu els matisos i mantenint la teva pròpia veu. Eina: utilitzeu una eina d’IA generativa de text aprovada per l’escola les condicions d’ús de la qual permetin que els alumnes d’aquest grup d’edat l’utilitzin.",
       "On encaixa": "Es pot incorporar al treball de llengües estrangeres i la segona llengua nacional. Connecta amb la traducció i la consciència lingüística.",
       "La IA al servei del pensament humà": "Una màquina admet l’aprenentatge d’idiomes, però les vostres pròpies habilitats i expressió lingüística es desenvolupen fent. L’alumne avalua i edita en lloc de copiar.",
-      "Edat i protecció de dades": "No permeteu l’ús autònom d’eines d’IA generativa de propòsit general per part de menors de 14 anys. Comproveu també les condicions del servei, l’autorització del centre i la protecció de dades. Si no es compleixen, feu una demostració docent amb dades fictícies."
+      "Edat i protecció de dades": "No permeteu l’ús autònom d’eines d’IA generativa de propòsit general per part de menors de 14 anys. Entre els 14 i els 18 anys cal una autorització per fer-les servir, d’acord amb les orientacions del Departament. Comproveu també les condicions del servei, l’autorització del centre i la protecció de dades. Si no es compleixen, feu una demostració docent amb dades fictícies."
     },
     "category": "Llengües estrangeres",
     "accent": "llengues",
@@ -8514,7 +8515,7 @@ const CATALOG = [
       "Orientacions per al docent": "Per als alumnes per sota del límit d’edat, dirigit pel docent: el docent introdueix un missatge d’exemple i projecta el retroacció, i els alumnes omplen la taula de decisions. No hi ha dades personals al missatge. Preparació: consulteu la diapositiva de suport Indicació de comentaris i la taula de decisions. Eina suggerida: una eina d’IA generativa de text aprovada per l’escola les condicions d’ús de la qual permeten que els alumnes d’aquest grup d’edat l’utilitzin.",
       "On encaixa": "Habilitats d’escriptura i aprenentatge d’idiomes. Enllaços a l’exercici de traducció a KIE Y1.",
       "La IA al servei del pensament humà": "L’alumne escriu, la màquina comenta. L’alumne decideix quins suggeriments ha de fer i explica la part de la màquina.",
-      "Edat i protecció de dades": "No permeteu l’ús autònom d’eines d’IA generativa de propòsit general per part de menors de 14 anys. Comproveu també les condicions del servei, l’autorització del centre i la protecció de dades. Si no es compleixen, feu una demostració docent amb dades fictícies."
+      "Edat i protecció de dades": "No permeteu l’ús autònom d’eines d’IA generativa de propòsit general per part de menors de 14 anys. Entre els 14 i els 18 anys cal una autorització per fer-les servir, d’acord amb les orientacions del Departament. Comproveu també les condicions del servei, l’autorització del centre i la protecció de dades. Si no es compleixen, feu una demostració docent amb dades fictícies."
     },
     "category": "Llengües estrangeres",
     "accent": "llengues",
@@ -8715,7 +8716,7 @@ const CATALOG = [
       "Orientacions per al docent": "Utilitzeu dades d’entrenament realistes. Poseu èmfasi en comprovar les xifres i el valor de la vostra pròpia experiència. Preparació: utilitzeu dades d’entrenament inventades amb un valor inversemblant. Les dades de salut dels propis alumnes no pertanyen a un servei d’IA. Consulteu la diapositiva de suport Dades d’entrenament inventades. Eina: utilitzeu una eina d’IA generativa de text aprovada per l’escola les condicions d’ús de la qual permetin que els alumnes d’aquest grup d’edat l’utilitzin. Per als alumnes per sota del límit d’edat, dirigit pel docent: el docent introdueix les dades inventades i projecta la resposta, i els alumnes comproven les xifres.",
       "On encaixa": "Treballa amb continguts sobre formació i benestar en educació física. Connecta amb l’alfabetització de dades.",
       "La IA al servei del pensament humà": "Les dades donen suport a la formació, però la vostra pròpia experiència i la interpretació crítica són les que compten. L’alumne verifica les xifres i no hi confia cegament.",
-      "Edat i protecció de dades": "No permeteu l’ús autònom d’eines d’IA generativa de propòsit general per part de menors de 14 anys. Comproveu també les condicions del servei, l’autorització del centre i la protecció de dades. Si no es compleixen, feu una demostració docent amb dades fictícies."
+      "Edat i protecció de dades": "No permeteu l’ús autònom d’eines d’IA generativa de propòsit general per part de menors de 14 anys. Entre els 14 i els 18 anys cal una autorització per fer-les servir, d’acord amb les orientacions del Departament. Comproveu també les condicions del servei, l’autorització del centre i la protecció de dades. Si no es compleixen, feu una demostració docent amb dades fictícies."
     },
     "category": "Educació física",
     "accent": "benestar",
@@ -8830,7 +8831,7 @@ const CATALOG = [
       "Orientacions per al docent": "Utilitzeu un mapa o un conjunt de dades reals. Poseu èmfasi en comprovar la font i llegir un mapa de manera crítica. Preparació: Exemple: la projecció de Mercator (Groenlàndia sembla tan gran com Àfrica). Fonts: Estadística de Finlàndia, Institut Meteorològic Finlandès, Karttapaikka. Eina: utilitzeu una eina d’IA generativa de text aprovada per l’escola les condicions d’ús de la qual permetin que els alumnes d’aquest grup d’edat l’utilitzin.",
       "On encaixa": "Treballa amb continguts sobre informació geoespacial i medi ambient en geografia. Connecta amb l’alfabetització de dades.",
       "La IA al servei del pensament humà": "Les dades geogràfiques requereixen crítiques i interpretacions de la font. L’alumne comprova les figures i els mapes i no confia en la presentació de la màquina com a tal.",
-      "Edat i protecció de dades": "No permeteu l’ús autònom d’eines d’IA generativa de propòsit general per part de menors de 14 anys. Comproveu també les condicions del servei, l’autorització del centre i la protecció de dades. Si no es compleixen, feu una demostració docent amb dades fictícies.",
+      "Edat i protecció de dades": "No permeteu l’ús autònom d’eines d’IA generativa de propòsit general per part de menors de 14 anys. Entre els 14 i els 18 anys cal una autorització per fer-les servir, d’acord amb les orientacions del Departament. Comproveu també les condicions del servei, l’autorització del centre i la protecció de dades. Si no es compleixen, feu una demostració docent amb dades fictícies.",
       "Contextualització a Catalunya": "Fonts locals: Institut Cartogràfic i Geològic de Catalunya (https://www.icgc.cat/), Idescat (https://www.idescat.cat/) i Servei Meteorològic de Catalunya (https://www.meteo.cat/). Comproveu la data, la projecció cartogràfica i la metodologia."
     },
     "category": "Geografia",
@@ -8865,7 +8866,7 @@ const CATALOG = [
       "Orientacions per al docent": "Trieu una recepta en què la màquina pugui equivocar-se quant a quantitats o nutrició. Poseu èmfasi en revisar i tenir en compte les al·lèrgies. Preparació: Demaneu una recepta per a quatre i escala-la a 15, o demaneu una versió sense gluten i comproveu els ingredients. Els alumnes no introdueixen les seves pròpies al·lèrgies a la màquina. Eina: utilitzeu una eina d’IA generativa de text aprovada per l’escola les condicions d’ús de la qual permetin que els alumnes d’aquest grup d’edat l’utilitzin. Per als alumnes per sota del límit d’edat, dirigit pel docent: el docent demana la recepta i els alumnes la comproven i l’adapten.",
       "On encaixa": "Treballa amb continguts sobre preparació d’aliments i nutrició en economia domèstica. Connecta amb habilitats quotidianes i font crítiques.",
       "La IA al servei del pensament humà": "Una màquina pot suggerir receptes, però l’alumne avalua la seguretat, la nutrició i la viabilitat. L’ésser humà comprova i respon al resultat final.",
-      "Edat i protecció de dades": "No permeteu l’ús autònom d’eines d’IA generativa de propòsit general per part de menors de 14 anys. Comproveu també les condicions del servei, l’autorització del centre i la protecció de dades. Si no es compleixen, feu una demostració docent amb dades fictícies."
+      "Edat i protecció de dades": "No permeteu l’ús autònom d’eines d’IA generativa de propòsit general per part de menors de 14 anys. Entre els 14 i els 18 anys cal una autorització per fer-les servir, d’acord amb les orientacions del Departament. Comproveu també les condicions del servei, l’autorització del centre i la protecció de dades. Si no es compleixen, feu una demostració docent amb dades fictícies."
     },
     "category": "Economia domèstica",
     "accent": "benestar",
@@ -9013,7 +9014,7 @@ const CATALOG = [
       "Orientacions per al docent": "Els requisits i terminis poden variar segons el curs. Consulteu https://triaeducativa.gencat.cat/ca/ i els webs oficials de preinscripció. Eviteu introduir dades acadèmiques personals. La versió original remet al portal finlandès Studyinfo.",
       "On encaixa": "Preparació per a la sol·licitud conjunta, la avaluació avaluació crítica de les fonts i el pla d’estudis posteriors.",
       "La IA al servei del pensament humà": "Una resposta generada no substitueix els requisits oficials d’accés ni els terminis publicats.",
-      "Edat i protecció de dades": "No permeteu l’ús autònom d’eines d’IA generativa de propòsit general per part de menors de 14 anys. Comproveu també les condicions del servei, l’autorització del centre i la protecció de dades. Si no es compleixen, feu una demostració docent amb dades fictícies.",
+      "Edat i protecció de dades": "No permeteu l’ús autònom d’eines d’IA generativa de propòsit general per part de menors de 14 anys. Entre els 14 i els 18 anys cal una autorització per fer-les servir, d’acord amb les orientacions del Departament. Comproveu també les condicions del servei, l’autorització del centre i la protecció de dades. Si no es compleixen, feu una demostració docent amb dades fictícies.",
       "Contextualització a Catalunya": "La referència finesa forma part del material original. Quan l’objectiu no depengui d’aquest context, trieu una situació equivalent del context català i contrasteu els recursos amb fonts locals. Per a orientació acadèmica: https://triaeducativa.gencat.cat/ca/. Per a protecció de dades: https://www.apdcat.cat/."
     },
     "category": "Orientació acadèmica i professional",
@@ -9094,7 +9095,7 @@ const CATALOG = [
       "Orientacions per al docent": "Utilitzeu un conjunt de dades real i inclou un exemple de gràfic enganyós. Destaqueu la comprovació de les xifres i l’escala. Preparació: descarregueu un petit conjunt de dades de StatFin de Statistics Finland i feu dos gràfics, un amb un eix truncat. Consulteu la diapositiva de suport Dades i un parell de gràfics. Eina: utilitzeu una eina d’IA generativa de text aprovada per l’escola les condicions d’ús de la qual permetin que els alumnes d’aquest grup d’edat l’utilitzin. L’alumne compara les xifres i els diagrames amb les dades font.",
       "On encaixa": "Es pot incorporar al treball de l’alfabetització estadística i de dades en matemàtiques i estudis socials als cursos 7–9. Connecta amb l’alfabetització mediàtica crítica.",
       "La IA al servei del pensament humà": "La IA pot organitzar i visualitzar dades, però s’han de comprovar les xifres i els diagrames i reconèixer una presentació enganyosa. L’alumne avalua els resultats de manera crítica abans d’utilitzar-los.",
-      "Edat i protecció de dades": "No permeteu l’ús autònom d’eines d’IA generativa de propòsit general per part de menors de 14 anys. Comproveu també les condicions del servei, l’autorització del centre i la protecció de dades. Si no es compleixen, feu una demostració docent amb dades fictícies."
+      "Edat i protecció de dades": "No permeteu l’ús autònom d’eines d’IA generativa de propòsit general per part de menors de 14 anys. Entre els 14 i els 18 anys cal una autorització per fer-les servir, d’acord amb les orientacions del Departament. Comproveu també les condicions del servei, l’autorització del centre i la protecció de dades. Si no es compleixen, feu una demostració docent amb dades fictícies."
     },
     "category": "Treball transversal",
     "accent": "transversal",
@@ -9154,7 +9155,7 @@ const CATALOG = [
       "Orientacions per al docent": "Destaqueu la direcció iterativa i les decisions conscients i ben fonamentades. Guiar els alumnes perquè formulin la seva pròpia visió dels impactes socials. Preparació: Tasca: escriure un anunci de 100 paraules per a un esdeveniment escolar en tres rondes ràpides i registrar cada canvi. Posada en comú: tothom escriu dues frases sobre la seva pròpia visió dels impactes de la IA. Eina: utilitzeu una eina d’IA generativa de text aprovada per l’escola les condicions d’ús de la qual permetin que els alumnes d’aquest grup d’edat l’utilitzin.",
       "On encaixa": "Es pot incorporar al treball de la producció de continguts, l’avaluació crítica i la reflexió social a 7è-9è grau.",
       "La IA al servei del pensament humà": "L’alumne es veu a si mateix com un avaluador i editor d’IA, no només com un usuari. L’alumne dirigeix, avalua i edita el resultat i forma la seva pròpia posició ben fonamentada.",
-      "Edat i protecció de dades": "No permeteu l’ús autònom d’eines d’IA generativa de propòsit general per part de menors de 14 anys. Comproveu també les condicions del servei, l’autorització del centre i la protecció de dades. Si no es compleixen, feu una demostració docent amb dades fictícies."
+      "Edat i protecció de dades": "No permeteu l’ús autònom d’eines d’IA generativa de propòsit general per part de menors de 14 anys. Entre els 14 i els 18 anys cal una autorització per fer-les servir, d’acord amb les orientacions del Departament. Comproveu també les condicions del servei, l’autorització del centre i la protecció de dades. Si no es compleixen, feu una demostració docent amb dades fictícies."
     },
     "category": "Treball transversal",
     "accent": "transversal",
@@ -9221,7 +9222,7 @@ const CATALOG = [
       "Orientacions per al docent": "Destaqueu la direcció iterativa i les decisions ben fonamentades. Preparació: rondes ràpides: 1) només la tasca, 2) afegir el públic i la durada, 3) afegir un exemple o una restricció. Eina: utilitzeu una eina d’IA generativa de text aprovada per l’escola les condicions d’ús de la qual permetin que els alumnes d’aquest grup d’edat l’utilitzin.",
       "On encaixa": "Una targeta transversal, s’adapta a tots els ensenyaments. Aprofundeix en el formulació d’indicacions i la direcció activa als cursos 7–9.",
       "La IA al servei del pensament humà": "L’alumne aprofundeix en la direcció activa i el paper d’avaluador. L’alumne dirigeix i edita en lloc de només rebre.",
-      "Edat i protecció de dades": "No permeteu l’ús autònom d’eines d’IA generativa de propòsit general per part de menors de 14 anys. Comproveu també les condicions del servei, l’autorització del centre i la protecció de dades. Si no es compleixen, feu una demostració docent amb dades fictícies."
+      "Edat i protecció de dades": "No permeteu l’ús autònom d’eines d’IA generativa de propòsit general per part de menors de 14 anys. Entre els 14 i els 18 anys cal una autorització per fer-les servir, d’acord amb les orientacions del Departament. Comproveu també les condicions del servei, l’autorització del centre i la protecció de dades. Si no es compleixen, feu una demostració docent amb dades fictícies."
     },
     "category": "Treball transversal",
     "accent": "transversal",
@@ -9256,7 +9257,7 @@ const CATALOG = [
       "Orientacions per al docent": "Utilitzeu un conjunt de dades reals i un gràfic enganyós. Poseu èmfasi en comprovar les xifres. Preparació: Utilitzeu el conjunt de dades i el parell de gràfics del AI 8. Consulteu la diapositiva de suport Data i un parell de gràfics. Eina: utilitzeu una eina d’IA generativa de text aprovada per l’escola les condicions d’ús de la qual permetin que els alumnes d’aquest grup d’edat l’utilitzin.",
       "On encaixa": "Una targeta transversal, s’adapta a tots els ensenyaments. Aprofundeix l’alfabetització de dades i l’avaluació de les estadístiques als cursos 7–9.",
       "La IA al servei del pensament humà": "L’alumne aprofundeix en l’alfabetització de dades i en la lectura crítica de les estadístiques. L’alumne comprova les xifres i reconeix una presentació enganyosa.",
-      "Edat i protecció de dades": "No permeteu l’ús autònom d’eines d’IA generativa de propòsit general per part de menors de 14 anys. Comproveu també les condicions del servei, l’autorització del centre i la protecció de dades. Si no es compleixen, feu una demostració docent amb dades fictícies."
+      "Edat i protecció de dades": "No permeteu l’ús autònom d’eines d’IA generativa de propòsit general per part de menors de 14 anys. Entre els 14 i els 18 anys cal una autorització per fer-les servir, d’acord amb les orientacions del Departament. Comproveu també les condicions del servei, l’autorització del centre i la protecció de dades. Si no es compleixen, feu una demostració docent amb dades fictícies."
     },
     "category": "Treball transversal",
     "accent": "transversal",
@@ -9290,7 +9291,7 @@ const CATALOG = [
       "Orientacions per al docent": "Demaneu-los que anotin els rols acordats. Poseu l’accent en la discussió i la negociació constructiva. Preparació: utilitzeu la plantilla d’acord de HY 20. Comproveu el límit d’edat del servei (sovint 13).",
       "On encaixa": "Una targeta transversal, s’adapta a tots els ensenyaments. Aprofundeix en la cooperació i l’ús responsable als cursos 7–9.",
       "La IA al servei del pensament humà": "L’alumne aprofundeix en la cooperació i l’acord de responsabilitats. El grup acorda el paper de la màquina junts i respon pel resultat final.",
-      "Edat i protecció de dades": "No permeteu l’ús autònom d’eines d’IA generativa de propòsit general per part de menors de 14 anys. Comproveu també les condicions del servei, l’autorització del centre i la protecció de dades. Si no es compleixen, feu una demostració docent amb dades fictícies."
+      "Edat i protecció de dades": "No permeteu l’ús autònom d’eines d’IA generativa de propòsit general per part de menors de 14 anys. Entre els 14 i els 18 anys cal una autorització per fer-les servir, d’acord amb les orientacions del Departament. Comproveu també les condicions del servei, l’autorització del centre i la protecció de dades. Si no es compleixen, feu una demostració docent amb dades fictícies."
     },
     "category": "Treball transversal",
     "accent": "transversal",
@@ -9908,7 +9909,7 @@ const CATALOG = [
       "On encaixa": "Es pot incorporar al treball de la probabilitat, l’estadística i el tractament de dades.",
       "La IA al servei del pensament humà": "Un model de llengua no sap coses; tria la continuació més probable sobre la base d’una distribució. L’estudiant entén aquest mecanisme i, per tant, pot abordar el resultat de la màquina de manera crítica.",
       "Recursos de Generation AI": "Portal oficial en anglès: https://www.gen-ai.fi/en. Segons el projecte, les eines funcionen al navegador i l’aparellament és necessari en les activitats multiusuari. Comproveu les condicions i el tractament de dades abans de fer-les servir.",
-      "Condicions i orientacions dels recursos": "Little Language Machine: informació https://www.gen-ai.fi/en/tools/lm. Consulteu l’avís de privacitat accessible des de l’eina i utilitzeu textos ficticis o amb llicència adequada."
+      "Condicions i orientacions dels recursos": "Little Language Machine: informació https://www.gen-ai.fi/en/tools/lm. Consulteu l’avís de privacitat accessible des de l’eina i utilitzeu textos ficticis o amb llicència adequada. ●CoCo: les condicions publicades a https://coco.build/terms-of-use indiquen que els menors poden utilitzar el servei si els pares o tutors legals ho habiliten. Consulteu l’avís de privacitat a https://coco.build/privacy-terms; hi ha funcions que poden tractar dades de comptes i del Classroom. No s’ha fet una prova funcional del servei; valoreu-ne l’autorització institucional abans de crear comptes."
     },
     "category": "Matemàtiques",
     "accent": "stem",
@@ -10545,7 +10546,7 @@ const CATALOG = [
       "Orientacions per al docent": "Demaneu als alumnes que elaborin un recurs concret d’educació mediàtica. Poseu l’accent en la valoració de la font i el context. Material addicional: paquet hipertrucatge, vídeo i tasques d’Yle (yle.fi, en finès). Amb el joc AI-to de Faktabaari (peli.faktabaari.fi), els estudiants poden provar si poden detectar la fotografia autèntica entre les imatges d’IA. Preparació: utilitzeu el vídeo del paquet hipertrucatge d’Yle com a exemple. Deixeu una segona lliçó per fer el material.",
       "On encaixa": "Es pot incorporar al treball de l’alfabetització visual i l’educació mediàtica. Connecta amb l’art contemporani i la influència social.",
       "La IA al servei del pensament humà": "Els mitjans sintètics desafien la confiança en les imatges i el so, de manera que l’alfabetització crítica esdevé més important. L’estudiant pot avaluar l’autenticitat del contingut i també guiar els altres.",
-      "Contextualització a Catalunya": "Com a alternativa als materials d’Yle en finès, feu servir continguts d’educació mediàtica en català d’eduCAC (https://www.educac.cat/). La detecció visual no és una prova d’autenticitat; comproveu la procedència i el context.",
+      "Contextualització a Catalunya": "Com a alternativa als materials d’Yle en finès, feu servir continguts d’educació mediàtica en català d’eduCAC (https://www.cac.cat/educac). La detecció visual no és una prova d’autenticitat; comproveu la procedència i el context.",
       "Verificació del recurs": "Faktabaari identifica el joc AI-to al seu portal educatiu (https://www.faktabaari.fi/edu/). No s’ha pogut comprovar la càrrega directa del joc durant la revisió. Si no funciona, feu la comparació amb imatges preparades pel docent i contrasteu-ne la procedència."
     },
     "category": "Arts i oficis manuals",
@@ -11191,7 +11192,8 @@ const CATALOG = [
       "Preguntes per conversar": "●Quin dels suggeriments de la màquina ha millorat el codi i quins no? ●Va provar i entendre tots els suggeriments? ●On va fallar la màquina? ●Com vau documentar el vostre flux de treball?",
       "Orientacions per al docent": "Exigir que tots els suggeriments siguin provats i documentats. Destaqueu la comprensió del codi en lloc de copiar-lo. Material addicional: Machine Learning for Kids per entrenar models i integrar-se amb Scratch, inclòs un exercici amb un model de recomanació deliberadament esbiaixat (machinelearningforkids.co.uk, en anglès, requereix que el docent es registri; apte a partir de secundària inferior). Eina: utilitzeu una eina d’IA generativa de text aprovada per la vostra institució les condicions d’ús de la qual permetin que els estudiants d’aquest grup d’edat l’utilitzin. L’estudiant prova i entén cada suggeriment de codi per si mateix.",
       "On encaixa": "Funciona amb l’ensenyament de la programació i els fluxos de treball assistits per IA. Connecta amb projectes de programació i avaluació crítica.",
-      "La IA al servei del pensament humà": "La IA pot accelerar la programació, però l’estudiant prova, entén i respon el codi. La màquina és una eina en un flux de treball que l’estudiant dirigeix i avalua."
+      "La IA al servei del pensament humà": "La IA pot accelerar la programació, però l’estudiant prova, entén i respon el codi. La màquina és una eina en un flux de treball que l’estudiant dirigeix i avalua.",
+      "Condicions i orientacions dels recursos": "Scratch: segons les condicions del servei (https://mitscratch.freshdesk.com/en/support/solutions/articles/4000219182-scratch-terms-of-service), l’ús per menors de 18 anys exigeix l’acceptació prèvia dels pares o tutors legals. Consulteu també la política de privacitat (https://mitscratch.freshdesk.com/en/support/solutions/articles/4000219339-privacy-policy). No confongueu les condicions de Scratch amb les del web corporatiu de la Scratch Foundation."
     },
     "category": "Tecnologia i programació",
     "accent": "stem",
@@ -11464,7 +11466,7 @@ const CATALOG = [
       "Activitat": "L’estudiant demana a una eina de cerca d’IA com sol·licitar el programa que vol: puntuació d’admissió basada en certificat, l’examen d’accés i el calendari. Comproven cada referència de font per separat: la font existeix, diu el mateix i la informació es refereix a l’aplicació d’enguany? Finalment, l’estudiant compara la resposta amb Studyinfo i la pàgina de criteris d’admissió de la institució, calcula els seus propis punts i anota en el seu pla per a estudis posteriors què ha encertat la IA i què no.",
       "La IA al servei del pensament humà": "La cerca d’IA combina la resposta, però tu ets responsable de les teves eleccions. Els criteris d’admissió sempre es llegeixen de la font original.",
       "Contextualització a Catalunya": "Consulteu Tria educativa (https://triaeducativa.gencat.cat/ca/) i els webs oficials de preinscripció, accés i admissió. Verifiqueu l’any i la via d’accés; no introduïu qualificacions personals en eines externes no autoritzades.",
-      "Condicions i orientacions dels recursos": "Microsoft Copilot de consum: https://www.microsoft.com/en-us/copilot/termsofuse. L’edat mínima general és de 13 anys i pot variar per país. No confongueu les condicions del servei de consum amb les de Microsoft 365 Copilot Chat del centre. ●Perplexity: consulteu les condicions vigents del servei i les restriccions d’edat abans d’utilitzar-lo. No autoritzeu l’ús per part de menors sense una comprovació específica."
+      "Condicions i orientacions dels recursos": "Microsoft Copilot de consum: https://www.microsoft.com/en-us/copilot/termsofuse. L’edat mínima general és de 13 anys i pot variar per país. No confongueu les condicions del servei de consum amb les de Microsoft 365 Copilot Chat del centre. ●Perplexity: les condicions actualitzades el 23 de gener de 2026 permeten l’ús a partir de 13 anys si els pares o tutors legals accepten les condicions en nom del menor (https://www.perplexity.ai/es/hub/legal/terms-of-service-prior-2026-01-23). Les noves condicions anunciades per a l’1 de gener de 2027 estableixen l’edat mínima de 18 anys i la majoria d’edat legal (https://www.perplexity.ai/en-GB/hub/legal/terms-of-service). Per tant, no es recomana l’ús directe de Perplexity de consum per part de menors en aquesta activitat; utilitzeu una alternativa institucional autoritzada."
     },
     "category": "Orientació acadèmica i professional",
     "accent": "transversal",
