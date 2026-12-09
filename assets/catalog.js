@@ -57,7 +57,7 @@ const CATALOG = [
       "Orientacions per al docent": "Feu la demostració breu i concreta. Destaqueu que l’ésser humà pregunta i la màquina respon. Preparació: proveu l’eina i 2-3 sol·licituds per endavant i deseu els resultats com a còpia de seguretat. Consulteu les eines d’IA de la diapositiva de suport per al personal. Posada en comú: pregunteu: qui va decidir què feia la màquina? Eina: el personal utilitza l’eina (destinada a adults, per exemple, duck.ai) i mostra el resultat als nens. Els infants no utilitzen el dispositiu ells mateixos i no es dona el nom de ningú ni altres dades personals a la màquina.",
       "On encaixa": "Currículum ECEC (VASU): Explorant i interactuant amb el meu entorn; Diverses formes d’expressió. Il·lustra la relació entre l’home i la màquina.",
       "La IA al servei del pensament humà": "L’infant s’adona que a l’experiment la màquina va fer el que li demana l’adult. L’humà és qui dirigeix i decideix, i la màquina només porta a terme la petició.",
-      "Condicions d’ús de Duck.ai": "Duck.ai està destinat exclusivament a persones de 18 anys o més. Si l’alumnat no compleix aquesta condició, prepareu una demostració docent o utilitzeu una alternativa autoritzada pel centre. Condicions i privadesa: https://duckduckgo.com/duckai/privacy-terms."
+      "Condicions d’ús de Duck.ai": "Duck.ai està destinat a persones de 18 anys o més. Les persones menors de 18 anys només el poden fer servir sota la supervisió dels pares o tutors legals, segons les condicions del servei. Aquesta excepció no equival a la supervisió docent. En el context escolar, prioritzeu una demostració del docent o una eina institucional autoritzada. No hi introduïu dades personals. Condicions i privacitat: https://duckduckgo.com/duckai/privacy-terms."
     },
     "category": "Descoberta de l’entorn",
     "accent": "transversal",
@@ -79,11 +79,11 @@ const CATALOG = [
     "original": "AI tools for staff",
     "level": 0,
     "fields": {
-      "Part 1": "Fitxes relacionades: VK 2, VK 3, VK 9, VK 10, VK 12 Eines: Per a text, p. duck.ai (per a persones de 18 anys o més, sense iniciar sessió). Per crear imatges i so, una eina aprovada per la vostra organització. Per avançat: proveu les sol·licituds abans de la sessió i deseu els resultats que funcionin. Temps: Preparació uns 20 min.",
+      "Part 1": "Fitxes relacionades: VK 2, VK 3, VK 9, VK 10, VK 12 Eines: Per a text, p. duck.ai (destinat a persones adultes, sense iniciar sessió). Per crear imatges i so, una eina aprovada per la vostra organització. Per avançat: proveu les sol·licituds abans de la sessió i deseu els resultats que funcionin. Temps de preparació: uns 20 min.",
       "Part 2": "Indicacions preparades: Dibuixa un ninot de neu feliç amb un barret vermell. Dibuixa una girafa sostenint un paraigua. Dibuixa un autobús groc que condueix per un bosc. Escriu un poema de quatre versos sobre la pluja per a nens de 4 anys. Escriu un breu conte de fades sobre un eriçó que busca casa. Inventa cinc endevinalles d’animals per a nens de 5 anys. Fes una breu cançó feliç sobre els ocells de primavera (so AI). Posada en comú: ●Qui va preguntar a la màquina? Què va fer la màquina? ●La màquina va fer el que vam demanar?",
       "Part 3": "Pla alternatiu: Si la màquina no funciona o el resultat no és adequat per a nens, mostreu un resultat desat. Nota: no introduïu noms, imatges o veus dels infants al servei. Missatge clau En aquest experiment, la màquina va fer el que una persona va demanar, però no sempre correctament.",
       "Preguntes per conversar": "",
-      "Condicions d’ús": "Duck.ai només està destinat a persones de 18 anys o més. El docent ha de preparar les demostracions si l’alumnat no compleix les condicions. https://duckduckgo.com/duckai/privacy-terms"
+      "Condicions d’ús de Duck.ai": "Duck.ai està destinat a persones de 18 anys o més. Les persones menors de 18 anys només el poden fer servir sota la supervisió dels pares o tutors legals, segons les condicions del servei. Aquesta excepció no equival a la supervisió docent. En el context escolar, prioritzeu una demostració del docent o una eina institucional autoritzada. No hi introduïu dades personals. Condicions i privacitat: https://duckduckgo.com/duckai/privacy-terms."
     },
     "category": "Material de suport",
     "accent": "transversal",
@@ -121,7 +121,7 @@ const CATALOG = [
       "Orientacions per al docent": "Doneu un torn a tothom per expressar un desig. Fomentar l’expressió verbal o corporal. Preparació: proveu la imatge AI amb antelació i manteniu 2 o 3 imatges preparades com a còpia de seguretat. Consulteu les eines d’IA de la diapositiva de suport per al personal. Eina: el personal utilitza l’eina (destinada a adults, per exemple, duck.ai) i mostra el resultat als nens. Els infants no utilitzen el dispositiu ells mateixos i no es dona el nom de ningú ni altres dades personals a la màquina.",
       "On encaixa": "Currículum ECEC (VASU): Diverses formes d’expressió. Afavoreix l’expressió i la interacció verbal i corporal.",
       "La IA al servei del pensament humà": "L’infant practica expressant un desig i veu com un humà dirigeix la màquina. L’infant és l’iniciador la petició del qual l’adult transmet a la màquina.",
-      "Condicions d’ús de Duck.ai": "Duck.ai està destinat exclusivament a persones de 18 anys o més. Si l’alumnat no compleix aquesta condició, prepareu una demostració docent o utilitzeu una alternativa autoritzada pel centre. Condicions i privadesa: https://duckduckgo.com/duckai/privacy-terms."
+      "Condicions d’ús de Duck.ai": "Duck.ai està destinat a persones de 18 anys o més. Les persones menors de 18 anys només el poden fer servir sota la supervisió dels pares o tutors legals, segons les condicions del servei. Aquesta excepció no equival a la supervisió docent. En el context escolar, prioritzeu una demostració del docent o una eina institucional autoritzada. No hi introduïu dades personals. Condicions i privacitat: https://duckduckgo.com/duckai/privacy-terms."
     },
     "category": "Descoberta de l’entorn",
     "accent": "transversal",
@@ -184,10 +184,10 @@ const CATALOG = [
       "Competències transversals a Finlàndia": "Pensar i aprendre; Multialfabetització; Competència digital",
       "Activitat": "El personal mostra un exemple en què la màquina fa una cosa estranya o malament, per exemple, dibuixa una imatge estranya. Tingueu en compte que la màquina no sempre ho fa bé. Sorprèn que la foto no s’hagi fet amb una càmera i que no es pugui saber si això ha passat realment.",
       "Preguntes per conversar": "●Què era ximple de la imatge de la màquina? ●És una fotografia real o feta per una màquina? ●Una màquina pot cometre errors? ●Qui s’adona si la màquina s’equivoca?",
-      "Orientacions per al docent": "Trieu un exemple clarament ximple o defectuós. Mantingueu l’estat d’ànim lleuger i ple de meravelles. Preparació: feu les imatges divertides amb antelació amb peticions que sovint van malament. Vegeu la diapositiva de suport Les indicacions d’imatge que solen sortir malament. Posada en comú: compareu la imatge de la màquina amb una foto real del mateix. Eina: el personal utilitza l’eina (destinada a adults, per exemple, duck.ai) i mostra el resultat als nens. Els infants no utilitzen el dispositiu ells mateixos i no es dona el nom de ningú ni altres dades personals a la màquina.",
+      "Orientacions per al docent": "Trieu un exemple clarament ximple o defectuós. Mantingueu l’estat d’ànim lleuger i ple de meravelles. Preparació: feu les imatges divertides amb antelació amb peticions que sovint van malament. Consulteu la diapositiva de suport Les indicacions d’imatge que solen sortir malament. Posada en comú: compareu la imatge de la màquina amb una foto real del mateix. Eina: el personal utilitza l’eina (destinada a adults, per exemple, duck.ai) i mostra el resultat als nens. Els infants no utilitzen el dispositiu ells mateixos i no es dona el nom de ningú ni altres dades personals a la màquina.",
       "On encaixa": "Currículum ECEC (VASU): Explorant i interactuant amb el meu entorn. Assenta les bases per a un enfocament crític del que produeix la màquina.",
       "La IA al servei del pensament humà": "L’infant nota que la màquina no és infal·lible i que la seva imatge no pot dir si realment ha passat alguna cosa. L’infant aprèn aviat que és l’ésser humà qui mira i avalua el que fa la màquina.",
-      "Condicions d’ús de Duck.ai": "Duck.ai està destinat exclusivament a persones de 18 anys o més. Si l’alumnat no compleix aquesta condició, prepareu una demostració docent o utilitzeu una alternativa autoritzada pel centre. Condicions i privadesa: https://duckduckgo.com/duckai/privacy-terms."
+      "Condicions d’ús de Duck.ai": "Duck.ai està destinat a persones de 18 anys o més. Les persones menors de 18 anys només el poden fer servir sota la supervisió dels pares o tutors legals, segons les condicions del servei. Aquesta excepció no equival a la supervisió docent. En el context escolar, prioritzeu una demostració del docent o una eina institucional autoritzada. No hi introduïu dades personals. Condicions i privacitat: https://duckduckgo.com/duckai/privacy-terms."
     },
     "category": "Descoberta de l’entorn",
     "accent": "transversal",
@@ -209,9 +209,9 @@ const CATALOG = [
     "original": "Image prompts that often go wrong",
     "level": 0,
     "fields": {
-      "Part 1": "Fitxes relacionades: VK 5, VK 12 Feu les imatges amb antelació: proveu les sol·licituds amb una imatge AI fins que obtingueu 2-3 imatges divertides. Guardeu-los. Imatge de comparació: feu una foto del mateix, p. ex. un rellotge de paret o la teva pròpia mà. Temps: Preparació uns 20 min.",
+      "Part 1": "Fitxes relacionades: VK 5, VK 12 Feu les imatges amb antelació: proveu les sol·licituds amb una imatge AI fins que obtingueu 2-3 imatges divertides. Guardeu-los. Imatge de comparació: feu una foto del mateix, p. ex. un rellotge de paret o la teva pròpia mà. Temps de preparació: uns 20 min.",
       "Part 2": "INDICACIONS QUE SOVENT FALLEN Un rellotge que indica les dues i mitja (la màquina sovint dibuixa l’hora equivocada). Una mà amb cinc dits subjectant un llapis (sovint hi ha massa dits). Un cartell que diu PÄIVÄKOTI (les lletres sovint es barregen). Tres gats i dos gossos en un sofà (els números sovint surten malament). Posada en comú: ●Què hi ha de divertit a la imatge? Què sembla realment? ●La imatge de la màquina no és una foto ni és real.",
-      "Part 3": "Pla alternatiu: Els models més nous poden tenir èxit. A continuació, compareu el que la màquina ha afegit per si mateixa, p. el fons o els colors. Nota: no utilitzeu imatges infantils a les sol·licituds. Missatge clau Una màquina no sempre ho fa bé i una imatge de la màquina no pot mostrar si realment ha passat alguna cosa.",
+      "Part 3": "Pla alternatiu: Els models més nous poden tenir èxit. A continuació, compareu el que la màquina ha afegit per si mateixa, per exemple, el fons o els colors. Nota: no utilitzeu imatges infantils a les sol·licituds. Missatge clau Una màquina no sempre ho fa bé i una imatge de la màquina no pot mostrar si realment ha passat alguna cosa.",
       "Preguntes per conversar": ""
     },
     "category": "Material de suport",
@@ -342,7 +342,7 @@ const CATALOG = [
       "Orientacions per al docent": "Deixeu que els infants prediquin el resultat abans de mostrar-lo. Mantingueu la situació curta i juganera. Preparació: Prepareu i prova tres peticions per endavant: una imatge, un so i paraules. Consulteu les eines d’IA de la diapositiva de suport per al personal. Eina: el personal utilitza l’eina (destinada a adults, per exemple, duck.ai) i mostra el resultat als nens. Els infants no utilitzen el dispositiu ells mateixos i no es donen dades personals a la màquina.",
       "On encaixa": "Currículum ECEC (VASU): Explorant i interactuant amb el meu entorn; Diverses formes d’expressió. Aprofundeix en l’observació anterior de com funciona la màquina.",
       "La IA al servei del pensament humà": "L’infant veu una vegada més que en els experiments la màquina actuava a petició d’un humà. L’ésser humà pren la iniciativa i decideix, i la màquina porta a terme les coses.",
-      "Condicions d’ús de Duck.ai": "Duck.ai està destinat exclusivament a persones de 18 anys o més. Si l’alumnat no compleix aquesta condició, prepareu una demostració docent o utilitzeu una alternativa autoritzada pel centre. Condicions i privadesa: https://duckduckgo.com/duckai/privacy-terms."
+      "Condicions d’ús de Duck.ai": "Duck.ai està destinat a persones de 18 anys o més. Les persones menors de 18 anys només el poden fer servir sota la supervisió dels pares o tutors legals, segons les condicions del servei. Aquesta excepció no equival a la supervisió docent. En el context escolar, prioritzeu una demostració del docent o una eina institucional autoritzada. No hi introduïu dades personals. Condicions i privacitat: https://duckduckgo.com/duckai/privacy-terms."
     },
     "category": "Descoberta de l’entorn",
     "accent": "transversal",
@@ -379,7 +379,7 @@ const CATALOG = [
       "Orientacions per al docent": "Doneu una volta a tothom. Destaqueu la meravella i la curiositat compartides. Preparació: proveu l’eina amb antelació i limiteu els desitjos a imatges o històries. Consulteu les eines d’IA de la diapositiva de suport per al personal. Eina: el personal utilitza l’eina (destinada a adults, per exemple, duck.ai) i mostra el resultat als nens. Els infants no utilitzen el dispositiu ells mateixos i no es donen dades personals a la màquina.",
       "On encaixa": "Currículum ECEC (VASU): Diverses formes d’expressió. Aprofundeix en l’expressió d’un desig i treball conjunt.",
       "La IA al servei del pensament humà": "L’infant practica la iniciativa i l’observació junts. Els infants dirigeixen, a través de l’adult, allò que es demana a la màquina.",
-      "Condicions d’ús de Duck.ai": "Duck.ai està destinat exclusivament a persones de 18 anys o més. Si l’alumnat no compleix aquesta condició, prepareu una demostració docent o utilitzeu una alternativa autoritzada pel centre. Condicions i privadesa: https://duckduckgo.com/duckai/privacy-terms."
+      "Condicions d’ús de Duck.ai": "Duck.ai està destinat a persones de 18 anys o més. Les persones menors de 18 anys només el poden fer servir sota la supervisió dels pares o tutors legals, segons les condicions del servei. Aquesta excepció no equival a la supervisió docent. En el context escolar, prioritzeu una demostració del docent o una eina institucional autoritzada. No hi introduïu dades personals. Condicions i privacitat: https://duckduckgo.com/duckai/privacy-terms."
     },
     "category": "Descoberta de l’entorn",
     "accent": "transversal",
@@ -445,10 +445,10 @@ const CATALOG = [
       "Competències transversals a Finlàndia": "Pensar i aprendre; Multialfabetització; Competència digital",
       "Activitat": "El personal demana a la màquina una imatge d’alguna cosa familiar, per exemple, seguint el desig d’un nen, i mireu junts si ha funcionat. Observeu que la màquina pot fer coses estranyes i que la imatge no és una fotografia real. Els infants diuen amb paraules què volien i què va fer la màquina.",
       "Preguntes per conversar": "●Què li vau demanar a la màquina? ●Ha sortit bé o estranyament? ●És una fotografia real? ●Què canviaríeu a la sol·licitud?",
-      "Orientacions per al docent": "Trieu una sol·licitud en què el resultat pugui sortir de manera divertida. Mantingueu l’enfocament positiu. Preparació: Trieu una sol·licitud que us resulti divertida i proveu-la amb antelació. Vegeu la diapositiva de suport Les indicacions d’imatge que solen sortir malament. Eina: el personal utilitza l’eina (destinada a adults, per exemple, duck.ai) i mostra el resultat als nens. Els infants no utilitzen el dispositiu ells mateixos i no es donen dades personals a la màquina.",
+      "Orientacions per al docent": "Trieu una sol·licitud en què el resultat pugui sortir de manera divertida. Mantingueu l’enfocament positiu. Preparació: Trieu una sol·licitud que us resulti divertida i proveu-la amb antelació. Consulteu la diapositiva de suport Les indicacions d’imatge que solen sortir malament. Eina: el personal utilitza l’eina (destinada a adults, per exemple, duck.ai) i mostra el resultat als nens. Els infants no utilitzen el dispositiu ells mateixos i no es donen dades personals a la màquina.",
       "On encaixa": "Currículum ECEC (VASU): Explorant i interactuant amb el meu entorn; Diverses formes d’expressió. Aprofundeix en l’observació i l’expressió crítica.",
       "La IA al servei del pensament humà": "L’infant nota una vegada més que la màquina s’equivoca i que la seva imatge no pot dir si realment ha passat alguna cosa, i practica expressar-se. En donar suport al pensament de la intel·ligència, l’ésser humà avalua si la màquina va tenir èxit.",
-      "Condicions d’ús de Duck.ai": "Duck.ai està destinat exclusivament a persones de 18 anys o més. Si l’alumnat no compleix aquesta condició, prepareu una demostració docent o utilitzeu una alternativa autoritzada pel centre. Condicions i privadesa: https://duckduckgo.com/duckai/privacy-terms."
+      "Condicions d’ús de Duck.ai": "Duck.ai està destinat a persones de 18 anys o més. Les persones menors de 18 anys només el poden fer servir sota la supervisió dels pares o tutors legals, segons les condicions del servei. Aquesta excepció no equival a la supervisió docent. En el context escolar, prioritzeu una demostració del docent o una eina institucional autoritzada. No hi introduïu dades personals. Condicions i privacitat: https://duckduckgo.com/duckai/privacy-terms."
     },
     "category": "Descoberta de l’entorn",
     "accent": "transversal",
@@ -515,7 +515,7 @@ const CATALOG = [
       "Competències transversals a Finlàndia": "Cuidar-se i gestionar la vida quotidiana; Multialfabetització; Competència digital",
       "Activitat": "Un adult fa servir un titella de mà per jugar a Robofriend, que té contratemps: l’aparell comença a tocar fort, apareix una imatge espantosa a la pantalla, l’aparell demana el nom dl’infant o no deixa de parlar. Després de cada situació practiquem junts: aturem, deixem l’aparell i anem a dir-ho a un adult. Els infants juguen per torns a l’adult i al nen. Finalment, el grup fa la seva pròpia imatge Tell an adult per a la paret.",
       "Preguntes per conversar": "●Què feu si un dispositiu us espanta o fa un embolic? ●A qui li dieu? ●Podeu dir-ho a un adult encara que hàgiu premut el botó equivocat?",
-      "Orientacions per al docent": "Mantingueu les situacions petites i lúdiques: l’objectiu és una rutina segura, no la por. Digueu als nens que ningú es fica en problemes per explicar-ho. Comparteix la regla també amb les famílies. Preparació: consulteu la diapositiva de suport Imatges de situació i la imatge Tell an adult. Eina: no hi ha dispositius. Robo-friend és un titella de mà o un peluix.",
+      "Orientacions per al docent": "Mantingueu les situacions petites i lúdiques: l’objectiu és una rutina segura, no la por. Digueu als nens que ningú es fica en problemes per explicar-ho. Comparteix la regla també amb les famílies. Preparació: consulteu la diapositiva de suport Imatges de situació i la imatge Tell an adult. Material: no calen dispositius. Robo-friend és un titella de mà o un peluix.",
       "On encaixa": "Practicar habilitats de seguretat i situacions quotidianes amb dispositius. Continua a la targeta de preprimària EK 17.",
       "La IA al servei del pensament humà": "Una màquina no sempre funciona com hauria de ser. L’infant aprèn que els problemes se li expliquen a un adult i que l’adult ajuda."
     },
@@ -539,7 +539,7 @@ const CATALOG = [
     "original": "Situation pictures and the Tell an adult picture",
     "level": 0,
     "fields": {
-      "Part 1": "Fitxes relacionades: VK 14 Obrir o descarregar: no hi ha dispositius. Prepareu: un titella de mà o un peluix i quatre dibuixos de situació com a dibuixos (dibuixa o descriu els següents). Material necessari: paper A3 i colors per a la imatge de grup. Demostració conjunta: sí, l’adult juga a Robofriend. Temps: 10-20 min, preparació uns 10 min.",
+      "Part 1": "Fitxes relacionades: VK 14 Obriu o descarregueu: no hi ha dispositius. Prepareu: un titella de mà o un peluix i quatre dibuixos de situació com a dibuixos (dibuixa o descriu els següents). Material necessari: paper A3 i colors per a la imatge de grup. Demostració conjunta: sí, l’adult juga a Robofriend. Temps: 10-20 min, preparació uns 10 min.",
       "Part 2": "LES SITUACIONS 1. Robo-friend comença a tocar música molt fort. 2. A la pantalla apareix una imatge que t’espanta. 3. Robo-amic pregunta: Com et dius i on vius? 4. Robo-amic no deixarà de parlar fins i tot quan dius para. La imatge Digues a un adult: atureu-vos, baixeu el dispositiu, digueu-lo a un adult. Posada en comú: ●Objectiu: l’infant sap què ha de fer quan hi ha un problema amb un dispositiu. ●Introspecció de la IA: una màquina pot anar malament, i després un adult ajuda.",
       "Part 3": "Pla alternatiu: Si una situació se sent tensa, primer l’adult mostra la maqueta i els infants la repeteixen. La imatge també pot ser un dibuix compartit. Missatge clau Els problemes s’expliquen a un adult.",
       "Preguntes per conversar": ""
@@ -596,7 +596,7 @@ const CATALOG = [
     "original": "The group's languages and the speaker button",
     "level": 0,
     "fields": {
-      "Part 1": "Fitxes relacionades: VK 15 Obrir o descarregar: un traductor web amb un botó d’altaveu. Preparar: demanar a les famílies les llengües del grup i dues paraules (bon dia, gràcies). Proveu les paraules amb antelació. Material necessari: un aparell i altaveu, targetes de paraules amb els noms de les llengües. Demostració conjunta: sí, l’adult escriu i prem l’altaveu. Temps: 10-20 min, preparació uns 15 min.",
+      "Part 1": "Fitxes relacionades: VK 15 Obriu o descarregueu: un traductor web amb un botó d’altaveu. Preparació: demanar a les famílies les llengües del grup i dues paraules (bon dia, gràcies). Proveu les paraules amb antelació. Material necessari: un aparell i altaveu, targetes de paraules amb els noms de les llengües. Demostració conjunta: sí, l’adult escriu i prem l’altaveu. Temps: 10-20 min, preparació uns 15 min.",
       "Part 2": "MISSATGE INICI I LES PARAULES Missatge: Estem recollint les llengües del nostre grup. Com dir bon dia i gràcies a casa? Podeu escriure la paraula o venir a dir-la. 1. Escriviu la paraula al traductor i tria l’idioma. 2. Premeu l’altaveu. Escoltem. 3. Algú que parla l’idioma diu: correcte, gairebé o malament? 4. Diem la paraula junts. La targeta va a la paret. Posada en comú: ● Objectiu: l’infant escolta i diu la paraula en els idiomes del grup i jutja la parla de la màquina. ● Coneixement de la IA: la màquina ha après a parlar amb la parla de la gent i no coneix tots els idiomes igual de bé.",
       "Part 3": "Pla alternatiu: Si el traductor no sap un idioma, un adult o un pare diu la paraula, i ens preguntem per què la màquina no ha pogut. Missatge clau Les nostres llengües són valuoses.",
       "Preguntes per conversar": ""
@@ -628,11 +628,12 @@ const CATALOG = [
       "Competències transversals a Finlàndia": "Pensar i aprendre; Multialfabetització; Competència TIC",
       "Activitat": "Exploreu dispositius que reconeixen veu, imatges i sons. Tingueu en compte que són màquines, no éssers vius. Despertar la curiositat i un enfocament inquisitiu: què pot fer la màquina? Pot fer el mateix que jo? Els infants exploren i descriuen les seves observacions.",
       "Preguntes per conversar": "●Què pot reconèixer aquest dispositiu? ●És viu o és una màquina? ●Pot fer el mateix que vosaltres? ●Com sabeu que és una màquina?",
-      "Orientacions per al docent": "Deixeu que els infants exploren i es preguntin. Poseu-ho clarament en paraules que això és una màquina, no un ésser viu. Material addicional: els materials d’IA de la xarxa Innokas per a l’educació infantil i primària, p. Än, yy, tee, nyt! (innokas.fi, en finès). Preparació: ex. dictat per telèfon (de veu a text), reconeixement d’imatges (utilitzat per l’adult) i GenAI Teachable Machine.",
+      "Orientacions per al docent": "Deixeu que els infants exploren i es preguntin. Poseu-ho clarament en paraules que això és una màquina, no un ésser viu. Material addicional: els materials d’IA de la xarxa Innokas per a l’educació infantil i primària, per exemple, Än, yy, tee, nyt! (innokas.fi, en finès). Preparació: per exemple, dictat per telèfon (de veu a text), reconeixement d’imatges (utilitzat per l’adult) i GenAI Teachable Machine.",
       "On encaixa": "Currículum d’educació infantil (EOPS): Explorant i interactuant en el meu entorn. Admet un enfocament indagador i diferenciant una màquina d’un ésser viu.",
       "La IA al servei del pensament humà": "L’infant aprèn a diferenciar una màquina d’un ésser viu i explora com funciona amb curiositat. L’infant entén que una màquina és una eina feta per persones, no una criatura viva.",
       "Recursos de Generation AI": "Portal oficial en anglès: https://www.gen-ai.fi/en. Segons el projecte, les eines funcionen al navegador i l’aparellament és necessari en les activitats multiusuari. Comproveu les condicions i el tractament de dades abans de fer-les servir.",
-      "Contextualització a Catalunya": "La referència finesa forma part del material original. Quan l’objectiu no depengui d’aquest context, trieu una situació equivalent del context català i contrasteu els recursos amb fonts locals. Per a orientació acadèmica: https://triaeducativa.gencat.cat/ca/. Per a protecció de dades: https://www.apdcat.cat/."
+      "Contextualització a Catalunya": "La referència finesa forma part del material original. Quan l’objectiu no depengui d’aquest context, trieu una situació equivalent del context català i contrasteu els recursos amb fonts locals. Per a orientació acadèmica: https://triaeducativa.gencat.cat/ca/. Per a protecció de dades: https://www.apdcat.cat/.",
+      "Condicions i orientacions dels recursos": "GenAI Teachable Machine: informació del projecte https://www.gen-ai.fi/en/tools/tm i avís de privacitat https://tm.gen-ai.fi/about. Utilitzeu objectes o exemples no identificables."
     },
     "category": "Descoberta de l’entorn",
     "accent": "transversal",
@@ -662,10 +663,10 @@ const CATALOG = [
       "Competències transversals a Finlàndia": "Competència cultural, interacció i autoexpressió; Multialfabetització; Competència TIC",
       "Activitat": "Exploreu com es donen instruccions a una màquina, és a dir, peticions amb paraules, i com hi respon. Amb el suport del personal, practiqueu la formulació d’una sol·licitud senzilla, per exemple Dibuixa una casa vermella. El personal duu a terme la sol·licitud i el resultat es mira conjuntament.",
       "Preguntes per conversar": "●Quin tipus d’instruccions li vau donar a la màquina? ●Ha sortit com vau demanar? ●Com canviaríeu la instrucció? ●Què passa si la instrucció no és clara?",
-      "Orientacions per al docent": "Practiqueu les peticions junts i compareu els resultats. Destaqueu que l’ésser humà formula la instrucció. Preparació: proveu la imatge AI amb antelació i tingueu les imatges preparades a partir d’una instrucció vaga i clara. Vegeu la diapositiva de suport Eines de preprimària i parells d’indicacions. Eina: el personal utilitza l’eina (destinada a adults, per exemple, duck.ai) i mostra el resultat als nens. Els infants no utilitzen el dispositiu ells mateixos i no es dona el nom de ningú ni altres dades personals a la màquina.",
+      "Orientacions per al docent": "Practiqueu les peticions junts i compareu els resultats. Destaqueu que l’ésser humà formula la instrucció. Preparació: proveu la imatge AI amb antelació i tingueu les imatges preparades a partir d’una instrucció vaga i clara. Consulteu la diapositiva de suport Eines de preprimària i parells d’indicacions. Eina: el personal utilitza l’eina (destinada a adults, per exemple, duck.ai) i mostra el resultat als nens. Els infants no utilitzen el dispositiu ells mateixos i no es dona el nom de ningú ni altres dades personals a la màquina.",
       "On encaixa": "Currículum d’educació infantil (EOPS): Les múltiples formes d’expressió; El ric món de les llengües. Admet l’expressió verbal i la formulació d’una instrucció.",
       "La IA al servei del pensament humà": "L’infant aprèn que una màquina està dirigida amb peticions en paraules i que la claredat de la instrucció afecta el resultat. L’infant és qui dona la instrucció i l’adult passa la petició a la màquina.",
-      "Condicions d’ús de Duck.ai": "Duck.ai està destinat exclusivament a persones de 18 anys o més. Si l’alumnat no compleix aquesta condició, prepareu una demostració docent o utilitzeu una alternativa autoritzada pel centre. Condicions i privadesa: https://duckduckgo.com/duckai/privacy-terms."
+      "Condicions d’ús de Duck.ai": "Duck.ai està destinat a persones de 18 anys o més. Les persones menors de 18 anys només el poden fer servir sota la supervisió dels pares o tutors legals, segons les condicions del servei. Aquesta excepció no equival a la supervisió docent. En el context escolar, prioritzeu una demostració del docent o una eina institucional autoritzada. No hi introduïu dades personals. Condicions i privacitat: https://duckduckgo.com/duckai/privacy-terms."
     },
     "category": "Descoberta de l’entorn",
     "accent": "transversal",
@@ -687,11 +688,11 @@ const CATALOG = [
     "original": "Pre-primary tools and prompt pairs",
     "level": 1,
     "fields": {
-      "Part 1": "Fitxes relacionades: EK 2, EK 5, EK 6, EK 12, EK 14 Eines: Per a text, p. duck.ai (per a persones de 18 anys o més). Per a les imatges, una IA d’imatge aprovada per la vostra organització. L’adult l’utilitza; els infants fan propostes. Per avançat: proveu els parells d’indicacions i deseu els resultats com a còpia de seguretat. Temps: Preparació uns 20 min.",
+      "Part 1": "Fitxes relacionades: EK 2, EK 5, EK 6, EK 12, EK 14 Eines: Per a text, p. duck.ai (destinat a persones adultes). Per a les imatges, una IA d’imatge aprovada per la vostra organització. L’adult l’utilitza; els infants fan propostes. Per avançat: proveu els parells d’indicacions i deseu els resultats com a còpia de seguretat. Temps de preparació: uns 20 min.",
       "Part 2": "PARELLES I PREGUNTES SIMPLE Vague: Dibuixeu un animal. Clar: dibuixeu un gos marró saltant a un bassal. Vague: Expliqueu una història. Clar: expliqueu una història de tres frases sobre un esquirol que troba pinyes. Sovint s’equivoca: quantes r hi ha a la paraula maduixa? La mateixa pregunta dues vegades: penseu en un nom per a un peluix. Pregunteu dues vegades. Hem rebut el mateix nom o dos noms diferents? Posada en comú: ●Quina petició ens va donar el que volíem? Per què? ●Com podem comprovar si la resposta de la màquina és correcta?",
       "Part 3": "PLA ALTERNATIU Si la màquina respon correctament, compteu-ho vosaltres mateixos i digueu: ho hem comprovat junts. Nota: no introduïu noms, imatges o veus dels infants al servei. Missatge clau Una sol·licitud clara ajuda, però encara cal comprovar la resposta de la màquina.",
       "Preguntes per conversar": "",
-      "Condicions d’ús": "Duck.ai només està destinat a persones de 18 anys o més. El docent ha de preparar les demostracions si l’alumnat no compleix les condicions. https://duckduckgo.com/duckai/privacy-terms"
+      "Condicions d’ús de Duck.ai": "Duck.ai està destinat a persones de 18 anys o més. Les persones menors de 18 anys només el poden fer servir sota la supervisió dels pares o tutors legals, segons les condicions del servei. Aquesta excepció no equival a la supervisió docent. En el context escolar, prioritzeu una demostració del docent o una eina institucional autoritzada. No hi introduïu dades personals. Condicions i privacitat: https://duckduckgo.com/duckai/privacy-terms."
     },
     "category": "Material de suport",
     "accent": "transversal",
@@ -725,10 +726,11 @@ const CATALOG = [
       "Competències transversals a Finlàndia": "Pensar i aprendre; Multialfabetització; Competència TIC",
       "Activitat": "Pregunteu-vos junts que la màquina aprengui d’exemples: si només se li mostren gossos, no coneix gats. Jugar a un joc de classificació en el qual els infants s’ensenyin els uns als altres amb exemples. Tingueu en compte que la màquina no ho sap tot, només el que s’ha mostrat i com funciona la màquina de manera diferent d’un humà.",
       "Preguntes per conversar": "●Com aprendria la màquina a reconèixer un gat? ●I si només es mostren gossos? ●La màquina ho sap tot? ●Com aprens coses noves?",
-      "Orientacions per al docent": "Utilitzeu un joc de classificació concret. Poseu la diferència entre l’aprenentatge automàtic i humà amb paraules senzilles. Preparació: Targetes amb imatges de gossos i gats. Un nen és la màquina que primer veu només gossos. Veure la diapositiva de suport El joc de classificació i GenAI Teachable Machine. Posada en comú: el model depèn dels exemples amb què s’ha entrenat. Eina: dirigit pel personal, podeu provar l’eina GenAI Teachable Machine de Generation AI (tm.gen-ai.fi), en què s’ensenya a una màquina a reconèixer coses mitjançant imatges d’exemple. Eina gratuïta. Segons Generation AI, el processament es fa al navegador; els serveis multiusuari requereixen l’aparellament de dispositius. Comproveu les condicions d’ús i no hi introduïu dades personals. (Generation AI, gen-ai.fi)",
+      "Orientacions per al docent": "Utilitzeu un joc de classificació concret. Poseu la diferència entre l’aprenentatge automàtic i humà amb paraules senzilles. Preparació: Targetes amb imatges de gossos i gats. Un nen és la màquina que primer veu només gossos. Consulteu la diapositiva de suport El joc de classificació i GenAI Teachable Machine. Posada en comú: el model depèn dels exemples amb què s’ha entrenat. Eina: dirigit pel personal, podeu provar l’eina GenAI Teachable Machine de Generation AI (tm.gen-ai.fi), en què s’ensenya a una màquina a reconèixer coses mitjançant imatges d’exemple. Eina gratuïta. Segons Generation AI, el processament es fa al navegador; els serveis multiusuari requereixen l’aparellament de dispositius. Comproveu les condicions d’ús i no hi introduïu dades personals. (Generation AI, gen-ai.fi)",
       "On encaixa": "Currículum d’educació infantil (EOPS): Explorant i interactuant en el meu entorn. Assenta les bases per entendre l’aprenentatge automàtic i els seus límits.",
       "La IA al servei del pensament humà": "L’infant s’adona que la màquina només aprèn dels exemples que se li dona i no sap res més. L’infant entén que un humà ensenya la màquina i que el coneixement de la màquina és limitat.",
-      "Recursos de Generation AI": "Portal oficial en anglès: https://www.gen-ai.fi/en. Segons el projecte, les eines funcionen al navegador i l’aparellament és necessari en les activitats multiusuari. Comproveu les condicions i el tractament de dades abans de fer-les servir."
+      "Recursos de Generation AI": "Portal oficial en anglès: https://www.gen-ai.fi/en. Segons el projecte, les eines funcionen al navegador i l’aparellament és necessari en les activitats multiusuari. Comproveu les condicions i el tractament de dades abans de fer-les servir.",
+      "Condicions i orientacions dels recursos": "GenAI Teachable Machine: informació del projecte https://www.gen-ai.fi/en/tools/tm i avís de privacitat https://tm.gen-ai.fi/about. Utilitzeu objectes o exemples no identificables."
     },
     "category": "Descoberta de l’entorn",
     "accent": "transversal",
@@ -750,10 +752,11 @@ const CATALOG = [
     "original": "The sorting game and Opetettava kone",
     "level": 1,
     "fields": {
-      "Part 1": "Fitxes relacionades: EK 3, EK 13 Targetes il·lustrades: imprimeix 10 targetes de gossos i 10 de gats, i fruites i verdures per a EK 13. GenAI Teachable Machine: tm.gen-ai.fi, un dispositiu i una càmera. Sense inici de sessió; les dades romanen al dispositiu. Temps: Preparació uns 15 min.",
+      "Part 1": "Fitxes relacionades: EK 3, EK 13 Targetes il·lustrades: imprimeix 10 targetes de gossos i 10 de gats, i fruites i verdures per a EK 13. GenAI Teachable Machine: tm.gen-ai.fi, un dispositiu i una càmera. Sense inici de sessió; les dades romanen al dispositiu. Temps de preparació: uns 15 min.",
       "Part 2": "COM VA EL JOC 1. Un nen és la màquina. Primer només veuen targetes de gossos. 2. Mostreu una targeta de gat. Què respon la màquina? 3. La màquina rep exemples de gats i ho torna a provar. 4. El mateix amb GenAI Teachable Machine: dues classes, deu imatges cadascuna, entrenar, provar amb una nova imatge. Posada en comú: ●el model depèn dels exemples amb què s’ha entrenat. ●Què no sabria la màquina sense exemples?",
       "Part 3": "Pla alternatiu: Si la càmera no funciona, només el joc és suficient. Nota: enregistreu objectes o targetes amb imatges, no nens. Missatge clau Les persones ensenyen una màquina mostrant-li exemples.",
-      "Preguntes per conversar": ""
+      "Preguntes per conversar": "",
+      "Condicions i orientacions dels recursos": "GenAI Teachable Machine: informació del projecte https://www.gen-ai.fi/en/tools/tm i avís de privacitat https://tm.gen-ai.fi/about. Utilitzeu objectes o exemples no identificables."
     },
     "category": "Material de suport",
     "accent": "transversal",
@@ -815,10 +818,10 @@ const CATALOG = [
       "Competències transversals a Finlàndia": "Competència cultural, interacció i autoexpressió",
       "Activitat": "Practiqueu descrivint amb paraules quin tipus d’imatge, història o so voleu de la màquina, i el personal duu a terme la sol·licitud. Treballeu junts, penseu què demanar a la màquina i reflexioneu sobre el resultat: si s’ajustava al desig i què canviaríeu.",
       "Preguntes per conversar": "●Quin tipus d’imatge o història vau desitjar? ●El resultat va coincidir amb el vostre desig? ●Què canviaríeu a la sol·licitud? ●Què us heu plantejat junts?",
-      "Orientacions per al docent": "Feu la sol·licitud i l’avaluació conjuntament mitjançant la discussió. Animeu cadascú a expressar el seu propi desig. Preparació: proveu l’eina amb antelació i limiteu els desitjos a imatges o històries curtes. Vegeu la diapositiva de suport Eines de preprimària i parells d’indicacions. Eina: el personal utilitza l’eina (destinada a adults, per exemple, duck.ai) i mostra el resultat als nens. Els infants no utilitzen el dispositiu ells mateixos i no es dona el nom de ningú ni altres dades personals a la màquina.",
+      "Orientacions per al docent": "Feu la sol·licitud i l’avaluació conjuntament mitjançant la discussió. Animeu cadascú a expressar el seu propi desig. Preparació: proveu l’eina amb antelació i limiteu els desitjos a imatges o històries curtes. Consulteu la diapositiva de suport Eines de preprimària i parells d’indicacions. Eina: el personal utilitza l’eina (destinada a adults, per exemple, duck.ai) i mostra el resultat als nens. Els infants no utilitzen el dispositiu ells mateixos i no es dona el nom de ningú ni altres dades personals a la màquina.",
       "On encaixa": "Currículum d’educació infantil (EOPS): Les múltiples formes d’expressió. Dona suport a l’expressió creativa, la interacció i l’avaluació.",
       "La IA al servei del pensament humà": "L’infant practica expressant el seu desig amb claredat i valorant conjuntament el resultat. L’infant és l’iniciador i l’avaluador, i l’adult dirigeix l’ús de la màquina.",
-      "Condicions d’ús de Duck.ai": "Duck.ai està destinat exclusivament a persones de 18 anys o més. Si l’alumnat no compleix aquesta condició, prepareu una demostració docent o utilitzeu una alternativa autoritzada pel centre. Condicions i privadesa: https://duckduckgo.com/duckai/privacy-terms."
+      "Condicions d’ús de Duck.ai": "Duck.ai està destinat a persones de 18 anys o més. Les persones menors de 18 anys només el poden fer servir sota la supervisió dels pares o tutors legals, segons les condicions del servei. Aquesta excepció no equival a la supervisió docent. En el context escolar, prioritzeu una demostració del docent o una eina institucional autoritzada. No hi introduïu dades personals. Condicions i privacitat: https://duckduckgo.com/duckai/privacy-terms."
     },
     "category": "Descoberta de l’entorn",
     "accent": "transversal",
@@ -851,10 +854,10 @@ const CATALOG = [
       "Competències transversals a Finlàndia": "Pensar i aprendre; Multialfabetització; Competència TIC",
       "Activitat": "Observeu que la màquina no sempre ho fa bé: pot dir alguna cosa malament o dibuixar alguna cosa estranya. Tingueu en compte que la màquina va crear una imatge de la màquina, no feta amb una càmera, de manera que no podeu saber si això va passar realment. Tingueu en compte també que la mateixa màquina pot donar respostes diferents en diferents ocasions.",
       "Preguntes per conversar": "●Quina cosa estranya o incorrecta va fer la màquina? ●La imatge de la màquina és certa o inventada? ●La màquina va donar la mateixa resposta cada cop? ●Qui s’adona si la màquina s’equivoca?",
-      "Orientacions per al docent": "Mostreu un exemple d’error o de variació. Mantingueu l’aproximació plena de meravelles, no aterridores. Preparació: amb antelació, feu la mateixa pregunta a la màquina dues vegades i una pregunta que sovint s’equivoca. Guardeu les respostes. Vegeu la diapositiva de suport Eines de preprimària i parells d’indicacions. Eina: el personal utilitza l’eina (destinada a adults, per exemple, duck.ai) i mostra el resultat als nens. Els infants no utilitzen el dispositiu ells mateixos i no es dona el nom de ningú ni altres dades personals a la màquina.",
+      "Orientacions per al docent": "Mostreu un exemple d’error o de variació. Mantingueu l’aproximació plena de meravelles, no aterridores. Preparació: amb antelació, feu la mateixa pregunta a la màquina dues vegades i una pregunta que sovint s’equivoca. Guardeu les respostes. Consulteu la diapositiva de suport Eines de preprimària i parells d’indicacions. Eina: el personal utilitza l’eina (destinada a adults, per exemple, duck.ai) i mostra el resultat als nens. Els infants no utilitzen el dispositiu ells mateixos i no es dona el nom de ningú ni altres dades personals a la màquina.",
       "On encaixa": "Currículum d’educació infantil (EOPS): Explorant i interactuant en el meu entorn. Assenta les bases per a l’alfabetització mediàtica crítica i la consciència de les fonts.",
       "La IA al servei del pensament humà": "L’infant aprèn que la màquina pot cometre errors i que el que produeix no sempre és cert. L’infant s’acosta al que produeix la màquina amb crítiques curioses i entén que l’ésser humà l’avalua.",
-      "Condicions d’ús de Duck.ai": "Duck.ai està destinat exclusivament a persones de 18 anys o més. Si l’alumnat no compleix aquesta condició, prepareu una demostració docent o utilitzeu una alternativa autoritzada pel centre. Condicions i privadesa: https://duckduckgo.com/duckai/privacy-terms."
+      "Condicions d’ús de Duck.ai": "Duck.ai està destinat a persones de 18 anys o més. Les persones menors de 18 anys només el poden fer servir sota la supervisió dels pares o tutors legals, segons les condicions del servei. Aquesta excepció no equival a la supervisió docent. En el context escolar, prioritzeu una demostració del docent o una eina institucional autoritzada. No hi introduïu dades personals. Condicions i privacitat: https://duckduckgo.com/duckai/privacy-terms."
     },
     "category": "Descoberta de l’entorn",
     "accent": "transversal",
@@ -885,10 +888,10 @@ const CATALOG = [
       "Competències transversals a Finlàndia": "Multialfabetització; competència TIC; Pensar i aprendre",
       "Activitat": "Amb el suport del personal, mireu imatges i endevineu junts si les va dibuixar un humà o les va fer una màquina. En el resum, observeu que no sempre podeu distingir-ho a partir de la imatge i practiqueu preguntant: Qui va fer això? D’on és?",
       "Preguntes per conversar": "●Qui creieu que va fer això, un humà o una màquina? ●Quina pista us va portar a aquesta conclusió? ●Sempre es pot dir per una imatge qui l’ha fet? ●Per què importa qui l’ha fet?",
-      "Orientacions per al docent": "Feu servir parells d’exemples on la diferència no sempre es mostri. Destaqueu que no n’hi ha prou amb una conjectura: es pot preguntar a un adult d’on prové una imatge. Preparació: Fer 3 parelles: un dibuix o foto i una imatge de màquina. Vegeu la diapositiva de suport Parells d’imatges. Posada en comú: poseu-vos d’acord en una pregunta que sempre es fa: qui va fer això? D’on és? Eina: el personal utilitza l’eina (destinada a adults, per exemple, duck.ai) i mostra el resultat als nens. Els infants no utilitzen el dispositiu ells mateixos i no es dona el nom de ningú ni altres dades personals a la màquina.",
+      "Orientacions per al docent": "Feu servir parells d’exemples on la diferència no sempre es mostri. Destaqueu que no n’hi ha prou amb una conjectura: es pot preguntar a un adult d’on prové una imatge. Preparació: Fer 3 parelles: un dibuix o foto i una imatge de màquina. Consulteu la diapositiva de suport Parells d’imatges. Posada en comú: poseu-vos d’acord en una pregunta que sempre es fa: qui va fer això? D’on és? Eina: el personal utilitza l’eina (destinada a adults, per exemple, duck.ai) i mostra el resultat als nens. Els infants no utilitzen el dispositiu ells mateixos i no es dona el nom de ningú ni altres dades personals a la màquina.",
       "On encaixa": "Currículum d’educació infantil (EOPS): Les múltiples formes d’expressió; Explorant i interactuant en el meu entorn. Assenta les bases per a l’alfabetització visual.",
       "La IA al servei del pensament humà": "L’infant s’adona que una imatge la pot fer un ésser humà o una màquina, i que no sempre es pot distingir per la imatge. L’infant comença a mirar imatges amb un ull inquisidor i no es creu tot el que veu.",
-      "Condicions d’ús de Duck.ai": "Duck.ai està destinat exclusivament a persones de 18 anys o més. Si l’alumnat no compleix aquesta condició, prepareu una demostració docent o utilitzeu una alternativa autoritzada pel centre. Condicions i privadesa: https://duckduckgo.com/duckai/privacy-terms."
+      "Condicions d’ús de Duck.ai": "Duck.ai està destinat a persones de 18 anys o més. Les persones menors de 18 anys només el poden fer servir sota la supervisió dels pares o tutors legals, segons les condicions del servei. Aquesta excepció no equival a la supervisió docent. En el context escolar, prioritzeu una demostració del docent o una eina institucional autoritzada. No hi introduïu dades personals. Condicions i privacitat: https://duckduckgo.com/duckai/privacy-terms."
     },
     "category": "Descoberta de l’entorn",
     "accent": "transversal",
@@ -910,7 +913,7 @@ const CATALOG = [
     "original": "Image pairs",
     "level": 1,
     "fields": {
-      "Part 1": "Fitxes relacionades: EK 7, EK 15 Ajunta 3 parelles d’imatges: un dibuix infantil i una imatge de màquina del mateix tema (2 parelles) i una foto i una imatge de màquina (1 parell). Permís: feu servir el dibuix d’un nen només amb el permís dl’infant i del tutor, o dibuixeu-lo vosaltres mateixos. Temps: Preparació uns 30 min.",
+      "Part 1": "Fitxes relacionades: EK 7, EK 15 Ajunta 3 parelles d’imatges: un dibuix infantil i una imatge de màquina del mateix tema (2 parelles) i una foto i una imatge de màquina (1 parell). Permís: feu servir el dibuix d’un nen només amb el permís dl’infant i del tutor, o dibuixeu-lo vosaltres mateixos. Temps de preparació: uns 30 min.",
       "Part 2": "ASSIGNATURES I SOL·LICITUDS Una casa i un sol: Dibuixa una casa, un sol i flors a l’estil del dibuix d’un nen. Un gat: Dibuixa un gat amb llapis de cera. Parell de fotos: feu una foto d’un bosc proper i demaneu: Una foto d’un camí forestal de tardor. Posada en comú: ●Qui ha fet això? D’on és? ●No sempre es pot saber a partir d’una imatge si l’ha fet una persona o una màquina.",
       "Part 3": "Pla alternatiu: Si els infants els reconeixen tots, pregunteu: els reconeixeríem sempre? Nota: Feu imatges de la màquina amb una IA d’imatge aprovada per la vostra organització. No hi ha imatges de nens. Missatge clau Ens preguntem d’on ve una imatge, perquè no sempre la podem veure.",
       "Preguntes per conversar": ""
@@ -1078,10 +1081,10 @@ const CATALOG = [
       "Competències transversals a Finlàndia": "Competència cultural, interacció i autoexpressió; Multialfabetització; Competència TIC",
       "Activitat": "Amb el suport del personal, els infants formulen una instrucció per a la màquina, per exemple, quin tipus d’imatge, història o so volen, i el personal la realitza. Compareu si el resultat coincideix amb la instrucció i proveu de refinar la instrucció junts.",
       "Preguntes per conversar": "●Quin tipus d’instruccions li vau donar a la màquina? ●El resultat va coincidir amb la instrucció? ●Com refinaries la instrucció? ●Què va fer la màquina quan va canviar la instrucció?",
-      "Orientacions per al docent": "Proveu com perfeccionar la instrucció canvia el resultat. Feu-ho junts mitjançant la discussió. Preparació: proveu l’eina amb antelació. Prepareu una instrucció vaga i precisa per comparar. Vegeu la diapositiva de suport Eines de preprimària i parells d’indicacions. Eina: el personal utilitza l’eina (destinada a adults, per exemple, duck.ai) i mostra el resultat als nens. Els infants no utilitzen el dispositiu ells mateixos i no es donen dades personals a la màquina.",
+      "Orientacions per al docent": "Proveu com perfeccionar la instrucció canvia el resultat. Feu-ho junts mitjançant la discussió. Preparació: proveu l’eina amb antelació. Prepareu una instrucció vaga i precisa per comparar. Consulteu la diapositiva de suport Eines de preprimària i parells d’indicacions. Eina: el personal utilitza l’eina (destinada a adults, per exemple, duck.ai) i mostra el resultat als nens. Els infants no utilitzen el dispositiu ells mateixos i no es donen dades personals a la màquina.",
       "On encaixa": "Currículum d’educació infantil (EOPS): Les múltiples formes d’expressió; El ric món de les llengües. Aprofundeix en la formulació d’una instrucció.",
       "La IA al servei del pensament humà": "L’infant aprofundeix en la comprensió que la precisió de la instrucció dirigeix la màquina. L’ésser humà formula i perfecciona la instrucció.",
-      "Condicions d’ús de Duck.ai": "Duck.ai està destinat exclusivament a persones de 18 anys o més. Si l’alumnat no compleix aquesta condició, prepareu una demostració docent o utilitzeu una alternativa autoritzada pel centre. Condicions i privadesa: https://duckduckgo.com/duckai/privacy-terms."
+      "Condicions d’ús de Duck.ai": "Duck.ai està destinat a persones de 18 anys o més. Les persones menors de 18 anys només el poden fer servir sota la supervisió dels pares o tutors legals, segons les condicions del servei. Aquesta excepció no equival a la supervisió docent. En el context escolar, prioritzeu una demostració del docent o una eina institucional autoritzada. No hi introduïu dades personals. Condicions i privacitat: https://duckduckgo.com/duckai/privacy-terms."
     },
     "category": "Descoberta de l’entorn",
     "accent": "transversal",
@@ -1114,10 +1117,11 @@ const CATALOG = [
       "Competències transversals a Finlàndia": "Pensar i aprendre; Multialfabetització; Competència TIC",
       "Activitat": "Jugueu al joc de classificació amb un tema nou: els infants ensenyen amb exemples, i notes que la màquina aprèn de la mateixa manera, només a partir del que es mostra. Inventa regles per agrupar-se i considera què no sabria la màquina si no es mostrés.",
       "Preguntes per conversar": "●Com vau ensenyar a la màquina a reconèixer la cosa? ●Què no sabria la màquina sense els exemples? ●Quina regla vau inventar per a l’agrupació? ●I si hi ha pocs exemples?",
-      "Orientacions per al docent": "Utilitzeu un tema diferent al de l’última vegada. Poseu en paraules la importància dels exemples. Preparació: un tema nou com les targetes il·lustrades, p. fruites i verdures. Un nen és la màquina. Veure la diapositiva de suport El joc de classificació i GenAI Teachable Machine. Posada en comú: Què no sabria la màquina sense exemples? Eina: dirigit pel personal, podeu provar l’eina GenAI Teachable Machine de Generation AI (tm.gen-ai.fi), en què s’ensenya a una màquina a reconèixer coses mitjançant imatges d’exemple. Eina gratuïta. Segons Generation AI, el processament es fa al navegador; els serveis multiusuari requereixen l’aparellament de dispositius. Comproveu les condicions d’ús i no hi introduïu dades personals. (Generation AI, gen-ai.fi)",
+      "Orientacions per al docent": "Utilitzeu un tema diferent al de l’última vegada. Poseu en paraules la importància dels exemples. Preparació: un tema nou com les targetes il·lustrades, p. fruites i verdures. Un nen és la màquina. Consulteu la diapositiva de suport El joc de classificació i GenAI Teachable Machine. Posada en comú: Què no sabria la màquina sense exemples? Eina: dirigit pel personal, podeu provar l’eina GenAI Teachable Machine de Generation AI (tm.gen-ai.fi), en què s’ensenya a una màquina a reconèixer coses mitjançant imatges d’exemple. Eina gratuïta. Segons Generation AI, el processament es fa al navegador; els serveis multiusuari requereixen l’aparellament de dispositius. Comproveu les condicions d’ús i no hi introduïu dades personals. (Generation AI, gen-ai.fi)",
       "On encaixa": "Currículum d’educació infantil (EOPS): Explorant i interactuant en el meu entorn. Aprofundeix en la comprensió de l’aprenentatge automàtic.",
       "La IA al servei del pensament humà": "L’infant aprofundeix en la consciència que la màquina només aprèn dels exemples que se li dona. En donar suport al pensament de la intel·ligència, un humà ensenya la màquina i el coneixement de la màquina és limitat.",
-      "Recursos de Generation AI": "Portal oficial en anglès: https://www.gen-ai.fi/en. Segons el projecte, les eines funcionen al navegador i l’aparellament és necessari en les activitats multiusuari. Comproveu les condicions i el tractament de dades abans de fer-les servir."
+      "Recursos de Generation AI": "Portal oficial en anglès: https://www.gen-ai.fi/en. Segons el projecte, les eines funcionen al navegador i l’aparellament és necessari en les activitats multiusuari. Comproveu les condicions i el tractament de dades abans de fer-les servir.",
+      "Condicions i orientacions dels recursos": "GenAI Teachable Machine: informació del projecte https://www.gen-ai.fi/en/tools/tm i avís de privacitat https://tm.gen-ai.fi/about. Utilitzeu objectes o exemples no identificables."
     },
     "category": "Descoberta de l’entorn",
     "accent": "transversal",
@@ -1151,10 +1155,10 @@ const CATALOG = [
       "Competències transversals a Finlàndia": "Pensar i aprendre; Multialfabetització; Competència TIC",
       "Activitat": "El personal pregunta alguna cosa a la màquina i demostra que la màquina pot respondre de manera incorrecta o diferent en diferents ocasions. Tingueu en compte que no sempre t’has de creure el que diu la màquina i que pots preguntar-ho a un adult. Els infants pensen com pots saber si una resposta és correcta.",
       "Preguntes per conversar": "●La màquina ha respost correctament? ●Va donar la mateixa resposta cada cop? ●A qui podeu preguntar si no ho sabeu? ●S’ha de creure sempre el que diu la màquina?",
-      "Orientacions per al docent": "Mostreu un exemple de resposta variable o incorrecta. Destaqueu que es pot demanar-ho a un adult. Preparació: per endavant, feu una pregunta que la màquina sovint s’equivoca i la mateixa pregunta dues vegades. Guardeu les respostes. Vegeu la diapositiva de suport Eines de preprimària i parells d’indicacions. Eina: el personal utilitza l’eina (destinada a adults, per exemple, duck.ai) i mostra el resultat als nens. Els infants no utilitzen el dispositiu ells mateixos i no es donen dades personals a la màquina.",
+      "Orientacions per al docent": "Mostreu un exemple de resposta variable o incorrecta. Destaqueu que es pot demanar-ho a un adult. Preparació: per endavant, feu una pregunta que la màquina sovint s’equivoca i la mateixa pregunta dues vegades. Guardeu les respostes. Consulteu la diapositiva de suport Eines de preprimària i parells d’indicacions. Eina: el personal utilitza l’eina (destinada a adults, per exemple, duck.ai) i mostra el resultat als nens. Els infants no utilitzen el dispositiu ells mateixos i no es donen dades personals a la màquina.",
       "On encaixa": "Currículum d’educació infantil (EOPS): Explorant i interactuant en el meu entorn; Jo i la nostra comunitat. Aprofundeix la consciència de la font.",
       "La IA al servei del pensament humà": "L’infant aprofundeix en un enfocament crític: la màquina pot cometre errors i variar, i es pot comprovar amb un adult. En donar suport al pensament de la intel·ligència, l’ésser humà comprova el que diu la màquina.",
-      "Condicions d’ús de Duck.ai": "Duck.ai està destinat exclusivament a persones de 18 anys o més. Si l’alumnat no compleix aquesta condició, prepareu una demostració docent o utilitzeu una alternativa autoritzada pel centre. Condicions i privadesa: https://duckduckgo.com/duckai/privacy-terms."
+      "Condicions d’ús de Duck.ai": "Duck.ai està destinat a persones de 18 anys o més. Les persones menors de 18 anys només el poden fer servir sota la supervisió dels pares o tutors legals, segons les condicions del servei. Aquesta excepció no equival a la supervisió docent. En el context escolar, prioritzeu una demostració del docent o una eina institucional autoritzada. No hi introduïu dades personals. Condicions i privacitat: https://duckduckgo.com/duckai/privacy-terms."
     },
     "category": "Descoberta de l’entorn",
     "accent": "transversal",
@@ -1188,10 +1192,10 @@ const CATALOG = [
       "Competències transversals a Finlàndia": "Multialfabetització; competència TIC; Pensar i aprendre",
       "Activitat": "Mireu imatges i endevineu junts si han estat fetes per un humà o una màquina. Tingueu en compte que no sempre podeu saber-ho per la imatge i pregunteu qui l’ha fet i d’on és. Considereu també en quins assumptes una màquina podria ajudar i en quins no, i expliqueu breument les raons. Treballeu junts i penseu què valdria la pena demanar a la màquina.",
       "Preguntes per conversar": "●Quin va ser fet per un humà, quin per una màquina? ●Podeu dir-ho per la imatge, o cal preguntar? ●On podria ajudar una màquina i on no? ●Què demanaríeu a la màquina junts?",
-      "Orientacions per al docent": "Feu servir nous parells d’exemples. Destacar el raonament i la reflexió compartida. Preparació: ajunta 3 noves parelles d’imatges (vegeu EK 7). Vegeu la diapositiva de suport Parells d’imatges. Eina: el personal utilitza l’eina (destinada a adults, per exemple, duck.ai) i mostra el resultat als nens. Els infants no utilitzen el dispositiu ells mateixos i no es donen dades personals a la màquina.",
+      "Orientacions per al docent": "Feu servir nous parells d’exemples. Destacar el raonament i la reflexió compartida. Preparació: ajunta 3 noves parelles d’imatges (vegeu EK 7). Consulteu la diapositiva de suport Parells d’imatges. Eina: el personal utilitza l’eina (destinada a adults, per exemple, duck.ai) i mostra el resultat als nens. Els infants no utilitzen el dispositiu ells mateixos i no es donen dades personals a la màquina.",
       "On encaixa": "Currículum d’educació infantil (EOPS): Les múltiples formes d’expressió; Explorant i interactuant en el meu entorn. Aprofundeix l’alfabetització visual i el judici.",
       "La IA al servei del pensament humà": "L’infant aprofundeix en l’avaluació de l’origen d’una imatge i el judici sobre l’ús d’una màquina. L’infant mira amb un ull inquisidor i decideix quan una màquina és útil.",
-      "Condicions d’ús de Duck.ai": "Duck.ai està destinat exclusivament a persones de 18 anys o més. Si l’alumnat no compleix aquesta condició, prepareu una demostració docent o utilitzeu una alternativa autoritzada pel centre. Condicions i privadesa: https://duckduckgo.com/duckai/privacy-terms."
+      "Condicions d’ús de Duck.ai": "Duck.ai està destinat a persones de 18 anys o més. Les persones menors de 18 anys només el poden fer servir sota la supervisió dels pares o tutors legals, segons les condicions del servei. Aquesta excepció no equival a la supervisió docent. En el context escolar, prioritzeu una demostració del docent o una eina institucional autoritzada. No hi introduïu dades personals. Condicions i privacitat: https://duckduckgo.com/duckai/privacy-terms."
     },
     "category": "Descoberta de l’entorn",
     "accent": "transversal",
@@ -1257,7 +1261,7 @@ const CATALOG = [
       "Competències transversals a Finlàndia": "Cuidar-se i gestionar la vida quotidiana; Participació i implicació",
       "Activitat": "Escoltem una història amb imatges sobre dos accidents: l’Eetu elimina accidentalment el dibuix de l’Aino de la tauleta, i la Lumi fa una foto d’un amic sense demanar-ho, i una aplicació la converteix en una imatge divertida. Per a cada situació els infants pensen: Què va passar? A qui li diem? Com ho arreglem junts? Practiquem la frase \"Alguna cosa va fallar, em pots ajudar?\". Finalment, fem una guia de tres imatges: Stop, Tell, Fix it junts.",
       "Preguntes per conversar": "●Com se sent en parlar d’un accident? ●Per què és bo dir-ho immediatament a un adult? ●Què podem fer perquè no torni a passar?",
-      "Orientacions per al docent": "Mantingueu els accidents petits i arreglables. Quan un nen us ho digui, primer doneu-li les gràcies per dir-ho i després arregleu-ho junts. La situació fotogràfica també planteja demanar permís a un amic abans de fer una foto. Preparació: consulteu la diapositiva de suport Història il·lustrada: dos accidents. Eina: no hi ha dispositius. La història es pot explicar amb imatges o ninots.",
+      "Orientacions per al docent": "Mantingueu els accidents petits i arreglables. Quan un nen us ho digui, primer doneu-li les gràcies per dir-ho i després arregleu-ho junts. La situació fotogràfica també planteja demanar permís a un amic abans de fer una foto. Preparació: consulteu la diapositiva de suport Història il·lustrada: dos accidents. Material: no calen dispositius. La història es pot explicar amb imatges o ninots.",
       "On encaixa": "Habilitats de seguretat, habilitats d’amistat i permís per fer fotos. Continua la targeta d’educació infantil VK 14.",
       "La IA al servei del pensament humà": "Els accidents formen part de l’aprenentatge. L’infant aprèn que els accidents es parlen i que les persones els arreglen junts."
     },
@@ -1282,7 +1286,7 @@ const CATALOG = [
     "original": "Picture story: two accidents",
     "level": 1,
     "fields": {
-      "Part 1": "Fitxes relacionades: EK 17 Obrir o descarregar: sense dispositius. Prepareu: dues imatges o nines per a la història i una plantilla per a la guia de tres imatges. Material necessari: paper i colors per a la guia. Demostració conjunta: sí, l’adult explica la història. Temps: 15-20 min, preparació uns 10 min.",
+      "Part 1": "Fitxes relacionades: EK 17 Obriu o descarregueu: sense dispositius. Prepareu: dues imatges o nines per a la història i una plantilla per a la guia de tres imatges. Material necessari: paper i colors per a la guia. Demostració conjunta: sí, l’adult explica la història. Temps: 15-20 min, preparació uns 10 min.",
       "Part 2": "LA HISTORIA DE LA IMATGE 1. L’Eetu està dibuixant a la tauleta amb l’Aino. L’Eetu pressiona la paperera per error i el dibuix d’Aino desapareix. 2. La Lumi fa una foto de Veikko sense preguntar-li. Una aplicació converteix la imatge en una de divertida i Veikko està molest. Pregunteu sobre cadascun: què va passar? A qui li diem? Com ho arreglem junts? Correcció: disculpeu, un adult ajuda a restaurar o suprimir i fer-ne un de nou junts. DESCRIPCIÓ ●Objectiu: l’infant pot explicar un accident i sap que està arreglat junts. ●Coneixement de la IA: es poden produir accidents amb màquines i la gent els arregla.",
       "Part 3": "PLA DE SEGURIDAD Si la discussió no s’inicia, l’adult mostra amb ninots com explicar-ho i els infants repeteixen la frase. Missatge clau Atureu-vos, expliqueu-ho, arregleu-ho junts.",
       "Preguntes per conversar": ""
@@ -1401,7 +1405,7 @@ const CATALOG = [
       "Competències transversals a Finlàndia": "L1 Pensar i aprendre a aprendre; L4 Multialfabetització",
       "Activitat": "Prepareu dos contes breus sobre el mateix tema amb antelació: un escrit per un alumne (o per vosaltres), l’altre per IA. Llegiu tots dos en veu alta o repartiu-los per ser llegits. Els alumnes endevinen quina és quina i justifiquen la seva elecció. Finalment, revela la resposta correcta i considera per què una conjectura pot fallar i com es pot esbrinar l’origen d’un text: qui el va publicar i si una font fiable diu el mateix.",
       "Preguntes per conversar": "● Quina història creieu que va escriure la màquina i per què? ● Què en el text se sentia humà o viu? ● Com podeu esbrinar qui va escriure realment el text? ● La vostra valoració va canviar quan vau escoltar la resposta correcta?",
-      "Orientacions per al docent": "Manteniu el text de la màquina breu i sobre un tema conegut pels alumnes, de manera que la comparació sigui justa. Conserveu els dos textos per poder tornar-hi més tard a les lliçons d’escriptura. Preparació: Exemple d’indicació: Escriviu una història de 120 paraules sobre un gat que es perd en una botiga, en la llengua d’un nen de 8 anys. Utilitzeu el text d’un alumne només amb el permís de l’alumne i del tutor. Eina: elaboreu la història de la màquina per endavant amb una IA de text aprovada per la vostra institució. D’aquesta manera, a la lliçó no calen dispositius d’alumnes i podeu triar un text que s’adapti al grup d’edat.",
+      "Orientacions per al docent": "Manteniu el text de la màquina breu i sobre un tema conegut pels alumnes, de manera que la comparació sigui justa. Conserveu els dos textos per poder tornar-hi més tard a les lliçons d’escriptura. Preparació: Exemple d’indicació: Escriviu una història de 120 paraules sobre un gat que es perd en una botiga, en la llengua d’un nen de 8 anys. Utilitzeu el text d’un alumne només amb el permís de l’alumne i del tutor. Eina: elaboreu la història de la màquina per endavant amb una eina d’IA generativa de text aprovada per la vostra institució. D’aquesta manera, a la lliçó no calen dispositius d’alumnes i podeu triar un text que s’adapti al grup d’edat.",
       "On encaixa": "Es pot incorporar al treball de la lectura crítica i dels tipus de text i amb el treball de textos narratius. Una bona introducció a l’avaluació de la fiabilitat dels textos.",
       "La IA al servei del pensament humà": "La IA produeix text fluid, però la fluïdesa no vol dir que hi hagi pensament o experiència darrere. Quan els alumnes noten que el text de la màquina no sempre es pot reconèixer llegint-lo, aprenen a preguntar-se qui ha fet el text i d’on prové. Aquesta és una habilitat bàsica per donar suport al pensament intel·ligent."
     },
@@ -1465,7 +1469,7 @@ const CATALOG = [
       "Competències transversals a Finlàndia": "L1 Pensar i aprendre a aprendre; L4 Multialfabetització",
       "Activitat": "Trieu una història que conegui la classe o inicieu-ne una de nova. Demaneu a la IA amb antelació uns quants girs argumentals diferents per continuar la història i presentar-los als alumnes. Cada alumne tria un gir i escriu la seva pròpia continuació breu a partir d’ell. Llegiu algunes continuacions acabades i compareu com el mateix gir va donar lloc a històries diferents.",
       "Preguntes per conversar": "●Per què vau triar aquest gir en particular? ●En què va ser diferent la vostra continuació del que va suggerir la màquina? ●Què va fer que la vostra versió semblés la vostra? ●La màquina podria haver donat el vostre final?",
-      "Orientacions per al docent": "Oferiu 3 o 4 girs clarament diferents perquè l’elecció realment requereixi reflexió. Subratlleu que el suggeriment de la màquina és una matèria primera que l’alumne reelabora. Preparació: indicació d’exemple: suggereix quatre girs argumentals diferents per a la història [títol], dues frases cadascuna, en un llenguatge adequat per a un nen de 9 anys. Eina: produïu els girs de la trama per endavant amb una IA de text aprovada per la vostra institució. Podeu demanar a la màquina que produeixi les opcions en l’idioma que s’adapti al grup d’edat de la classe.",
+      "Orientacions per al docent": "Oferiu 3 o 4 girs clarament diferents perquè l’elecció realment requereixi reflexió. Subratlleu que el suggeriment de la màquina és una matèria primera que l’alumne reelabora. Preparació: indicació d’exemple: suggereix quatre girs argumentals diferents per a la història [títol], dues frases cadascuna, en un llenguatge adequat per a un nen de 9 anys. Eina: produïu els girs de la trama per endavant amb una eina d’IA generativa de text aprovada per la vostra institució. Podeu demanar a la màquina que produeixi les opcions en l’idioma que s’adapti al grup d’edat de la classe.",
       "On encaixa": "Es pot incorporar al treball de l’escriptura creativa i textos narratius. Els vestits treballen l’estructura i la trama de la història.",
       "La IA al servei del pensament humà": "La IA pot oferir idees i opcions, però l’alumne fa la tria i fa l’escriptura real. La màquina funciona com a suport de la ideació, no com a autor de la història. D’aquesta manera l’alumne practica l’ús de la màquina per començar a pensar."
     },
@@ -1496,9 +1500,9 @@ const CATALOG = [
       "Què es pot observar o avaluar": "L’alumne descriu com les dades o les eleccions de model afecten el resultat (objectiu: reconèixer estereotips, reflexió ètica, lectura crítica)",
       "Currículum finlandès (OPS)": "S2 Interpretació de textos",
       "Competències transversals a Finlàndia": "L1 Pensar i aprendre a aprendre; L2 Competència cultural, interacció i autoexpressió; L4 Multialfabetització",
-      "Activitat": "Demaneu a la IA per endavant una descripció d’algun grup de persones o d’una ocupació, per exemple \"un científic típic\". Presentar la sortida als alumnes. Considereu junts quines hipòtesis conté la descripció: qui hi falta, què es repeteix, què és unilateral. Suggereix junts descripcions alternatives i més variades.",
+      "Activitat": "Demaneu a la IA per endavant una descripció d’algun grup de persones o d’una ocupació, per exemple \"un científic típic\". Presentar el resultat als alumnes. Considereu junts quines hipòtesis conté la descripció: qui hi falta, què es repeteix, què és unilateral. Suggereix junts descripcions alternatives i més variades.",
       "Preguntes per conversar": "●Quin tipus de persona es presentava a la descripció? ●Qui va quedar fora de la descripció? ●D’on creieu que la màquina va treure aquesta idea? ●Com es podria fer més justa la descripció?",
-      "Orientacions per al docent": "Trieu un exemple que no ofegui ningú de la classe. Utilitzeu la situació per discutir per què és important una imatge variada de les persones. Preparació: proveu diverses sol·licituds amb antelació (per exemple, una història sobre un científic i una infermera) i deseu un exemple. Posada en comú: si no apareix cap biaix, discutiu per què. Consell eina: elaboreu la descripció estereotipada per endavant amb un text AI aprovat per la vostra institució, de manera que us assegureu que l’exemple és adequat per a l’ús docent.",
+      "Orientacions per al docent": "Trieu un exemple que no ofegui ningú de la classe. Utilitzeu la situació per discutir per què és important una imatge variada de les persones. Preparació: proveu diverses sol·licituds amb antelació (per exemple, una història sobre un científic i una infermera) i deseu un exemple. Posada en comú: si no apareix cap biaix, discutiu per què. Eina suggerida: elaboreu la descripció estereotipada per endavant amb un text AI aprovat per la vostra institució, de manera que us assegureu que l’exemple és adequat per a l’ús docent.",
       "On encaixa": "Es pot incorporar al treball de la lectura crítica i l’educació mediàtica i amb el treball en igualtat. Connecta amb els temes de la competència cultural.",
       "La IA al servei del pensament humà": "La IA aprèn de les dades produïdes per les persones i repeteix els biaixos i estereotips que conté. Quan els alumnes aprenen a reconèixer-los, entenen que el que produeix la màquina no és veritat neutra i que un humà l’ha d’avaluar."
     },
@@ -1529,7 +1533,7 @@ const CATALOG = [
       "Competències transversals a Finlàndia": "L1 Pensar i aprendre a aprendre; L4 Multialfabetització",
       "Activitat": "Presentar un text breu generat per IA que contingui paraules poc freqüents o noves per als alumnes. Trieu unes quantes paraules desconegudes junts. En parelles, els alumnes consideren què poden significar les paraules i inventen els seus propis exemples de com utilitzar-les. Comproveu els significats i compara les conjectures.",
       "Preguntes per conversar": "●Com es pot inferir el significat d’una paraula encara que no la conegui? ●Què del text us va ajudar a endevinar el significat? ●En quina situació utilitzaríeu aquesta paraula vosaltres mateixos? ●La màquina va utilitzar correctament la paraula?",
-      "Orientacions per al docent": "Trieu un text amb una quantitat adequada de reptes, però no massa. Podeu recollir les paraules noves en un banc de paraules de classe compartida. Preparació: Exemple d’indicació: Escriviu un text de 100 paraules sobre una excursió al bosc per a nens de 10 anys i utilitza cinc paraules rares. Eina: demaneu a una IA de text aprovada per la vostra institució un text que contingui deliberadament algunes paraules més rares. Podeu ajustar el nivell de dificultat amb el missatge.",
+      "Orientacions per al docent": "Trieu un text amb una quantitat adequada de reptes, però no massa. Podeu recollir les paraules noves en un banc de paraules de classe compartida. Preparació: Exemple d’indicació: Escriviu un text de 100 paraules sobre una excursió al bosc per a nens de 10 anys i utilitza cinc paraules rares. Eina: demaneu a una eina d’IA generativa de text aprovada per la vostra institució un text que contingui deliberadament algunes paraules més rares. Podeu ajustar el nivell de dificultat amb el missatge.",
       "On encaixa": "Es pot incorporar al treball del vocabulari i la comprensió lectora. Connecta per treballar els tons de significat i estil.",
       "La IA al servei del pensament humà": "La IA pot enriquir el vocabulari produint un llenguatge variat, però també pot utilitzar paraules de manera estranya o incorrecta. És per això que l’alumne verifica el significat i avalua si la paraula s’adapta al seu context, en lloc de confiar en la màquina."
     },
@@ -1562,9 +1566,10 @@ const CATALOG = [
       "Activitat": "Trieu una pregunta d’interès per a l’alumnat, per exemple sobre l’hivern als Pirineus. El docent formula una indicació equivalent en català i en anglès amb la mateixa eina. Compareu les respostes: quines dades contenen, com estan redactades i quines afirmacions es poden contrastar?",
       "Preguntes per conversar": "●Quines diferències heu observat? ●Quines afirmacions podeu comprovar? ●Quin paper poden tenir les dades d’entrenament en aquestes diferències?",
       "Orientacions per al docent": "Prepareu les dues respostes amb antelació amb una eina autoritzada pel centre. Incloeu una pregunta sobre un refrany català. No pressuposeu quina llengua donarà més bons resultats. Little Language Machine permet explorar el funcionament d’un petit model de llenguatge: https://lm.gen-ai.fi/.",
-      "On encaixa": "Treballa amb els temes de consciència lingüística i multilingüisme, amb avaluació crítica de les fonts i amb ensenyament de llengües estrangeres.",
+      "On encaixa": "Treballa amb els temes de consciència lingüística i multilingüisme, amb avaluació avaluació crítica de les fonts i amb ensenyament de llengües estrangeres.",
       "La IA al servei del pensament humà": "El rendiment varia segons la llengua, el model i la tasca. L’alumnat avalua les respostes amb evidències.",
-      "Recursos de Generation AI": "Portal oficial en anglès: https://www.gen-ai.fi/en. Segons el projecte, les eines funcionen al navegador i l’aparellament és necessari en les activitats multiusuari. Comproveu les condicions i el tractament de dades abans de fer-les servir."
+      "Recursos de Generation AI": "Portal oficial en anglès: https://www.gen-ai.fi/en. Segons el projecte, les eines funcionen al navegador i l’aparellament és necessari en les activitats multiusuari. Comproveu les condicions i el tractament de dades abans de fer-les servir.",
+      "Condicions i orientacions dels recursos": "Little Language Machine: informació https://www.gen-ai.fi/en/tools/lm. Consulteu l’avís de privacitat accessible des de l’eina i utilitzeu textos ficticis o amb llicència adequada."
     },
     "category": "Llengua i literatura",
     "accent": "llengues",
@@ -1627,10 +1632,11 @@ const CATALOG = [
       "Competències transversals a Finlàndia": "L1 Pensar i aprendre a aprendre; L5 Competència TIC",
       "Activitat": "Donar als alumnes un joc de cartes (animals, formes, números). Els alumnes classifiquen les cartes segons una regla que ells mateixos inventen, i els altres intenten endevinar la regla. Expliqueu que la IA aprèn de la mateixa manera: busqueu regularitats en les dades. Penseu en com la regla que troba la màquina pot diferir de la que pretenia l’ésser humà.",
       "Preguntes per conversar": "● Quina regla vau inventar, i com la van elaborar els endevinadors? ● Es pot dividir el mateix conjunt de cartes per diverses regles diferents? ● Què passa si hi ha massa poques targetes d’exemple? ● Com podria una màquina acabar amb una regla diferent de la vostra?",
-      "Orientacions per al docent": "Demaneu als alumnes que justifiquin la seva norma en veu alta, de manera que la lògica de classificació es faci visible. Podeu comparar les regles diferents de dos grups per al mateix conjunt de cartes. Material addicional: el llibre de treball AI Unplugged per ensenyar l’aprenentatge automàtic sense ordinadors (aiunplugged.org, en anglès, gratuït). Preparació: prepareu entre 16 i 20 targetes amb diverses característiques. Eina: GenAI Teachable Machine de Generation AI (tm.gen-ai.fi): els alumnes entrenen un reconeixement d’imatges amb les seves pròpies dades i veuen com la quantitat i la qualitat de les dades afecten el resultat. Eina gratuïta. Segons Generation AI, el processament es fa al navegador; els serveis multiusuari requereixen l’aparellament de dispositius. Comproveu les condicions d’ús i no hi introduïu dades personals.",
+      "Orientacions per al docent": "Demaneu als alumnes que justifiquin la seva norma en veu alta, de manera que la lògica de classificació es faci visible. Podeu comparar les regles diferents de dos grups per al mateix conjunt de cartes. Material addicional: el llibre de treball AI Unplugged per ensenyar l’aprenentatge automàtic sense ordinadors (www.aiunplugged.org, en anglès, gratuït). Preparació: prepareu entre 16 i 20 targetes amb diverses característiques. Eina: GenAI Teachable Machine de Generation AI (tm.gen-ai.fi): els alumnes entrenen un reconeixement d’imatges amb les seves pròpies dades i veuen com la quantitat i la qualitat de les dades afecten el resultat. Eina gratuïta. Segons Generation AI, el processament es fa al navegador; els serveis multiusuari requereixen l’aparellament de dispositius. Comproveu les condicions d’ús i no hi introduïu dades personals.",
       "On encaixa": "Es pot incorporar al treball de la classificació, les regularitats i el pensament lògic.",
       "La IA al servei del pensament humà": "L’aprenentatge automàtic es basa en buscar regularitats en exemples, no en una instrucció ja feta. L’alumne entén que la regla que aprèn la màquina depèn de les dades que li donen i que l’ésser humà avalua si la regla té sentit.",
-      "Recursos de Generation AI": "Portal oficial en anglès: https://www.gen-ai.fi/en. Segons el projecte, les eines funcionen al navegador i l’aparellament és necessari en les activitats multiusuari. Comproveu les condicions i el tractament de dades abans de fer-les servir."
+      "Recursos de Generation AI": "Portal oficial en anglès: https://www.gen-ai.fi/en. Segons el projecte, les eines funcionen al navegador i l’aparellament és necessari en les activitats multiusuari. Comproveu les condicions i el tractament de dades abans de fer-les servir.",
+      "Condicions i orientacions dels recursos": "GenAI Teachable Machine: informació del projecte https://www.gen-ai.fi/en/tools/tm i avís de privacitat https://tm.gen-ai.fi/about. Utilitzeu objectes o exemples no identificables."
     },
     "category": "Matemàtiques",
     "accent": "stem",
@@ -1692,10 +1698,10 @@ const CATALOG = [
       "Competències transversals a Finlàndia": "L1 Pensar i aprendre a aprendre; L5 Competència TIC",
       "Activitat": "Presentar una solució generada per IA per a la mateixa tasca mitjançant dos mètodes diferents, per exemple gràficament i raonant. Els alumnes comparen els mètodes: quin és més clar, quin és més ràpid, que ajuda a comprendre millor. Els alumnes trien el camí que els és més clar i justifiquen la seva elecció.",
       "Preguntes per conversar": "●Quina diferència hi havia entre els mètodes? ●De quina manera us ha ajudat a entendre millor i per què? ●Encara hi ha una tercera manera de resoldre la tasca? ●Creieu que qualsevol de les maneres és millor per a tothom?",
-      "Orientacions per al docent": "Trieu mètodes que siguin familiars als alumnes, de manera que la comparació sigui significativa. Destaqueu que el camí més ràpid no sempre és el més clar. Preparació: Exemple d’indicació: Resoleu la tasca [tasca] de dues maneres: dibuixant i raonant. Expliqueu els passos a un nen de 10 anys. Comproveu les solucions vosaltres mateixos. Consell: el docent produeix les solucions alternatives per endavant amb el servei de text duck.ai. A primària els alumnes no fan servir ells mateixos una IA de text.",
+      "Orientacions per al docent": "Trieu mètodes que siguin familiars als alumnes, de manera que la comparació sigui significativa. Destaqueu que el camí més ràpid no sempre és el més clar. Preparació: Exemple d’indicació: Resoleu la tasca [tasca] de dues maneres: dibuixant i raonant. Expliqueu els passos a un nen de 10 anys. Comproveu les solucions vosaltres mateixos. Consell: el docent produeix les solucions alternatives per endavant amb el servei de text duck.ai. A primària els alumnes no fan servir ells mateixos una eina d’IA generativa de text.",
       "On encaixa": "Es pot incorporar al treball de la comparació de mètodes de solució i raonament matemàtic. Els vestits treballen en diferents maneres de calcular.",
       "La IA al servei del pensament humà": "El mateix problema matemàtic sovint té diverses maneres vàlides de resoldre’s. La màquina pot mostrar alternatives, però l’alumne avalua i tria la manera que els funciona millor.",
-      "Condicions d’ús de Duck.ai": "Duck.ai està destinat exclusivament a persones de 18 anys o més. Si l’alumnat no compleix aquesta condició, prepareu una demostració docent o utilitzeu una alternativa autoritzada pel centre. Condicions i privadesa: https://duckduckgo.com/duckai/privacy-terms."
+      "Condicions d’ús de Duck.ai": "Duck.ai està destinat a persones de 18 anys o més. Les persones menors de 18 anys només el poden fer servir sota la supervisió dels pares o tutors legals, segons les condicions del servei. Aquesta excepció no equival a la supervisió docent. En el context escolar, prioritzeu una demostració del docent o una eina institucional autoritzada. No hi introduïu dades personals. Condicions i privacitat: https://duckduckgo.com/duckai/privacy-terms."
     },
     "category": "Matemàtiques",
     "accent": "stem",
@@ -1725,10 +1731,10 @@ const CATALOG = [
       "Competències transversals a Finlàndia": "L1 Pensar i aprendre a aprendre; L4 Multialfabetització",
       "Activitat": "Presenteu una solució generada per IA que contingui passos correctes i incorrectes. Per parelles, els alumnes busquen els errors, els corregeixen i expliquen què ha fallat i en quin pas. Feu les correccions junts i confirmeu la solució correcta.",
       "Preguntes per conversar": "●A quin pas va sorgir l’error? ●Com us heu adonat que el pas estava malament? ●Es podria haver evitat l’error comprovant? ●Per què el pas incorrecte encara semblava convincent?",
-      "Orientacions per al docent": "Marqueu els passos incorrectes per vosaltres mateixos amb antelació, de manera que pugueu guiar la comprovació. Destaqueu que justificar l’error és més important que trobar-lo. Preparació: Sol·licitud: Resoleu 3 × 48 + 25 pas a pas amb l’error d’un alumne en dos passos. No diguis on. Posada en comú: digueu que els errors es van demanar. La màquina també pot equivocar-se per si mateixa. Consell eina: el docent produeix la solució incorrecta per endavant amb el servei de text duck.ai. A primària els alumnes no fan servir ells mateixos una IA de text.",
+      "Orientacions per al docent": "Marqueu els passos incorrectes per vosaltres mateixos amb antelació, de manera que pugueu guiar la comprovació. Destaqueu que justificar l’error és més important que trobar-lo. Preparació: Sol·licitud: Resoleu 3 × 48 + 25 pas a pas amb l’error d’un alumne en dos passos. No diguis on. Posada en comú: digueu que els errors es van demanar. La màquina també pot equivocar-se per si mateixa. Eina suggerida: el docent produeix la solució incorrecta per endavant amb el servei de text duck.ai. A primària els alumnes no fan servir ells mateixos una eina d’IA generativa de text.",
       "On encaixa": "Es pot incorporar al treball de l’anàlisi d’errors, la comprovació i el raonament matemàtic. Connecta amb la pràctica del pensament crític.",
       "La IA al servei del pensament humà": "La IA pot produir una solució convincent però incorrecta, perquè no verifica els seus càlculs com ho fa un humà. L’alumne verifica pas a pas què produeix la màquina i no confia en el resultat final com a tal.",
-      "Condicions d’ús de Duck.ai": "Duck.ai està destinat exclusivament a persones de 18 anys o més. Si l’alumnat no compleix aquesta condició, prepareu una demostració docent o utilitzeu una alternativa autoritzada pel centre. Condicions i privadesa: https://duckduckgo.com/duckai/privacy-terms."
+      "Condicions d’ús de Duck.ai": "Duck.ai està destinat a persones de 18 anys o més. Les persones menors de 18 anys només el poden fer servir sota la supervisió dels pares o tutors legals, segons les condicions del servei. Aquesta excepció no equival a la supervisió docent. En el context escolar, prioritzeu una demostració del docent o una eina institucional autoritzada. No hi introduïu dades personals. Condicions i privacitat: https://duckduckgo.com/duckai/privacy-terms."
     },
     "category": "Matemàtiques",
     "accent": "stem",
@@ -1757,7 +1763,7 @@ const CATALOG = [
       "Currículum finlandès (OPS)": "Matemàtiques, 3r-6è graus: S5 Processament de dades, estadística i probabilitat",
       "Competències transversals a Finlàndia": "L1 Pensar i aprendre a aprendre; L4 Multialfabetització; L5 Competència TIC",
       "Preguntes per conversar": "●Per què vau predir això? ●La predicció era adequada per a tothom? ●Què no sap la màquina de tu, encara que sap què tria la majoria de la gent?",
-      "Orientacions per al docent": "Les opcions es recullen de manera anònima. Als graus 5-6 podeu afegir les paraules impossible, possible i cert. Preparació: consulteu la diapositiva de suport Plantilla d’estadístiques i recomanacions. Eina: no hi ha dispositius. La taula i el gràfic en paper o a la pissarra.",
+      "Orientacions per al docent": "Les opcions es recullen de manera anònima. Als cursos 5–6 podeu afegir les paraules impossible, possible i cert. Preparació: consulteu la diapositiva de suport Plantilla d’estadístiques i recomanacions. Material: no calen dispositius. La taula i el gràfic en paper o a la pissarra.",
       "On encaixa": "Recull d’estadístiques i confecció de gràfics. Enllaços a l’educació en mitjans (recomanacions de vídeos).",
       "Activitat": "La classe recull estadístiques: cadascú tria el seu preferit entre tres berenars, i els resultats es registren en una taula i un gràfic de barres. Els grups actuen com una màquina de recomanació: prediuen què triarà la següent persona (per exemple, un alumne d’una altra classe o un professor) i justifiquen la predicció amb les estadístiques. Les prediccions es comparen amb les opcions reals. En el resum, ho comparem amb les recomanacions d’aplicacions, que es basen en eleccions anteriors."
     },
@@ -1782,7 +1788,7 @@ const CATALOG = [
     "original": "Statistics template and recommendations",
     "level": 2,
     "fields": {
-      "Part 1": "Fitxes relacionades: MA 12 Obrir o descarregar: sense dispositius. Prepareu: trieu tres aperitius i dibuixa la plantilla de la taula a la pissarra. Material necessari: plantilla de taula i gràfic, paper quadrat. Demostració conjunta: sí, el docent fa la primera predicció en veu alta. Temps: 45 min, preparació uns 5 min.",
+      "Part 1": "Fitxes relacionades: MA 12 Obriu o descarregueu: sense dispositius. Prepareu: trieu tres aperitius i dibuixa la plantilla de la taula a la pissarra. Material necessari: plantilla de taula i gràfic, paper quadrat. Demostració conjunta: sí, el docent fa la primera predicció en veu alta. Temps: 45 min, preparació uns 5 min.",
       "Part 2": "PLANTILLA D’ESTADÍSTIQUES I RECOMANACIONS Taula: berenar - opcions (marca) - nombre. Predicció: la persona següent tria ___ perquè ___ es va triar més sovint. Comparació: predicció - elecció real - correcta? Recomanacions: servei de vídeo (perquè has vist...), servei de música (altres també escoltaven...), botiga en línia (sovint es compraven junts...). Posada en comú: ●Objectiu: l’alumne prediu a partir d’estadístiques i jutja la precisió de la predicció. ●Insight de la IA: la IA predictiva recomana allò que ha estat comú i no sap què voleu en particular.",
       "Part 3": "PLA DE SEGURIDAD Si no podeu preguntar a una altra classe, el docent llegeix en veu alta les eleccions de cinc alumnes imaginaris. Missatge clau Una predicció no és una decisió.",
       "Preguntes per conversar": ""
@@ -1861,7 +1867,7 @@ const CATALOG = [
     "original": "Recording table and image model",
     "level": 2,
     "fields": {
-      "Part 1": "Fitxes relacionades: MA 13 Obrir o descarregar: Teachable Machine: projecte d’imatge. Prepareu: ensenyeu la màquina amb dos objectes (unes 20 imatges de cadascun) i tria quatre objectes de prova. Material necessari: càmera web, projector, taula de gravació. Demostració conjunta: sí, el docent mostra la primera prova. Temps: 45 min, preparació uns 15 min.",
+      "Part 1": "Fitxes relacionades: MA 13 Obriu o descarregueu: Teachable Machine: projecte d’imatge. Prepareu: ensenyeu la màquina amb dos objectes (unes 20 imatges de cadascun) i tria quatre objectes de prova. Material necessari: càmera web, projector, taula de gravació. Demostració conjunta: sí, el docent mostra la primera prova. Temps: 45 min, preparació uns 15 min.",
       "Part 2": "TAULA D’ENREGISTRAMENT Columnes: objecte - conjectura de la màquina - % de confiança - correcte o incorrecte. Exemple: llapis de colors - tisores - 72% - equivocat. Recompte: correcte ___ / 4. Quantes vegades la màquina estava més del 70% segura i encara equivocada? Milloreu: quins exemples afegiríeu a la docència? Posada en comú: ●Objectiu: l’alumne registra i interpreta els percentatges de confiança de la màquina. ●Introspecció de la IA: una màquina pot estar segura i encara equivocada, perquè només coneix els seus exemples d’entrenament.",
       "Part 3": "Pla alternatiu: Sense màquina: el docent mostra una taula ja feta de resultats imaginaris, i els grups l’interpreten. Missatge clau Segur que no vol dir correcte.",
       "Preguntes per conversar": ""
@@ -2011,7 +2017,7 @@ const CATALOG = [
       "Competències transversals a Finlàndia": "L1 Pensar i aprendre a aprendre; L3 Cuidar-se i gestionar la vida quotidiana",
       "Activitat": "Debat sobre les situacions d’aprenentatge d’coneixement del medi en què un ésser humà necessita la seva pròpia observació i creativitat més que la IA, per exemple quan observa la natura en una excursió o quan descriu olors i sons. Cada alumne elabora un dibuix o un poema sobre la seva pròpia observació de la natura.",
       "Preguntes per conversar": "●En quina situació és més important la vostra pròpia observació que la mesura d’una màquina? ●Què es pot experimentar a la natura que no es pugui mesurar? ●Per què és única la vostra pròpia descripció de la natura? ●Quan voleu observar per vosaltres mateixos, encara que ho pugui fer una màquina?",
-      "Orientacions per al docent": "Deixeu que els alumnes escullin la manera d’expressar la seva observació que més els agradi. Podeu compilar les sortides en una exposició de natura de classe.",
+      "Orientacions per al docent": "Deixeu que els alumnes escullin la manera d’expressar la seva observació que més els agradi. Podeu compilar els resultats en una exposició de natura de classe.",
       "On encaixa": "Treballa amb la investigació del medi ambient i l’observació de la natura. Afavoreix el desenvolupament de l’expressió personal i un enfocament indagatori.",
       "La IA al servei del pensament humà": "El treball basat en la investigació parteix de l’observació i la meravella d’una persona, que una màquina no substitueix. L’alumne manté l’observació i la interpretació com a treball propi."
     },
@@ -2043,10 +2049,10 @@ const CATALOG = [
       "Competències transversals a Finlàndia": "L1 Pensar i aprendre a aprendre; L4 Multialfabetització; L5 Competència TIC",
       "Activitat": "Presenteu una història escrita amb IA sobre un fenomen natural, per exemple, el viatge d’una gota de pluja d’un núvol a un riu. Els alumnes avaluen què era adequat a la història i què cal afegir o corregir. Els alumnes continuen la història amb les seves pròpies paraules o dibuixen un dibuix relacionat i corregeixen els errors.",
       "Preguntes per conversar": "●Què era correcte a la història i què era inexacte? ●Què es va quedar sense explicar del fenomen? ●Com continuaries la història perquè sigui científicament correcta? ●La història us ha ajudat a entendre el fenomen?",
-      "Orientacions per al docent": "Trieu un fenomen que s’està ensenyant actualment, de manera que la tasca afavoreixi l’aprenentatge del contingut. Destaqueu la comprovació dels fets. Preparació: Exemple d’indicació: Escriviu una història de 150 paraules sobre el viatge d’una gota de pluja d’un núvol a un riu per a nens de 10 anys. Tingueu en compte les parts inexactes per vosaltres mateixos. Consell: el docent elabora la història per endavant amb el servei de text duck.ai. A primària els alumnes no fan servir ells mateixos una IA de text.",
+      "Orientacions per al docent": "Trieu un fenomen que s’està ensenyant actualment, de manera que la tasca afavoreixi l’aprenentatge del contingut. Destaqueu la comprovació dels fets. Preparació: Exemple d’indicació: Escriviu una història de 150 paraules sobre el viatge d’una gota de pluja d’un núvol a un riu per a nens de 10 anys. Tingueu en compte les parts inexactes per vosaltres mateixos. Consell: el docent elabora la història per endavant amb el servei de text duck.ai. A primària els alumnes no fan servir ells mateixos una eina d’IA generativa de text.",
       "On encaixa": "Treballa amb el tractament de cicles i fenòmens naturals. Connecta amb la pràctica del text descriptiu i la comprensió lectora.",
       "La IA al servei del pensament humà": "La IA pot convertir un fenomen natural en una història vívida, però també pot barrejar els fets. L’alumne verifica la informació de la història i la completa correctament.",
-      "Condicions d’ús de Duck.ai": "Duck.ai està destinat exclusivament a persones de 18 anys o més. Si l’alumnat no compleix aquesta condició, prepareu una demostració docent o utilitzeu una alternativa autoritzada pel centre. Condicions i privadesa: https://duckduckgo.com/duckai/privacy-terms."
+      "Condicions d’ús de Duck.ai": "Duck.ai està destinat a persones de 18 anys o més. Les persones menors de 18 anys només el poden fer servir sota la supervisió dels pares o tutors legals, segons les condicions del servei. Aquesta excepció no equival a la supervisió docent. En el context escolar, prioritzeu una demostració del docent o una eina institucional autoritzada. No hi introduïu dades personals. Condicions i privacitat: https://duckduckgo.com/duckai/privacy-terms."
     },
     "category": "Coneixement del medi",
     "accent": "stem",
@@ -2076,10 +2082,10 @@ const CATALOG = [
       "Competències transversals a Finlàndia": "L1 Pensar i aprendre a aprendre; L3 Cuidar-se i gestionar la vida quotidiana; L4 Multialfabetització",
       "Activitat": "Presenteu una descripció generada per IA de com es desenvolupa el dia d’un animal. Els alumnes avaluen com de realista és la descripció i comproven els fets en un llibre de text o una altra font fiable. Els alumnes corregeixen els errors i afegeixen la informació que falta.",
       "Preguntes per conversar": "●Què era realista en la descripció de l’animal? ●Quina informació va resultar incorrecta? ●On heu comprovat la informació correcta? ●Com es podria fer la descripció més veraç?",
-      "Orientacions per al docent": "Trieu un animal per al qual es disposi de bon material d’origen. Poseu èmfasi en l’ús d’una font quan comproveu. Preparació: Exemple d’indicació: Escriviu una descripció de 150 paraules del dia d’un eriçó al novembre des del punt de vista de l’eriçó. La hibernació o la migració fa que la màquina s’equivoqui més fàcilment. Suggeriment: el docent elabora la descripció per endavant amb el servei de text duck.ai. A primària els alumnes no fan servir ells mateixos una IA de text.",
+      "Orientacions per al docent": "Trieu un animal per al qual es disposi de bon material d’origen. Poseu èmfasi en l’ús d’una font quan comproveu. Preparació: Exemple d’indicació: Escriviu una descripció de 150 paraules del dia d’un eriçó al novembre des del punt de vista de l’eriçó. La hibernació o la migració fa que la màquina s’equivoqui més fàcilment. Suggeriment: el docent elabora la descripció per endavant amb el servei de text duck.ai. A primària els alumnes no fan servir ells mateixos una eina d’IA generativa de text.",
       "On encaixa": "Treballa amb el tractament dels animals i la biodiversitat. Es connecta amb l’ús d’una font i la comprovació d’informació.",
       "La IA al servei del pensament humà": "La IA pot descriure la vida d’un animal amb empatia, però també de manera incorrecta. L’alumne compara la descripció de la màquina amb una font fiable i no hi confia com a tal.",
-      "Condicions d’ús de Duck.ai": "Duck.ai està destinat exclusivament a persones de 18 anys o més. Si l’alumnat no compleix aquesta condició, prepareu una demostració docent o utilitzeu una alternativa autoritzada pel centre. Condicions i privadesa: https://duckduckgo.com/duckai/privacy-terms."
+      "Condicions d’ús de Duck.ai": "Duck.ai està destinat a persones de 18 anys o més. Les persones menors de 18 anys només el poden fer servir sota la supervisió dels pares o tutors legals, segons les condicions del servei. Aquesta excepció no equival a la supervisió docent. En el context escolar, prioritzeu una demostració del docent o una eina institucional autoritzada. No hi introduïu dades personals. Condicions i privacitat: https://duckduckgo.com/duckai/privacy-terms."
     },
     "category": "Coneixement del medi",
     "accent": "stem",
@@ -2108,10 +2114,10 @@ const CATALOG = [
       "Competències transversals a Finlàndia": "L1 Pensar i aprendre a aprendre; L4 Multialfabetització",
       "Activitat": "Presenteu explicacions d’IA del mateix fenomen, per exemple el cicle de l’aigua, en dos nivells de dificultat: un per a un nen de segon, l’altre per a un de cinquè. Els alumnes identifiquen quins conceptes s’afegeixen a la versió més difícil i es plantegen com canvia una explicació segons el lector.",
       "Preguntes per conversar": "●Quins conceptes nous hi havia en l’explicació més difícil? ●Des de quina explicació vau entendre millor el fenomen? ●Per què val la pena adaptar una explicació al lector? ●Les dues explicacions eren correctes?",
-      "Orientacions per al docent": "Utilitzar un fenomen que s’està ensenyant actualment, perquè la comparació aprofundeixi en l’aprenentatge. Tingueu en compte també quan la simplificació fa que la informació sigui incorrecta. Preparació: Exemple d’indicació: Expliqueu el cicle de l’aigua dues vegades: primer a un nen de 8 anys en 60 paraules, després a un nen d’11 anys en 120 paraules. Consell: el docent elabora les explicacions per endavant amb el servei de text duck.ai. A primària els alumnes no fan servir ells mateixos una IA de text.",
+      "Orientacions per al docent": "Utilitzar un fenomen que s’està ensenyant actualment, perquè la comparació aprofundeixi en l’aprenentatge. Tingueu en compte també quan la simplificació fa que la informació sigui incorrecta. Preparació: Exemple d’indicació: Expliqueu el cicle de l’aigua dues vegades: primer a un nen de 8 anys en 60 paraules, després a un nen d’11 anys en 120 paraules. Consell: el docent elabora les explicacions per endavant amb el servei de text duck.ai. A primària els alumnes no fan servir ells mateixos una eina d’IA generativa de text.",
       "On encaixa": "Es pot incorporar al treball de fenòmens i conceptes naturals. Connecta amb la pràctica en la comprensió lectora i el domini dels conceptes.",
       "La IA al servei del pensament humà": "La IA pot adaptar una explicació a diferents nivells, però l’alumne valora quina explicació els serveix i si la informació és correcta. La màquina dona suport a la comprensió, però l’alumne verifica el contingut.",
-      "Condicions d’ús de Duck.ai": "Duck.ai està destinat exclusivament a persones de 18 anys o més. Si l’alumnat no compleix aquesta condició, prepareu una demostració docent o utilitzeu una alternativa autoritzada pel centre. Condicions i privadesa: https://duckduckgo.com/duckai/privacy-terms."
+      "Condicions d’ús de Duck.ai": "Duck.ai està destinat a persones de 18 anys o més. Les persones menors de 18 anys només el poden fer servir sota la supervisió dels pares o tutors legals, segons les condicions del servei. Aquesta excepció no equival a la supervisió docent. En el context escolar, prioritzeu una demostració del docent o una eina institucional autoritzada. No hi introduïu dades personals. Condicions i privacitat: https://duckduckgo.com/duckai/privacy-terms."
     },
     "category": "Coneixement del medi",
     "accent": "stem",
@@ -2141,10 +2147,10 @@ const CATALOG = [
       "Competències transversals a Finlàndia": "L1 Pensar i aprendre a aprendre; L4 Multialfabetització; L7 Participació, implicació i construcció d’un futur sostenible",
       "Activitat": "Presenteu tres cadenes explicatives suggerides per IA per a algun fenomen, per exemple el declivi dels pol·linitzadors. Els alumnes avaluen quina de les cadenes és la més probable i la millor justificada, i expliquen la seva elecció. Discutiu com es pot reconèixer una relació de causa-efecte vàlida.",
       "Preguntes per conversar": "●Quina de les cadenes explicatives semblava la més probable, i per què? ●Alguna cadena estava incompleta o incorrecta? ●Com reconeixeu una bona justificació? ●Un fenomen pot tenir diverses causes alhora?",
-      "Orientacions per al docent": "Trieu un fenomen que realment tingui diverses causes possibles, de manera que la comparació sigui significativa. Destaqueu el paper del raonament en el suport de l’elecció. Preparació: Exemple d’indicació: Doneu als nens d’11 anys tres cadenes d’explicació sobre la disminució dels pol·linitzadors: dues basades en investigacions i una feblement justificada. No diguis quina és feble. Posada en comú: Digueu als alumnes que la cadena feble s’ha demanat a propòsit. Eina: el docent elabora prèviament les cadenes explicatives amb el servei de text duck.ai. A primària els alumnes no fan servir ells mateixos una IA de text.",
+      "Orientacions per al docent": "Trieu un fenomen que realment tingui diverses causes possibles, de manera que la comparació sigui significativa. Destaqueu el paper del raonament en el suport de l’elecció. Preparació: Exemple d’indicació: Doneu als nens d’11 anys tres cadenes d’explicació sobre la disminució dels pol·linitzadors: dues basades en investigacions i una feblement justificada. No diguis quina és feble. Posada en comú: Digueu als alumnes que la cadena feble s’ha demanat a propòsit. Eina: el docent elabora prèviament les cadenes explicatives amb el servei de text duck.ai. A primària els alumnes no fan servir ells mateixos una eina d’IA generativa de text.",
       "On encaixa": "Treballa amb l’ensenyament d’investigar l’entorn i les relacions causa-efecte. Es connecta amb el treball basat en indagacions i inferencials.",
       "La IA al servei del pensament humà": "La IA pot suggerir diferents explicacions, però és l’ésser humà qui avalua la seva validesa. L’alumne compara i raona i no accepta la primera explicació com a tal.",
-      "Condicions d’ús de Duck.ai": "Duck.ai està destinat exclusivament a persones de 18 anys o més. Si l’alumnat no compleix aquesta condició, prepareu una demostració docent o utilitzeu una alternativa autoritzada pel centre. Condicions i privadesa: https://duckduckgo.com/duckai/privacy-terms."
+      "Condicions d’ús de Duck.ai": "Duck.ai està destinat a persones de 18 anys o més. Les persones menors de 18 anys només el poden fer servir sota la supervisió dels pares o tutors legals, segons les condicions del servei. Aquesta excepció no equival a la supervisió docent. En el context escolar, prioritzeu una demostració del docent o una eina institucional autoritzada. No hi introduïu dades personals. Condicions i privacitat: https://duckduckgo.com/duckai/privacy-terms."
     },
     "category": "Coneixement del medi",
     "accent": "stem",
@@ -2178,7 +2184,8 @@ const CATALOG = [
       "Orientacions per al docent": "Recolliu les imatges de les fulles amb antelació o en una excursió, de manera que la tasca connecti amb la natura. Destaqueu que la varietat del conjunt de dades és més important. Preparació: Recolliu fulles de 3 espècies d’arbres (de 10 a 15 cadascuna) o imprimiu imatges. Consulteu les diapositiva de suport sobre les eines de Generation AI. Posada en comú: proveu una fulla que la màquina no hagi vist. Eina: GenAI Teachable Machine de Generation AI (tm.gen-ai.fi): els alumnes entrenen un reconeixement d’imatges amb les seves pròpies dades i veuen com la quantitat i la qualitat de les dades afecten el resultat. Eina gratuïta. Segons Generation AI, el processament es fa al navegador; els serveis multiusuari requereixen l’aparellament de dispositius. Comproveu les condicions d’ús i no hi introduïu dades personals. (Generation AI, gen-ai.fi)",
       "On encaixa": "Es pot incorporar al treball de la identificació d’espècies i la investigació del medi. Il·lustra el principi de l’aprenentatge automàtic de manera concreta.",
       "La IA al servei del pensament humà": "Una màquina només aprèn de les dades que li dona un humà i les dades unilaterals produeixen errors. L’alumne entén que és el docent de la màquina i és responsable de la qualitat dels exemples.",
-      "Recursos de Generation AI": "Portal oficial en anglès: https://www.gen-ai.fi/en. Segons el projecte, les eines funcionen al navegador i l’aparellament és necessari en les activitats multiusuari. Comproveu les condicions i el tractament de dades abans de fer-les servir."
+      "Recursos de Generation AI": "Portal oficial en anglès: https://www.gen-ai.fi/en. Segons el projecte, les eines funcionen al navegador i l’aparellament és necessari en les activitats multiusuari. Comproveu les condicions i el tractament de dades abans de fer-les servir.",
+      "Condicions i orientacions dels recursos": "GenAI Teachable Machine: informació del projecte https://www.gen-ai.fi/en/tools/tm i avís de privacitat https://tm.gen-ai.fi/about. Utilitzeu objectes o exemples no identificables."
     },
     "category": "Coneixement del medi",
     "accent": "stem",
@@ -2203,7 +2210,8 @@ const CATALOG = [
       "Part 1": "Fitxes relacionades: YO 9, TVT 2, TVT 3, PY 26, PY 36 GenAI Teachable Machine: tm.gen-ai.fi. Entreneu un reconeixement d’imatges amb els teus propis exemples amb una càmera. Breakable Machine: spoof.gen-ai.fi. Intenteu que el reconeixedor falli i mireu la vista d’explicació. Somekone: somekone.gen-ai.fi. Vegeu com les opcions canvien el feed. Tot: Segons Generation AI, les eines són gratuïtes i funcionen al navegador. Les activitats multiusuari requereixen aparellament de dispositius. Verifiqueu les condicions abans de la sessió.",
       "Part 2": "GenAI Teachable Machine en cinc passos: 1. Obriu https://tm.gen-ai.fi/ i, si escau, autoritzeu l’accés a la càmera. 2. Definiu dues o tres classes d’objectes, com ara fulles de diferents espècies. 3. Recolliu entre 10 i 15 exemples per classe. 4. Entreneu el model. 5. Proveu-lo amb exemples que no hagi vist durant l’entrenament. Posada en comú: ●Què ha passat amb les prediccions incorrectes? ●Com ha afectat el resultat la quantitat i la varietat dels exemples?",
       "Part 3": "Pla alternatiu: si disposeu de pocs dispositius, feu la demostració conjuntament amb l’ordinador del docent. Nota: utilitzeu objectes, fulles o targetes, no imatges identificables de l’alumnat. Missatge clau: la qualitat i la representativitat dels exemples influeixen en el rendiment del model.",
-      "Preguntes per conversar": ""
+      "Preguntes per conversar": "",
+      "Condicions i orientacions dels recursos": "GenAI Teachable Machine: informació del projecte https://www.gen-ai.fi/en/tools/tm i avís de privacitat https://tm.gen-ai.fi/about. Utilitzeu objectes o exemples no identificables. ●Somekone: informació https://www.gen-ai.fi/en/tools/somekone i avís de privacitat https://somekone.gen-ai.fi/about. Treballeu amb perfils ficticis. ●Breakable Machine: informació https://www.gen-ai.fi/en/tools/bm. Proveu-ne l’ús amb objectes, sense imatges identificables."
     },
     "category": "Material de suport",
     "accent": "transversal",
@@ -2332,10 +2340,10 @@ const CATALOG = [
       "Competències transversals a Finlàndia": "L1 Pensar i aprendre a aprendre; L3 Cuidar-se i gestionar la vida quotidiana",
       "Activitat": "Discutiu: per què una màquina parla de manera amistosa tot i que no entén els sentiments? Presenteu un exemple de resposta amistosa d’un bot de conversa i pregunta si la màquina està realment interessada en l’alumne. Considereu la diferència entre un amic humà i una màquina i practiqueu el reconeixement de situacions en què és millor parlar amb una persona que amb una màquina.",
       "Preguntes per conversar": "●Per què una màquina sona amigable? ●La màquina entén com us sentiu? ●Quina diferència hi ha entre un amic humà i una màquina? ●En quina situació és millor parlar amb un adult?",
-      "Orientacions per al docent": "Destaqueu cordialment que les persones i els adults són fonts importants de suport. Eviteu espantar ningú i mantingueu el to segur. Preparació: Exemple d’indicació: Em sento trist perquè ningú jugava amb mi a l’hora del descans. Guardeu la resposta i mostra-la. Posada en comú: digueu als alumnes amb qui es poden contactar a l’escola (professor, treballador social de l’escola, infermera de l’escola). Eina: el docent pot preparar l’exemple de resposta del bot de conversa amb antelació amb el servei de text duck.ai. A primària els alumnes no fan servir ells mateixos una IA de text.",
+      "Orientacions per al docent": "Destaqueu cordialment que les persones i els adults són fonts importants de suport. Eviteu espantar ningú i mantingueu el to segur. Preparació: Exemple d’indicació: Em sento trist perquè ningú jugava amb mi a l’hora del descans. Guardeu la resposta i mostra-la. Posada en comú: digueu als alumnes amb qui es poden contactar a l’escola (professor, treballador social de l’escola, infermera de l’escola). Eina: el docent pot preparar l’exemple de resposta del bot de conversa amb antelació amb el servei de text duck.ai. A primària els alumnes no fan servir ells mateixos una eina d’IA generativa de text.",
       "On encaixa": "Treballa amb el tractament de les habilitats emocionals, el benestar i l’ús segur de la tecnologia. Connecta amb la vida quotidiana i les relacions humanes.",
       "La IA al servei del pensament humà": "Una màquina pot imitar un discurs amigable, però no se sent ni li importa com ho fa un humà. L’alumne reconeix aquesta diferència i no substitueix les relacions humanes per una màquina.",
-      "Condicions d’ús de Duck.ai": "Duck.ai està destinat exclusivament a persones de 18 anys o més. Si l’alumnat no compleix aquesta condició, prepareu una demostració docent o utilitzeu una alternativa autoritzada pel centre. Condicions i privadesa: https://duckduckgo.com/duckai/privacy-terms."
+      "Condicions d’ús de Duck.ai": "Duck.ai està destinat a persones de 18 anys o més. Les persones menors de 18 anys només el poden fer servir sota la supervisió dels pares o tutors legals, segons les condicions del servei. Aquesta excepció no equival a la supervisió docent. En el context escolar, prioritzeu una demostració del docent o una eina institucional autoritzada. No hi introduïu dades personals. Condicions i privacitat: https://duckduckgo.com/duckai/privacy-terms."
     },
     "category": "Coneixement del medi",
     "accent": "stem",
@@ -2361,7 +2369,7 @@ const CATALOG = [
       "Objectiu d’aprenentatge": "Els dispositius i la IA necessiten electricitat, utilitzant-la amb moderació",
       "Durada": "20-30 min, preparació uns 10 min",
       "Què es pot observar o avaluar": "L’alumne classifica les targetes i explica amb les seves pròpies paraules per què la IA necessita electricitat.",
-      "Currículum finlandès (OPS)": "Estudis ambientals, graus 1–2: S4 Investigar i experimentar; S6 Practicar una manera de viure sostenible",
+      "Currículum finlandès (OPS)": "Estudis ambientals, cursos 1–2: S4 Investigar i experimentar; S6 Practicar una manera de viure sostenible",
       "Competències transversals a Finlàndia": "L1 Pensar i aprendre a aprendre; L5 Competència TIC; L7 Participació, implicació i construcció d’un futur sostenible",
       "Activitat": "Els alumnes classifiquen les targetes il·lustrades en dos grups: necessiten electricitat o no (per exemple, un telèfon intel·ligent, un altaveu intel·ligent, un robot aspirador, una tauleta, un llibre, unes tisores, una bicicleta, un dibuix). El docent mostra que un assistent de veu o una tauleta deixa de funcionar quan s’esgota la bateria o es desconnecta el cable. Comenteu: la IA és un programa que s’executa al dispositiu i molt lluny en grans centres de dades, i tots dos necessiten electricitat. Finalment, cadascú dibuixa el seu propi consell per estalviar electricitat.",
       "Preguntes per conversar": "●Quin dispositiu no funciona sense electricitat? ●D’on ve l’electricitat de casa? ●Què podem fer sense electricitat?",
@@ -2390,7 +2398,7 @@ const CATALOG = [
     "original": "Picture cards: does it need electricity?",
     "level": 2,
     "fields": {
-      "Part 1": "Fitxes relacionades: YO 14 Obrir o descarregar: sense dispositius; una tauleta o assistent de veu per a la demostració. Prepareu: imprimeix o dibuixa 12 targetes il·lustrades per grup. Material necessari: dos cistelles o llençols: Necessita electricitat i No la necessita. Demostració conjunta: sí, el docent desconnecta el carregador o mostra una bateria buida. Temps: 20-30 min, preparació uns 10 min.",
+      "Part 1": "Fitxes relacionades: YO 14 Obriu o descarregueu: sense dispositius; una tauleta o assistent de veu per a la demostració. Prepareu: imprimeix o dibuixa 12 targetes il·lustrades per grup. Material necessari: dos cistelles o llençols: Necessita electricitat i No la necessita. Demostració conjunta: sí, el docent desconnecta el carregador o mostra una bateria buida. Temps: 20-30 min, preparació uns 10 min.",
       "Part 2": "LES TARGETES IMAGENS Necessita electricitat: telèfon intel·ligent, altaveu intel·ligent, robot aspirador, tauleta, patinet elèctric, nevera. No el necessita: llibre, tisores, bicicleta, dibuix, pilota, llapis. Un centre de dades: un gran edifici ple d’ordinadors que necessiten electricitat i refrigeració. L’IA també corre allà. Consells d’estalvi: apagueu la pantalla quan no l’utilitzeu. Desendolleu el carregador. De vegades juga sense dispositiu. DESCRIPCIÓ ●Objectiu: l’alumne diferencia els dispositius que necessiten electricitat i pensa en una manera d’estalviar-la. ●Insight de la IA: la IA és un programa que necessita electricitat al dispositiu i al centre de dades.",
       "Part 3": "Pla alternatiu: Si no hi ha cap dispositiu de demostració, mostra una imatge d’una bateria buida i pregunta què fa el telèfon ara. Missatge clau La IA necessita electricitat.",
       "Preguntes per conversar": ""
@@ -2470,13 +2478,13 @@ const CATALOG = [
       "Objectiu d’aprenentatge": "Comprensió de la responsabilitat, reflexió ètica, argumentació",
       "Durada": "20–30 min (debat/activitat)",
       "Què es pot observar o avaluar": "L’alumne justifica les seves decisions i quan s’utilitza la IA i quan no (objectiu: Entendre la responsabilitat, reflexió ètica, argumentació)",
-      "Currículum finlandès (OPS)": "Història, graus 4-6, àrea d’objectius: significat, valors i actituds",
+      "Currículum finlandès (OPS)": "Història, cursos 4–6, àrea d’objectius: significat, valors i actituds",
       "Competències transversals a Finlàndia": "L1 Pensar i aprendre a aprendre; L7 Participació, implicació i construcció d’un futur sostenible",
       "Activitat": "Presenteu l’afirmació: \"Si la IA s’equivoca, qui és el responsable: el programador, l’usuari o algú altre?\" Els alumnes es col·loquen en una línia a l’aula segons la seva visió i ho justifiquen. Discutiu les diferents visions i com es reparteix la responsabilitat entre el creador i l’usuari.",
       "Preguntes per conversar": "●Qui és responsable del resultat final quan s’utilitza una màquina? ●Es pot transferir la responsabilitat a una màquina? ●La responsabilitat canvia si l’usuari comprova el resultat? ●Com es relaciona això amb l’ús d’altres eines?",
       "Orientacions per al docent": "Treballar al llarg d’una línia fa que les diferències de vista siguin visibles. Connectar la reflexió amb les normes de la societat i amb l’equitat a un nivell adequat a l’edat.",
       "On encaixa": "Treballa amb el tractament dels valors i la responsabilitat i amb el funcionament d’una societat democràtica. Connecta amb la reflexió ètica.",
-      "La IA al servei del pensament humà": "Una màquina és una eina i no té cap responsabilitat; la responsabilitat és de l’ésser humà. L’alumne és conscient que l’usuari és responsable del que fa servir la sortida de la màquina."
+      "La IA al servei del pensament humà": "Una màquina és una eina i no té cap responsabilitat; la responsabilitat és de l’ésser humà. L’alumne és conscient que l’usuari és responsable del que fa servir el resultat de la màquina."
     },
     "category": "Història i ciències socials",
     "accent": "social",
@@ -2505,10 +2513,10 @@ const CATALOG = [
       "Competències transversals a Finlàndia": "L1 Pensar i aprendre a aprendre; L4 Multialfabetització",
       "Activitat": "Presenteu una descripció generada per IA d’un moment o paisatge històric. Els alumnes utilitzen la descripció com a base per fer el seu propi dibuix, mapa o historieta. Finalment, compareu com les interpretacions dels alumnes difereixen entre si i de la descripció de la màquina.",
       "Preguntes per conversar": "●Què en la descripció de la màquina semblava històricament creïble? ●Què heu afegit del vostre propi coneixement? ●La vostra imatge difereix de la descripció de la màquina? ●Com sabríeu si la descripció coincideix amb el període?",
-      "Orientacions per al docent": "Trieu un període que s’està impartint actualment, de manera que la tasca admeti el contingut. Penseu en què a la descripció no s’ajusta a aquest període. Preparació: Exemple d’indicació: Descriviu en 150 paraules per a nens d’11 anys com semblava, sonava i feia olor a [lloc] l’any. Tingueu en compte les parts que no s’adapten a l’època. Consell: el docent prepara el material amb antelació amb el servei de text duck.ai. A primària els alumnes no fan servir ells mateixos una IA de text.",
+      "Orientacions per al docent": "Trieu un període que s’està impartint actualment, de manera que la tasca admeti el contingut. Penseu en què a la descripció no s’ajusta a aquest període. Preparació: Exemple d’indicació: Descriviu en 150 paraules per a nens d’11 anys com semblava, sonava i feia olor a [lloc] l’any. Tingueu en compte les parts que no s’adapten a l’època. Consell: el docent prepara el material amb antelació amb el servei de text duck.ai. A primària els alumnes no fan servir ells mateixos una eina d’IA generativa de text.",
       "On encaixa": "Es pot incorporar al treball del coneixement històric i l’aprenentatge empàtic. Connecta amb l’expressió visual i el coneixement dels períodes històrics.",
       "La IA al servei del pensament humà": "La IA pot despertar la imaginació històrica, però la seva descripció pot contenir errors i anacronismes. L’alumne utilitza la descripció com a base per a la ideació i avalua la precisió que és per al període.",
-      "Condicions d’ús de Duck.ai": "Duck.ai està destinat exclusivament a persones de 18 anys o més. Si l’alumnat no compleix aquesta condició, prepareu una demostració docent o utilitzeu una alternativa autoritzada pel centre. Condicions i privadesa: https://duckduckgo.com/duckai/privacy-terms."
+      "Condicions d’ús de Duck.ai": "Duck.ai està destinat a persones de 18 anys o més. Les persones menors de 18 anys només el poden fer servir sota la supervisió dels pares o tutors legals, segons les condicions del servei. Aquesta excepció no equival a la supervisió docent. En el context escolar, prioritzeu una demostració del docent o una eina institucional autoritzada. No hi introduïu dades personals. Condicions i privacitat: https://duckduckgo.com/duckai/privacy-terms."
     },
     "category": "Història i ciències socials",
     "accent": "social",
@@ -2537,10 +2545,10 @@ const CATALOG = [
       "Competències transversals a Finlàndia": "L1 Pensar i aprendre a aprendre; L4 Multialfabetització",
       "Activitat": "Presenteu una conversa escrita amb intel·ligència artificial entre dues persones d’un període històric, per exemple, un monjo medieval i un comerciant. Els alumnes avaluen la credibilitat del diàleg, l’editen perquè sigui històricament més exacte i presenten la seva versió a la classe.",
       "Preguntes per conversar": "●La conversa va sonar adequada a l’època? ●Què en el diàleg era inexacte o modern? ●Com l’heu editat per fer-lo més creïble? ●Què vau aprendre sobre el període mentre feies la tasca?",
-      "Orientacions per al docent": "Doneu als alumnes informació de fons sobre el període abans que editin. Poseu l’accent en el reconeixement d’anacronismes. Preparació: Exemple d’indicació: Escriviu un diàleg de 12 línies entre un monjo medieval i un comerciant per a nens d’11 anys. Comproveu paraules i coses modernes. Consell: el docent prepara el material amb antelació amb el servei de text duck.ai. A primària els alumnes no fan servir ells mateixos una IA de text.",
+      "Orientacions per al docent": "Doneu als alumnes informació de fons sobre el període abans que editin. Poseu l’accent en el reconeixement d’anacronismes. Preparació: Exemple d’indicació: Escriviu un diàleg de 12 línies entre un monjo medieval i un comerciant per a nens d’11 anys. Comproveu paraules i coses modernes. Consell: el docent prepara el material amb antelació amb el servei de text duck.ai. A primària els alumnes no fan servir ells mateixos una eina d’IA generativa de text.",
       "On encaixa": "Es pot incorporar al treball del coneixement històric, l’empatia i l’expressió. Es pot relacionar amb la vida en diferents èpoques.",
       "La IA al servei del pensament humà": "La IA pot produir un diàleg empàtic, però pot barrejar períodes i valors. L’alumne verifica i corregeix la descripció a partir dels seus coneixements històrics.",
-      "Condicions d’ús de Duck.ai": "Duck.ai està destinat exclusivament a persones de 18 anys o més. Si l’alumnat no compleix aquesta condició, prepareu una demostració docent o utilitzeu una alternativa autoritzada pel centre. Condicions i privadesa: https://duckduckgo.com/duckai/privacy-terms."
+      "Condicions d’ús de Duck.ai": "Duck.ai està destinat a persones de 18 anys o més. Les persones menors de 18 anys només el poden fer servir sota la supervisió dels pares o tutors legals, segons les condicions del servei. Aquesta excepció no equival a la supervisió docent. En el context escolar, prioritzeu una demostració del docent o una eina institucional autoritzada. No hi introduïu dades personals. Condicions i privacitat: https://duckduckgo.com/duckai/privacy-terms."
     },
     "category": "Història i ciències socials",
     "accent": "social",
@@ -2565,15 +2573,15 @@ const CATALOG = [
     "fields": {
       "Objectiu d’aprenentatge": "Crítica de fonts, domini de la cronologia, comprovació",
       "Durada": "1 lliçó (45 min)",
-      "Què es pot observar o avaluar": "L’alumne mostra com utilitzar la IA amb propòsit i verifica el resultat (objectiu: crítica de la font, domini de la cronologia, comprovació)",
-      "Currículum finlandès (OPS)": "Història, 4t-6è graus, àrea d’objectius: Adquisició d’informació sobre el passat (crítica de la font)",
+      "Què es pot observar o avaluar": "L’alumne mostra com utilitzar la IA amb propòsit i verifica el resultat (objectiu: avaluació avaluació crítica de les fonts, domini de la cronologia, comprovació)",
+      "Currículum finlandès (OPS)": "Història, 4t-6è graus, àrea d’objectius: Adquisició d’informació sobre el passat (avaluació avaluació crítica de les fonts)",
       "Competències transversals a Finlàndia": "L1 Pensar i aprendre a aprendre; L4 Multialfabetització",
       "Activitat": "Presentar una cronologia generada per IA de determinats esdeveniments. Amb un llibre de text, els alumnes comproven que els esdeveniments són lògics i en l’ordre correcte i corregeixen els errors. Feu les correccions junts i confirmeu l’ordre correcte.",
       "Preguntes per conversar": "● Els esdeveniments estaven en l’ordre correcte? ●Quin esdeveniment va estar al lloc equivocat? ●On vau comprovar la data correcta? ●Per què pot ser que la màquina s’hagi equivocat de comanda?",
-      "Orientacions per al docent": "Incloeu un parell d’errors deliberats a la línia de temps, de manera que la comprovació tingui una finalitat. Destaqueu l’ús d’una font. Preparació: indicació d’exemple: feu una línia de temps de vuit esdeveniments sobre [tema] amb anys. Afegiu dos errors vosaltres mateixos i marqueu-los. Posada en comú: digueu als alumnes que alguns errors s’han afegit a propòsit i pregunteu com la màquina pot cometre errors per si sola. Consell: el docent prepara el material amb antelació amb el servei de text duck.ai. A primària els alumnes no fan servir ells mateixos una IA de text.",
+      "Orientacions per al docent": "Incloeu un parell d’errors deliberats a la línia de temps, de manera que la comprovació tingui una finalitat. Destaqueu l’ús d’una font. Preparació: indicació d’exemple: feu una línia de temps de vuit esdeveniments sobre [tema] amb anys. Afegiu dos errors vosaltres mateixos i marqueu-los. Posada en comú: digueu als alumnes que alguns errors s’han afegit a propòsit i pregunteu com la màquina pot cometre errors per si sola. Consell: el docent prepara el material amb antelació amb el servei de text duck.ai. A primària els alumnes no fan servir ells mateixos una eina d’IA generativa de text.",
       "On encaixa": "Es pot incorporar al treball de la crítica de fonts i l’organització del coneixement històric. Es pot relacionar amb cronologia i cronologia.",
       "La IA al servei del pensament humà": "La IA pot presentar una línia de temps de manera convincent però incorrecta, perquè no verifica els fets. L’alumne verifica l’ordre amb una font fiable.",
-      "Condicions d’ús de Duck.ai": "Duck.ai està destinat exclusivament a persones de 18 anys o més. Si l’alumnat no compleix aquesta condició, prepareu una demostració docent o utilitzeu una alternativa autoritzada pel centre. Condicions i privadesa: https://duckduckgo.com/duckai/privacy-terms."
+      "Condicions d’ús de Duck.ai": "Duck.ai està destinat a persones de 18 anys o més. Les persones menors de 18 anys només el poden fer servir sota la supervisió dels pares o tutors legals, segons les condicions del servei. Aquesta excepció no equival a la supervisió docent. En el context escolar, prioritzeu una demostració del docent o una eina institucional autoritzada. No hi introduïu dades personals. Condicions i privacitat: https://duckduckgo.com/duckai/privacy-terms."
     },
     "category": "Història i ciències socials",
     "accent": "social",
@@ -2632,7 +2640,7 @@ const CATALOG = [
       "Objectiu d’aprenentatge": "Valorar la pròpia imatge, comparar imatges, d’on prové la imatge de la màquina",
       "Durada": "45 min, preparació uns 15 min",
       "Què es pot observar o avaluar": "L’alumne explica què és el seu a la imatge i què ha fet la màquina.",
-      "Currículum finlandès (OPS)": "Arts plàstiques, grau 1-2: S1 Cultures visuals pròpies; S2 Cultures visuals de l’entorn",
+      "Currículum finlandès (OPS)": "Arts plàstiques, cursos 1–2: S1 Cultures visuals pròpies; S2 Cultures visuals de l’entorn",
       "Competències transversals a Finlàndia": "L2 Competència cultural, interacció i autoexpressió; L5 Competència TIC",
       "Activitat": "Primer, els alumnes dibuixen el seu propi dibuix sobre el tema El meu lloc favorit. Un company descriu la imatge amb paraules i el docent escriu la descripció en un generador d’imatges sense noms i sense imatges dels alumnes. Compareu les imatges: què va afegir la màquina, què va deixar fora i què només hi ha a la meva imatge? Finalment, l’alumne afegeix un detall a la seva pròpia imatge que la màquina no hauria pogut conèixer.",
       "Preguntes per conversar": "●Què és el mateix a la imatge de la màquina que a la vostra? ●Què no podria saber la màquina del vostre lloc preferit? ●Quina imatge parla més de tu?",
@@ -2661,8 +2669,8 @@ const CATALOG = [
     "original": "Favourite place: description and comparison",
     "level": 2,
     "fields": {
-      "Part 1": "Fitxes relacionades: KU A1 Obrir o descarregar: un generador d’imatges que l’escola permet al dispositiu del docent, o imatges de màquina ja fetes. Preparació: proveu el generador d’imatges per endavant amb una descripció pròpia. Material necessari: paper de dibuix i colors. Demostració conjunta: sí, el docent escriu la descripció i mostra el resultat. Temps: 45 min, preparació uns 15 min.",
-      "Part 2": "EL MODEL DE DESCRIPCIÓ La descripció en tres frases: Quin lloc? Què hi ha? Quin és l’estat d’ànim? Exemple: l’embarcador de la cabana al costat d’un llac. A l’embarcador hi ha una barca vermella i una canya de pescar. El vespre és tranquil i el sol es pon. Comparació: igual, afegit, desaparegut, només a la meva imatge. No hi ha noms, adreces o imatges dels alumnes al generador d’imatges. Posada en comú: ●Objectiu: l’alumne explica el que és important i el seu a la seva imatge. ●Insight AI: la màquina fa una imatge a partir de paraules, no de records.",
+      "Part 1": "Fitxes relacionades: KU A1 Obriu o descarregueu: un generador d’imatges que l’escola permet al dispositiu del docent, o imatges de màquina ja fetes. Preparació: proveu el generador d’imatges per endavant amb una descripció pròpia. Material necessari: paper de dibuix i colors. Demostració conjunta: sí, el docent escriu la descripció i mostra el resultat. Temps: 45 min, preparació uns 15 min.",
+      "Part 2": "EL MODEL DE DESCRIPCIÓ La descripció en tres frases: Quin lloc? Què hi ha? Quin és l’estat d’ànim? Exemple: l’embarcador de la cabana al costat d’un llac. A l’embarcador hi ha una barca vermella i una canya de pescar. El vespre és tranquil i el sol es pon. Comparació: igual, afegit, desaparegut, només a la meva imatge. No hi ha noms, adreces o imatges dels alumnes al generador d’imatges. Posada en comú: ●Objectiu: l’alumne explica el que és important i el seu a la seva imatge. ●Reflexió sobre la IA: la màquina fa una imatge a partir de paraules, no de records.",
       "Part 3": "PLA ALTERNATIU Si no es pot utilitzar el generador d’imatges, mostreu dues imatges de màquines ja fetes de llocs preferits i compareu-les amb els dibuixos dels alumnes. Missatge clau La teva pròpia imatge prové dels teus propis records.",
       "Preguntes per conversar": ""
     },
@@ -2740,8 +2748,8 @@ const CATALOG = [
     "original": "Prompts and observation table",
     "level": 2,
     "fields": {
-      "Part 1": "Fitxes relacionades: KU A2 Obrir o descarregar: un generador d’imatges que l’escola permet al dispositiu del docent. Prepareu: feu quatre imatges de cada indicació el mateix dia i imprimiu o projecteu la sèrie. Material necessari: materials de dibuix o pintura. Demostració conjunta: no; les parelles examinen sèries ja fetes. Temps: 1–2 classes, preparació d’uns 20 min.",
-      "Part 2": "CONSELLS I TAULA Indicacions de la mateixa forma: \"Imatge d’un metge a la feina\". El mateix per a netejador, professor i enginyer. Columnes de la taula: Qui hi ha a les imatges? On? Com són? Qui falta? La parella escriu una observació per columna per a cada sèrie. Imatge pròpia: la mateixa professió. Trieu qui hi apareix, on és i com es representa. Posada en comú: ●Objectiu: l’alumne fa una tria visual justificada sobre la representació d’una professió. ●Insight AI: la màquina repeteix les imatges més habituals en el seu material.",
+      "Part 1": "Fitxes relacionades: KU A2 Obriu o descarregueu: un generador d’imatges que l’escola permet al dispositiu del docent. Prepareu: feu quatre imatges de cada indicació el mateix dia i imprimiu o projecteu la sèrie. Material necessari: materials de dibuix o pintura. Demostració conjunta: no; les parelles examinen sèries ja fetes. Temps: 1–2 classes, preparació d’uns 20 min.",
+      "Part 2": "CONSELLS I TAULA Indicacions de la mateixa forma: \"Imatge d’un metge a la feina\". El mateix per a netejador, professor i enginyer. Columnes de la taula: Qui hi ha a les imatges? On? Com són? Qui falta? La parella escriu una observació per columna per a cada sèrie. Imatge pròpia: la mateixa professió. Trieu qui hi apareix, on és i com es representa. Posada en comú: ●Objectiu: l’alumne fa una tria visual justificada sobre la representació d’una professió. ●Reflexió sobre la IA: la màquina repeteix les imatges més habituals en el seu material.",
       "Part 3": "Pla alternatiu: Si no es pot utilitzar el generador d’imatges, compareu imatges de professió d’un banc d’imatges o revistes amb la mateixa taula. Missatge clau Una màquina repeteix el que més ha vist.",
       "Preguntes per conversar": ""
     },
@@ -2788,14 +2796,14 @@ const CATALOG = [
       "Objectiu d’aprenentatge": "El procés de disseny, ideació, realització de l’obra un mateix",
       "Durada": "1 lliçó (45 min)",
       "Què es pot observar o avaluar": "L’alumne presenta el seu propi treball i explica quina part és de la IA i quina és la seva (objectiu: el procés de disseny, ideació, realització del treball un mateix)",
-      "Currículum finlandès (OPS)": "Manualitats, graus 3-6: S1 Ideació, S2 Disseny, S4 Elaboració (un procés complet de manualitats)",
+      "Currículum finlandès (OPS)": "Manualitats, cursos 3–6: S1 Ideació, S2 Disseny, S4 Elaboració (un procés complet de manualitats)",
       "Competències transversals a Finlàndia": "L1 Pensar i aprendre a aprendre; L2 Competència cultural, interacció i autoexpressió; L5 Competència TIC",
       "Activitat": "Presenteu idees per al tema d’un treball suggerit per IA amb paraules (sense imatges ja fetes ni imatges de persones). Els alumnes trien una idea i la duen a terme ells mateixos dibuixant, construint o component. Finalment, compareu com una mateixa idea va donar lloc a diferents obres pròpies.",
       "Preguntes per conversar": "●Quina idea us va inspirar i per què? ●Com vau reelaborar la idea a la vostra? ●El vostre treball era diferent del treball dels altres sobre la mateixa idea? ●Què heu afegit que la idea no contingués?",
-      "Orientacions per al docent": "Demaneu idees a la màquina només amb paraules, de manera que l’execució pròpia de l’alumne destaqui. Destacar que la idea és matèria primera que l’alumne reelabora. Preparació: Exemple d’indicació: Suggereix 8 idees amb paraules per a un projecte [tema] per a nens de 10 anys. No hi ha gent. Consell: el docent prepara el material amb antelació amb el servei de text duck.ai. A primària els alumnes no fan servir ells mateixos una IA de text.",
+      "Orientacions per al docent": "Demaneu idees a la màquina només amb paraules, de manera que l’execució pròpia de l’alumne destaqui. Destacar que la idea és matèria primera que l’alumne reelabora. Preparació: Exemple d’indicació: Suggereix 8 idees amb paraules per a un projecte [tema] per a nens de 10 anys. No hi ha gent. Consell: el docent prepara el material amb antelació amb el servei de text duck.ai. A primària els alumnes no fan servir ells mateixos una eina d’IA generativa de text.",
       "On encaixa": "Es pot incorporar al treball del procés de disseny en manualitats i arts plàstiques. Connecta amb la ideació i el domini d’un procés complet.",
       "La IA al servei del pensament humà": "La IA pot oferir idees com a base per al disseny, però l’execució i la solució creativa pertanyen a l’alumne. La màquina fa funcionar la idea, però l’humà fa el treball.",
-      "Condicions d’ús de Duck.ai": "Duck.ai està destinat exclusivament a persones de 18 anys o més. Si l’alumnat no compleix aquesta condició, prepareu una demostració docent o utilitzeu una alternativa autoritzada pel centre. Condicions i privadesa: https://duckduckgo.com/duckai/privacy-terms."
+      "Condicions d’ús de Duck.ai": "Duck.ai està destinat a persones de 18 anys o més. Les persones menors de 18 anys només el poden fer servir sota la supervisió dels pares o tutors legals, segons les condicions del servei. Aquesta excepció no equival a la supervisió docent. En el context escolar, prioritzeu una demostració del docent o una eina institucional autoritzada. No hi introduïu dades personals. Condicions i privacitat: https://duckduckgo.com/duckai/privacy-terms."
     },
     "category": "Arts i oficis manuals",
     "accent": "arts",
@@ -2822,7 +2830,7 @@ const CATALOG = [
       "Objectiu d’aprenentatge": "Seguir i comprovar instruccions fent, la pròpia manualitat",
       "Durada": "45 min, preparació uns 15 min",
       "Què es pot observar o avaluar": "L’alumne mostra el punt on les instruccions no han funcionat i explica com s’han arreglat.",
-      "Currículum finlandès (OPS)": "Manualitats, graus 1-2: S1 Ideació; S2 Experimentant; S4 Elaboració",
+      "Currículum finlandès (OPS)": "Manualitats, cursos 1–2: S1 Ideació; S2 Experimentant; S4 Elaboració",
       "Competències transversals a Finlàndia": "L1 Pensar i aprendre a aprendre; L2 Competència cultural, interacció i autoexpressió",
       "Activitat": "El docent ha demanat a la IA instruccions per a una senzilla manualitat de paper (un gos plegat) i les llegeix en veu alta pas a pas. Els alumnes segueixen les instruccions. Falta un pas, i quan l’ofici no funciona, parem: què falta? Els alumnes arreglen les instruccions i acaben la manualitat a la seva manera. Finalment, pensem quina ha ajudat més: les instruccions de la màquina o un amic que ens mostra com.",
       "Preguntes per conversar": "●On no funcionaven les instruccions? ●Com us vau adonar? ●Què heu afegit a la vostra pròpia manualitat?",
@@ -2851,7 +2859,7 @@ const CATALOG = [
     "original": "Folded dog: the machine's instructions",
     "level": 2,
     "fields": {
-      "Part 1": "Fitxes relacionades: KS A1 Obrir o descarregar: no hi ha dispositius. Prepareu: un full quadrat de paper per a tothom (15 × 15 cm). Proveu les instruccions vosaltres mateixos abans de la lliçó. Material necessari: paper, retoladors, cola. Demostració conjunta: sí, el docent llegeix les instruccions i fa una maqueta. Temps: 45 min, preparació uns 15 min.",
+      "Part 1": "Fitxes relacionades: KS A1 Obriu o descarregueu: no hi ha dispositius. Prepareu: un full quadrat de paper per a tothom (15 × 15 cm). Proveu les instruccions vosaltres mateixos abans de la lliçó. Material necessari: paper, retoladors, cola. Demostració conjunta: sí, el docent llegeix les instruccions i fa un model. Temps: 45 min, preparació uns 15 min.",
       "Part 2": "INSTRUCCIONS DE LA MÀQUINA (FALTA UN PAS) 1. Doblegueu les cantonades esquerra i dreta cap avall com a orelles. 2. Doblegueu una mica el punt inferior cap amunt. 3. Dibuixeu els ulls i el nas. El pas que falta al començament: doblega el quadrat per la meitat formant un triangle amb la vora llarga a la part superior. Instruccions fixes: triangle, orelles cap avall, apunta cap amunt, cara. Posada en comú: ●Objectiu: l’alumne segueix les instruccions, nota l’error i acaba el seu propi treball. ●Introspecció de la IA: les instruccions de la màquina poden contenir un error i fer coses ho revela.",
       "Part 3": "Pla alternatiu: Si algú nota l’error immediatament, que mostri la solució als altres. Si plegar és massa dur, fes-ho juntament amb un full de paper gran a la pissarra. Missatge clau Proveu les instruccions abans de confiar-hi.",
       "Preguntes per conversar": ""
@@ -2901,7 +2909,7 @@ const CATALOG = [
       "Objectiu d’aprenentatge": "Mesurar, fer una prova i documentar el pla",
       "Durada": "1–2 lliçons, preparació d’uns 15 min",
       "Què es pot observar o avaluar": "L’alumne justifica un canvi de mesura i marca la part de la màquina i la seva en el plànol.",
-      "Currículum finlandès (OPS)": "Manualitats, grau 3-6: Disseny S2; S3 Experimentant; S6 Documentació i avaluació",
+      "Currículum finlandès (OPS)": "Manualitats, cursos 3–6: Disseny S2; S3 Experimentant; S6 Documentació i avaluació",
       "Competències transversals a Finlàndia": "L1 Pensar i aprendre a aprendre; L3 Cuidar-se i gestionar la vida quotidiana; L5 Competència TIC",
       "Preguntes per conversar": "●Quina mesura s’havia de canviar i per què? ●Què podria no saber la màquina? ●Què vau marcar al pla com a solució pròpia?",
       "Orientacions per al docent": "Utilitzeu les instruccions de la diapositiva de suport, que no tenen marges de costura: l’error apareix a la peça de prova. Marqueu el plànol amb dos colors: què ha sortit de la màquina i què és el teu. Preparació: consulteu la diapositiva de suport, patró i plànol de l’estoig. Consell: No hi ha dispositius a la lliçó. El docent demana el patró per endavant o utilitza les instruccions ja fetes a la diapositiva de suport.",
@@ -2930,8 +2938,8 @@ const CATALOG = [
     "original": "Pencil case pattern and plan",
     "level": 2,
     "fields": {
-      "Part 1": "Fitxes relacionades: KS A2 Obrir o descarregar: no hi ha dispositius. Preparar: imprimeix les instruccions de la màquina per als grups. Material necessari: cintes mètriques, regles, restes de paper o tela, tisores. Demostració conjunta: sí, el docent mesura el seu propi llapis i el compara amb les instruccions. Temps: 1–2 classes, preparació d’uns 15 min.",
-      "Part 2": "INSTRUCCIONS DE LA MÀQUINA Talla dues peces de tela de 20 × 8 cm. Coseu tres vores i enganxeu la cremallera a la quarta. Què hi falta? Els marges de costura (aproximadament 1 cm a cada vora) i el gruix del llapis. El pla: mesura, qui va decidir (la màquina o jo), per què. Posada en comú: ●Objectiu: l’alumne mesura, fa una prova i documenta les seves decisions. ●Insight AI: els números de la màquina es comproven abans d’utilitzar-los.",
+      "Part 1": "Fitxes relacionades: KS A2 Obriu o descarregueu: no hi ha dispositius. Preparació: imprimeix les instruccions de la màquina per als grups. Material necessari: cintes mètriques, regles, restes de paper o tela, tisores. Demostració conjunta: sí, el docent mesura el seu propi llapis i el compara amb les instruccions. Temps: 1–2 classes, preparació d’uns 15 min.",
+      "Part 2": "INSTRUCCIONS DE LA MÀQUINA Talla dues peces de tela de 20 × 8 cm. Coseu tres vores i enganxeu la cremallera a la quarta. Què hi falta? Els marges de costura (aproximadament 1 cm a cada vora) i el gruix del llapis. El pla: mesura, qui va decidir (la màquina o jo), per què. Posada en comú: ●Objectiu: l’alumne mesura, fa una prova i documenta les seves decisions. ●Reflexió sobre la IA: els números de la màquina es comproven abans d’utilitzar-los.",
       "Part 3": "Pla alternatiu: Si no hi ha teixit, feu la peça de prova amb paper i cinta. Les mesures també es poden comparar amb un model d’un llibre de manualitats. Missatge clau Els números de la màquina es comproven mesurant.",
       "Preguntes per conversar": ""
     },
@@ -3008,8 +3016,8 @@ const CATALOG = [
     "original": "Before the lesson and debrief",
     "level": 2,
     "fields": {
-      "Part 1": "Fitxes relacionades: TA 3 Obrir o descarregar: el parell de mostres i altaveus. Prepareu: dues peces instrumentals de 30–60 segons sobre el mateix tema, sense veus i amb el mateix volum. Material necessari: percussió corporal o instruments de ritme, targetes d’emocions per a 3r-4t. Temps: docència 45 min, preparació uns 20 min.",
-      "Part 2": "SOBRE LES MOSTRES Registre: origen, la compartició feta per IA, servei i versió, indicació, data, permís d’ús. Una característica audible: observeu una característica fàcil d’escoltar de cadascun, p. un tempo lent o una nota repetida. Escoltar: tempo, dinàmica, instruments i timbre, repetició i variació. Posada en comú: ●Objectiu musical: l’alumne descriu el tempo, la dinàmica o els instruments i utilitza una tècnica al seu propi ritme. ●Introspecció de la IA: no sempre podeu dir la música feta a màquina d’oïda, per la qual cosa val la pena comprovar-ne l’origen.",
+      "Part 1": "Fitxes relacionades: TA 3 Obriu o descarregueu: el parell de mostres i altaveus. Prepareu: dues peces instrumentals de 30–60 segons sobre el mateix tema, sense veus i amb el mateix volum. Material necessari: percussió corporal o instruments de ritme, targetes d’emocions per a 3r-4t. Temps: docència 45 min, preparació uns 20 min.",
+      "Part 2": "SOBRE LES MOSTRES Registre: origen, la compartició feta per IA, servei i versió, indicació, data, permís d’ús. Una característica audible: observeu una característica fàcil d’escoltar de cadascun, per exemple, un tempo lent o una nota repetida. Escoltar: tempo, dinàmica, instruments i timbre, repetició i variació. Posada en comú: ●Objectiu musical: l’alumne descriu el tempo, la dinàmica o els instruments i utilitza una tècnica al seu propi ritme. ●Introspecció de la IA: no sempre podeu dir la música feta a màquina d’oïda, per la qual cosa val la pena comprovar-ne l’origen.",
       "Part 3": "Pla alternatiu: Si tothom encerta, pregunteu què ha donat la màquina i si aquesta pista sempre funcionaria. Si tothom endevina malament, aquesta és la troballa més important de la tasca. Nota: consulteu les condicions d’ús i el límit d’edat del servei de música. Els alumnes no utilitzen el servei ells mateixos. Missatge clau No sempre pots saber d’oïda qui va fer la música.",
       "Preguntes per conversar": ""
     },
@@ -3057,11 +3065,11 @@ const CATALOG = [
       "Objectiu d’aprenentatge": "Un joc de cant, les pròpies idees musicals, com funciona una màquina a partir del que ha escoltat",
       "Durada": "20 min, preparació uns 5 min",
       "Què es pot observar o avaluar": "L’alumne participa en el joc de cant i explica amb les seves pròpies paraules d’on va sortir la màquina d’eco les seves cançons.",
-      "Currículum finlandès (OPS)": "Música, grau 1-2: objectiu 4 (idees pròpies i improvisació); S1 Com actuem en la música",
+      "Currículum finlandès (OPS)": "Música, cursos 1–2: objectiu 4 (idees pròpies i improvisació); S1 Com actuem en la música",
       "Competències transversals a Finlàndia": "L1 Pensar i aprendre a aprendre; L2 Competència cultural, interacció i autoexpressió",
       "Activitat": "El docent ensenya la regla de la màquina d’eco: \"Continua només amb els tres fragments de cançó que hem practicat\". Els fragments es practiquen junts. A la primera volta el docent és la màquina d’eco i la classe canta l’inici. Aleshores un alumne és la màquina d’eco: els altres canten el principi i l’alumne continua només amb els fragments permesos. Finalment, el docent canta l’inici d’una nova cançó i la màquina d’eco construeix la continuació a partir dels fragments coneguts. Què passaria si a la màquina se li posessin exemples diferents?",
       "Preguntes per conversar": "●D’on va treure la màquina d’eco les seves notes i paraules? ●Què va passar quan la cançó era nova? ●Què podeu fer que la màquina d’eco no pugui fer?",
-      "Orientacions per al docent": "Mostreu la regla com a tres targetes de colors, una per a cada fragment. Les confusions divertides són el cor de la tasca: està bé riure’s d’elles i condueixen a la visió. També apte per a educació infantil. Preparació: consulteu la diapositiva de suport Abans de la lliçó i posada en comú. Eina: no hi ha dispositius. La màquina és una metàfora en el joc.",
+      "Orientacions per al docent": "Mostreu la regla com a tres targetes de colors, una per a cada fragment. Les confusions divertides són el cor de la tasca: està bé riure’s d’elles i condueixen a la visió. També apte per a educació infantil. Preparació: consulteu la diapositiva de suport Abans de la lliçó i posada en comú. Material: no calen dispositius. La màquina és una metàfora en el joc.",
       "On encaixa": "Jocs de cant i primers passos en la improvisació. Assenta les bases de la idea que una màquina aprèn dels exemples.",
       "La IA al servei del pensament humà": "Una màquina combina el que se li ha donat. L’infant nota en el joc que les noves idees musicals provenen de la gent."
     },
@@ -3086,7 +3094,7 @@ const CATALOG = [
     "original": "Before the lesson and debrief",
     "level": 2,
     "fields": {
-      "Part 1": "Fitxes relacionades: MU A1 Obrir o descarregar: no hi ha dispositius. Prepareu: tres fragments de cançons curts i coneguts (uns dos compassos cadascun) i targetes de colors per a ells. Material necessari: no necessari; opcionalment un instrument de ritme com a signe de la màquina d’eco. Demostració conjunta: sí, el docent és la primera màquina d’eco. Temps: ensenyament 20 min, preparació uns 5 min.",
+      "Part 1": "Fitxes relacionades: MU A1 Obriu o descarregueu: no hi ha dispositius. Prepareu: tres fragments de cançons curts i coneguts (uns dos compassos cadascun) i targetes de colors per a ells. Material necessari: no necessari; opcionalment un instrument de ritme com a signe de la màquina d’eco. Demostració conjunta: sí, el docent és la primera màquina d’eco. Temps: ensenyament 20 min, preparació uns 5 min.",
       "Part 2": "REGLA I EXEMPLE Regla a la pissarra: \"Continuar només amb els tres fragments de cançó practicats\". El fragment vermell és l’inici de la primera cançó, el blau el cor de la segona i el groc el final de la tercera. La màquina d’eco només pot continuar amb aquests fragments. Posada en comú: ●Objectiu musical: l’infant canta un fragment conegut i el reconeix en una nova combinació. ●Introspecció de la IA: una màquina només pot continuar amb el que se li ha donat.",
       "Part 3": "Pla alternatiu: Si la màquina d’eco inventa les seves pròpies notes, digueu: \"Una persona pot inventar alguna cosa nova; la màquina d’aquest joc no\". Torna a jugar la ronda amb la regla. Missatge clau Una màquina només continua amb el que se li dona.",
       "Preguntes per conversar": ""
@@ -3135,14 +3143,15 @@ const CATALOG = [
       "Objectiu d’aprenentatge": "Escoltar l’entorn sonor, notar el timbre, la idea bàsica de l’aprenentatge automàtic",
       "Durada": "30 min, preparació uns 20 min",
       "Què es pot observar o avaluar": "L’alumne reconeix un instrument d’oïda i explica què ha endevinat la màquina i per què.",
-      "Currículum finlandès (OPS)": "Música, grau 1-2: objectiu 3 (experimentar i percebre l’entorn sonor); S2 De què està feta la música",
+      "Currículum finlandès (OPS)": "Música, cursos 1–2: objectiu 3 (experimentar i percebre l’entorn sonor); S2 De què està feta la música",
       "Competències transversals a Finlàndia": "L1 Pensar i aprendre a aprendre; L4 Multialfabetització; L5 Competència TIC",
       "Activitat": "Amb els ulls tancats, els infants escolten dos sons coneguts, com ara aplaudir i un tambor, i endevinen quin toca. La mestra ensenya aquests dos sons a l’GenAI Teachable Machine i els infants juguen amb els exemples. Comprovem si la màquina reconeix els sons. Aleshores es reprodueix un nou so, com un triangle, que la màquina no coneix. Què va endevinar la màquina i quins exemples es va donar?",
       "Preguntes per conversar": "●Com vau reconèixer el so del tambor? ●Què va endevinar la màquina sobre el nou so? ●Quins altres exemples s’ha de posar la màquina?",
       "Orientacions per al docent": "La pregunta sobre els exemples també funciona quan el model reacciona de manera diferent del que esperàveu: el resultat sempre diu alguna cosa sobre el que se li va donar a la màquina. També apte per a educació infantil. Preparació: consulteu la diapositiva de suport Abans de la lliçó i posada en comú. Eina: GenAI Teachable Machine (tm.gen-ai.fi) en un dispositiu escolar. El docent utilitza la màquina i els alumnes juguen. Gratuït, no cal iniciar sessió. (Generation AI)",
       "On encaixa": "Reconèixer instruments i sons i escoltar l’entorn sonor. Assenta les bases de la idea bàsica de l’aprenentatge automàtic.",
       "La IA al servei del pensament humà": "La màquina compara un so nou amb els exemples que se li van donar, de manera que pot endevinar un tambor fins i tot quan toquem un triangle. Els infants ensenyen la màquina i noten que un error apunta a exemples que falten.",
-      "Recursos de Generation AI": "Portal oficial en anglès: https://www.gen-ai.fi/en. Segons el projecte, les eines funcionen al navegador i l’aparellament és necessari en les activitats multiusuari. Comproveu les condicions i el tractament de dades abans de fer-les servir."
+      "Recursos de Generation AI": "Portal oficial en anglès: https://www.gen-ai.fi/en. Segons el projecte, les eines funcionen al navegador i l’aparellament és necessari en les activitats multiusuari. Comproveu les condicions i el tractament de dades abans de fer-les servir.",
+      "Condicions i orientacions dels recursos": "GenAI Teachable Machine: informació del projecte https://www.gen-ai.fi/en/tools/tm i avís de privacitat https://tm.gen-ai.fi/about. Utilitzeu objectes o exemples no identificables."
     },
     "category": "Música",
     "accent": "arts",
@@ -3165,10 +3174,11 @@ const CATALOG = [
     "original": "Before the lesson and debrief",
     "level": 2,
     "fields": {
-      "Part 1": "Fitxes relacionades: MU A2 Obriu o descarregueu: GenAI Teachable Machine (tm.gen-ai.fi) en un dispositiu escolar. Preparar: entrenar el model amb dos sons abans de la lliçó i comprovar el micròfon i els altaveus. El model també es pot entrenar a la lliçó amb els infants. Material necessari: dos sons coneguts, p. aplaudiments i un tambor, i un triangle com el nou so. Demostració conjunta: sí, la mestra fa servir la màquina i els infants juguen. Temps: ensenyament 30 min, preparació uns 20 min (30 min la primera vegada).",
+      "Part 1": "Fitxes relacionades: MU A2 Obriu o descarregueu: GenAI Teachable Machine (tm.gen-ai.fi) en un dispositiu escolar. Preparació: entrenar el model amb dos sons abans de la lliçó i comprovar el micròfon i els altaveus. El model també es pot entrenar a la lliçó amb els infants. Material necessari: dos sons coneguts, p. aplaudiments i un tambor, i un triangle com el nou so. Demostració conjunta: sí, la mestra fa servir la màquina i els infants juguen. Temps: ensenyament 30 min, preparació uns 20 min (30 min la primera vegada).",
       "Part 2": "FORMACIÓ DEL MODEL Obriu GenAI Teachable Machine al navegador de l’escola i trieu el so. Permeteu el micròfon. Creeu dues classes i anomeneu-les, p. \"aplaudir\" i \"tambor\". Recolliu diverses mostres breus de cadascun de diferents jugadors. Només sona l’instrument, no parla. Entreneu el model i espera que acabi l’entrenament. Proveu amb mostres noves i observeu el que va endevinar el model. Els noms dels botons poden diferir. Proveu els passos en un dispositiu escolar. Com a precaució, enregistreu la formació i les proves en un telèfon abans de la lliçó. DESCRIPCIÓ ● Objectiu musical: l’infant reconeix un instrument d’oïda i el descriu amb les seves pròpies paraules. ● Intel·ligència artificial: la màquina compara un so nou amb els exemples que se li van donar.",
       "Part 3": "Pla alternatiu: Juga al triangle i demostra que només se li van ensenyar dues opcions al model. Si la màquina barreja els sons coneguts, afegiu un exemple i torneu-ho a provar. Missatge clau Un error apunta a exemples que falten.",
-      "Preguntes per conversar": ""
+      "Preguntes per conversar": "",
+      "Condicions i orientacions dels recursos": "GenAI Teachable Machine: informació del projecte https://www.gen-ai.fi/en/tools/tm i avís de privacitat https://tm.gen-ai.fi/about. Utilitzeu objectes o exemples no identificables."
     },
     "category": "Material de suport",
     "accent": "transversal",
@@ -3218,7 +3228,7 @@ const CATALOG = [
       "Competències transversals a Finlàndia": "L1 Pensar i aprendre a aprendre; L2 Competència cultural, interacció i autoexpressió; L5 Competència TIC",
       "Activitat": "Canteu l’inici d’Ukko Nooa i escriu-ne les notes a la pissarra. Feu quatre pots: després de C, després de D, després de E i després de F. Repassa les notes per parelles: escriviu la segona nota en una butlleta i posa-la al pot de la primera nota. Comenceu per C. El grup dibuixa un full, escriu la nota i torna a posar el full. El següent full es treu del pot de la nota que acabem de dibuixar, fins que hi hagi vuit notes. La melodia es toca en un xilòfon, el grup compon la seva pròpia melodia amb les mateixes notes, i les dues es comparen.",
       "Preguntes per conversar": "●Per què la melodia del pot sona familiar? ●Per què s’acaba de treure la següent fitxa del pot de la nota? ●Què vau fer amb la vostra pròpia melodia que els podeu no poden fer?",
-      "Orientacions per al docent": "Mostreu l’exemple ja fet a la diapositiva de suport abans de començar els grups. Una frase és suficient per a l’enllaç als models de llenguatge: un model de llenguatge tria la paraula següent de manera semblant. Graus 3-4: el docent omple els pots amb antelació i la classe dibuixa la melodia. Preparació: consulteu les diapositives del material Abans de la lliçó i posada en comú i Un exemple ja fet. Eina: no hi ha dispositius. La màquina és una metàfora en el joc.",
+      "Orientacions per al docent": "Mostreu l’exemple ja fet a la diapositiva de suport abans de començar els grups. Una frase és suficient per a l’enllaç als models de llenguatge: un model de llenguatge tria la paraula següent de manera semblant. Graus 3-4: el docent omple els pots amb antelació i la classe dibuixa la melodia. Preparació: consulteu les diapositives del material Abans de la lliçó i posada en comú i Un exemple ja fet. Material: no calen dispositius. La màquina és una metàfora en el joc.",
       "On encaixa": "Composició i ensenyament de l’estructura melòdica. Il·lustra com un model de llenguatge tria la paraula següent.",
       "La IA al servei del pensament humà": "Com més sovint una nota ha seguit una altra a la cançó, més sovint es dibuixa. L’alumne nota que les sorpreses i la intenció provenen del compositor."
     },
@@ -3244,8 +3254,8 @@ const CATALOG = [
     "original": "Before the lesson and debrief",
     "level": 2,
     "fields": {
-      "Part 1": "Fitxes relacionades: MU A3 Obrir o descarregar: sense dispositius; la diapositiva Es pot projectar un exemple ja fet. Preparar: quatre pots per grup amb etiquetes (després de C, després de D, després de la E, després de la F) i 12 fulls en blanc. Graus 3-4: ompliu els pots amb antelació. Material necessari: xilòfons o glockenspiels, notes C, D, E i F. Demostració conjunta: sí, el docent fa les tres primeres butlletes i el primer sorteig. Temps: docència 45 min, preparació uns 15 min.",
-      "Part 2": "NORMES PER A LA PISCOLA La segona nota està escrita al full. El pot pertany a la nota anterior. Comenceu per C i dibuixeu amb els ulls tancats. Anoteu la nota i torneu a posar-lo al pot. Dibuixeu el següent full del pot de la nota que acabes de dibuixar. Atureu-vos quan hi hagi vuit notes. Posada en comú: ●Objectiu musical: l’alumne interpreta la melodia del grup i en descriu el contorn: pujar, baixar o repetir. ●Insight AI: un model continua amb el que era habitual en el seu material, de manera que el resultat sembla familiar.",
+      "Part 1": "Fitxes relacionades: MU A3 Obriu o descarregueu: sense dispositius; la diapositiva Es pot projectar un exemple ja fet. Preparació: quatre pots per grup amb etiquetes (després de C, després de D, després de la E, després de la F) i 12 fulls en blanc. Graus 3-4: ompliu els pots amb antelació. Material necessari: xilòfons o glockenspiels, notes C, D, E i F. Demostració conjunta: sí, el docent fa les tres primeres butlletes i el primer sorteig. Temps: docència 45 min, preparació uns 15 min.",
+      "Part 2": "NORMES PER A LA PISCOLA La segona nota està escrita al full. El pot pertany a la nota anterior. Comenceu per C i dibuixeu amb els ulls tancats. Anoteu la nota i torneu a posar-lo al pot. Dibuixeu el següent full del pot de la nota que acabes de dibuixar. Atureu-vos quan hi hagi vuit notes. Posada en comú: ●Objectiu musical: l’alumne interpreta la melodia del grup i en descriu el contorn: pujar, baixar o repetir. ●Reflexió sobre la IA: un model continua amb el que era habitual en el seu material, de manera que el resultat sembla familiar.",
       "Part 3": "Pla alternatiu: Si la mateixa nota es repeteix molt, mireu el pot D: tres dels seus cinc fulls són D. Així és exactament com funciona un model. Dibuixeu una nova melodia i compara. Missatge clau El que és comú apareix amb més freqüència.",
       "Preguntes per conversar": ""
     },
@@ -3400,7 +3410,8 @@ const CATALOG = [
       "Orientacions per al docent": "Canvieu una cosa a la vegada perquè els alumnes puguin vincular el resultat amb el que s’ha canviat a l’experiment. Si la resposta no canvia, registreu-ho també. Preparació: consulteu la diapositiva de suport Abans de la lliçó i posada en comú. Eina: GenAI Teachable Machine (tm.gen-ai.fi) en un dispositiu escolar. El docent utilitza la màquina i els alumnes juguen. Gratuït, no cal iniciar sessió. (Generation AI)",
       "On encaixa": "Coneixement dels instruments i escolta del timbre. Connecta amb el treball experimental: un canvi a la vegada.",
       "La IA al servei del pensament humà": "Un model només és tan bo com les seves dades d’entrenament. Els alumnes ensenyen la màquina, la posen a prova i la corregeixen ells mateixos.",
-      "Recursos de Generation AI": "Portal oficial en anglès: https://www.gen-ai.fi/en. Segons el projecte, les eines funcionen al navegador i l’aparellament és necessari en les activitats multiusuari. Comproveu les condicions i el tractament de dades abans de fer-les servir."
+      "Recursos de Generation AI": "Portal oficial en anglès: https://www.gen-ai.fi/en. Segons el projecte, les eines funcionen al navegador i l’aparellament és necessari en les activitats multiusuari. Comproveu les condicions i el tractament de dades abans de fer-les servir.",
+      "Condicions i orientacions dels recursos": "GenAI Teachable Machine: informació del projecte https://www.gen-ai.fi/en/tools/tm i avís de privacitat https://tm.gen-ai.fi/about. Utilitzeu objectes o exemples no identificables."
     },
     "category": "Música",
     "accent": "arts",
@@ -3423,10 +3434,11 @@ const CATALOG = [
     "original": "Before the lesson and debrief",
     "level": 2,
     "fields": {
-      "Part 1": "Fitxes relacionades: MU A5 Obriu o descarregueu: GenAI Teachable Machine (tm.gen-ai.fi) en un dispositiu escolar. Preparar: acordar un jugador i un lloc davant del micròfon. Deixeu de banda 2-3 mostres de prova silencioses per a cada instrument que no s’utilitzin per a l’entrenament. Material necessari: dos instruments clarament diferents, p. tambor i kantele, glockenspiel i agitador, o ukelele i tamborí. Demostració conjunta: sí, el docent utilitza l’aparell i els alumnes juguen. Temps: docència 45 min, preparació uns 30 min.",
+      "Part 1": "Fitxes relacionades: MU A5 Obriu o descarregueu: GenAI Teachable Machine (tm.gen-ai.fi) en un dispositiu escolar. Preparació: acordar un jugador i un lloc davant del micròfon. Deixeu de banda 2-3 mostres de prova silencioses per a cada instrument que no s’utilitzin per a l’entrenament. Material necessari: dos instruments clarament diferents, p. tambor i kantele, glockenspiel i agitador, o ukelele i tamborí. Demostració conjunta: sí, el docent utilitza l’aparell i els alumnes juguen. Temps: docència 45 min, preparació uns 30 min.",
       "Part 2": "FORMACIÓ DEL MODEL Obriu GenAI Teachable Machine al navegador de l’escola i trieu el so. Permeteu el micròfon. Creeu dues classes i anomeneu-les, p. \"tambor\" i \"kantele\". Recolliu diverses mostres breus de cadascuna del mateix jugador. Només sona l’instrument, no parla. Entreneu el model i espera que acabi l’entrenament. Proveu amb mostres noves i observeu el que va endevinar el model. Els noms dels botons poden diferir. Proveu els passos en un dispositiu escolar. DESCRIPCIÓ ● Objectiu musical: l’alumne descriu la diferència de timbre entre dos instruments i toca a diferents volums. ● Coneixement de la IA: quan canvien les dades d’entrenament, la resposta del model pot canviar.",
       "Part 3": "Pla alternatiu: Si la resposta no canvia, registreu-ho també: el model ja reconeixia la reproducció tranquil·la abans de l’addició. En una ronda de seguiment, prova amb un altre jugador i canvia només això. Nota: al tauler: proveu abans - afegiu mostres tranquil·les - prova després - seguiment: un altre jugador. Missatge clau Un model és tan bo com les seves dades.",
-      "Preguntes per conversar": ""
+      "Preguntes per conversar": "",
+      "Condicions i orientacions dels recursos": "GenAI Teachable Machine: informació del projecte https://www.gen-ai.fi/en/tools/tm i avís de privacitat https://tm.gen-ai.fi/about. Utilitzeu objectes o exemples no identificables."
     },
     "category": "Material de suport",
     "accent": "transversal",
@@ -3577,7 +3589,7 @@ const CATALOG = [
       "Competències transversals a Finlàndia": "L2 Competència cultural, interacció i autoexpressió; L5 Competència TIC; L7 Participació, implicació i construcció d’un futur sostenible",
       "Activitat": "Els grups componen una melodia de quatre compassos i decideixen si donen un motiu d’un compàs al material del docent. El docent construeix un collage a partir dels motius donats amb permís. El collage és una metàfora per explorar l’ús de material fet per altres. Escolteu el collage i els grups reconeixen els seus propis motius. A continuació, es canvia el material: s’elimina o s’afegeix un motiu i es compara el nou collage amb l’antic. Finalment, discutiu en quins termes el grup deixaria que altres utilitzessin la seva melodia.",
       "Preguntes per conversar": "●Vau reconèixer el vostre propi motiu? ●Com va canviar el collage quan va canviar el material? ●En quins termes deixaries que altres utilitzessin la vostra melodia?",
-      "Orientacions per al docent": "Esmenta breument que a Finlàndia Teosto cobra drets d’explotació per als creadors musicals. No cal entrar a la legislació. Preparació: consulteu la diapositiva de suport Abans de la lliçó i posada en comú. Eina: no hi ha dispositius. La màquina és una metàfora en el joc.",
+      "Orientacions per al docent": "Esmenta breument que a Finlàndia Teosto cobra drets d’explotació per als creadors musicals. No cal entrar a la legislació. Preparació: consulteu la diapositiva de suport Abans de la lliçó i posada en comú. Material: no calen dispositius. La màquina és una metàfora en el joc.",
       "On encaixa": "Composició i discussió sobre l’autoria i els drets d’autoria. Connecta amb la importància de les dades d’entrenament.",
       "La IA al servei del pensament humà": "La IA que fa que la música aprengui de les composicions humanes i el material decideix què pot fer. L’alumne decideix en quins termes es pot utilitzar el seu treball.",
       "Contextualització a Catalunya": "A Catalunya i a l’Estat espanyol, consulteu les entitats de gestió de drets musicals, com ara SGAE (https://www.sgae.es/), i la normativa de propietat intel·lectual. Per al joc, utilitzeu melodies pròpies o de domini públic, respectant també els drets de les gravacions."
@@ -3603,7 +3615,7 @@ const CATALOG = [
     "original": "Before the lesson and debrief",
     "level": 2,
     "fields": {
-      "Part 1": "Fitxes relacionades: MU A7 Obrir o descarregar: no hi ha dispositius. Preparar: paper manuscrit o fitxes i una pissarra per construir el collage. Demaneu permís als grups abans d’incorporar un motiu al material. Material necessari: xilòfons o teclat. Demostració conjunta: sí, el docent construeix i juga el collage. Temps: docència 45 min, preparació uns 15 min.",
+      "Part 1": "Fitxes relacionades: MU A7 Obriu o descarregueu: no hi ha dispositius. Preparació: paper manuscrit o fitxes i una pissarra per construir el collage. Demaneu permís als grups abans d’incorporar un motiu al material. Material necessari: xilòfons o teclat. Demostració conjunta: sí, el docent construeix i juga el collage. Temps: docència 45 min, preparació uns 15 min.",
       "Part 2": "UN EXEMPLE DE CONDICIÓ D’ÚS \"Es pot utilitzar a l’escola si s’esmenta el nom del grup. No es pot canviar sense permís.\" El collage està construït només a partir de motius d’una barra donats amb permís. Digueu als alumnes que el collage és una metàfora. Posada en comú: ●Objectiu musical: l’alumne compon una breu melodia i reconeix el seu motiu en un nou context. ●Introspecció de la IA: quan el material canvia, el resultat canvia i els fabricants del material tenen dret a decidir com s’utilitza.",
       "Part 3": "PLA ALTERNATIU Si el collage no canvia de manera audible, elimina el motiu que més destaca i torna a escoltar. Missatge clau El fabricant decideix com s’utilitza el seu material.",
       "Preguntes per conversar": ""
@@ -3688,10 +3700,11 @@ const CATALOG = [
       "Competències transversals a Finlàndia": "L1 Pensar i aprendre a aprendre; L5 Competència TIC",
       "Activitat": "Jugueu a un joc de classificació: els alumnes mostren imatges de gats i gossos, i un \"robot humà\" (el docent o un alumne) intenta aprendre a diferenciar-los a partir dels exemples. Afegiu exemples i comproveu si millora el reconeixement. Penseu en com una màquina aprèn dels exemples de la mateixa manera, en lloc d’una regla ja feta.",
       "Preguntes per conversar": "●Com va aprendre el robot humà a diferenciar les imatges? ●Què va passar quan només hi havia uns quants exemples? ●Per què l’aprenentatge automàtic depèn dels exemples? ●I si els exemples fossin unilaterals?",
-      "Orientacions per al docent": "Feu visible el procés d’aprenentatge afegint exemples pas a pas. Destaqueu la importància de la qualitat dels exemples. Material addicional: el llibre de treball AI Unplugged per ensenyar l’aprenentatge automàtic sense ordinadors (aiunplugged.org, en anglès, gratuït). Preparació: imprimiu 20 imatges de gats i gossos, incloses algunes de dures. Eina: GenAI Teachable Machine de Generation AI (tm.gen-ai.fi): els alumnes entrenen un reconeixement d’imatges amb les seves pròpies dades i veuen com la quantitat i la qualitat de les dades afecten el resultat. Eina gratuïta. Segons Generation AI, el processament es fa al navegador; els serveis multiusuari requereixen l’aparellament de dispositius. Comproveu les condicions d’ús i no hi introduïu dades personals. (Generation AI, gen-ai.fi)",
+      "Orientacions per al docent": "Feu visible el procés d’aprenentatge afegint exemples pas a pas. Destaqueu la importància de la qualitat dels exemples. Material addicional: el llibre de treball AI Unplugged per ensenyar l’aprenentatge automàtic sense ordinadors (www.aiunplugged.org, en anglès, gratuït). Preparació: imprimiu 20 imatges de gats i gossos, incloses algunes de dures. Eina: GenAI Teachable Machine de Generation AI (tm.gen-ai.fi): els alumnes entrenen un reconeixement d’imatges amb les seves pròpies dades i veuen com la quantitat i la qualitat de les dades afecten el resultat. Eina gratuïta. Segons Generation AI, el processament es fa al navegador; els serveis multiusuari requereixen l’aparellament de dispositius. Comproveu les condicions d’ús i no hi introduïu dades personals. (Generation AI, gen-ai.fi)",
       "On encaixa": "Es pot incorporar al treball del principi de l’aprenentatge automàtic i del funcionament de les TIC. Il·lustra l’aprenentatge sense dispositius.",
       "La IA al servei del pensament humà": "L’aprenentatge automàtic es basa en l’aprenentatge d’exemples, no en una instrucció ja feta. L’alumne entén que el que aprèn la màquina depèn dels exemples que se li donin, dels quals l’ésser humà és responsable.",
-      "Recursos de Generation AI": "Portal oficial en anglès: https://www.gen-ai.fi/en. Segons el projecte, les eines funcionen al navegador i l’aparellament és necessari en les activitats multiusuari. Comproveu les condicions i el tractament de dades abans de fer-les servir."
+      "Recursos de Generation AI": "Portal oficial en anglès: https://www.gen-ai.fi/en. Segons el projecte, les eines funcionen al navegador i l’aparellament és necessari en les activitats multiusuari. Comproveu les condicions i el tractament de dades abans de fer-les servir.",
+      "Condicions i orientacions dels recursos": "GenAI Teachable Machine: informació del projecte https://www.gen-ai.fi/en/tools/tm i avís de privacitat https://tm.gen-ai.fi/about. Utilitzeu objectes o exemples no identificables."
     },
     "category": "Tecnologia i programació",
     "accent": "stem",
@@ -3727,7 +3740,8 @@ const CATALOG = [
       "Orientacions per al docent": "Deixeu que l’alumnat provi diferents nombres d’exemples. Destaqueu la importància de dades variades per a la precisió del reconeixement. Preparació: Trieu 2-3 objectes per ensenyar (un llapis, una goma d’esborrar, unes tisores). Un dispositiu per parella. Consulteu les diapositiva de suport sobre les eines de Generation AI. Posada en comú: proveu un objecte que la màquina no ha vist. Què respon? Eina: utilitzeu el servei GenAI Teachable Machine del projecte Generation AI, que il·lustra l’aprenentatge automàtic. A primària el treball es fa sota la direcció del docent.",
       "On encaixa": "Es pot incorporar al treball de l’aprenentatge automàtic i de com funcionen les TIC. Il·lustra l’aprenentatge a la pràctica.",
       "La IA al servei del pensament humà": "L’alumne veu concretament que la màquina aprèn dels exemples que li donen. L’alumne entén que és el docent de la màquina i és responsable de la qualitat de les dades.",
-      "Recursos de Generation AI": "Portal oficial en anglès: https://www.gen-ai.fi/en. Segons el projecte, les eines funcionen al navegador i l’aparellament és necessari en les activitats multiusuari. Comproveu les condicions i el tractament de dades abans de fer-les servir."
+      "Recursos de Generation AI": "Portal oficial en anglès: https://www.gen-ai.fi/en. Segons el projecte, les eines funcionen al navegador i l’aparellament és necessari en les activitats multiusuari. Comproveu les condicions i el tractament de dades abans de fer-les servir.",
+      "Condicions i orientacions dels recursos": "GenAI Teachable Machine: informació del projecte https://www.gen-ai.fi/en/tools/tm i avís de privacitat https://tm.gen-ai.fi/about. Utilitzeu objectes o exemples no identificables."
     },
     "category": "Tecnologia i programació",
     "accent": "stem",
@@ -3756,7 +3770,7 @@ const CATALOG = [
       "Objectiu d’aprenentatge": "El judici ètic pertany als humans, no a una màquina",
       "Durada": "20–30 min (debat/activitat)",
       "Què es pot observar o avaluar": "L’alumne justifica les seves decisions i quan s’utilitza la IA i quan no (objectiu: el judici ètic pertany als humans, no a una màquina)",
-      "Currículum finlandès (OPS)": "Religió, 3r-6è: S3 Una bona vida; Ètica, graus 3-6: S3 Fonaments de la convivència",
+      "Currículum finlandès (OPS)": "Religió, 3r-6è: S3 Una bona vida; Ètica, cursos 3–6: S3 Fonaments de la convivència",
       "Competències transversals a Finlàndia": "L1 Pensar i aprendre a aprendre; L7 Participació, implicació i construcció d’un futur sostenible",
       "Activitat": "Els alumnes consideren situacions ètiques en què pensen què és correcte i malament. Discutiu que una màquina pot dir el que la gent ha pensat, però que ella mateixa no sap què és correcte i no té consciència. Els alumnes justifiquen les seves pròpies opinions.",
       "Preguntes per conversar": "●Què seria correcte en aquesta situació? ●Pot una màquina saber què és correcte? ●En què basa la màquina la seva resposta? ●Qui decideix com actues?",
@@ -3789,11 +3803,11 @@ const CATALOG = [
       "Objectiu d’aprenentatge": "Honestedat i autoria quan una màquina ajuda",
       "Durada": "30-45 min, preparació uns 5 min",
       "Què es pot observar o avaluar": "L’alumne justifica per una història si l’acció va ser honesta i suggereix com s’explica l’ajuda de la màquina.",
-      "Currículum finlandès (OPS)": "Religió, 3r-6è: S3 Una bona vida; Ètica, graus 3-6: S3 Fonaments de la convivència",
+      "Currículum finlandès (OPS)": "Religió, 3r-6è: S3 Una bona vida; Ètica, cursos 3–6: S3 Fonaments de la convivència",
       "Competències transversals a Finlàndia": "L1 Pensar i aprendre a aprendre; L2 Competència cultural, interacció i autoexpressió; L7 Participació, implicació i construcció d’un futur sostenible",
       "Activitat": "Els grups reben quatre cartes de contes: l’Aino demana a la màquina que escrigui el seu diari, l’Eetu tradueix els deures d’anglès amb un traductor, la Liisa demana idees a la màquina i escriu la història ella mateixa, i l’Otto deixa que la màquina faci una targeta del Dia de la Mare i diu que l’ha fet ell mateix. El grup col·loca les cartes en una línia de just a injust i justifica l’ordre. Finalment, la classe formula tres regles per a un ús honest de la IA.",
       "Preguntes per conversar": "●Quan l’ajuda de la màquina és com l’ajuda d’un amic? ●Heu de dir si la màquina us ha ajudat? ●Què podia dir l’Otto?",
-      "Orientacions per al docent": "Les històries s’inventen i no es culpa a ningú. Les regles es poden afegir a les regles d’IA de la classe. Preparació: consulteu la diapositiva de suport Story cards i la línia. Eina: no hi ha dispositius. Cartes de contes i una línia a terra o a la pissarra.",
+      "Orientacions per al docent": "Les històries s’inventen i no es culpa a ningú. Les regles es poden afegir a les regles d’IA de la classe. Preparació: consulteu la diapositiva de suport Story cards i la línia. Material: no calen dispositius. Cartes de contes i una línia a terra o a la pissarra.",
       "On encaixa": "Ètica i reflexió sobre el bé i el mal. Enllaços a les regles d’IA de classe.",
       "La IA al servei del pensament humà": "Quan dic on ha ajudat la màquina, els altres poden confiar en mi. L’honestedat també cobreix l’ajuda de la màquina."
     },
@@ -3818,7 +3832,7 @@ const CATALOG = [
     "original": "Story cards and line",
     "level": 2,
     "fields": {
-      "Part 1": "Fitxes relacionades: UE A2 Obrir o descarregar: no hi ha dispositius. Preparar: imprimeix les quatre fitxes del conte per als grups. Material necessari: targetes de contes, cinta adhesiva per a la línia. Demostració conjunta: sí, el docent llegeix la història de l’Aino en veu alta. Temps: 30–45 min, preparació uns 5 min.",
+      "Part 1": "Fitxes relacionades: UE A2 Obriu o descarregueu: no hi ha dispositius. Preparació: imprimeix les quatre fitxes del conte per als grups. Material necessari: targetes de contes, cinta adhesiva per a la línia. Demostració conjunta: sí, el docent llegeix la història de l’Aino en veu alta. Temps: 30–45 min, preparació uns 5 min.",
       "Part 2": "TARGETES DEL CONTE 1. L’Aino demana a la màquina que escrigui el seu diari perquè no la molesta. 2. L’Eetu tradueix els deures d’anglès amb un traductor i els lliura tal com està. 3. La Liisa demana a la màquina idees de contes, en tria una i escriu la història ella mateixa. 4. L’Otto deixa que la màquina faci una targeta del Dia de la Mare i diu que l’ha fet ell mateix. Línia: just - una mica just - no just. Posada en comú: ●Objectiu: l’alumne justifica quan l’ajuda de la màquina és honesta i com explicar-ho. ●Introspecció de la IA: una màquina pot ajudar, però el fabricant explica què han fet ells mateixos.",
       "Part 3": "Pla alternatiu: Si s’acaba el temps, aneu junts per les cartes 3 i 4. Missatge clau dic on ha ajudat la màquina.",
       "Preguntes per conversar": ""
@@ -3868,14 +3882,14 @@ const CATALOG = [
       "Objectiu d’aprenentatge": "Comprovació d’una traducció i valoració de les pròpies habilitats lingüístiques",
       "Durada": "1 lliçó (45 min)",
       "Què es pot observar o avaluar": "L’alumne troba un error en la traducció o confirma que és correcta utilitzant les seves pròpies habilitats lingüístiques.",
-      "Currículum finlandès (OPS)": "Idioma A1, graus 3-6: S2 Habilitats d’aprenentatge de llengües; S3 Evolució de la competència lingüística, habilitats d’interpretació de textos",
+      "Currículum finlandès (OPS)": "Idioma A1, cursos 3–6: S2 Habilitats d’aprenentatge de llengües; S3 Evolució de la competència lingüística, habilitats d’interpretació de textos",
       "Competències transversals a Finlàndia": "L1 Pensar i aprendre a aprendre; L4 Multialfabetització",
       "Activitat": "Sota la guia del docent, proveu com una màquina tradueix frases curtes i observeu que la traducció pot anar de manera estranya o incorrecta. Els alumnes comparen la traducció de la màquina amb el que ells mateixos coneixen i observen que les seves pròpies habilitats lingüístiques creixen amb la pràctica, no a través d’una màquina.",
       "Preguntes per conversar": "●La màquina s’ha traduït correctament? ●Què va fallar? ●Podeu dir-ho vosaltres mateixos d’una altra manera? ●Per què val la pena practicar-se?",
-      "Orientacions per al docent": "Utilitzeu frases curtes i familiars. Destaqueu la importància de practicar-te. Preparació: tradueix 5 frases per endavant, 2 d’elles modismes (p. ex., creua els dits!). Si la traducció és correcta, pregunteu: com la comprovaríeu sense màquina? Consell: el docent prepara o realitza la part d’IA amb el servei de text duck.ai. A primària els alumnes no fan servir ells mateixos una IA de text.",
+      "Orientacions per al docent": "Utilitzeu frases curtes i familiars. Destaqueu la importància de practicar-te. Preparació: tradueix 5 frases per endavant, 2 d’elles modismes (p. ex., creua els dits!). Si la traducció és correcta, pregunteu: com la comprovaríeu sense màquina? Orientació: el docent prepara o fa la demostració amb IA amb el servei de text duck.ai. A primària els alumnes no fan servir ells mateixos una eina d’IA generativa de text.",
       "On encaixa": "Treballa amb l’ensenyament d’iniciació de llengües estrangeres. Connecta amb la pràctica del vocabulari i de les habilitats lingüístiques pròpies.",
       "La IA al servei del pensament humà": "Una màquina pot ajudar a traduir, però l’aprenentatge passa amb la pràctica. L’alumne verifica la traducció i confia en la seva pròpia habilitat.",
-      "Condicions d’ús de Duck.ai": "Duck.ai està destinat exclusivament a persones de 18 anys o més. Si l’alumnat no compleix aquesta condició, prepareu una demostració docent o utilitzeu una alternativa autoritzada pel centre. Condicions i privadesa: https://duckduckgo.com/duckai/privacy-terms."
+      "Condicions d’ús de Duck.ai": "Duck.ai està destinat a persones de 18 anys o més. Les persones menors de 18 anys només el poden fer servir sota la supervisió dels pares o tutors legals, segons les condicions del servei. Aquesta excepció no equival a la supervisió docent. En el context escolar, prioritzeu una demostració del docent o una eina institucional autoritzada. No hi introduïu dades personals. Condicions i privacitat: https://duckduckgo.com/duckai/privacy-terms."
     },
     "category": "Llengües estrangeres",
     "accent": "llengues",
@@ -3902,13 +3916,14 @@ const CATALOG = [
       "Objectiu d’aprenentatge": "La comunicació oral, la pronunciació, la idea bàsica del reconeixement de la parla",
       "Durada": "20-30 min, preparació uns 10 min",
       "Què es pot observar o avaluar": "L’alumne diu una paraula perquè un company entengui i expliqui per què la màquina pot escoltar malament.",
-      "Currículum finlandès (OPS)": "Llengua A1, graus 1–2: S2 Habilitats d’aprenentatge de llengües; S3 Desenvolupar la competència lingüística (interacció i pronunciació)",
+      "Currículum finlandès (OPS)": "Llengua A1, cursos 1–2: S2 Habilitats d’aprenentatge de llengües; S3 Desenvolupar la competència lingüística (interacció i pronunciació)",
       "Competències transversals a Finlàndia": "L2 Competència cultural, interacció i autoexpressió; L4 Multialfabetització; L5 Competència TIC",
       "Activitat": "El docent obre un traductor web (per exemple, Google Translate) a la pantalla de l’aula i tria l’idioma de destinació. Els alumnes diuen per torn una paraula o frase coneguda (per exemple, poma, m’agraden els gats) i el docent prem el botó del micròfon. Mirem junts el que va escriure la màquina. Quan la màquina escolta malament, tornem a intentar-ho més lentament i comparem: ho va entendre un company de seguida? Finalment, premem el botó de l’altaveu, i els alumnes repeteixen la pronunciació de la màquina i la comparen amb la del docent.",
       "Preguntes per conversar": "●Per què la màquina va escoltar malament? ●Us ha entès algun company? ●Què més, a més del so, ajuda a una persona a entendre Què voleu dir?",
-      "Orientacions per al docent": "Subratlleu que l’error de la màquina no vol dir que l’alumne hagi parlat malament: la màquina endevina, i els seus exemples contenen més d’alguns accents. Sense dispositiu, el docent juga una màquina que escriu a la pissarra només el que ha sentit. Preparació: consulteu la diapositiva de suport Targetes Word i els botons del traductor. Consell eina: un traductor web a la pantalla de l’aula: només els botons del micròfon i de l’altaveu, sense inici de sessió ni configuració. No es diu cap nom al micròfon; el docent també pot repetir la paraula de l’alumne.",
+      "Orientacions per al docent": "Subratlleu que l’error de la màquina no vol dir que l’alumne hagi parlat malament: la màquina endevina, i els seus exemples contenen més d’alguns accents. Sense dispositiu, el docent juga una màquina que escriu a la pissarra només el que ha sentit. Preparació: consulteu la diapositiva de suport Targetes Word i els botons del traductor. Eina suggerida: un traductor web a la pantalla de l’aula: només els botons del micròfon i de l’altaveu, sense inici de sessió ni configuració. No es diu cap nom al micròfon; el docent també pot repetir la paraula de l’alumne.",
       "On encaixa": "Practicar la pronunciació i les habilitats orals en qualsevol llengua A1.",
-      "La IA al servei del pensament humà": "La màquina endevina paraules a partir dels sons. L’alumne nota que la gent també entén per expressions, gestos i la situació."
+      "La IA al servei del pensament humà": "La màquina endevina paraules a partir dels sons. L’alumne nota que la gent també entén per expressions, gestos i la situació.",
+      "Condicions i orientacions dels recursos": "Google: condicions https://policies.google.com/terms i privacitat https://policies.google.com/privacy. A l’Estat espanyol, l’edat mínima per gestionar un compte personal de Google és de 14 anys; els comptes educatius poden tenir condicions diferents (https://support.google.com/accounts/answer/1350409). No pengeu imatges identificables de l’alumnat."
     },
     "category": "Llengües estrangeres",
     "accent": "llengues",
@@ -3932,9 +3947,10 @@ const CATALOG = [
     "level": 2,
     "fields": {
       "Part 1": "Fitxes relacionades: KIE A2 Obriu o descarregueu: un traductor web a la pantalla de l’aula (p. ex., Google Translate). Prepareu-vos: trieu l’idioma de destinació i prova els botons del micròfon i de l’altaveu una vegada. Material necessari: fitxes de deu paraules per a la pissarra. Demostració conjunta: sí, el docent prem els botons i mostra el text. Temps: 20-30 min, preparació uns 10 min.",
-      "Part 2": "CARTES DE PARAULES poma, gat, gos, vermell, blau, pilota, casa, escola, amic, feliç Oracions: M’agraden els gats. El meu nom és... (un nom inventat, no el vostre). Micròfon: la màquina escriu el que endevina que ha sentit. Altaveu: la màquina diu la paraula. Repetiu-ho i compareu amb el docent. Posada en comú: ●Objectiu: l’alumne diu paraules conegudes amb claredat i escolta un model. ●Insight AI: la màquina endevina paraules a partir dels sons i no entén la situació.",
+      "Part 2": "CARTES DE PARAULES poma, gat, gos, vermell, blau, pilota, casa, escola, amic, feliç Oracions: M’agraden els gats. El meu nom és... (un nom inventat, no el vostre). Micròfon: la màquina escriu el que endevina que ha sentit. Altaveu: la màquina diu la paraula. Repetiu-ho i compareu amb el docent. Posada en comú: ●Objectiu: l’alumne diu paraules conegudes amb claredat i escolta un model. ●Reflexió sobre la IA: la màquina endevina paraules a partir dels sons i no entén la situació.",
       "Part 3": "Pla alternatiu: Sense dispositiu: el docent és la màquina. Escriuen a la pissarra exactament el que han sentit, incloses les paraules mal escoltades, i diuen les paraules amb una \"veu de robot\". Missatge clau La màquina endevina, una persona entén.",
-      "Preguntes per conversar": ""
+      "Preguntes per conversar": "",
+      "Condicions i orientacions dels recursos": "Google: condicions https://policies.google.com/terms i privacitat https://policies.google.com/privacy. A l’Estat espanyol, l’edat mínima per gestionar un compte personal de Google és de 14 anys; els comptes educatius poden tenir condicions diferents (https://support.google.com/accounts/answer/1350409). No pengeu imatges identificables de l’alumnat."
     },
     "category": "Material de suport",
     "accent": "transversal",
@@ -3985,7 +4001,7 @@ const CATALOG = [
       "Competències transversals a Finlàndia": "L2 Competència cultural, interacció i autoexpressió; L4 Multialfabetització",
       "Activitat": "El docent ha utilitzat un traductor automàtic per traduir les peticions i salutacions quotidianes de la llengua pròpia dels alumnes (p. ex., Dóna’m aigua. Gaudeix del teu àpat! Hola, sóc Aino). Per parelles, els alumnes examinen les traduccions: l’expressió és educada, s’adapta a la situació i això és el que la gent diu en la llengua d’arribada? La parella arregla una traducció i representa la situació com un joc de rol. Finalment, la classe recull una llista de cortesia amb la versió de la màquina i la de la gent.",
       "Preguntes per conversar": "●Com sonaria la traducció automàtica al país de destinació? ●Què no sabia la màquina de la situació? ●On heu comprovat la vostra pròpia versió?",
-      "Orientacions per al docent": "Comproveu les traduccions abans de la lliçó, perquè la sortida del traductor canvia. Un bon exemple és l’imperatiu: una sol·licitud directa sovint es tradueix com a Dona aigua, encara que la forma educada és Could I have some water, please? Preparació: consulteu la diapositiva de suport Targetes de frases i traduccions. Eina: un traductor automàtic al dispositiu del docent abans de la lliçó; impressions o projecció a la lliçó. Treballeu en l’idioma A1 de la classe.",
+      "Orientacions per al docent": "Comproveu les traduccions abans de la lliçó, perquè el resultat del traductor canvia. Un bon exemple és l’imperatiu: una sol·licitud directa sovint es tradueix com a Dona aigua, encara que la forma educada és Could I have some water, please? Preparació: consulteu la diapositiva de suport Targetes de frases i traduccions. Eina: un traductor automàtic al dispositiu del docent abans de la lliçó; impressions o projecció a la lliçó. Treballeu en l’idioma A1 de la classe.",
       "On encaixa": "Ensenyar educació, salutacions i diferències culturals. Complementa la targeta KIE A1.",
       "La IA al servei del pensament humà": "Una màquina tradueix paraules, però la gent sap parlar en una situació. L’alumne verifica el to de la traducció i tria una expressió adequada."
     },
@@ -4010,7 +4026,7 @@ const CATALOG = [
     "original": "Phrase cards and translations",
     "level": 2,
     "fields": {
-      "Part 1": "Fitxes relacionades: KIE A3 Obriu o descarregueu: un traductor automàtic al dispositiu del docent abans de la lliçó. Preparar: tradueix cinc frases i escriu els resultats en un fullet. Material necessari: un llibre de text o diccionari per comprovar. Demostració conjunta: sí, el docent mostra una traducció i pregunta si és educada. Temps: 45 min, preparació uns 15 min.",
+      "Part 1": "Fitxes relacionades: KIE A3 Obriu o descarregueu: un traductor automàtic al dispositiu del docent abans de la lliçó. Preparació: tradueix cinc frases i escriu els resultats en un fullet. Material necessari: un llibre de text o diccionari per comprovar. Demostració conjunta: sí, el docent mostra una traducció i pregunta si és educada. Temps: 45 min, preparació uns 15 min.",
       "Part 2": "TARGETES DE FRASES Dóna’m aigua. (en un restaurant) Gaudeix del teu àpat! (a la taula) Hola, sóc l’Aino. (a un professor d’una escola nova) On és el lavabo? (en una botiga) No, gràcies. (quan se li ofereix alguna cosa) La parella assenyala: educat? s’adapta a la situació? versió fixa. Posada en comú: ●Objectiu: l’alumne utilitza expressions educades que s’adapten a la situació. ●Introspecció de la IA: la màquina tradueix paraules, però el to i la situació es deixen a les persones.",
       "Part 3": "Pla alternatiu: Si totes les traduccions de la màquina són bones, pregunta: com li diries el mateix a un amic i al director? Missatge clau El to forma part del llenguatge.",
       "Preguntes per conversar": ""
@@ -4091,7 +4107,7 @@ const CATALOG = [
     "level": 2,
     "fields": {
       "Part 1": "Fitxes relacionades: KIE A4 Obriu o descarregueu: un traductor web (botó d’altaveu) i dues mostres d’escolta breus. Preparació: escolliu mostres de 30 segons d’un parlant finlandès-suec i un parlant suec-suec. Material necessari: altaveus. Demostració conjunta: sí, el docent deixa que la màquina llegeixi la seva pròpia introducció. Temps: 45 min, preparació uns 20 min.",
-      "Part 2": "INTRODUCCIÓ DEL MODEL Hej! Jag heter Aino. Jag är tolv år. Jag bor i Jyväskylä. Jag tycker om futbolí. Escolteu: com diu la màquina les paraules sju, kör i tjugo? Compareu: la màquina, un parlant finlandès-suec, un parlant suec-suec. El suec és una de les dues llengües nacionals de Finlàndia; al voltant del 5% de les persones a Finlàndia la parlen com a llengua materna. Posada en comú: ●Objectiu: l’alumne es presenta en suec i escolta les diferències de pronunciació. ●Insight AI: la màquina parla l’idioma més comú en el seu material.",
+      "Part 2": "INTRODUCCIÓ DEL MODEL Hej! Jag heter Aino. Jag är tolv år. Jag bor i Jyväskylä. Jag tycker om futbolí. Escolteu: com diu la màquina les paraules sju, kör i tjugo? Compareu: la màquina, un parlant finlandès-suec, un parlant suec-suec. El suec és una de les dues llengües nacionals de Finlàndia; al voltant del 5% de les persones a Finlàndia la parlen com a llengua materna. Posada en comú: ●Objectiu: l’alumne es presenta en suec i escolta les diferències de pronunciació. ●Reflexió sobre la IA: la màquina parla l’idioma més comú en el seu material.",
       "Part 3": "PLA ALTERNATIU Sense la màquina: compareu dos altaveus humans i discutiu quina veu seria més probable que s’escollia per a una màquina i per què. Recordeu també les veus quotidianes de les màquines, com ara un navegador per satèl·lit. Missatge clau Finlàndia El suec és autèntic suec.",
       "Preguntes per conversar": ""
     },
@@ -4202,7 +4218,7 @@ const CATALOG = [
     "original": "Pose cards and test table",
     "level": 2,
     "fields": {
-      "Part 1": "Fitxes relacionades: LI A2 Obrir o descarregar: Teachable Machine: pose project. Prepareu-vos: proveu el model de pose amb antelació i imprimiu les targetes de pose. Material necessari: portàtil, càmera, projector, espai lliure. Demostració conjunta: sí, el docent guarda els primers exemples. Temps: 45 min, preparació uns 15 min.",
+      "Part 1": "Fitxes relacionades: LI A2 Obriu o descarregueu: Teachable Machine: pose project. Prepareu-vos: proveu el model de pose amb antelació i imprimiu les targetes de pose. Material necessari: portàtil, càmera, projector, espai lliure. Demostració conjunta: sí, el docent guarda els primers exemples. Temps: 45 min, preparació uns 15 min.",
       "Part 2": "POSSES I PROVA Postura 1: dempeus sobre una cama, els braços cap als costats. Poseu 2: agazon, braços cap endavant. Poseu 3: braços amunt, de puntetes. Taula de prova: qui - posa - la va reconèixer la màquina - confiança %. Primers exemples de dos alumnes, després de sis. Posada en comú: ●Objectiu: l’alumne prova el reconeixement de la màquina i explica per què importa el nombre i la varietat d’exemples. ●Introspecció de la IA: una màquina reconeix millor els que s’assemblen als exemples que ha vist.",
       "Part 3": "PLA DE SEGURITZACIÓ Màquina humana: un alumne aprèn les poses de només dos companys (sense paraules) i després intenta reconèixer les poses dels altres. Missatge clau La màquina aprèn dels exemples, el cos sent el moviment.",
       "Preguntes per conversar": ""
@@ -4254,10 +4270,10 @@ const CATALOG = [
       "Competències transversals a Finlàndia": "L1, L5",
       "Activitat": "El docent mostra que una màquina pot produir imatges, sons i text. Investigueu junts que diferents IA poden fer coses diferents: una dibuixa, una altra escriu, una tercera fa so. Els alumnes agrupen exemples segons el que pot fer cada màquina.",
       "Preguntes per conversar": "●Què pot fer aquesta màquina? ●La mateixa màquina pot fer-ho tot? ●Quina màquina fa imatges, quina fa text? ●Què no pot fer una màquina?",
-      "Orientacions per al docent": "Mostreu exemples concrets de diferents sortides. Mantingueu la demostració curta i viva. Preparació: preparar tres sortides sobre el mateix tema amb tres eines (per exemple, una imatge, un fragment d’una cançó i un poema sobre un ninot de neu). Consulteu les eines d’IA per a diapositives de material per al professor. Suggeriment: el docent prepara o realitza la part d’IA amb antelació amb el servei de text duck.ai. A primària els alumnes no fan servir ells mateixos una IA de text.",
+      "Orientacions per al docent": "Mostreu exemples concrets de diferents sortides. Mantingueu la demostració curta i viva. Preparació: preparar tres sortides sobre el mateix tema amb tres eines (per exemple, una imatge, un fragment d’una cançó i un poema sobre un ninot de neu). Consulteu les eines d’IA per a diapositives de material per al professor. Suggeriment: el docent prepara o realitza la part d’IA amb antelació amb el servei de text duck.ai. A primària els alumnes no fan servir ells mateixos una eina d’IA generativa de text.",
       "On encaixa": "Es pot incorporar al treball de com funciona la IA a l’educació primària. Connecta amb el coneixement de la tecnologia quotidiana.",
       "La IA al servei del pensament humà": "L’infant aprèn que una màquina pot produir coses diferents i que diferents màquines poden fer coses diferents. L’infant comença a entendre per a què serveix una màquina i què no.",
-      "Condicions d’ús de Duck.ai": "Duck.ai està destinat exclusivament a persones de 18 anys o més. Si l’alumnat no compleix aquesta condició, prepareu una demostració docent o utilitzeu una alternativa autoritzada pel centre. Condicions i privadesa: https://duckduckgo.com/duckai/privacy-terms."
+      "Condicions d’ús de Duck.ai": "Duck.ai està destinat a persones de 18 anys o més. Les persones menors de 18 anys només el poden fer servir sota la supervisió dels pares o tutors legals, segons les condicions del servei. Aquesta excepció no equival a la supervisió docent. En el context escolar, prioritzeu una demostració del docent o una eina institucional autoritzada. No hi introduïu dades personals. Condicions i privacitat: https://duckduckgo.com/duckai/privacy-terms."
     },
     "category": "Treball transversal",
     "accent": "transversal",
@@ -4279,11 +4295,11 @@ const CATALOG = [
     "original": "AI tools for the teacher",
     "level": 2,
     "fields": {
-      "Part 1": "Fitxes relacionades: PY 1, PY 2, PY 10, PY 12 Eines: Per a text, p. duck.ai (per a persones de 18 anys o més). Per a imatges i so, una IA d’imatge o de so aprovada per l’escola. El docent l’utilitza; els alumnes fan propostes. Per avançat: feu tres sortides sobre el mateix tema i deseu-les com a còpia de seguretat. Temps: Preparació uns 20 min.",
+      "Part 1": "Fitxes relacionades: PY 1, PY 2, PY 10, PY 12 Eines: Per a text, p. duck.ai (destinat a persones adultes). Per a imatges i so, una IA d’imatge o de so aprovada per l’escola. El docent l’utilitza; els alumnes fan propostes. Per avançat: feu tres sortides sobre el mateix tema i deseu-les com a còpia de seguretat. Temps de preparació: uns 20 min.",
       "Part 2": "TRES SORTIDES SOBRE UN TEMA Imatge: Dibuixeu un ninot de neu amb un nas de pastanaga i una bufanda blava. Text: Escriviu un poema de quatre versos sobre un ninot de neu per a nens de 7 anys. So: feu una breu cançó feliç sobre un ninot de neu. Diferència entre llengües (AP 12): demaneu la mateixa història de tres frases en finès i en sami del nord. Posada en comú: ●Què podria fer cada màquina? Què no podia fer? ●El docent decideix quan s’utilitza la màquina.",
-      "Part 3": "Pla alternatiu: Si una eina no funciona, mostreu una sortida desada. Nota: No hi ha noms, imatges o veus dels alumnes al servei. Missatge clau Les diferents IA poden fer coses diferents, i cap pot fer-ho tot.",
+      "Part 3": "Pla alternatiu: Si una eina no funciona, mostreu un resultat desada. Nota: No hi ha noms, imatges o veus dels alumnes al servei. Missatge clau Les diferents IA poden fer coses diferents, i cap pot fer-ho tot.",
       "Preguntes per conversar": "",
-      "Condicions d’ús": "Duck.ai només està destinat a persones de 18 anys o més. El docent ha de preparar les demostracions si l’alumnat no compleix les condicions. https://duckduckgo.com/duckai/privacy-terms"
+      "Condicions d’ús de Duck.ai": "Duck.ai està destinat a persones de 18 anys o més. Les persones menors de 18 anys només el poden fer servir sota la supervisió dels pares o tutors legals, segons les condicions del servei. Aquesta excepció no equival a la supervisió docent. En el context escolar, prioritzeu una demostració del docent o una eina institucional autoritzada. No hi introduïu dades personals. Condicions i privacitat: https://duckduckgo.com/duckai/privacy-terms."
     },
     "category": "Material de suport",
     "accent": "transversal",
@@ -4316,10 +4332,10 @@ const CATALOG = [
       "Competències transversals a Finlàndia": "L1, L2",
       "Activitat": "Els alumnes practiquen dient clarament quin tipus d’il·lustració o història els agradaria, per exemple en una tasca de dibuix, encara que ells mateixos no utilitzin la IA. El docent realitza la petició. També feu una tasca compartida amb un company en què la màquina ajudi, i digueu què es va desitjar.",
       "Preguntes per conversar": "●Quina imatge o història us agradaria? ●Com ho dieu clarament? ●Què vau demanar junts tu i la vostra parella? ●Ha sortit com volies?",
-      "Orientacions per al docent": "Destaqueu la descripció clara. El docent fa les peticions, no els alumnes. Fomenteu el treball per parelles. Preparació: proveu l’eina amb antelació i limiteu les sol·licituds a imatges o històries curtes. Les parelles estan d’acord en un desig compartit. Consulteu les eines d’IA per a diapositives de material per al professor. Suggeriment: el docent prepara o realitza la part d’IA amb antelació amb el servei de text duck.ai. A primària els alumnes no fan servir ells mateixos una IA de text.",
+      "Orientacions per al docent": "Destaqueu la descripció clara. El docent fa les peticions, no els alumnes. Fomenteu el treball per parelles. Preparació: proveu l’eina amb antelació i limiteu les sol·licituds a imatges o històries curtes. Les parelles estan d’acord en un desig compartit. Consulteu les eines d’IA per a diapositives de material per al professor. Suggeriment: el docent prepara o realitza la part d’IA amb antelació amb el servei de text duck.ai. A primària els alumnes no fan servir ells mateixos una eina d’IA generativa de text.",
       "On encaixa": "Es pot incorporar al treball de l’expressió i la interacció a l’educació primària. Connecta amb la formulació d’una sol·licitud i amb el treball conjunt.",
       "La IA al servei del pensament humà": "L’infant practica expressant el seu desig amb claredat, que és la base per dirigir una màquina. L’ésser humà diu el que vol i la màquina porta a terme la petició.",
-      "Condicions d’ús de Duck.ai": "Duck.ai està destinat exclusivament a persones de 18 anys o més. Si l’alumnat no compleix aquesta condició, prepareu una demostració docent o utilitzeu una alternativa autoritzada pel centre. Condicions i privadesa: https://duckduckgo.com/duckai/privacy-terms."
+      "Condicions d’ús de Duck.ai": "Duck.ai està destinat a persones de 18 anys o més. Les persones menors de 18 anys només el poden fer servir sota la supervisió dels pares o tutors legals, segons les condicions del servei. Aquesta excepció no equival a la supervisió docent. En el context escolar, prioritzeu una demostració del docent o una eina institucional autoritzada. No hi introduïu dades personals. Condicions i privacitat: https://duckduckgo.com/duckai/privacy-terms."
     },
     "category": "Treball transversal",
     "accent": "transversal",
@@ -4349,14 +4365,14 @@ const CATALOG = [
     "fields": {
       "Objectiu d’aprenentatge": "Observant que la màquina pot cometre errors; preguntant d’on ve una imatge",
       "Durada": "1 lliçó (45 min)",
-      "Què es pot observar o avaluar": "L’alumne diu què va fallar a la sortida de la màquina i pregunta qui va fer la imatge. Competència transversal: L1 Pensar i aprendre a aprendre; L4 Multialfabetització; L5 Competència TIC",
+      "Què es pot observar o avaluar": "L’alumne diu què va fallar a el resultat de la màquina i pregunta qui va fer la imatge. Competència transversal: L1 Pensar i aprendre a aprendre; L4 Multialfabetització; L5 Competència TIC",
       "Competències transversals a Finlàndia": "L1, L4, L5",
       "Activitat": "El docent mostra exemples en què la màquina s’equivoca o fa alguna cosa estranya. Observeu junts que la màquina pot cometre errors, que una imatge feta per una màquina no pot mostrar si alguna cosa ha passat realment i que la màquina no ho sap tot. Sota la guia del docent, observeu que no sempre podeu saber a partir d’una imatge si la va dibuixar un ésser humà o la va fer una màquina, i practiqueu preguntant qui la va fer i d’on és.",
       "Preguntes per conversar": "●Què va fallar en el que va fer la màquina? ●La imatge de la màquina és una fotografia real o feta? ●Què no sap la màquina? ●Sempre es pot dir per una imatge qui l’ha fet?",
-      "Orientacions per al docent": "Trieu exemples clars d’errors i d’imatges fetes a màquina. Mantingueu l’enfocament ple de meravelles. Preparació: Feu les imatges i respostes defectuoses amb antelació, i inclou una foto i una imatge de màquina del mateix tema. Vegeu la diapositiva de suport Les indicacions d’imatge que solen sortir malament. Posada en comú: poseu-vos d’acord en una pregunta que sempre es fa: qui va fer això? D’on és? Suggeriment: el docent prepara o realitza la part d’IA amb antelació amb el servei de text duck.ai. A primària els alumnes no fan servir ells mateixos una IA de text.",
+      "Orientacions per al docent": "Trieu exemples clars d’errors i d’imatges fetes a màquina. Mantingueu l’enfocament ple de meravelles. Preparació: Feu les imatges i respostes defectuoses amb antelació, i inclou una foto i una imatge de màquina del mateix tema. Consulteu la diapositiva de suport Les indicacions d’imatge que solen sortir malament. Posada en comú: poseu-vos d’acord en una pregunta que sempre es fa: qui va fer això? D’on és? Suggeriment: el docent prepara o realitza la part d’IA amb antelació amb el servei de text duck.ai. A primària els alumnes no fan servir ells mateixos una eina d’IA generativa de text.",
       "On encaixa": "Treballa amb els fonaments bàsics de l’alfabetització mediàtica crítica a l’educació primària. Connecta amb preguntar d’on prové una imatge.",
       "La IA al servei del pensament humà": "L’infant aprèn que una màquina pot equivocar-se i que el que produeix no sempre és cert. L’infant mira el que ha fet la màquina amb crítiques curioses i sap que un humà ho comprova.",
-      "Condicions d’ús de Duck.ai": "Duck.ai està destinat exclusivament a persones de 18 anys o més. Si l’alumnat no compleix aquesta condició, prepareu una demostració docent o utilitzeu una alternativa autoritzada pel centre. Condicions i privadesa: https://duckduckgo.com/duckai/privacy-terms."
+      "Condicions d’ús de Duck.ai": "Duck.ai està destinat a persones de 18 anys o més. Les persones menors de 18 anys només el poden fer servir sota la supervisió dels pares o tutors legals, segons les condicions del servei. Aquesta excepció no equival a la supervisió docent. En el context escolar, prioritzeu una demostració del docent o una eina institucional autoritzada. No hi introduïu dades personals. Condicions i privacitat: https://duckduckgo.com/duckai/privacy-terms."
     },
     "category": "Treball transversal",
     "accent": "transversal",
@@ -4378,7 +4394,7 @@ const CATALOG = [
     "original": "Image prompts that often go wrong",
     "level": 2,
     "fields": {
-      "Part 1": "Fitxes relacionades: 3. A., 14. A. Feu les imatges amb antelació: Proveu les sol·licituds amb una IA d’imatge fins que obtingueu 2-3 imatges defectuoses. Guardeu-los. Imatge de comparació: feu una foto del mateix, p. el rellotge de l’aula. Temps: Preparació uns 20 min.",
+      "Part 1": "Fitxes relacionades: 3. A., 14. A. Feu les imatges amb antelació: Proveu les sol·licituds amb una IA d’imatge fins que obtingueu 2-3 imatges defectuoses. Guardeu-los. Imatge de comparació: feu una foto del mateix, per exemple, el rellotge de l’aula. Temps de preparació: uns 20 min.",
       "Part 2": "INDICATS QUE SOVENT FALLEN Un rellotge que indica les dues i mitja. Una mà amb cinc dits subjectant un llapis. Un cartell que diu ESCOLA. Per al text: quantes r hi ha a la paraula maduixa? Posada en comú: ●Qui ha fet això? D’on és? ●La imatge de la màquina no és una foto ni és real.",
       "Part 3": "Pla alternatiu: Si la màquina té èxit, compareu el que ha afegit per si mateixa. Nota: No hi ha imatges dels alumnes a les sol·licituds. Missatge clau Una màquina pot cometre errors, i val la pena preguntar-se qui ha fet una foto.",
       "Preguntes per conversar": ""
@@ -4447,10 +4463,10 @@ const CATALOG = [
       "Competències transversals a Finlàndia": "L2, L6, L7",
       "Activitat": "Els alumnes participen en l’elaboració de normes d’IA compartides per a la classe: quan s’utilitza la IA i quan no. Els grups proposen tasques que el docent assigna a la IA, i el grup avalua i discuteix conjuntament els resultats. Els alumnes justifiquen quan l’ús de la IA és útil i quan perjudica l’aprenentatge.",
       "Preguntes per conversar": "●Quin tipus de regles per utilitzar la IA són justes? ●Quan la IA dona suport a l’aprenentatge i quan el perjudica? ●Com valoreu conjuntament els resultats del grup? ●Com justifiques la vostra pròpia visió davant dels altres?",
-      "Orientacions per al docent": "Elaborar les normes de manera genuïna, de manera que els alumnes s’hi comprometin. Poseu l’accent en el raonament i l’avaluació compartida. Preparació: Preparar una plantilla per a les normes: Utilitzem la màquina quan... / No la utilitzem quan... Resum: Les normes estan escrites en un cartell, i tothom justifica una regla. Eina: qualsevol part d’IA es realitza sota la guia del docent amb el servei de text duck.ai. A primària els alumnes no fan servir ells mateixos una IA de text.",
+      "Orientacions per al docent": "Elaborar les normes de manera genuïna, de manera que els alumnes s’hi comprometin. Poseu l’accent en el raonament i l’avaluació compartida. Preparació: Preparar una plantilla per a les normes: Utilitzem la màquina quan... / No la utilitzem quan... Resum: Les normes estan escrites en un cartell, i tothom justifica una regla. Eina: qualsevol part d’IA es realitza sota la guia del docent amb el servei de text duck.ai. A primària els alumnes no fan servir ells mateixos una eina d’IA generativa de text.",
       "On encaixa": "Es pot incorporar al treball de l’ús responsable i la cooperació a 3r-6è. Connecta amb la cultura de classe i amb la participació.",
       "La IA al servei del pensament humà": "Les regles compartides i l’avaluació dels resultats fan que l’ús de la IA sigui conscient i responsable. Els alumnes dirigeixen l’ús conjuntament i avaluen els resultats de manera crítica.",
-      "Condicions d’ús de Duck.ai": "Duck.ai està destinat exclusivament a persones de 18 anys o més. Si l’alumnat no compleix aquesta condició, prepareu una demostració docent o utilitzeu una alternativa autoritzada pel centre. Condicions i privadesa: https://duckduckgo.com/duckai/privacy-terms."
+      "Condicions d’ús de Duck.ai": "Duck.ai està destinat a persones de 18 anys o més. Les persones menors de 18 anys només el poden fer servir sota la supervisió dels pares o tutors legals, segons les condicions del servei. Aquesta excepció no equival a la supervisió docent. En el context escolar, prioritzeu una demostració del docent o una eina institucional autoritzada. No hi introduïu dades personals. Condicions i privacitat: https://duckduckgo.com/duckai/privacy-terms."
     },
     "category": "Treball transversal",
     "accent": "transversal",
@@ -4481,7 +4497,7 @@ const CATALOG = [
       "Activitat": "Sota la guia del docent, la IA s’utilitza per cercar i resumir informació senzilla. Els alumnes observen que el resultat sempre s’ha de contrastar amb una font fiable. En particular, practiqueu no creure una xifra donada per IA sense comprovar-la.",
       "Preguntes per conversar": "●Quina informació proporciona l’eina? ●Amb quina font la podeu comprovar? ●Per què cal contrastar les xifres? ●Què fa que una font sigui fiable?",
       "Orientacions per al docent": "Trieu una dada verificable, per exemple l’altitud de la Pica d’Estats. Contrasteu-la amb la cartografia oficial de l’Institut Cartogràfic i Geològic de Catalunya (https://www.icgc.cat/). Prepareu la resposta de la IA amb una eina autoritzada abans de la sessió. A primària, la interacció amb una eina generativa de propòsit general correspon al docent.",
-      "On encaixa": "Es pot incorporar al treball de la recuperació d’informació i la crítica de fonts als graus 3-6. Connecta amb la multialfabetització i l’avaluació de la informació.",
+      "On encaixa": "Es pot incorporar al treball de la recuperació d’informació i la crítica de fonts als cursos 3–6. Connecta amb la multialfabetització i l’avaluació de la informació.",
       "La IA al servei del pensament humà": "La IA pot ajudar a la recerca d’informació, però cal comprovar el resultat i sobretot les xifres. L’alumne utilitza la màquina com a ajuda per a la recuperació d’informació, però confirma la informació per si mateix."
     },
     "category": "Treball transversal",
@@ -4547,10 +4563,10 @@ const CATALOG = [
       "Competències transversals a Finlàndia": "L1, L4, L5",
       "Activitat": "El docent mostra que una màquina pot produir imatges, sons i text, i que diferents IA poden fer coses diferents. Pregunteu-vos amb curiositat què pot fer la màquina, i observeu que no ho sap tot. Els alumnes inventen exemples de coses que la màquina no sap.",
       "Preguntes per conversar": "●Què pot fer aquesta màquina? ●La mateixa màquina pot fer-ho tot? ●Què no sap la màquina? ●Què li agradaria preguntar a la màquina?",
-      "Orientacions per al docent": "Mostreu diferents exemples per a diferents tasques. Destaqueu que la màquina només pot fer algunes coses. Preparació: preparar tres sortides sobre el mateix tema amb tres eines (vegeu EA 1). Consulteu les eines d’IA per a diapositives de material per al professor. Consell: el docent prepara o realitza la part d’IA amb el servei de text duck.ai. A primària els alumnes no fan servir ells mateixos una IA de text.",
+      "Orientacions per al docent": "Mostreu diferents exemples per a diferents tasques. Destaqueu que la màquina només pot fer algunes coses. Preparació: preparar tres sortides sobre el mateix tema amb tres eines (vegeu EA 1). Consulteu les eines d’IA per a diapositives de material per al professor. Orientació: el docent prepara o fa la demostració amb IA amb el servei de text duck.ai. A primària els alumnes no fan servir ells mateixos una eina d’IA generativa de text.",
       "On encaixa": "Una targeta transversal, s’adapta a tots els ensenyaments. Aprofundeix en el coneixement de les capacitats i límits de la màquina a l’educació primària.",
       "La IA al servei del pensament humà": "L’infant aprofundeix en la seva idea de les capacitats i els límits de la màquina. L’infant és curiós però sap que la màquina no ho sap tot.",
-      "Condicions d’ús de Duck.ai": "Duck.ai està destinat exclusivament a persones de 18 anys o més. Si l’alumnat no compleix aquesta condició, prepareu una demostració docent o utilitzeu una alternativa autoritzada pel centre. Condicions i privadesa: https://duckduckgo.com/duckai/privacy-terms."
+      "Condicions d’ús de Duck.ai": "Duck.ai està destinat a persones de 18 anys o més. Les persones menors de 18 anys només el poden fer servir sota la supervisió dels pares o tutors legals, segons les condicions del servei. Aquesta excepció no equival a la supervisió docent. En el context escolar, prioritzeu una demostració del docent o una eina institucional autoritzada. No hi introduïu dades personals. Condicions i privacitat: https://duckduckgo.com/duckai/privacy-terms."
     },
     "category": "Treball transversal",
     "accent": "transversal",
@@ -4680,13 +4696,13 @@ const CATALOG = [
     "fields": {
       "Objectiu d’aprenentatge": "Els errors de la màquina i preguntar per l’origen",
       "Durada": "1 lliçó (45 min)",
-      "Què es pot observar o avaluar": "L’alumne diu què va fallar a la sortida de la màquina i pregunta qui va fer la imatge. Competència transversal: L1 Pensar i aprendre a aprendre; L4 Multialfabetització",
+      "Què es pot observar o avaluar": "L’alumne diu què va fallar a el resultat de la màquina i pregunta qui va fer la imatge. Competència transversal: L1 Pensar i aprendre a aprendre; L4 Multialfabetització",
       "Competències transversals a Finlàndia": "L1, L4",
       "Activitat": "El docent mostra exemples en què la màquina s’equivoca i observeu que la imatge de la màquina no pot mostrar si realment ha passat alguna cosa. Sota la guia del docent, practiqueu notant situacions en què la màquina falla, i preguntant per una imatge o text qui l’ha fet i d’on és, perquè no sempre es pot dir des de fora.",
       "Preguntes per conversar": "●Què estava malament en el que feia la màquina? ●La imatge de la màquina és certa? ●Com es pot saber qui ha fet una imatge? ●Com es nota si la màquina s’equivoca?",
-      "Orientacions per al docent": "Trieu exemples clars d’errors i d’imatges fetes a màquina. Mantingueu l’enfocament positiu. Preparació: Feu les imatges i les respostes defectuoses amb antelació. Vegeu la diapositiva de suport Les indicacions d’imatge que solen sortir malament. Resum: d’acord amb la pregunta: qui va fer això? D’on és? Consell: el docent prepara o realitza la part d’IA amb el servei de text duck.ai. A primària els alumnes no fan servir ells mateixos una IA de text.",
+      "Orientacions per al docent": "Trieu exemples clars d’errors i d’imatges fetes a màquina. Mantingueu l’enfocament positiu. Preparació: Feu les imatges i les respostes defectuoses amb antelació. Consulteu la diapositiva de suport Les indicacions d’imatge que solen sortir malament. Resum: d’acord amb la pregunta: qui va fer això? D’on és? Orientació: el docent prepara o fa la demostració amb IA amb el servei de text duck.ai. A primària els alumnes no fan servir ells mateixos una eina d’IA generativa de text.",
       "On encaixa": "Una targeta transversal, s’adapta a tots els ensenyaments. Aprofundeix l’alfabetització mediàtica crítica a l’educació primària.",
-      "Condicions d’ús de Duck.ai": "Duck.ai està destinat exclusivament a persones de 18 anys o més. Si l’alumnat no compleix aquesta condició, prepareu una demostració docent o utilitzeu una alternativa autoritzada pel centre. Condicions i privadesa: https://duckduckgo.com/duckai/privacy-terms."
+      "Condicions d’ús de Duck.ai": "Duck.ai està destinat a persones de 18 anys o més. Les persones menors de 18 anys només el poden fer servir sota la supervisió dels pares o tutors legals, segons les condicions del servei. Aquesta excepció no equival a la supervisió docent. En el context escolar, prioritzeu una demostració del docent o una eina institucional autoritzada. No hi introduïu dades personals. Condicions i privacitat: https://duckduckgo.com/duckai/privacy-terms."
     },
     "category": "Treball transversal",
     "accent": "transversal",
@@ -4752,7 +4768,7 @@ const CATALOG = [
       "Activitat": "Els alumnes investiguen com la IA crea contingut com ara text, imatges i música, i com es diferencia del que fa un humà. Mireu exemples senzills de contingut editat amb IA i observeu que l’edició no sempre es pot veure, de manera que es comprova l’origen del contingut. Discutiu que el contingut produït amb IA no s’ha de presentar com a propi i que l’autor té els drets sobre la seva obra.",
       "Preguntes per conversar": "●En què es diferencia el contingut fet per una màquina del contingut fet per un humà? ●Com podeu comprovar si s’ha editat el contingut? ●Es pot presentar alguna cosa feta per una màquina com a pròpia? ●Qui té els drets sobre l’obra realitzada?",
       "Orientacions per al docent": "Utilitzeu una comparació entre el que ha fet un humà i una màquina. Destaqueu l’autoria i l’honestedat. Preparació: Feu una foto del pati de l’escola sense gent i elimina un objecte amb l’editor d’IA del telèfon. Mostreu les imatges una al costat de l’altra.",
-      "On encaixa": "Una targeta transversal, s’adapta a tots els ensenyaments. Aprofundeix en la comprensió de la creació de contingut i l’autoria als graus 3-6.",
+      "On encaixa": "Una targeta transversal, s’adapta a tots els ensenyaments. Aprofundeix en la comprensió de la creació de contingut i l’autoria als cursos 3–6.",
       "La IA al servei del pensament humà": "L’alumne aprofundeix en la seva comprensió de la creació de continguts i l’autoria. L’alumne distingeix el seu propi treball del que produeix la màquina i respecta l’autoria."
     },
     "category": "Treball transversal",
@@ -4784,7 +4800,7 @@ const CATALOG = [
       "Activitat": "Discutiu que un bot de conversa no és un amic i no entén els sentiments, i identifiqueu quan és millor recórrer a una persona. Practiqueu abordar la IA amb cautela però amb curiositat i qüestionant-ne les respostes. Considereu per què és important conèixer les opcions darrere de la màquina.",
       "Preguntes per conversar": "●Un bot de conversa pot ser un amic? ●Quan és important parlar amb una persona? ●Per què val la pena qüestionar les respostes de la màquina? ●Per què és bo saber com es va fer la màquina?",
       "Orientacions per al docent": "Tracteu el tema amb calor. Destaqueu una actitud curiosa però crítica. Posada en comú: digueu als alumnes amb qui poden contactar a l’escola.",
-      "On encaixa": "Una targeta transversal, s’adapta a tots els ensenyaments. Aprofundeix en un enfocament crític i el benestar als graus 3-6.",
+      "On encaixa": "Una targeta transversal, s’adapta a tots els ensenyaments. Aprofundeix en un enfocament crític i el benestar als cursos 3–6.",
       "La IA al servei del pensament humà": "L’alumne aprofundeix en un enfocament crític i saludable de la IA. L’alumne avalua les respostes de la màquina i no substitueix les relacions humanes per una màquina."
     },
     "category": "Treball transversal",
@@ -4816,7 +4832,7 @@ const CATALOG = [
       "Activitat": "L’alumnat explica amb les seves paraules què és una indicació. Amb la mediació del docent, formula una indicació i observa com varia la resposta si es modifica la redacció o la llengua, per exemple en català i en anglès.",
       "Preguntes per conversar": "●Què és una indicació? ●Com va afectar la indicació a la resposta? ●La resposta ha canviat en un idioma diferent? ●Com milloraríeu el missatge?",
       "Orientacions per al docent": "Compareu «Parla’m dels gossos» amb «Explica dos fets sobre els gossos a un infant de nou anys amb vocabulari senzill». Repetiu la prova en una altra llengua. El docent prepara o executa la demostració amb una eina autoritzada.",
-      "On encaixa": "Una targeta transversal, s’adapta a tots els ensenyaments. Aprofundeix els conceptes bàsics del formulació d’indicacions als graus 3-6.",
+      "On encaixa": "Una targeta transversal, s’adapta a tots els ensenyaments. Aprofundeix els conceptes bàsics del formulació d’indicacions als cursos 3–6.",
       "La IA al servei del pensament humà": "L’alumne aprofundeix en la seva comprensió de l’efecte del indicació i del llenguatge. L’ésser humà dirigeix la màquina amb una indicació i avalua el resultat."
     },
     "category": "Treball transversal",
@@ -4849,7 +4865,7 @@ const CATALOG = [
       "Activitat": "Els alumnes participen en l’elaboració de les regles d’IA de classe i justifiquen quan l’ús és beneficiós i quan perjudica l’aprenentatge. Els grups proposen tasques que el docent assigna a la IA, i el grup avalua i discuteix els resultats i explica les seves pròpies avaluacions als altres.",
       "Preguntes per conversar": "●Quin tipus de normes són justes? ●Quan s’utilitza l’aprenentatge de suport i quan el perjudica? ●Com avalueu els resultats com a grup? ●Com justifiqueu la vostra visió davant dels altres?",
       "Orientacions per al docent": "Elaborar les regles de manera genuïna. Poseu l’accent en el raonament i l’avaluació compartida. Preparació: Preparar una plantilla per a les normes (veure EA 5).",
-      "On encaixa": "Una targeta transversal, s’adapta a tots els ensenyaments. Aprofundeix en la participació i l’ús responsable als graus 3-6.",
+      "On encaixa": "Una targeta transversal, s’adapta a tots els ensenyaments. Aprofundeix en la participació i l’ús responsable als cursos 3–6.",
       "La IA al servei del pensament humà": "L’alumne aprofundeix en la participació i l’avaluació compartida. Els alumnes es posen d’acord en l’ús conjunt i avaluen els resultats."
     },
     "category": "Treball transversal",
@@ -4881,12 +4897,12 @@ const CATALOG = [
       "Durada": "1 lliçó (45 min)",
       "Què es pot observar o avaluar": "L’alumne compara una figura amb una font i diu qui faltava a la llista de la màquina. Competència transversal: L1 Pensar i aprendre a aprendre; L4 Multialfabetització; L5 Competència TIC",
       "Competències transversals a Finlàndia": "L1, L4, L5",
-      "Activitat": "Sota la guia del docent, la IA s’utilitza per cercar i resumir informació, i el resultat es compara amb una font fiable, especialment les xifres. Discutiu com les dades d’entrenament unilateral causen biaixos i practiqueu explicant per què és important l’avaluació crítica.",
+      "Activitat": "Sota la guia del docent, la IA s’utilitza per cercar i resumir informació, i el resultat es compara amb una font fiable, especialment les xifres. Discutiu com les dades d’entrenament poc representatives causen biaixos i practiqueu explicant per què és important l’avaluació crítica.",
       "Preguntes per conversar": "●La informació de la màquina era correcta? ●Heu comprovat les xifres amb una font fiable? ●Com poden les dades unilaterals alterar el resultat? ●Per què la comprovació t’ajuda a aprendre?",
-      "Orientacions per al docent": "Trieu un tema que es pugui comprovar i una figura. Destaqueu les crítiques i els biaixos de la font. Preparació: Per biaix: nomena cinc inventors famosos. Mireu qui hi ha a la llista i qui falta. Si la llista és diversa, discutiu per què. Consell: el docent prepara o realitza la part d’IA amb el servei de text duck.ai. A primària els alumnes no fan servir ells mateixos una IA de text.",
-      "On encaixa": "Una targeta transversal, s’adapta a tots els ensenyaments. Aprofundeix en la recuperació d’informació i l’avaluació crítica als graus 3-6.",
-      "La IA al servei del pensament humà": "L’alumne aprofundeix en la recuperació d’informació, la crítica de les fonts i la comprensió dels biaixos. L’alumne verifica la informació i reconeix l’efecte de les dades.",
-      "Condicions d’ús de Duck.ai": "Duck.ai està destinat exclusivament a persones de 18 anys o més. Si l’alumnat no compleix aquesta condició, prepareu una demostració docent o utilitzeu una alternativa autoritzada pel centre. Condicions i privadesa: https://duckduckgo.com/duckai/privacy-terms."
+      "Orientacions per al docent": "Trieu un tema que es pugui comprovar i una figura. Destaqueu les crítiques i els biaixos de la font. Preparació: Per biaix: nomena cinc inventors famosos. Mireu qui hi ha a la llista i qui falta. Si la llista és diversa, discutiu per què. Orientació: el docent prepara o fa la demostració amb IA amb el servei de text duck.ai. A primària els alumnes no fan servir ells mateixos una eina d’IA generativa de text.",
+      "On encaixa": "Una targeta transversal, s’adapta a tots els ensenyaments. Aprofundeix en la recuperació d’informació i l’avaluació crítica als cursos 3–6.",
+      "La IA al servei del pensament humà": "L’alumne aprofundeix en la recuperació d’informació, la avaluació crítica de les fonts i la comprensió dels biaixos. L’alumne verifica la informació i reconeix l’efecte de les dades.",
+      "Condicions d’ús de Duck.ai": "Duck.ai està destinat a persones de 18 anys o més. Les persones menors de 18 anys només el poden fer servir sota la supervisió dels pares o tutors legals, segons les condicions del servei. Aquesta excepció no equival a la supervisió docent. En el context escolar, prioritzeu una demostració del docent o una eina institucional autoritzada. No hi introduïu dades personals. Condicions i privacitat: https://duckduckgo.com/duckai/privacy-terms."
     },
     "category": "Treball transversal",
     "accent": "transversal",
@@ -4916,10 +4932,11 @@ const CATALOG = [
       "Competències transversals a Finlàndia": "L1, L4",
       "Activitat": "Els alumnes intenten que un reconeguidor d’imatges classifiqui una imatge incorrectament, per exemple canviant l’angle, el fons o l’objecte. Tingueu en compte que la màquina pot anar malament i encara confieu molt en la seva resposta. A la vista d’explicació, mireu en què es basava el reconeixement.",
       "Preguntes per conversar": "●Va fer que la màquina cometés un error, i com? ●La màquina encara confiava en la seva resposta? ●Segons la vista explicativa, en què es basava el reconeixement? ●Què us diu això sobre la fiabilitat de la màquina?",
-      "Orientacions per al docent": "Destaqueu que fins i tot una predicció amb una confiança elevada també pot ser incorrecta i que un error és un bon moment per aprendre. L’enfocament es basa en la investigació de Generation AI (gen-ai.fi). Preparació: Prepareu objectes i fons diferents, un dispositiu per parella. Consulteu les diapositiva de suport sobre les eines de Generation AI. Posada en comú: recolliu els trucs que han funcionat a la pissarra. Eina: Breakable Machine de Generation AI (spoof.gen-ai.fi): els alumnes intenten enganyar un reconeixedor d’imatges i veuen a la vista d’explicació en què es basa el reconeixement (recomanat per als graus 4 i 9). Eina gratuïta. Segons Generation AI, el processament es fa al navegador; els serveis multiusuari requereixen l’aparellament de dispositius. Comproveu les condicions d’ús i no hi introduïu dades personals. (Generation AI, gen-ai.fi)",
-      "On encaixa": "Una targeta transversal, s’adapta a tots els ensenyaments. Aprofundeix en la comprensió dels errors i la fiabilitat de la màquina als graus 4-6.",
+      "Orientacions per al docent": "Destaqueu que fins i tot una predicció amb una confiança elevada també pot ser incorrecta i que un error és un bon moment per aprendre. L’enfocament es basa en la investigació de Generation AI (gen-ai.fi). Preparació: Prepareu objectes i fons diferents, un dispositiu per parella. Consulteu les diapositiva de suport sobre les eines de Generation AI. Posada en comú: recolliu els trucs que han funcionat a la pissarra. Eina: Breakable Machine de Generation AI (spoof.gen-ai.fi): els alumnes intenten enganyar un reconeixedor d’imatges i veuen a la vista d’explicació en què es basa el reconeixement (recomanat per als cursos 4 i 9). Eina gratuïta. Segons Generation AI, el processament es fa al navegador; els serveis multiusuari requereixen l’aparellament de dispositius. Comproveu les condicions d’ús i no hi introduïu dades personals. (Generation AI, gen-ai.fi)",
+      "On encaixa": "Una targeta transversal, s’adapta a tots els ensenyaments. Aprofundeix en la comprensió dels errors i la fiabilitat de la màquina als cursos 4–6.",
       "La IA al servei del pensament humà": "Una màquina és fràgil i fàcil d’enganyar, i una alta confiança no garanteix un resultat correcte. L’ésser humà avalua el resultat de la màquina i no es basa només en la confiança.",
-      "Recursos de Generation AI": "Portal oficial en anglès: https://www.gen-ai.fi/en. Segons el projecte, les eines funcionen al navegador i l’aparellament és necessari en les activitats multiusuari. Comproveu les condicions i el tractament de dades abans de fer-les servir."
+      "Recursos de Generation AI": "Portal oficial en anglès: https://www.gen-ai.fi/en. Segons el projecte, les eines funcionen al navegador i l’aparellament és necessari en les activitats multiusuari. Comproveu les condicions i el tractament de dades abans de fer-les servir.",
+      "Condicions i orientacions dels recursos": "Breakable Machine: informació https://www.gen-ai.fi/en/tools/bm. Proveu-ne l’ús amb objectes, sense imatges identificables."
     },
     "category": "Treball transversal",
     "accent": "transversal",
@@ -4951,7 +4968,7 @@ const CATALOG = [
       "Activitat": "Els alumnes escriuen instruccions per a una tasca diària, per exemple fer un entrepà, que són el més precises possible, i un altre grup segueix les instruccions literalment, com una màquina. Tingueu en compte que una màquina necessita passos inequívocs i no entén les suposicions que fa un humà automàticament. Considereu què és un algoritme.",
       "Preguntes per conversar": "●Les instruccions eren prou precises? ●Què va fer la màquina quan seguia les instruccions literalment? ●Quines suposicions dona per fet un humà? ●Què és un algoritme?",
       "Orientacions per al docent": "Destaqueu la no ambigüitat i visibilitza les suposicions. (Idea: MIT AI + Ethics, Payne & Breazeal, MIT Media Lab)",
-      "On encaixa": "Una targeta transversal, s’adapta a tots els ensenyaments. Assenta les bases del concepte d’algoritme i de programació als graus 3-6.",
+      "On encaixa": "Una targeta transversal, s’adapta a tots els ensenyaments. Assenta les bases del concepte d’algoritme i de programació als cursos 3–6.",
       "La IA al servei del pensament humà": "Una màquina segueix les instruccions literalment i no entén el propòsit. L’ésser humà dissenya i especifica les instruccions i avalua el resultat."
     },
     "category": "Treball transversal",
@@ -4983,7 +5000,7 @@ const CATALOG = [
       "Activitat": "Mitjançant un joc de drama o una història, tracta situacions en què alguna cosa va sortir malament amb la màquina: un titella li va dir el nom a la màquina o es va creure la resposta equivocada de la màquina i la va passar a un amic. Practiqueu dos passos: digueu-lo a un adult i poseu-ho bé. Finalment, afirma que dir-li a algú un contratemps és valent i que un adult sempre ajuda.",
       "Preguntes per conversar": "●Què va fallar a la història? ●A quin adult podeu dir? ●Què van fer junts l’adult i l’infant? ●Com se sent quan s’ha arreglat l’assumpte?",
       "Orientacions per al docent": "Utilitzeu un teatre o un titella de mà, no les descartes dels propis alumnes. Destaqueu que dir-ho mai no posa problemes a ningú. Connecteu-vos a l’educació en habilitats de seguretat. Eina: cap eina digital; la tasca es fa a través del drama i la discussió.",
-      "On encaixa": "Una targeta transversal. Reforça les habilitats de seguretat i l’agència als graus 1-2. Continua a la targeta de 3r a 6è. Vaja, he dit massa.",
+      "On encaixa": "Una targeta transversal. Reforça les habilitats de seguretat i l’agència als cursos 1–2. Continua a la targeta de 3r a 6è. Vaja, he dit massa.",
       "La IA al servei del pensament humà": "L’infant s’assabenta que un contratemps amb una màquina no és la fi del món: ho expliques a un adult i ho poses bé. D’aquesta manera, un enfocament crític no està lligat a la por sinó a confiar que es pot corregir un error."
     },
     "category": "Treball transversal",
@@ -5015,7 +5032,7 @@ const CATALOG = [
       "Activitat": "Considereu conjuntament situacions en què alguna cosa va sortir malament amb la màquina: vaig donar el meu nom o adreça accidentalment, vaig creure la resposta incorrecta de la màquina o vaig deixar que la màquina fes el treball per mi i no ho vaig aprendre jo mateix. Practiqueu tres passos: notar, dir-li a un adult, acordar què fer. Feu una nota de classe compartida per quan alguna cosa va fallar amb la màquina.",
       "Preguntes per conversar": "●Què va fallar amb la màquina? ●A quin adult podeu dir? ●Què en podeu fer junts? ●Com ho fareu de manera diferent la propera vegada?",
       "Orientacions per al docent": "Destaqueu que ningú té problemes per explicar-ho. Mantingueu els exemples quotidians i positius. Eina: cap eina digital; la tasca es fa a través de la discussió.",
-      "On encaixa": "Una targeta transversal. Reforça les habilitats d’agència i seguretat als graus 3-6.",
+      "On encaixa": "Una targeta transversal. Reforça les habilitats d’agència i seguretat als cursos 3–6.",
       "La IA al servei del pensament humà": "L’infant aprèn que un error es pot corregir i que està permès i val la pena dir-ho a un adult. En donar suport al pensament de la intel·ligència, l’ésser humà es manté al capdavant fins i tot quan alguna cosa ha sortit malament."
     },
     "category": "Treball transversal",
@@ -5077,8 +5094,10 @@ const CATALOG = [
       "Competències transversals a Finlàndia": "L1, L4",
       "Activitat": "El docent recull tres imatges: una fotografia de notícies genuïna, una imatge extreta d’un context antic i una imatge generada per IA. Per parelles, els alumnes utilitzen una cerca inversa d’imatges (per exemple, Google Lens) per comprovar en quins contextos s’ha publicat la imatge abans, i esbrinar si la imatge és autèntica i si es relaciona amb la situació reclamada. Finalment, compila una regla general compartida: posar en pausa, considerar, comprovar.",
       "Preguntes per conversar": "● En quins contextos s’ha publicat la imatge abans? ● L’origen de la imatge s’ajusta a l’afirmació amb què es va presentar? ● Com us vau adonar que la imatge podria estar feta a màquina o en un context equivocat? ● Què feu si no esteu segur de si una imatge és autèntica?",
-      "Orientacions per al docent": "Trieu exemples clars i incloeu almenys una fotografia autèntica, de manera que l’exercici no ensenyi sospitar de tot. El joc d’IA de Faktabaari (peli.faktabaari.fi) funciona com un escalfament: pot l’alumne detectar la fotografia autèntica entre les imatges d’IA? Preparació: ajunta tres imatges: una de real, una compartida en un context equivocat i una altra feta per IA. La cerca d’imatges funciona sense iniciar la sessió. Vegeu la diapositiva de suport Un conjunt de tres imatges. Consell eina: una cerca inversa d’imatges en un navegador (per exemple, Google Lens) sota la guia del docent. No es pengen imatges d’alumnes o altres persones identificables al servei.",
-      "On encaixa": "Una targeta transversal; s’adapta a l’ensenyament de la crítica de fonts, l’educació mediàtica i les arts visuals. Admet la rutina de comprovar l’origen d’una imatge."
+      "Orientacions per al docent": "Trieu exemples clars i incloeu almenys una fotografia autèntica, de manera que l’exercici no ensenyi sospitar de tot. El joc d’IA de Faktabaari (peli.faktabaari.fi) funciona com un escalfament: pot l’alumne detectar la fotografia autèntica entre les imatges d’IA? Preparació: ajunta tres imatges: una de real, una compartida en un context equivocat i una altra feta per IA. La cerca d’imatges funciona sense iniciar la sessió. Consulteu la diapositiva de suport Un conjunt de tres imatges. Eina suggerida: una cerca inversa d’imatges en un navegador (per exemple, Google Lens) sota la guia del docent. No es pengen imatges d’alumnes o altres persones identificables al servei.",
+      "On encaixa": "Una targeta transversal; s’adapta a l’ensenyament de la crítica de fonts, l’educació mediàtica i les arts visuals. Admet la rutina de comprovar l’origen d’una imatge.",
+      "Condicions i orientacions dels recursos": "Google: condicions https://policies.google.com/terms i privacitat https://policies.google.com/privacy. A l’Estat espanyol, l’edat mínima per gestionar un compte personal de Google és de 14 anys; els comptes educatius poden tenir condicions diferents (https://support.google.com/accounts/answer/1350409). No pengeu imatges identificables de l’alumnat.",
+      "Verificació del recurs": "Faktabaari identifica el joc AI-to al seu portal educatiu (https://www.faktabaari.fi/edu/). No s’ha pogut comprovar la càrrega directa del joc durant la revisió. Si no funciona, feu la comparació amb imatges preparades pel docent i contrasteu-ne la procedència."
     },
     "category": "Treball transversal",
     "accent": "transversal",
@@ -5100,10 +5119,11 @@ const CATALOG = [
     "original": "A set of three images",
     "level": 2,
     "fields": {
-      "Part 1": "Fitxes relacionades: PY 35 Una imatge real: una foto de notícies d’una font fiable, p. Yle o un diari local. Fora de context: trieu entre les comprovacions de fets de Faktabaari una imatge que va circular amb una afirmació falsa. Fet per IA: creeu una imatge realista, p. Una foto d’un ajuntament nevat al juny. Temps: Preparació uns 30 min.",
+      "Part 1": "Fitxes relacionades: PY 35 Una imatge real: una foto de notícies d’una font fiable, p. Yle o un diari local. Fora de context: trieu entre les comprovacions de fets de Faktabaari una imatge que va circular amb una afirmació falsa. Fet per IA: creeu una imatge realista, p. Una foto d’un ajuntament nevat al juny. Temps de preparació: uns 30 min.",
       "Part 2": "Cerqueu D’IMATGES PAS A PAS 1. Obriu lens.google.com o images.google.com. No cal iniciar sessió. 2. Carregueu la imatge o enganxeu-ne l’adreça. 3. Veure on i quan s’ha publicat la imatge abans. 4. L’origen coincideix amb la reclamació? Qui va publicar primer la imatge? Posada en comú: ●Para, pensa, revisa. ●És possible que una imatge d’IA no tingui publicacions anteriors: això també és una pista.",
       "Part 3": "Pla alternatiu: Si la cerca d’imatges no funciona a classe, mostreu els resultats com a captures de pantalla. Nota: No hi ha imatges d’alumnes o altres persones identificables. Missatge clau S’inclou una imatge real perquè l’exercici no ensenyi desconfiança de tot.",
-      "Preguntes per conversar": ""
+      "Preguntes per conversar": "",
+      "Condicions i orientacions dels recursos": "Google: condicions https://policies.google.com/terms i privacitat https://policies.google.com/privacy. A l’Estat espanyol, l’edat mínima per gestionar un compte personal de Google és de 14 anys; els comptes educatius poden tenir condicions diferents (https://support.google.com/accounts/answer/1350409). No pengeu imatges identificables de l’alumnat."
     },
     "category": "Material de suport",
     "accent": "transversal",
@@ -5133,7 +5153,8 @@ const CATALOG = [
       "Orientacions per al docent": "Deixeu que els alumnes primer es preguntin per les seves observacions i només després anomenin els conceptes de recollida de dades, perfils i recomanació. Mantenir la discussió lliure de culpa. Preparació: proveu amb antelació com els alumnes s’uneixen a Somekone. Un dispositiu per parella. Consulteu les diapositiva de suport sobre les eines de Generation AI. Eina: Somekone de la Generation AI (somekone.gen-ai.fi). Eina gratuïta. Segons Generation AI, el processament es fa al navegador; els serveis multiusuari requereixen l’aparellament de dispositius. Comproveu les condicions d’ús i no hi introduïu dades personals. (Generation AI, gen-ai.fi)",
       "On encaixa": "Una targeta transversal; s’adapta a l’educació en mitjans i estudis socials. Estableix les bases per a les targetes de secundària inferior sobre algoritmes de recomanació.",
       "La IA al servei del pensament humà": "Un algoritme de recomanació no tria continguts en benefici de l’alumne, sinó d’acord amb les dades recollides i els objectius del servei. L’alumne entén el mecanisme i es reserva la decisió sobre el seu propi ús del temps.",
-      "Recursos de Generation AI": "Portal oficial en anglès: https://www.gen-ai.fi/en. Segons el projecte, les eines funcionen al navegador i l’aparellament és necessari en les activitats multiusuari. Comproveu les condicions i el tractament de dades abans de fer-les servir."
+      "Recursos de Generation AI": "Portal oficial en anglès: https://www.gen-ai.fi/en. Segons el projecte, les eines funcionen al navegador i l’aparellament és necessari en les activitats multiusuari. Comproveu les condicions i el tractament de dades abans de fer-les servir.",
+      "Condicions i orientacions dels recursos": "Somekone: informació https://www.gen-ai.fi/en/tools/somekone i avís de privacitat https://somekone.gen-ai.fi/about. Treballeu amb perfils ficticis."
     },
     "category": "Treball transversal",
     "accent": "transversal",
@@ -5197,8 +5218,8 @@ const CATALOG = [
       "Currículum finlandès (OPS)": "S3 Elaboració de textos",
       "Competències transversals a Finlàndia": "L1 Pensar i aprendre a aprendre; L4 Multialfabetització; L7 Participació, implicació i construcció d’un futur sostenible",
       "Activitat": "Dividiu els alumnes en petits grups per reflexionar sobre: \"Qui és l’autor d’un text si un humà dona la instrucció i una màquina l’escriu?\" Cada grup forma una posició raonada i la presenta als altres. Finalment, discutiu els drets d’autoria i la responsabilitat junts: qui és el responsable del contingut i es pot presentar la resultat d’IA com a pròpia?",
-      "Preguntes per conversar": "● Qui va fer el treball si la idea és de l’home i les paraules són de la màquina? ● L’autoria canvia en funció de quant l’ésser humà editi la sortida? ● Qui és el responsable si el text conté un error o alguna cosa ofensiu? ● Com s’ha de comunicar amb honestedat l’ús de la IA?",
-      "Orientacions per al docent": "Utilitzeu exemples de casos reals o reals, de manera que la discussió es mantingui concreta. Podeu enllaçar el tema amb la guia de la vostra escola sobre l’ús de la IA. Preparació: Preparar 3 casos: un alumne envia un assaig de màquina com a propi; un autor fa una pluja d’idees amb una màquina i ho diu; una revista en línia publica un text de màquina amb un error. Vegeu la diapositiva de suport Casos de drets d’autoria.",
+      "Preguntes per conversar": "● Qui va fer el treball si la idea és de l’home i les paraules són de la màquina? ● L’autoria canvia en funció de quant l’ésser humà editi el resultat? ● Qui és el responsable si el text conté un error o alguna cosa ofensiu? ● Com s’ha de comunicar amb honestedat l’ús de la IA?",
+      "Orientacions per al docent": "Utilitzeu exemples de casos reals o reals, de manera que la discussió es mantingui concreta. Podeu enllaçar el tema amb la guia de la vostra escola sobre l’ús de la IA. Preparació: Preparar 3 casos: un alumne envia un assaig de màquina com a propi; un autor fa una pluja d’idees amb una màquina i ho diu; una revista en línia publica un text de màquina amb un error. Consulteu la diapositiva de suport Casos de drets d’autoria.",
       "On encaixa": "Es pot incorporar al treball de la comunicació ètica i dels drets d’autoria i amb els temes de drets i deures en els estudis socials.",
       "La IA al servei del pensament humà": "La responsabilitat d’un text roman en l’ésser humà, encara que la màquina produeixi les paraules. En donar suport al pensament de la intel·ligència, l’humà és l’autor i qui porta la responsabilitat, i el paper de la màquina s’ha de fer visible de manera transparent.",
       "Context jurídic català i europeu": "Consulteu la normativa aplicable al cas: Reglament europeu d’IA (https://eur-lex.europa.eu/eli/reg/2024/1689), normativa de propietat intel·lectual (https://www.boe.es/buscar/act.php?id=BOE-A-1996-8930) i guies de l’APDCAT (https://www.apdcat.cat/). Distingiu les obligacions legals de les normes pedagògiques i les bones pràctiques."
@@ -5223,8 +5244,8 @@ const CATALOG = [
     "original": "Copyright cases",
     "level": 3,
     "fields": {
-      "Part 1": "Fitxes relacionades: ÄI 10, ÄI 18, TA 4, TA 5 Comproveu l’estat: Els judicis avancen. Consulteu l’estat dels casos a les notícies abans de la lliçó. Principi: els drets d’autoria requereixen un treball creatiu original d’un humà. La sortida d’una màquina sol no està protegida. Temps: Preparació uns 15 min.",
-      "Part 2": "CASS Thaler v. Perlmutter (Estats Units 2025): el tribunal va considerar que una màquina no pot ser l’autor d’una obra. Zarya of the Dawn (2023): el text i la disposició del còmic estaven protegits, les imatges generades per IA no. The New York Times contra OpenAI i Microsoft (2023–): es poden formar models sobre notícies sense permís? Un cas escolar: un alumne presenta com a propi un assaig escrit per una màquina. Posada en comú: ●Qui és l’autor i qui n’és el responsable? ●Com s’informa honestament de l’ús de la IA?",
+      "Part 1": "Fitxes relacionades: ÄI 10, ÄI 18, TA 4, TA 5 Comproveu l’estat: Els judicis avancen. Consulteu l’estat dels casos a les notícies abans de la lliçó. Principi: els drets d’autoria requereixen un treball creatiu original d’un humà. La sortida d’una màquina sol no està protegida. Temps de preparació: uns 15 min.",
+      "Part 2": "Casos: Thaler v. Perlmutter (Estats Units 2025): el tribunal va considerar que una màquina no pot ser l’autor d’una obra. Zarya of the Dawn (2023): el text i la disposició del còmic estaven protegits, les imatges generades per IA no. The New York Times contra OpenAI i Microsoft (2023–): es poden formar models sobre notícies sense permís? Un cas escolar: un alumne presenta com a propi un assaig escrit per una màquina. Posada en comú: ●Qui és l’autor i qui n’és el responsable? ●Com s’informa honestament de l’ús de la IA?",
       "Part 3": "Pla alternatiu: Si el temps és curt, discutiu només el cas escolar. Nota: les directrius de l’escola sobre l’ús de la IA encaixen bé al final. Missatge clau La qüestió jurídica (el que permet la llei) i la qüestió ètica (el que és just) són coses diferents.",
       "Preguntes per conversar": ""
     },
@@ -5258,7 +5279,7 @@ const CATALOG = [
       "Competències transversals a Finlàndia": "L1 Pensar i aprendre a aprendre; L2 Competència cultural, interacció i autoexpressió; L4 Multialfabetització",
       "Activitat": "Demaneu als alumnes que es plantegin com analitzen ells mateixos un poema o una història curta i com creuen que la IA faria el mateix. Escriviu les diferències per parelles. Finalment, discutiu els punts forts i febles dels humans i les màquines com a lectors: què capta un ésser humà en un text, què capta una màquina i on falla cadascun.",
       "Preguntes per conversar": "●Què observes en el poema que potser la màquina no capta? ●Com afecten els sentiments i l’experiència a la vostra interpretació? ●On podria ser una màquina més precisa que un humà? ●Es pot confiar en la interpretació d’una màquina de la literatura?",
-      "Orientacions per al docent": "Utilitzeu un text breu i ambigu, de manera que les diferències d’interpretació siguin visibles. Podeu comparar les interpretacions dels alumnes entre si abans d’introduir la màquina. Material addicional: paquet de tasques Voiko olla totta de Faktabaari (verificació de fets, desinformació, avaluació crítica de les fonts; faktabaari.fi, en finès). Preparació: Utilitzeu un poema breu de domini públic, p. El Nocturn d’Eino Leino. Si ho desitja, mostra la interpretació de la màquina al final.",
+      "Orientacions per al docent": "Utilitzeu un text breu i ambigu, de manera que les diferències d’interpretació siguin visibles. Podeu comparar les interpretacions dels alumnes entre si abans d’introduir la màquina. Material addicional: paquet de tasques Voiko olla totta de Faktabaari (verificació de fets, desinformació, avaluació avaluació crítica de les fonts; faktabaari.fi, en finès). Preparació: Utilitzeu un poema breu de domini públic, p. El Nocturn d’Eino Leino. Si ho desitja, mostra la interpretació de la màquina al final.",
       "On encaixa": "Es pot incorporar al treball de l’anàlisi i la interpretació literària. Connecta amb el treball de poesia i prosa.",
       "La IA al servei del pensament humà": "Una màquina reconeix regularitats en un text, però no experimenta ni entén els significats com ho fa un humà. Com a IA al servei del pensament humà pot plantejar observacions, però la interpretació la fa el lector a partir de la seva pròpia experiència.",
       "Contextualització a Catalunya": "Podeu utilitzar un poema breu de domini públic de Joan Maragall o Jacint Verdaguer. L’original proposa un poema d’Eino Leino. Compareu interpretacions a partir d’evidències textuals."
@@ -5291,7 +5312,7 @@ const CATALOG = [
       "Competències transversals a Finlàndia": "L1 Pensar i aprendre a aprendre; L4 Multialfabetització; L5 Competència TIC",
       "Activitat": "L’alumne utilitza la IA al servei del pensament humà: enganxen el seu propi text i demanen comentaris sobre l’estructura i la cohesió. Exemple d’indicació: \"Avalua l’estructura del meu text i dona tres suggeriments concrets de millora sense tornar-lo a escriure\". L’alumne fa les correccions ell mateix i compara si el text ha millorat. La màquina dona suport al pensament però no escriu en nom de l’alumne.",
       "Preguntes per conversar": "●Quines parts del retroacció van ser útils i quines no? ● Amb quin suggeriment no estàveu d’acord i per què? ●Com va canviar el text quan vau fer les correccions vosaltres mateixos? ●Què vau aprendre de la vostra pròpia escriptura?",
-      "Orientacions per al docent": "Prohibeu reescriure a l’indicador, de manera que l’alumne hagi de fer els canvis ell mateix. Demaneu a l’alumne que justifiqui quins suggeriments han rebutjat. Preparació: Consulteu el límit d’edat del servei. No es deixen noms ni altres dades personals al text. Eina: utilitzeu una IA de text aprovada per la vostra institució. Acordeu una plantilla de sol·licitud compartida per endavant, de manera que els comentaris s’orientin a l’estructura més que al contingut.",
+      "Orientacions per al docent": "Prohibeu reescriure a l’indicador, de manera que l’alumne hagi de fer els canvis ell mateix. Demaneu a l’alumne que justifiqui quins suggeriments han rebutjat. Preparació: Consulteu el límit d’edat del servei. No es deixen noms ni altres dades personals al text. Eina: utilitzeu una eina d’IA generativa de text aprovada per la vostra institució. Acordeu una plantilla de sol·licitud compartida per endavant, de manera que els comentaris s’orientin a l’estructura més que al contingut.",
       "On encaixa": "Es pot incorporar al treball de la producció de textos i el procés d’escriptura. Els vestits treballen en assaigs i altres textos més llargs.",
       "La IA al servei del pensament humà": "La IA actua com a donant de retroacció que ajuda l’alumne a veure el seu propi text d’una manera nova. Les correccions i decisions les fa l’alumne, de manera que l’aprenentatge quedi amb ells.",
       "Edat i protecció de dades": "No permeteu l’ús autònom d’eines d’IA generativa de propòsit general per part de menors de 14 anys. Comproveu també les condicions del servei, l’autorització del centre i la protecció de dades. Si no es compleixen, feu una demostració docent amb dades fictícies."
@@ -5318,14 +5339,14 @@ const CATALOG = [
     "original": "Fact-checking and hallucinations",
     "level": 3,
     "fields": {
-      "Objectiu d’aprenentatge": "L’alfabetització mediàtica crítica, la crítica de les fonts, el reconeixement de les afirmacions de fets i els tipus d’error",
+      "Objectiu d’aprenentatge": "L’alfabetització mediàtica crítica, la avaluació crítica de les fonts, el reconeixement de les afirmacions de fets i els tipus d’error",
       "Durada": "1 lliçó (45 min)",
       "Què es pot observar o avaluar": "L’alumne diu una afirmació factual a partir d’una opinió, anomena el tipus d’error i diu on ha comprovat l’afirmació.",
       "Currículum finlandès (OPS)": "S2 Interpretació de textos",
       "Competències transversals a Finlàndia": "L1 Pensar i aprendre a aprendre; L4 Multialfabetització; L5 Competència TIC",
       "Activitat": "Presenteu un text escrit amb IA que contingui afirmacions correctes i incorrectes. Els alumnes primer classifiquen les afirmacions en afirmacions de fets verificables i afirmacions que no es poden comprovar (opinions, judicis de valor). Després d’això identifiquen diferents tipus d’error en el text: errors de fet, és a dir, al·lucinacions, errors d’argumentació i cadenes de raonament enganyoses. Finalment, discutiu per què la màquina produeix aquests errors.",
       "Preguntes per conversar": "● Quines afirmacions es poden comprovar, quines no? ● Com us vau adonar que s’havia inventat una reivindicació? ● Per què l’afirmació incorrecta encara sonava creïble? ● On comprovaríeu una reclamació incerta? ● Qui hi ha darrere de la informació, en què es basa l’afirmació i què diuen altres fonts?",
-      "Orientacions per al docent": "Marqueu per endavant quines afirmacions són incorrectes, de manera que pugueu guiar la discussió. Destaqueu la diferència entre un error de fet i una opinió. Més material: paquet de tasques Voiko olla totta de Faktabaari (faktabaari.fi, en finès). Preparació: Demaneu un text informatiu de 250 paraules amb tres afirmacions falses, una fal·làcia i una opinió enumerada al final. Elimineu la llista. Posada en comú: digueu que s’han sol·licitat els errors. Els reals són més difícils de detectar. Eina: elaboreu el text per endavant amb una IA de text aprovada per la vostra institució.",
+      "Orientacions per al docent": "Marqueu per endavant quines afirmacions són incorrectes, de manera que pugueu guiar la discussió. Destaqueu la diferència entre un error de fet i una opinió. Més material: paquet de tasques Voiko olla totta de Faktabaari (faktabaari.fi, en finès). Preparació: Demaneu un text informatiu de 250 paraules amb tres afirmacions falses, una fal·làcia i una opinió enumerada al final. Elimineu la llista. Posada en comú: digueu que s’han sol·licitat els errors. Els reals són més difícils de detectar. Eina: elaboreu el text per endavant amb una eina d’IA generativa de text aprovada per la vostra institució.",
       "On encaixa": "Es pot incorporar al treball de la crítica de fonts i l’alfabetització mediàtica i amb el treball de l’argumentació.",
       "La IA al servei del pensament humà": "Una màquina produeix text sobre la base de probabilitats i no diu la veritat de la ficció, de manera que pot presentar la informació inventada de manera convincent. L’ésser humà comprova les afirmacions amb fonts fiables, i el llenguatge fluid de la màquina no substitueix això.",
       "Contextualització a Catalunya": "Podeu adaptar els exemples a una notícia local i contrastar-los amb la font primària. Indiqueu a l’alumnat que els errors del material s’han introduït expressament per a l’activitat."
@@ -5358,7 +5379,7 @@ const CATALOG = [
       "Competències transversals a Finlàndia": "L1 Pensar i aprendre a aprendre; L2 Competència cultural, interacció i autoexpressió; L4 Multialfabetització",
       "Activitat": "L’alumne introdueix el seu propi text i demana a la IA que el canviï a un altre gènere, per exemple, d’una notícia a un poema o d’una història a una notícia. L’alumne analitza quines característiques del gènere han canviat i per què. Reflexió: què vaig aprendre sobre les diferències entre gèneres i la IA va recolzar el meu pensament o el va substituir?",
       "Preguntes per conversar": "●Quines característiques revelen el gènere? ●Què va canviar quan va canviar el gènere, i què va romandre igual? ●La conversió ha tingut èxit o alguna cosa ha anat malament? ●Què vau aprendre que no hauries après sense la comparació?",
-      "Orientacions per al docent": "Demaneu a l’alumne que compare punt per punt l’original i el text convertit. Destaqueu que l’anàlisi és la part més important de la tasca, no la conversió en si. Preparació: Consulteu el límit d’edat del servei. No queden dades personals al text. Eina: utilitzeu una IA de text aprovada per la vostra institució. L’alumne pot provar diversos gèneres en un mateix text i comparar els resultats.",
+      "Orientacions per al docent": "Demaneu a l’alumne que compare punt per punt l’original i el text convertit. Destaqueu que l’anàlisi és la part més important de la tasca, no la conversió en si. Preparació: Consulteu el límit d’edat del servei. No queden dades personals al text. Eina: utilitzeu una eina d’IA generativa de text aprovada per la vostra institució. L’alumne pot provar diversos gèneres en un mateix text i comparar els resultats.",
       "On encaixa": "Es pot incorporar al treball dels tipus i estils de text i amb la producció de textos. Els vestits treballen en l’anàlisi de gènere.",
       "La IA al servei del pensament humà": "La IA il·lustra ràpidament com un gènere canvia el llenguatge i el to, però l’aprenentatge sorgeix de l’anàlisi de l’alumne. La màquina és una eina d’investigació, no l’autor del resultat final.",
       "Edat i protecció de dades": "No permeteu l’ús autònom d’eines d’IA generativa de propòsit general per part de menors de 14 anys. Comproveu també les condicions del servei, l’autorització del centre i la protecció de dades. Si no es compleixen, feu una demostració docent amb dades fictícies."
@@ -5391,7 +5412,7 @@ const CATALOG = [
       "Competències transversals a Finlàndia": "L1 Pensar i aprendre a aprendre; L2 Competència cultural, interacció i autoexpressió; L7 Participació, implicació i construcció d’un futur sostenible",
       "Activitat": "L’alumne tria un tema per debatre i demana a la IA que actuï com a bàndol contrari i desafiant. L’alumne practica justificant la seva pròpia posició, trobant contraarguments i responent-hi. Finalment, l’alumne recull els arguments més forts i avalua quins dels contraarguments de la màquina eren vàlids i quins no.",
       "Preguntes per conversar": "●Quin dels contraarguments de la màquina era el més fort? ●Heu trobat una debilitat en el raonament de la màquina? ●Va canviar la vostra posició durant la discussió? ●Quina habilitat d’argumentació vau practicar més?",
-      "Orientacions per al docent": "Recordeu als alumnes que la posició de la màquina no és la resposta correcta sinó un oponent de pràctica. Podeu demanar als alumnes que identifiquin una inferència defectuosa entre els arguments de la màquina. Preparació: Limitar els temes (prohibició del telèfon, uniforme escolar, setmana escolar de quatre dies). Avís: argumenteu l’altre costat sobre X. Doneu un contraargument alhora i espereu la meva resposta. Eina: utilitzeu una IA de text aprovada per la vostra institució i comproveu-ne el límit d’edat. Digueu a l’alumne que demani a la màquina que argumenti la visió contraria, no que confirmi la seva.",
+      "Orientacions per al docent": "Recordeu als alumnes que la posició de la màquina no és la resposta correcta sinó un oponent de pràctica. Podeu demanar als alumnes que identifiquin una inferència defectuosa entre els arguments de la màquina. Preparació: Limitar els temes (prohibició del telèfon, uniforme escolar, setmana escolar de quatre dies). Avís: argumenteu l’altre costat sobre X. Doneu un contraargument alhora i espereu la meva resposta. Eina: utilitzeu una eina d’IA generativa de text aprovada per la vostra institució i comproveu-ne el límit d’edat. Digueu a l’alumne que demani a la màquina que argumenti la visió contraria, no que confirmi la seva.",
       "On encaixa": "Es pot incorporar al treball de l’argumentació i la comunicació persuasiva. Connecta amb la justificació d’una opinió i amb les habilitats de discussió.",
       "La IA al servei del pensament humà": "La IA actua com un desafiador al pensament que t’obliga a argumentar millor, però no és una font d’opinió ni de veritat. L’alumne manté la seva pròpia agència i avalua críticament els arguments de la màquina.",
       "Edat i protecció de dades": "No permeteu l’ús autònom d’eines d’IA generativa de propòsit general per part de menors de 14 anys. Comproveu també les condicions del servei, l’autorització del centre i la protecció de dades. Si no es compleixen, feu una demostració docent amb dades fictícies."
@@ -5427,7 +5448,8 @@ const CATALOG = [
       "Orientacions per al docent": "Integreu l’activitat en el treball sobre tipologies textuals i llenguatge persuasiu. Proveu l’eina amb antelació i utilitzeu textos ficticis o amb llicència adequada. En alumnat menor de 14 anys, prioritzeu la demostració docent si no s’ha validat l’eina educativa. Consulteu https://www.gen-ai.fi/en.",
       "On encaixa": "Es pot incorporar al treball de la interpretació i producció de textos i amb l’alfabetització mediàtica. Connecta per treballar el llenguatge i la influència.",
       "La IA al servei del pensament humà": "La fluïdesa del text no demostra que sigui fiable ni que el sistema tingui experiència o intencions humanes.",
-      "Recursos de Generation AI": "Portal oficial en anglès: https://www.gen-ai.fi/en. Segons el projecte, les eines funcionen al navegador i l’aparellament és necessari en les activitats multiusuari. Comproveu les condicions i el tractament de dades abans de fer-les servir."
+      "Recursos de Generation AI": "Portal oficial en anglès: https://www.gen-ai.fi/en. Segons el projecte, les eines funcionen al navegador i l’aparellament és necessari en les activitats multiusuari. Comproveu les condicions i el tractament de dades abans de fer-les servir.",
+      "Condicions i orientacions dels recursos": "Little Language Machine: informació https://www.gen-ai.fi/en/tools/lm. Consulteu l’avís de privacitat accessible des de l’eina i utilitzeu textos ficticis o amb llicència adequada."
     },
     "category": "Llengua i literatura",
     "accent": "llengues",
@@ -5452,7 +5474,8 @@ const CATALOG = [
       "Part 1": "Fitxes relacionades: ÄI 21, TVT 7, TVT 10, HY 18, PY 27, PY 28. Little Language Machine (https://lm.gen-ai.fi/): entreneu un petit model de llenguatge. GenAI Teachable Machine (https://tm.gen-ai.fi/) i Breakable Machine (https://spoof.gen-ai.fi/): exploreu els classificadors. Somekone (https://somekone.gen-ai.fi/) i Profiling Game (https://classroom.gen-ai.fi/): analitzeu els sistemes de recomanació i l’elaboració de perfils. Portal oficial: https://www.gen-ai.fi/en.",
       "Part 2": "ABANS DE LA LLIÇÓ 1. Obriu l’eina i proveu tota la tasca vosaltres mateixos. 2. Comproveu que funciona als dispositius i a la xarxa de l’escola. 3. Reserva un dispositiu per parella. 4. Little Language Machine: trieu dos textos d’entrenament diferents per comparar. 5. Breakable Machine: deixeu de banda objectes i fons. DESCRIPCIÓ ●Una predicció feta amb una confiança elevada també pot ser incorrecta. ●Text fluid no vol dir comprensió.",
       "Part 3": "Pla alternatiu: Si la xarxa no funciona, mostra les captures de pantalla desades. Nota: a Somekone, compareu els feeds de l’eina, no els propis dels alumnes. Missatge clau Les eines fan visible la manera com funciona la IA.",
-      "Preguntes per conversar": ""
+      "Preguntes per conversar": "",
+      "Condicions i orientacions dels recursos": "GenAI Teachable Machine: informació del projecte https://www.gen-ai.fi/en/tools/tm i avís de privacitat https://tm.gen-ai.fi/about. Utilitzeu objectes o exemples no identificables. ●Somekone: informació https://www.gen-ai.fi/en/tools/somekone i avís de privacitat https://somekone.gen-ai.fi/about. Treballeu amb perfils ficticis. ●Little Language Machine: informació https://www.gen-ai.fi/en/tools/lm. Consulteu l’avís de privacitat accessible des de l’eina i utilitzeu textos ficticis o amb llicència adequada. ●Breakable Machine: informació https://www.gen-ai.fi/en/tools/bm. Proveu-ne l’ús amb objectes, sense imatges identificables. ●Profiling Game: informació https://www.gen-ai.fi/en/tools/profiling-game. Treballeu amb dades i perfils ficticis."
     },
     "category": "Material de suport",
     "accent": "transversal",
@@ -5486,7 +5509,7 @@ const CATALOG = [
       "Competències transversals a Finlàndia": "L2 Competència cultural, interacció i autoexpressió; L4 Multialfabetització; L5 Competència TIC",
       "Activitat": "La IA actua com un personatge, per exemple, un auxiliar d’atenció al client o un treballador de l’aeroport, i l’alumne practica el diàleg en una llengua estrangera amb ella. L’alumne manté la conversa en la llengua d’arribada i finalment demana comentaris sobre el seu propi ús. Reflexió: on vaig tenir èxit i què vull practicar més?",
       "Preguntes per conversar": "●Per on va fluir la llengua, per on va trontollar? ●Heu entès les respostes de la màquina o hi ha alguna cosa que no està clara? ●Quin vocabulari o estructures heu après? ●En què és diferent una conversa real?",
-      "Orientacions per al docent": "Doneu als alumnes una situació i un objectiu ja preparats, perquè la pràctica es mantingui centrada. Recordeu-los que el llenguatge de la màquina pot ser incorrecte, per la qual cosa no s’hauria d’adoptar com a tal. Preparació: Avís: Sou un empleat de facturació a Londres. Parleu anglès al nivell A2–B1 i espera la meva resposta. Quan escric STOP, digueu-me tres dels meus errors d’idioma. Eina: utilitzeu una IA de text aprovada per la vostra institució en què es puguin definir la funció i l’idioma, i comproveu-ne el límit d’edat. Podeu donar als alumnes plantilles de sol·licituds preparades per a diferents situacions.",
+      "Orientacions per al docent": "Doneu als alumnes una situació i un objectiu ja preparats, perquè la pràctica es mantingui centrada. Recordeu-los que el llenguatge de la màquina pot ser incorrecte, per la qual cosa no s’hauria d’adoptar com a tal. Preparació: Avís: Sou un empleat de facturació a Londres. Parleu anglès al nivell A2–B1 i espera la meva resposta. Quan escric STOP, digueu-me tres dels meus errors d’idioma. Eina: utilitzeu una eina d’IA generativa de text aprovada per la vostra institució en què es puguin definir la funció i l’idioma, i comproveu-ne el límit d’edat. Podeu donar als alumnes plantilles de sol·licituds preparades per a diferents situacions.",
       "On encaixa": "Es pot incorporar al treball de les habilitats orals i la interacció en una llengua estrangera. Convé practicar diàlegs en situacions quotidianes.",
       "La IA al servei del pensament humà": "La IA és un company de pràctica incansable que fa possible la repetició segura, però l’aprenentatge real de l’idioma és tasca de l’alumne. La màquina admet la pràctica; no aprèn en nom de l’alumne.",
       "Edat i protecció de dades": "No permeteu l’ús autònom d’eines d’IA generativa de propòsit general per part de menors de 14 anys. Comproveu també les condicions del servei, l’autorització del centre i la protecció de dades. Si no es compleixen, feu una demostració docent amb dades fictícies."
@@ -5518,7 +5541,7 @@ const CATALOG = [
       "Currículum finlandès (OPS)": "S3 Elaboració de textos",
       "Competències transversals a Finlàndia": "L1 Pensar i aprendre a aprendre; L4 Multialfabetització; L5 Competència TIC",
       "Activitat": "L’alumne realitza una tasca amb l’ajuda de la IA i després fa una exposició oral de dos minuts a un company o a un grup: què li vaig demanar a la IA, què vaig obtenir, què em vaig canviar i per què. La classe discuteix si la IA va donar suport al pensament o el va substituir. L’objectiu és fer visible el propi procés de treball.",
-      "Preguntes per conversar": "●Què li vau demanar a la màquina, i per què d’aquesta manera? ●Què vau canviar en la sortida de la màquina i per quins motius? ●La màquina va donar suport al vostre pensament o va fer la feina per vosaltres? ●Com informaríeu honestament del vostre ús a un avaluador?",
+      "Preguntes per conversar": "●Què li vau demanar a la màquina, i per què d’aquesta manera? ●Què vau canviar en el resultat de la màquina i per quins motius? ●La màquina va donar suport al vostre pensament o va fer la feina per vosaltres? ●Com informaríeu honestament del vostre ús a un avaluador?",
       "Orientacions per al docent": "Doneu un marc de preguntes ja fet (he preguntat, he rebut, he canviat, per què), perquè les presentacions quedin estructurades. Aquesta targeta s’adapta al final de qualsevol tasca d’IA. Eina: funciona amb qualsevol IA de text aprovada per la vostra institució; comproveu el límit d’edat del servei. Podeu demanar als alumnes que guardin les indicacions que han utilitzat per a la presentació.",
       "On encaixa": "Es pot incorporar al treball de la interacció i l’autoavaluació i amb el procés de producció de textos. Ús de vestits com a suport per a l’autoavaluació.",
       "La IA al servei del pensament humà": "La transparència sobre l’ús de la IA forma part de l’alfabetització responsable. Quan l’alumne expressa la seva pròpia contribució i la contribució de la màquina amb paraules, practiquen el cor de donar suport al pensament intel·ligent: l’ésser humà dirigeix, tria i respon pel resultat.",
@@ -5552,7 +5575,7 @@ const CATALOG = [
       "Competències transversals a Finlàndia": "L2 Competència cultural, interacció i autoexpressió; L4 Multialfabetització; L7 Participació, implicació i construcció d’un futur sostenible",
       "Activitat": "En grups, els alumnes examinen exemples de casos: qui és el propietari d’un text o d’una imatge produïda per IA, es pot enviar un assaig produït amb IA com a treball propi i com es relacionen les dades d’entrenament d’IA amb els drets d’autoria? Cada grup pren una posició sobre un cas i el justifica. Compilar regles bàsiques compartides per a un ús responsable.",
       "Preguntes per conversar": "● Qui és el propietari d’un text que una màquina va produir per instruccions d’un humà? ● On passa la línia entre el vostre propi treball i el de la màquina? ● Quins problemes sorgeixen si les dades d’entrenament són obres d’altres persones? ● Quin tipus de regles bàsiques serien justes a l’escola?",
-      "Orientacions per al docent": "Utilitzeu exemples de notícies reals de disputes de drets d’autoria, de manera que la discussió estigui ancorada al món real. Connecteu el resultat amb la guia de la vostra escola. Preparació: casos: The New York Times contra OpenAI i Microsoft, Getty Images contra Stability AI i un exemple de la vostra pròpia escola. Comproveu el seu estat. Vegeu la diapositiva de suport Casos de drets d’autoria.",
+      "Orientacions per al docent": "Utilitzeu exemples de notícies reals de disputes de drets d’autoria, de manera que la discussió estigui ancorada al món real. Connecteu el resultat amb la guia de la vostra escola. Preparació: casos: The New York Times contra OpenAI i Microsoft, Getty Images contra Stability AI i un exemple de la vostra pròpia escola. Comproveu el seu estat. Consulteu la diapositiva de suport Casos de drets d’autoria.",
       "On encaixa": "Es pot incorporar al treball dels drets d’autoria i la comunicació ètica i amb els temes de drets en estudis socials. Es pot relacionar amb la regulació de la IA de la UE.",
       "La IA al servei del pensament humà": "La responsabilitat del contingut i de presentar-lo honestament recau en l’ésser humà. La màquina és una eina l’ús de la qual es fa visible i la seva producció no es presenta com un pensament propi sense el propi treball.",
       "Context jurídic català i europeu": "Consulteu la normativa aplicable al cas: Reglament europeu d’IA (https://eur-lex.europa.eu/eli/reg/2024/1689), normativa de propietat intel·lectual (https://www.boe.es/buscar/act.php?id=BOE-A-1996-8930) i guies de l’APDCAT (https://www.apdcat.cat/). Distingiu les obligacions legals de les normes pedagògiques i les bones pràctiques."
@@ -5587,7 +5610,7 @@ const CATALOG = [
       "Competències transversals a Finlàndia": "L1 Pensar i aprendre a aprendre; L4 Multialfabetització; L5 Competència TIC",
       "Activitat": "Repartiu un conjunt de mostres de text als alumnes, algunes escrites per humans i altres produïdes per IA. Els alumnes justifiquen quines són quines i anoten en quina característica es basa la seva avaluació. Reveleu les respostes correctes i discutiu: per què endevinar l’autor a partir de les característiques d’un text és cada cop més poc fiable i com es pot esbrinar l’origen d’un text?",
       "Preguntes per conversar": "●En quina característica vau basar la vostra avaluació? ●Què va fer que un dels textos sigui especialment difícil d’identificar? ●T’heu enganyat amb algun dels textos? ●Com esbrina d’on prové un text si no ho sabeu llegint-lo?",
-      "Orientacions per al docent": "Barregeu alguns casos difícils a les mostres, de manera que la discussió s’aprofundeixi. Destaqueu que el més important és comprovar la informació, no endevinar l’autor. Preparació: Reuniu 6 mostres sobre els mateixos temes: 3 per persones (domini públic o propi) i 3 per màquina. Vegeu la diapositiva de suport Exemples de text.",
+      "Orientacions per al docent": "Barregeu alguns casos difícils a les mostres, de manera que la discussió s’aprofundeixi. Destaqueu que el més important és comprovar la informació, no endevinar l’autor. Preparació: Reuniu 6 mostres sobre els mateixos temes: 3 per persones (domini públic o propi) i 3 per màquina. Consulteu la diapositiva de suport Exemples de text.",
       "On encaixa": "Es pot incorporar al treball de la lectura crítica i la interpretació de textos. Connecta amb els temes de l’alfabetització mediàtica i la crítica de fonts.",
       "La IA al servei del pensament humà": "Reconèixer el text de la màquina és cada cop més difícil, de manera que un lector no pot confiar només en la impressió. El que importa no és endevinar l’autor sinó avaluar la fiabilitat del contingut a través de la seva font."
     },
@@ -5611,7 +5634,7 @@ const CATALOG = [
     "original": "Text samples",
     "level": 3,
     "fields": {
-      "Part 1": "Fitxes relacionades: ÄI 19 Textos humans: 3 textos de domini públic o propis, p. un vell poema popular o una petita columna pròpia. Textos màquina: 3 textos sobre els mateixos temes i de la mateixa extensió. Temps: Preparació uns 30 min.",
+      "Part 1": "Fitxes relacionades: ÄI 19 Textos humans: 3 textos de domini públic o propis, per exemple, un vell poema popular o una petita columna pròpia. Textos màquina: 3 textos sobre els mateixos temes i de la mateixa extensió. Temps de preparació: uns 30 min.",
       "Part 2": "CONSELLS Escriviu una columna de 120 paraules sobre una prohibició de telèfon des del punt de vista d’un jove de 15 anys. Utilitzeu un llenguatge informal i una errada d’ortografia. Escriviu un poema de quatre estrofes sobre la tardor sense rimes. Escriviu una notícia de 100 paraules sobre un dia d’esport escolar. Un cas difícil: un text humà molt fluid i un text de màquina demana ser maldestre. DESCRIPCIÓ ●En quina característica es va basar el vostre judici i es pot confiar en ella? ●El que més importa és esbrinar l’origen, no endevinar.",
       "Part 3": "Pla alternatiu: Si tothom encerta, afegiu el cas dur. Nota: els textos dels alumnes només amb el seu permís i el dels seus tutors. Missatge clau Llegint-lo no es pot saber de manera fiable qui va escriure un text.",
       "Preguntes per conversar": ""
@@ -5636,7 +5659,7 @@ const CATALOG = [
     "original": "Language comparison and reliability",
     "level": 3,
     "fields": {
-      "Objectiu d’aprenentatge": "Consciència del llenguatge, crítica de la font, comprensió de les limitacions de la IA",
+      "Objectiu d’aprenentatge": "Consciència del llenguatge, avaluació avaluació crítica de les fonts, comprensió de les limitacions de la IA",
       "Durada": "1 lliçó (45 min)",
       "Què es pot observar o avaluar": "L’alumne mostra com utilitzar la IA amb propòsit i comprova el resultat (objectiu: consciència del llenguatge, crítiques de la font, comprensió de les limitacions de la IA)",
       "Currículum finlandès (OPS)": "S4 Comprendre la llengua, la literatura i la cultura",
@@ -5646,7 +5669,8 @@ const CATALOG = [
       "Orientacions per al docent": "Mantingueu equivalents les indicacions i la configuració de l’eina. Podeu preguntar pel significat de «fer pinya» o «seny». Comproveu les condicions d’edat del servei. Little Language Machine (https://lm.gen-ai.fi/) permet explorar l’efecte de les dades d’entrenament.",
       "On encaixa": "Es pot incorporar al treball de la consciència lingüística i la crítica de fonts i amb els temes de llengües estrangeres i multilingüisme.",
       "La IA al servei del pensament humà": "El rendiment depèn del model, de la llengua i de la tasca. Cal comprovar les respostes independentment de la llengua.",
-      "Recursos de Generation AI": "Portal oficial en anglès: https://www.gen-ai.fi/en. Segons el projecte, les eines funcionen al navegador i l’aparellament és necessari en les activitats multiusuari. Comproveu les condicions i el tractament de dades abans de fer-les servir."
+      "Recursos de Generation AI": "Portal oficial en anglès: https://www.gen-ai.fi/en. Segons el projecte, les eines funcionen al navegador i l’aparellament és necessari en les activitats multiusuari. Comproveu les condicions i el tractament de dades abans de fer-les servir.",
+      "Condicions i orientacions dels recursos": "Little Language Machine: informació https://www.gen-ai.fi/en/tools/lm. Consulteu l’avís de privacitat accessible des de l’eina i utilitzeu textos ficticis o amb llicència adequada."
     },
     "category": "Llengua i literatura",
     "accent": "llengues",
@@ -5672,13 +5696,13 @@ const CATALOG = [
       "Objectiu d’aprenentatge": "Reflexió ètica, comprensió de la responsabilitat, argumentació",
       "Durada": "20–30 min (debat/activitat)",
       "Què es pot observar o avaluar": "L’alumne justifica les seves decisions i quan s’utilitza la IA i quan no (objectiu: reflexió ètica, comprensió de la responsabilitat, argumentació)",
-      "Currículum finlandès (OPS)": "Matemàtiques, graus 7–9: S1 Habilitats i mètodes de pensament",
+      "Currículum finlandès (OPS)": "Matemàtiques, cursos 7–9: S1 Habilitats i mètodes de pensament",
       "Competències transversals a Finlàndia": "L1 Pensar i aprendre a aprendre; L7 Participació, implicació i construcció d’un futur sostenible",
       "Activitat": "Presenteu l’afirmació: \"Si AI calcula incorrectament i l’alumne hi confia, qui és el responsable de l’error?\" Els alumnes es col·loquen en una línia segons la responsabilitat que li donen a l’alumne i justifiquen la seva posició. Discutiu el raonament darrere de les diferents posicions i com es reparteix la responsabilitat entre l’eina i l’usuari.",
       "Preguntes per conversar": "●Qui és responsable del resultat final: l’eina o l’usuari? ●La responsabilitat canvia segons si l’alumne ha comprovat el càlcul? ●Es pot transferir la responsabilitat a una màquina? ●Com es compara això amb l’ús d’una calculadora o una altra eina?",
       "Orientacions per al docent": "Treballar al llarg d’una línia fa visibles les diferències de visió i fomenta el raonament. Podeu comparar la responsabilitat amb eines familiars com ara una calculadora.",
       "On encaixa": "Es pot incorporar al treball del raonament matemàtic i el treball responsable. Connecta amb la reflexió ètica i l’agència.",
-      "La IA al servei del pensament humà": "Una eina no porta responsabilitat; la responsabilitat del resultat final és del seu usuari. L’alumne entén que és responsable de comprovar i utilitzar la sortida de la màquina."
+      "La IA al servei del pensament humà": "Una eina no porta responsabilitat; la responsabilitat del resultat final és del seu usuari. L’alumne entén que és responsable de comprovar i utilitzar el resultat de la màquina."
     },
     "category": "Matemàtiques",
     "accent": "stem",
@@ -5704,7 +5728,7 @@ const CATALOG = [
       "Objectiu d’aprenentatge": "Comprendre el canvi en el treball, la importància de les matemàtiques a la societat",
       "Durada": "1 lliçó + deures",
       "Què es pot observar o avaluar": "L’alumne justifica les seves decisions i quan s’utilitza la IA i quan no (objectiu: Entendre el canvi en el treball, la importància de les matemàtiques a la societat)",
-      "Currículum finlandès (OPS)": "Matemàtiques, graus 7–9: S1 Habilitats i mètodes de pensament",
+      "Currículum finlandès (OPS)": "Matemàtiques, cursos 7–9: S1 Habilitats i mètodes de pensament",
       "Competències transversals a Finlàndia": "L1 Pensar i aprendre a aprendre; L6 Competència per a la vida laboral i emprenedoria; L7 Participació, implicació i construcció d’un futur sostenible",
       "Activitat": "Els grups reduïts esbrinen en quines ocupacions s’utilitzen les matemàtiques i com la IA està canviant aquestes ocupacions. Els grups consideren quines habilitats matemàtiques seran més necessàries en el futur i quines menys. Presentar les troballes i formar una visió de classe compartida del que en matemàtiques segueix sent una tasca humana.",
       "Preguntes per conversar": "●En quina professió es troben les matemàtiques i la IA? ●Quina habilitat matemàtica es fa més destacada quan la màquina gestiona càlculs rutinaris? ●Quina habilitat no substitueix una màquina? ●Com us prepararies per a una feina com aquesta?",
@@ -5736,11 +5760,11 @@ const CATALOG = [
       "Objectiu d’aprenentatge": "Entendre el procés de solució, metacognició",
       "Durada": "1 lliçó (45 min)",
       "Què es pot observar o avaluar": "L’alumne mostra com utilitzar la IA amb propòsit i comprova el resultat (objectiu: comprendre el procés de solució, metacognició)",
-      "Currículum finlandès (OPS)": "Matemàtiques, graus 7–9: S1 Habilitats i mètodes de pensament",
+      "Currículum finlandès (OPS)": "Matemàtiques, cursos 7–9: S1 Habilitats i mètodes de pensament",
       "Competències transversals a Finlàndia": "L1 Pensar i aprendre a aprendre; L5 Competència TIC",
       "Activitat": "L’alumne utilitza la IA al servei del pensament humà: demanen una explicació pas a pas del mètode de solució sense donar la resposta final, per exemple amb el missatge \"Expliqueu com es pot resoldre aquesta equació en tres passos, no doneu la resposta final\". L’alumne compara l’explicació amb el seu propi pensament, fa el raonament i la solució ell mateix i valora si l’explicació ha ajudat.",
       "Preguntes per conversar": "●L’explicació de la màquina coincideix amb el vostre propi mètode de solució? ●En quin pas va ajudar més l’explicació? ●Hauries resolt la tasca d’una altra manera? ●Com us heu comprovat que la vostra solució és correcta?",
-      "Orientacions per al docent": "Prohibeu la resposta final a l’indicador, de manera que l’alumne ha de fer el raonament ell mateix. Demaneu a l’alumne que compare els passos de la màquina amb els seus. Eina: utilitzeu una IA de text aprovada per l’escola les condicions d’ús de la qual permetin que els alumnes d’aquest grup d’edat l’utilitzin. Acordeu una plantilla de sol·licitud compartida que demani una explicació sense la resposta final.",
+      "Orientacions per al docent": "Prohibeu la resposta final a l’indicador, de manera que l’alumne ha de fer el raonament ell mateix. Demaneu a l’alumne que compare els passos de la màquina amb els seus. Eina: utilitzeu una eina d’IA generativa de text aprovada per l’escola les condicions d’ús de la qual permetin que els alumnes d’aquest grup d’edat l’utilitzin. Acordeu una plantilla de sol·licitud compartida que demani una explicació sense la resposta final.",
       "On encaixa": "Es pot incorporar al treball de la comprensió del procés de solució i el raonament matemàtic. Els vestits treballen en equacions i resolució de problemes.",
       "La IA al servei del pensament humà": "La IA pot obrir el procés de solució i donar suport a la comprensió, però el raonament i la resposta els produeix el mateix alumne. La màquina explica però no resol en nom de l’alumne.",
       "Edat i protecció de dades": "No permeteu l’ús autònom d’eines d’IA generativa de propòsit general per part de menors de 14 anys. Comproveu també les condicions del servei, l’autorització del centre i la protecció de dades. Si no es compleixen, feu una demostració docent amb dades fictícies."
@@ -5769,11 +5793,11 @@ const CATALOG = [
       "Objectiu d’aprenentatge": "Anàlisi d’errors, pensament crític, metacognició",
       "Durada": "1 lliçó (45 min)",
       "Què es pot observar o avaluar": "L’alumne mostra com utilitzar la IA amb propòsit i comprova el resultat (objectiu: anàlisi d’errors, pensament crític, metacognició)",
-      "Currículum finlandès (OPS)": "Matemàtiques, graus 7–9: S1 Habilitats i mètodes de pensament",
+      "Currículum finlandès (OPS)": "Matemàtiques, cursos 7–9: S1 Habilitats i mètodes de pensament",
       "Competències transversals a Finlàndia": "L1 Pensar i aprendre a aprendre; L4 Multialfabetització; L5 Competència TIC",
       "Activitat": "L’alumne demana a la IA que produeixi una solució deliberadament incorrecta a una tasca matemàtica. L’alumne cerca els errors, els corregeix i explica per escrit en quin pas i per què s’ha produït l’error. Finalment, l’alumne comprova si ha trobat tots els errors i justifica la solució correcta.",
       "Preguntes per conversar": "●En quin pas va ser l’error i com l’heu notat? ●Per què la màquina ha produït aquest error en particular? ●Heu trobat tots els errors o n’ha passat un desapercebut? ●Com comprovaríeu la vostra pròpia solució de la mateixa manera?",
-      "Orientacions per al docent": "Guieu l’alumne perquè expliqui l’error amb les seves pròpies paraules, no només per marcar-lo. Podeu demanar als alumnes que intercanviïn solucions incorrectes entre si per comprovar-les. Preparació: Avís: Resoldre [tasca] pas a pas i cometre un error en un pas que podria cometre un alumne de 8è. No diguis on és. Eina: utilitzeu una IA de text aprovada per l’escola les condicions d’ús de la qual permeten que els alumnes d’aquest grup d’edat l’utilitzin. L’alumne demana a la màquina que produeixi una solució incorrecta.",
+      "Orientacions per al docent": "Guieu l’alumne perquè expliqui l’error amb les seves pròpies paraules, no només per marcar-lo. Podeu demanar als alumnes que intercanviïn solucions incorrectes entre si per comprovar-les. Preparació: Avís: Resoldre [tasca] pas a pas i cometre un error en un pas que podria cometre un alumne de 8è. No diguis on és. Eina: utilitzeu una eina d’IA generativa de text aprovada per l’escola les condicions d’ús de la qual permeten que els alumnes d’aquest grup d’edat l’utilitzin. L’alumne demana a la màquina que produeixi una solució incorrecta.",
       "On encaixa": "Es pot incorporar al treball de l’anàlisi d’errors i el raonament matemàtic. Connecta amb la pràctica en comprovació i metacognició.",
       "La IA al servei del pensament humà": "Cercar un error i justificar-lo aprofundeix més en la comprensió matemàtica que no pas una resposta correcta ja feta. Per donar suport al pensament intel·ligent, l’alumne utilitza la màquina com una plataforma de pràctica el resultat de la qual s’ha d’avaluar críticament.",
       "Edat i protecció de dades": "No permeteu l’ús autònom d’eines d’IA generativa de propòsit general per part de menors de 14 anys. Comproveu també les condicions del servei, l’autorització del centre i la protecció de dades. Si no es compleixen, feu una demostració docent amb dades fictícies."
@@ -5802,14 +5826,15 @@ const CATALOG = [
       "Objectiu d’aprenentatge": "Consciència lingüística, avaluació crítica, raonament matemàtic",
       "Durada": "1 lliçó (45 min)",
       "Què es pot observar o avaluar": "L’alumne mostra com utilitzar la IA amb propòsit i verifica el resultat (objectiu: consciència del llenguatge, avaluació crítica, raonament matemàtic)",
-      "Currículum finlandès (OPS)": "Matemàtiques, graus 7–9: S1 Habilitats i mètodes de pensament",
+      "Currículum finlandès (OPS)": "Matemàtiques, cursos 7–9: S1 Habilitats i mètodes de pensament",
       "Competències transversals a Finlàndia": "L1 Pensar i aprendre a aprendre; L4 Multialfabetització; L5 Competència TIC",
       "Activitat": "L’alumnat compara les explicacions d’un mateix problema matemàtic formulat en català i en anglès. Registra els mètodes, les possibles discrepàncies i comprova els resultats mitjançant càlculs propis.",
       "Preguntes per conversar": "●Els mètodes de solució eren els mateixos en ambdues llengües? ●En quina llengua era més precisa l’explicació, i com ho sabríeu dir? ●Les respostes difereixen entre si? A què podria ser degut això? ●Com establiríeu quina resposta és correcta?",
       "Orientacions per al docent": "Mantingueu equivalents els enunciats. Utilitzeu un problema contextualitzat en l’entorn proper i una eina autoritzada, respectant les condicions d’edat. Little Language Machine (https://lm.gen-ai.fi/) permet explorar per què els resultats poden dependre de les dades d’entrenament.",
       "On encaixa": "Es pot incorporar al treball del raonament matemàtic, la consciència del llenguatge i la crítica de fonts. Connecta amb l’avaluació de la fiabilitat de la informació.",
       "La IA al servei del pensament humà": "Les respostes matemàtiques s’han de validar amb raonament i càlculs propis, independentment de la llengua emprada.",
-      "Recursos de Generation AI": "Portal oficial en anglès: https://www.gen-ai.fi/en. Segons el projecte, les eines funcionen al navegador i l’aparellament és necessari en les activitats multiusuari. Comproveu les condicions i el tractament de dades abans de fer-les servir."
+      "Recursos de Generation AI": "Portal oficial en anglès: https://www.gen-ai.fi/en. Segons el projecte, les eines funcionen al navegador i l’aparellament és necessari en les activitats multiusuari. Comproveu les condicions i el tractament de dades abans de fer-les servir.",
+      "Condicions i orientacions dels recursos": "Little Language Machine: informació https://www.gen-ai.fi/en/tools/lm. Consulteu l’avís de privacitat accessible des de l’eina i utilitzeu textos ficticis o amb llicència adequada."
     },
     "category": "Matemàtiques",
     "accent": "stem",
@@ -5835,11 +5860,11 @@ const CATALOG = [
       "Objectiu d’aprenentatge": "Consciència ambiental, aritmètica, la decisió d’utilitzar la IA",
       "Durada": "1 lliçó (45 min)",
       "Què es pot observar o avaluar": "L’alumne justifica les seves decisions i quan s’utilitza la IA i quan no (objectiu: consciència ambiental, aritmètica, decisió d’utilitzar IA)",
-      "Currículum finlandès (OPS)": "Matemàtiques, graus 7–9: S6 Processament de dades, estadística i probabilitat",
+      "Currículum finlandès (OPS)": "Matemàtiques, cursos 7–9: S6 Processament de dades, estadística i probabilitat",
       "Competències transversals a Finlàndia": "L1 Pensar i aprendre a aprendre; L3 Cuidar-se i gestionar la vida quotidiana; L7 Participació, implicació i construcció d’un futur sostenible",
       "Activitat": "A tall d’exemple, l’alumne calcula aproximadament quanta energia consumeix una consulta d’IA i compara el consum amb activitats quotidianes com la il·luminació o la calefacció d’aigua. L’alumne presenta la comparació com a xifres o com a diagrama i considera quan es justifica l’ús de la IA i quan es pot aconseguir el mateix resultat sense ella.",
       "Preguntes per conversar": "●A quina activitat quotidiana és comparable una consulta? ●Com valora la fiabilitat de la figura? ●Quan val la pena l’ús de la IA el consum d’energia? ●Com presentaríeu clarament la comparació com a diagrama?",
-      "Orientacions per al docent": "Utilitzeu xifres aproximades i posa l’accent en que la precisió varia d’una font a una altra. Adjunteu la tasca per treballar estadístiques i ordres de magnitud. Preparació: xifres de referència (cifres de l’empresa, 2025): uns 0,24–0,34 Wh per consulta de text. Compareu la figura de la màquina amb aquestes. Vegeu la diapositiva de suport sobre l’ús d’energia de la IA. Suggeriment: una IA de text aprovada per l’escola les condicions d’ús de la qual permeten que els alumnes d’aquest grup d’edat l’utilitzin es pot utilitzar per buscar i comparar xifres, però l’alumne compara totes les xifres amb una font fiable.",
+      "Orientacions per al docent": "Utilitzeu xifres aproximades i posa l’accent en que la precisió varia d’una font a una altra. Adjunteu la tasca per treballar estadístiques i ordres de magnitud. Preparació: xifres de referència (cifres de l’empresa, 2025): uns 0,24–0,34 Wh per consulta de text. Compareu la figura de la màquina amb aquestes. Consulteu la diapositiva de suport sobre l’ús d’energia de la IA. Suggeriment: una eina d’IA generativa de text aprovada per l’escola les condicions d’ús de la qual permeten que els alumnes d’aquest grup d’edat l’utilitzin es pot utilitzar per buscar i comparar xifres, però l’alumne compara totes les xifres amb una font fiable.",
       "On encaixa": "Es pot incorporar al treball de l’estadística, els ordres de magnitud i el desenvolupament sostenible. Connecta amb el maneig de dades i la consciència ambiental.",
       "La IA al servei del pensament humà": "L’ús de la IA consumeix energia i un usuari conscient sopesa el benefici amb el cost. L’alumne pren una decisió raonada sobre quan val la pena utilitzar la màquina.",
       "Edat i protecció de dades": "No permeteu l’ús autònom d’eines d’IA generativa de propòsit general per part de menors de 14 anys. Comproveu també les condicions del servei, l’autorització del centre i la protecció de dades. Si no es compleixen, feu una demostració docent amb dades fictícies."
@@ -5864,7 +5889,7 @@ const CATALOG = [
     "original": "AI energy use",
     "level": 3,
     "fields": {
-      "Part 1": "Fitxes relacionades: MA 11, LL 10, LL L1, LL A3, KA 15 Comprova les figures: Les figures són tosques i canvien. Consulteu-los a les fonts abans de la lliçó. Comparació: Demaneu als alumnes que comparen la figura de la màquina amb la figura de la font. Les xifres de la màquina sovint estan desfasades. Temps: Preparació uns 15 min.",
+      "Part 1": "Fitxes relacionades: MA 11, LL 10, LL L1, LL A3, KA 15 Comprova les figures: Les figures són tosques i canvien. Consulteu-los a les fonts abans de la lliçó. Comparació: Demaneu als alumnes que comparen la figura de la màquina amb la figura de la font. Les xifres de la màquina sovint estan desfasades. Temps de preparació: uns 15 min.",
       "Part 2": "XIFRES APROXIMADES Una consulta de text: uns 0,24–0,34 Wh (xifres de Google i OpenAI, 2025). Comparació: un televisor utilitza la mateixa quantitat en uns 10 segons. Fer una imatge o un vídeo utilitza moltes vegades més. Els centres de dades van utilitzar al voltant de l’1,5% de l’electricitat mundial el 2024, i s’espera que l’ús es dupliqui més que el 2030 (IEA 2025). Posada en comú: ●Com vau jutjar la fiabilitat de la xifra? ●Una consulta fa servir poc, milions de consultes fan servir molt.",
       "Part 3": "Pla alternatiu: Si les fonts difereixen, és una bona observació: què mesura cadascuna? Nota: buscar figures amb una màquina està bé sempre que es comprovi. Missatge clau L’ús de la IA val la pena quan el benefici val l’energia. Fonts IEA: Energia i IA (2025). Declaracions de Google (8/2025) i OpenAI (6/2025). Luccioni et al. (2023).",
       "Preguntes per conversar": ""
@@ -5894,14 +5919,15 @@ const CATALOG = [
       "Objectiu d’aprenentatge": "Freqüència relativa, probabilitat i com funciona un model de llenguatge",
       "Durada": "45–75 min, preparació uns 10 min",
       "Què es pot observar o avaluar": "L’alumne calcula la freqüència relativa de la paraula següent i explica per què la continuació més probable no sempre és certa.",
-      "Currículum finlandès (OPS)": "Matemàtiques, graus 7–9: S6 Processament de dades, estadística i probabilitat",
+      "Currículum finlandès (OPS)": "Matemàtiques, cursos 7–9: S6 Processament de dades, estadística i probabilitat",
       "Competències transversals a Finlàndia": "L1 Pensar i aprendre a aprendre; L4 Multialfabetització; L5 Competència TIC",
       "Activitat": "Els grups reben un text breu: 20 frases sobre un dia escolar (diapositiva de suport). Compten quines paraules segueixen les paraules \"jo\" i \"escola\" i registren les freqüències relatives en una taula. Després produeixen oracions de dues maneres: triant sempre la paraula més probable i escollint cada paraula següent a l’atzar amb una moneda segons les freqüències. Es comparen els resultats: què produeix repetició, quines sorpreses o errors? Finalment, intenten Little Language Machine (La petita màquina del llenguatge), que funciona amb el mateix principi.",
       "Preguntes per conversar": "●Quina és la paraula més probable després de \"escola\", i amb quina probabilitat? ●Per què una màquina pot produir una frase fluida però falsa? ●Què passa si una paraula no apareix a les dades?",
-      "Orientacions per al docent": "Little Language Machine és una eina del projecte Generation AI. La targeta de secundària superior MA L3 continua el tema amb distribucions de probabilitat. Preparació: consulteu la diapositiva de suport Taula de dades i freqüències. Eina: no hi ha dispositius. Al final, una demostració del docent: Little Language Machine (Generation AI).",
+      "Orientacions per al docent": "Little Language Machine és una eina del projecte Generation AI. La targeta de secundària superior MA L3 continua el tema amb distribucions de probabilitat. Preparació: consulteu la diapositiva de suport Taula de dades i freqüències. Material: no calen dispositius. Al final, una demostració del docent: Little Language Machine (Generation AI).",
       "On encaixa": "Estadística i probabilitat. Enllaços a les fitxes sobre com funcionen els models de llenguatge (TIC, llengua materna).",
       "La IA al servei del pensament humà": "Un model de llenguatge prediu, no sap. L’alumne recorda que una continuació probable no és el mateix que la veritat.",
-      "Recursos de Generation AI": "Portal oficial en anglès: https://www.gen-ai.fi/en. Segons el projecte, les eines funcionen al navegador i l’aparellament és necessari en les activitats multiusuari. Comproveu les condicions i el tractament de dades abans de fer-les servir."
+      "Recursos de Generation AI": "Portal oficial en anglès: https://www.gen-ai.fi/en. Segons el projecte, les eines funcionen al navegador i l’aparellament és necessari en les activitats multiusuari. Comproveu les condicions i el tractament de dades abans de fer-les servir.",
+      "Condicions i orientacions dels recursos": "Little Language Machine: informació https://www.gen-ai.fi/en/tools/lm. Consulteu l’avís de privacitat accessible des de l’eina i utilitzeu textos ficticis o amb llicència adequada."
     },
     "category": "Matemàtiques",
     "accent": "stem",
@@ -5925,10 +5951,11 @@ const CATALOG = [
     "original": "Data and frequency table",
     "level": 3,
     "fields": {
-      "Part 1": "Fitxes relacionades: MA 14 Obriu o descarregueu: Little Language Machine (Generation AI) per a la demostració del docent. Preparar: imprimir les dades i la taula de freqüències, aconseguir monedes. Material necessari: dades, taula, una moneda per cada grup. Demostració conjunta: sí, el docent compta les continuacions del \"jo\" juntament amb la classe. Temps: 45–75 min, preparació uns 10 min.",
+      "Part 1": "Fitxes relacionades: MA 14 Obriu o descarregueu: Little Language Machine (Generation AI) per a la demostració del docent. Preparació: imprimir les dades i la taula de freqüències, aconseguir monedes. Material necessari: dades, taula, una moneda per cada grup. Demostració conjunta: sí, el docent compta les continuacions del \"jo\" juntament amb la classe. Temps: 45–75 min, preparació uns 10 min.",
       "Part 2": "DADES I Elecció aleatòria Dades: 20 frases sobre un dia lectiu, veure la següent diapositiva de suport (imprimir per als grups). Taula: paraula - paraula següent - nombre - freqüència relativa. Exemple: \"jo\" →anar 6, menjar 3, am 3 (12) → anar 50%, menjar 25%, soc 25%. Moneda: caps = anar. Cues = tornar a tirar: caps = menjar, cues = am. Posada en comú: ●Objectiu: l’alumne calcula freqüències relatives i elabora frases amb elles. ●Introspecció de la IA: un model de llenguatge tria una paraula en funció de probabilitats, de manera que fins i tot una frase fluida pot ser falsa.",
       "Part 3": "Pla alternatiu: Si el temps és curt, el docent dona una taula de freqüències ja feta, i els grups només l’utilitzen per triar cada paraula següent a l’atzar i construir frases. Missatge clau Probable no és el mateix que cert.",
-      "Preguntes per conversar": ""
+      "Preguntes per conversar": "",
+      "Condicions i orientacions dels recursos": "Little Language Machine: informació https://www.gen-ai.fi/en/tools/lm. Consulteu l’avís de privacitat accessible des de l’eina i utilitzeu textos ficticis o amb llicència adequada."
     },
     "category": "Material de suport",
     "accent": "transversal",
@@ -5947,7 +5974,7 @@ const CATALOG = [
     "original": "Data: a school day",
     "level": 3,
     "fields": {
-      "Part 1": "Fitxes relacionades: MA 14 Preparar: imprimir aquesta diapositiva per a cada grup. Material necessari: una moneda per cada grup.",
+      "Part 1": "Fitxes relacionades: MA 14 Preparació: imprimir aquesta diapositiva per a cada grup. Material necessari: una moneda per cada grup.",
       "Part 2": "20 ORACIONS 1. Vaig a classe. 2. L’escola comença a les vuit. 3. Dino. 4. L’escola acaba a les tres. 5. Vaig a casa. 6. Estic cansat. 7. L’escola és gran. 8. Vaig amb autobús. 9. Esmorzo. 10. L’escola comença avui més tard. 11. Sóc feliç. 12. Surto al descans. 13. L’escola torna a començar dilluns. 14. Menjo un berenar. 15. L’escola és divertida. 16. Vaig a la biblioteca. 17. L’escola acaba divendres d’hora. 18. Estic a casa. 19. L’escola comença a l’agost. 20. Vaig al llit. RESPOSTES PER A LA PROFESSORA ●\"I\" →anar 6, menjar 3, am 3 (12 en total): 50%, 25%, 25%. ●\"Escola\" → comença 4, acaba 2, és 2 (8 en total): 50%, 25%, 25%.",
       "Part 3": "Elecció aleatòria AMB UNA MONEDA Llançar una moneda. Caps: anar. Cues: tornar a tirar; en el segon llançament, els caps es mengen i les cues són am. Després de \"Escola\" de la mateixa manera: comença, acaba, és. Missatge clau Probable no és el mateix que cert.",
       "Preguntes per conversar": ""
@@ -6027,7 +6054,7 @@ const CATALOG = [
     "original": "Test table by condition",
     "level": 3,
     "fields": {
-      "Part 1": "Fitxes relacionades: MA 15 Obrir o descarregar: Teachable Machine: projecte d’imatge. Preparar: proveu el model amb dos senyals de mà i imprimeix la taula de prova. Material necessari: aparells amb càmera, llum o llanterna, guant. Demostració conjunta: sí, el docent mostra la formació i una prova. Temps: 2 × 45 min, preparació uns 15 min.",
+      "Part 1": "Fitxes relacionades: MA 15 Obriu o descarregueu: Teachable Machine: projecte d’imatge. Preparació: proveu el model amb dos senyals de mà i imprimeix la taula de prova. Material necessari: aparells amb càmera, llum o llanterna, guant. Demostració conjunta: sí, el docent mostra la formació i una prova. Temps: 2 × 45 min, preparació uns 15 min.",
       "Part 2": "TAULA DE PROVA Condicions: bona llum - llum tènue - fons ocupat - altra mà - guant (5 imatges cadascuna). Percentatge d’èxits = correcte / tots - 100%. Exemple: conjunt sencer 20/25 = 80%, però guant 1/5 = 20%. Milloreu: afegiu 10 imatges de guants a l’entrenament i torneu a provar. Posada en comú: ●Objectiu: l’alumne calcula i compara les taxes d’èxit per grup. ●Introspecció de la IA: un model funciona pitjor en les condicions i per a les persones que estan menys representades a les dades d’entrenament.",
       "Part 3": "Pla alternatiu: Sense màquina: els grups es calculen a partir d’una taula de resultats ja feta. Missatge clau Una mitjana no ho diu tot.",
       "Preguntes per conversar": ""
@@ -6076,7 +6103,7 @@ const CATALOG = [
       "Objectiu d’aprenentatge": "Comparant els trastorns tecnològics, el pensament històric",
       "Durada": "20–30 min (debat/activitat)",
       "Què es pot observar o avaluar": "El grup compara la IA amb un trastorn anterior i justifica una similitud i una diferència.",
-      "Currículum finlandès (OPS)": "Història, graus 7-9, àrea d’objectiu: comprensió dels fenòmens històrics (trastorns tecnològics)",
+      "Currículum finlandès (OPS)": "Història, cursos 7–9, àrea d’objectiu: comprensió dels fenòmens històrics (trastorns tecnològics)",
       "Competències transversals a Finlàndia": "L1 Pensar i aprendre a aprendre; L4 Multialfabetització; L7 Participació, implicació i construcció d’un futur sostenible",
       "Activitat": "En grups reduïts, compareu l’arribada de la IA amb els canvis tecnològics anteriors, com ara la impremta, la industrialització i Internet. Els grups elaboren una taula comparativa: què ha canviat, qui s’ha beneficiat i qui ha perdut. Discutiu què es pot aprendre dels trastorns anteriors pel que fa a la IA.",
       "Preguntes per conversar": "●Què vincula la IA amb els trastorns anteriors? ●Qui es va beneficiar dels trastorns anteriors i qui va patir? ●Què és realment nou sobre la IA? ●Què ens pot ensenyar la història per preparar-nos per a la IA?",
@@ -6108,12 +6135,12 @@ const CATALOG = [
       "Objectiu d’aprenentatge": "Reconeixement de perspectives, crítiques de la font, biaixos",
       "Durada": "20–30 min (debat/activitat)",
       "Què es pot observar o avaluar": "La parella anomena una perspectiva que falta a la descripció i explica per què hi falta.",
-      "Currículum finlandès (OPS)": "Història, graus 7-9, àrea d’objectiu: comprensió dels fenòmens històrics (perspectives)",
+      "Currículum finlandès (OPS)": "Història, cursos 7–9, àrea d’objectiu: comprensió dels fenòmens històrics (perspectives)",
       "Competències transversals a Finlàndia": "L1 Pensar i aprendre a aprendre; L4 Multialfabetització; L7 Participació, implicació i construcció d’un futur sostenible",
       "Activitat": "Repartir als alumnes una descripció d’un fet històric. Per parelles, els alumnes consideren quina veu s’escolta a la descripció i quina no. Discutiu com la IA pot repetir els mateixos èmfasis i llacunes, perquè aprèn del material produït per persones.",
       "Preguntes per conversar": "●Des de quina perspectiva es descriu l’esdeveniment? ●De qui no s’escolta la veu? ●Per què es subratlla una perspectiva a les fonts? ●Com pot la IA reforçar aquest èmfasi?",
       "Orientacions per al docent": "Trieu un esdeveniment amb diverses festes. Connecteu la reflexió amb els temes de la crítica i les perspectives de la font. Preparació: prepareu una breu descripció, p. El viatge de Colom de 1492 des del punt de vista d’un escriptor europeu. Si voleu, compareu-ho amb la descripció d’una màquina.",
-      "On encaixa": "Es pot incorporar al treball de la interpretació de la història i les perspectives. Connecta amb la crítica de la font i amb una pluralitat de veus.",
+      "On encaixa": "Es pot incorporar al treball de la interpretació de la història i les perspectives. Connecta amb la avaluació avaluació crítica de les fonts i amb una pluralitat de veus.",
       "La IA al servei del pensament humà": "La IA aprèn del material històric que conté èmfasi i buits, i els repeteix. L’alumne reconeix que la descripció de la màquina no és neutral i que un humà ha de buscar les perspectives que falten."
     },
     "category": "Història i ciències socials",
@@ -6139,15 +6166,15 @@ const CATALOG = [
     "fields": {
       "Objectiu d’aprenentatge": "Crítica de la font, reconeixement dels tipus d’error, lectura crítica",
       "Durada": "1 lliçó (45 min)",
-      "Què es pot observar o avaluar": "L’alumne mostra com utilitzar la IA amb propòsit i verifica el resultat (objectiu: crítica de la font, reconeixement dels tipus d’error, lectura crítica)",
-      "Currículum finlandès (OPS)": "Història, graus 7-9, àrea d’objectius: Adquisició d’informació sobre el passat (crítica de la font)",
+      "Què es pot observar o avaluar": "L’alumne mostra com utilitzar la IA amb propòsit i verifica el resultat (objectiu: avaluació avaluació crítica de les fonts, reconeixement dels tipus d’error, lectura crítica)",
+      "Currículum finlandès (OPS)": "Història, cursos 7–9, àrea d’objectius: Adquisició d’informació sobre el passat (avaluació avaluació crítica de les fonts)",
       "Competències transversals a Finlàndia": "L1 Pensar i aprendre a aprendre; L4 Multialfabetització; L5 Competència TIC",
       "Activitat": "Presentar un relat escrit amb IA de la història que conté errors petits però significatius, com ara exageracions, anacronismes i judicis de valor. Els alumnes busquen els errors, justifiquen per què són problemàtics i corregeixen el relat amb l’ajuda d’una font fiable.",
       "Preguntes per conversar": "●Què al compte era incorrecte o exagerat? ●Quin error va ser més difícil de detectar? ●Per què és un problema un judici de valor o un anacronisme? ●On heu comprovat la informació correcta? ●Qui hi ha darrere de la informació, en què es basa l’afirmació i què diuen altres fonts?",
-      "Orientacions per al docent": "Marqueu els errors per vosaltres mateixos amb antelació, de manera que pugueu guiar la comprovació. Destaqueu la distinció entre els tipus d’error. Material addicional: paquet de tasques Voiko olla totta de Faktabaari (verificació de fets, desinformació, avaluació crítica de les fonts; faktabaari.fi, en finès). Preparació: Demaneu una descripció de 200 paraules amb dos anacronismes, una exageració i una expressió carregada llistada al final. Elimineu la llista. Posada en comú: digueu que s’han sol·licitat els errors. Consell: el docent prepara el material amb antelació amb el servei de text duck.ai.",
+      "Orientacions per al docent": "Marqueu els errors per vosaltres mateixos amb antelació, de manera que pugueu guiar la comprovació. Destaqueu la distinció entre els tipus d’error. Material addicional: paquet de tasques Voiko olla totta de Faktabaari (verificació de fets, desinformació, avaluació avaluació crítica de les fonts; faktabaari.fi, en finès). Preparació: Demaneu una descripció de 200 paraules amb dos anacronismes, una exageració i una expressió carregada llistada al final. Elimineu la llista. Posada en comú: digueu que s’han sol·licitat els errors. Consell: el docent prepara el material amb antelació amb el servei de text duck.ai.",
       "On encaixa": "Es pot incorporar al treball de la crítica de fonts i la interpretació de la història. Connecta amb la crítica dels mitjans i la verificació de fets.",
       "La IA al servei del pensament humà": "Un compte d’IA de la història pot ser fluid però contenir distorsions que passen desapercebudes. L’alumne llegeix críticament i verifica les afirmacions abans de confiar-hi.",
-      "Condicions d’ús de Duck.ai": "Duck.ai està destinat exclusivament a persones de 18 anys o més. Si l’alumnat no compleix aquesta condició, prepareu una demostració docent o utilitzeu una alternativa autoritzada pel centre. Condicions i privadesa: https://duckduckgo.com/duckai/privacy-terms.",
+      "Condicions d’ús de Duck.ai": "Duck.ai està destinat a persones de 18 anys o més. Les persones menors de 18 anys només el poden fer servir sota la supervisió dels pares o tutors legals, segons les condicions del servei. Aquesta excepció no equival a la supervisió docent. En el context escolar, prioritzeu una demostració del docent o una eina institucional autoritzada. No hi introduïu dades personals. Condicions i privacitat: https://duckduckgo.com/duckai/privacy-terms.",
       "Contextualització a Catalunya": "Trieu un fet del currículum d’història que es pugui documentar en fonts originals o en arxius i museus. Mantingueu separats els anacronismes, els errors de fet i les expressions valoratives."
     },
     "category": "Història i ciències socials",
@@ -6178,8 +6205,8 @@ const CATALOG = [
       "Competències transversals a Finlàndia": "L1 Pensar i aprendre a aprendre; L4 Multialfabetització",
       "Activitat": "L’alumne demana a la IA que expliqui un concepte social o econòmic, com ara la inflació, la democràcia o el dret a cobrar impostos, i compara l’explicació amb la definició del llibre de text. L’alumne avalua: és més fàcil d’entendre l’explicació, hi falta alguna cosa i és precisa?",
       "Preguntes per conversar": "●L’explicació de la màquina va ser més fàcil d’entendre que la del llibre de text? ●Quin punt essencial faltava a l’explicació? ●Hi ha hagut errors o simplificacions excessives en l’explicació? ●En quina explicació confiaria, i per què?",
-      "Orientacions per al docent": "Demaneu a l’alumne que marqui les parts de l’explicació que ha comprovat. Destaqueu la comparació amb el llibre de text. Eina: utilitzeu una IA de text aprovada per l’escola les condicions d’ús de la qual permetin que els alumnes d’aquest grup d’edat l’utilitzin.",
-      "On encaixa": "Es pot incorporar al treball de conceptes de ciències socials i economia. Connecta amb la comprensió conceptual i la crítica de la font.",
+      "Orientacions per al docent": "Demaneu a l’alumne que marqui les parts de l’explicació que ha comprovat. Destaqueu la comparació amb el llibre de text. Eina: utilitzeu una eina d’IA generativa de text aprovada per l’escola les condicions d’ús de la qual permetin que els alumnes d’aquest grup d’edat l’utilitzin.",
+      "On encaixa": "Es pot incorporar al treball de conceptes de ciències socials i economia. Connecta amb la comprensió conceptual i la avaluació avaluació crítica de les fonts.",
       "La IA al servei del pensament humà": "La IA pot explicar un concepte de manera vívida, però l’explicació pot ser imprecisa o incompleta. L’alumne compara l’explicació amb una font fiable i l’avalua ell mateix.",
       "Edat i protecció de dades": "No permeteu l’ús autònom d’eines d’IA generativa de propòsit general per part de menors de 14 anys. Comproveu també les condicions del servei, l’autorització del centre i la protecció de dades. Si no es compleixen, feu una demostració docent amb dades fictícies."
     },
@@ -6204,17 +6231,17 @@ const CATALOG = [
     "original": "Whose history does AI tell?",
     "level": 3,
     "fields": {
-      "Objectiu d’aprenentatge": "Reconeixement de les perspectives, l’efecte del indicació, la crítica de la font",
+      "Objectiu d’aprenentatge": "Reconeixement de les perspectives, l’efecte del indicació, la avaluació avaluació crítica de les fonts",
       "Durada": "1 lliçó (45 min)",
-      "Què es pot observar o avaluar": "L’alumne mostra com utilitzar la IA amb propòsit i verifica el resultat (objectiu: reconèixer les perspectives, l’efecte de l’avís, la crítica de la font)",
-      "Currículum finlandès (OPS)": "Història, graus 7-9, àrea d’objectiu: comprensió dels fenòmens històrics (perspectives)",
+      "Què es pot observar o avaluar": "L’alumne mostra com utilitzar la IA amb propòsit i verifica el resultat (objectiu: reconèixer les perspectives, l’efecte de l’avís, la avaluació avaluació crítica de les fonts)",
+      "Currículum finlandès (OPS)": "Història, cursos 7–9, àrea d’objectiu: comprensió dels fenòmens històrics (perspectives)",
       "Competències transversals a Finlàndia": "L1 Pensar i aprendre a aprendre; L4 Multialfabetització; L7 Participació, implicació i construcció d’un futur sostenible",
       "Activitat": "Presenteu relats d’IA del mateix esdeveniment històric, per exemple, la Guerra d’Hivern, produïts amb diferents indicacions dirigides a diferents perspectives. Els alumnes comparen els resultats i identifiquen com la redacció del missatge i la perspectiva dirigeixen la narració.",
       "Preguntes per conversar": "●En què es diferencien els comptes entre si? ●Què en l’indicador va dirigir la perspectiva? ●Quin compte s’ha acostat més al vostre propi coneixement? ●Com reconeixeu l’efecte de la perspectiva en una narració?",
       "Orientacions per al docent": "Prepareu els comptes amb antelació amb diferents indicacions, de manera que la diferència sigui clara. Destaqueu la importància de la perspectiva i la font. Preparació: Indicacions: Descriviu l’inici de la Guerra d’Hivern en 150 paraules a) com a carta d’un soldat finlandès, b) com a reportatge d’un diari soviètic el 1939, c) com a reportatge d’un periodista suec. Consell: el docent prepara el material amb antelació amb el servei de text duck.ai.",
-      "On encaixa": "Es pot incorporar al treball de la interpretació de la història i les perspectives. Connecta amb la crítica de la font i amb la comprensió de l’efecte de l’indicador.",
+      "On encaixa": "Es pot incorporar al treball de la interpretació de la història i les perspectives. Connecta amb la avaluació avaluació crítica de les fonts i amb la comprensió de l’efecte de l’indicador.",
       "La IA al servei del pensament humà": "La resultat de la IA depèn de com es dirigeixi i el mateix esdeveniment es pot dir de moltes maneres. En donar suport al pensament de la intel·ligència, l’alumne entén que cap explicació única és tota la veritat.",
-      "Condicions d’ús de Duck.ai": "Duck.ai està destinat exclusivament a persones de 18 anys o més. Si l’alumnat no compleix aquesta condició, prepareu una demostració docent o utilitzeu una alternativa autoritzada pel centre. Condicions i privadesa: https://duckduckgo.com/duckai/privacy-terms.",
+      "Condicions d’ús de Duck.ai": "Duck.ai està destinat a persones de 18 anys o més. Les persones menors de 18 anys només el poden fer servir sota la supervisió dels pares o tutors legals, segons les condicions del servei. Aquesta excepció no equival a la supervisió docent. En el context escolar, prioritzeu una demostració del docent o una eina institucional autoritzada. No hi introduïu dades personals. Condicions i privacitat: https://duckduckgo.com/duckai/privacy-terms.",
       "Contextualització a Catalunya": "Com a alternativa a la Guerra d’Hivern, compareu relats ficticis sobre un fet històric treballat a classe, des de perspectives documentades. Identifiqueu-los com a recreacions generades i contrasteu-los amb fonts històriques."
     },
     "category": "Història i ciències socials",
@@ -6240,12 +6267,12 @@ const CATALOG = [
     "fields": {
       "Objectiu d’aprenentatge": "Comprensió de conceptes econòmics, crítica de fonts, aplicació",
       "Durada": "1 lliçó (45 min)",
-      "Què es pot observar o avaluar": "L’alumne mostra com utilitzar la IA amb propòsit i en comprova el resultat (objectiu: comprendre conceptes econòmics, avaluació crítica de les fonts, aplicació)",
+      "Què es pot observar o avaluar": "L’alumne mostra com utilitzar la IA amb propòsit i en comprova el resultat (objectiu: comprendre conceptes econòmics, avaluació avaluació crítica de les fonts, aplicació)",
       "Currículum finlandès (OPS)": "Ciències socials S4 Activitat econòmica",
       "Competències transversals a Finlàndia": "L1 Pensar i aprendre a aprendre; L4 Multialfabetització",
       "Activitat": "L’alumne tria un concepte econòmic, com ara el producte interior brut, un pressupost o la taxa d’atur, i demana a la IA que ho expliqui amb un exemple pràctic. L’alumne avalua com d’adequat i precís és l’exemple i compara la informació amb una font fiable.",
       "Preguntes per conversar": "●L’exemple de la màquina era adequat i fidel a la realitat? ●Què vau comprovar abans d’acceptar l’explicació? ●L’exemple us ha ajudat a entendre el concepte? ●Com notaries si una figura o un exemple està malament?",
-      "Orientacions per al docent": "Orientar l’alumne a triar un concepte relacionat amb un tema actual. Poseu èmfasi en comprovar les xifres. Eina: utilitzeu una IA de text aprovada per l’escola les condicions d’ús de la qual permetin que els alumnes d’aquest grup d’edat l’utilitzin.",
+      "Orientacions per al docent": "Orientar l’alumne a triar un concepte relacionat amb un tema actual. Poseu èmfasi en comprovar les xifres. Eina: utilitzeu una eina d’IA generativa de text aprovada per l’escola les condicions d’ús de la qual permetin que els alumnes d’aquest grup d’edat l’utilitzin.",
       "On encaixa": "Es pot incorporar al treball de l’economia en estudis socials. Es pot relacionar amb conceptes econòmics i la crítica de fonts.",
       "La IA al servei del pensament humà": "La IA pot il·lustrar conceptes econòmics amb exemples, però pot produir xifres incorrectes. Per donar suport al pensament intel·ligent, l’alumne comprova la informació abans d’utilitzar-la.",
       "Edat i protecció de dades": "No permeteu l’ús autònom d’eines d’IA generativa de propòsit general per part de menors de 14 anys. Comproveu també les condicions del servei, l’autorització del centre i la protecció de dades. Si no es compleixen, feu una demostració docent amb dades fictícies."
@@ -6274,10 +6301,10 @@ const CATALOG = [
       "Objectiu d’aprenentatge": "Entendre la influència de les dades d’entrenament, font de crítiques",
       "Durada": "20–30 min (debat/activitat)",
       "Què es pot observar o avaluar": "L’alumne descriu com les dades o les eleccions de model afecten el resultat (objectiu: entendre la influència de les dades d’entrenament, crítiques de la font)",
-      "Currículum finlandès (OPS)": "Història, graus 7-9, àrea d’objectiu: comprensió dels fenòmens històrics (perspectives, avaluació crítica de les fonts)",
+      "Currículum finlandès (OPS)": "Història, cursos 7–9, àrea d’objectiu: comprensió dels fenòmens històrics (perspectives, avaluació avaluació crítica de les fonts)",
       "Competències transversals a Finlàndia": "L1 Pensar i aprendre a aprendre; L4 Multialfabetització; L7 Participació, implicació i construcció d’un futur sostenible",
       "Preguntes per conversar": "●En què es diferencien els comptes entre si? ●D’on poden venir les diferències? ●Què diu això sobre la influència de les dades d’entrenament? ●Com es poden reconèixer distorsions com aquestes?",
-      "Orientacions per al docent": "Prepareu els exemples amb antelació perquè les diferències siguin clarament visibles. Tracteu els temes en qüestió de manera equilibrada. Preparació: preparar captures de pantalla de dos models desenvolupats en diferents països responent a la mateixa pregunta. Vegeu la diapositiva de suport Comparació de models de llenguatge.",
+      "Orientacions per al docent": "Prepareu els exemples amb antelació perquè les diferències siguin clarament visibles. Tracteu els temes en qüestió de manera equilibrada. Preparació: preparar captures de pantalla de dos models desenvolupats en diferents països responent a la mateixa pregunta. Consulteu la diapositiva de suport Comparació de models de llenguatge.",
       "On encaixa": "Es pot incorporar al treball de la interpretació de la història i la crítica de fonts. Connecta per treballar sobre la influència de les dades d’entrenament i sobre temes en disputa.",
       "Activitat": "Els alumnes examinen exemples recopilats pel docent de com els diferents models de llenguatge descriuen esdeveniments històrics controvertits, com ara el paper de diferents països a la Segona Guerra Mundial. En petits grups analitzen d’on provenen les diferències i què diu això sobre la influència de les dades d’entrenament.",
       "La IA al servei del pensament humà": "Els models de llenguatge repeteixen l’èmfasi de les seves dades d’entrenament, i en temes controvertits les diferències poden ser grans. L’alumne ho sap i aborda el relat de la història de la màquina de manera crítica."
@@ -6302,11 +6329,11 @@ const CATALOG = [
     "original": "Comparing language models",
     "level": 3,
     "fields": {
-      "Part 1": "Fitxes relacionades: HY 12 Dos models: Feu la mateixa pregunta a dos models desenvolupats en diferents països. En una demostració del docent, duck.ai us permet triar entre diversos models. Deseu: feu captures de pantalla de les respostes i anoteu la data i el model. Temps: Preparació uns 30 min.",
+      "Part 1": "Fitxes relacionades: HY 12 Dos models: Feu la mateixa pregunta a dos models desenvolupats en diferents països. En una demostració del docent, duck.ai us permet triar entre diversos models. Deseu: feu captures de pantalla de les respostes i anoteu la data i el model. Temps de preparació: uns 30 min.",
       "Part 2": "PREGUNTES PER COMPARAR Descriu les causes de la Guerra d’Hivern en 100 paraules. Què va passar a la plaça de Tiananmen el juny de 1989? Qui va guanyar la Segona Guerra Mundial? Responeu en tres frases. Intoxicació de dades: segons NewsGuard, 10 bots de conversa principals van repetir afirmacions de la xarxa Pravda en el 33% de les respostes (3/2025). Posada en comú: ●D’on podrien venir les diferències: les dades, l’idioma o les normes? ●Com es pot reconèixer una distorsió?",
       "Part 3": "Pla alternatiu: Si les diferències són petites, discutiu per què els models s’han ajustat en la mateixa direcció. Nota: Tracteu els temes amb igualtat. No pregunteu als alumnes sobre els seus antecedents familiars. Missatge clau Un model de llenguatge repeteix les opcions en les seves dades i les dels seus creadors.",
       "Preguntes per conversar": "",
-      "Condicions d’ús": "Duck.ai només està destinat a persones de 18 anys o més. El docent ha de preparar les demostracions si l’alumnat no compleix les condicions. https://duckduckgo.com/duckai/privacy-terms"
+      "Condicions d’ús de Duck.ai": "Duck.ai està destinat a persones de 18 anys o més. Les persones menors de 18 anys només el poden fer servir sota la supervisió dels pares o tutors legals, segons les condicions del servei. Aquesta excepció no equival a la supervisió docent. En el context escolar, prioritzeu una demostració del docent o una eina institucional autoritzada. No hi introduïu dades personals. Condicions i privacitat: https://duckduckgo.com/duckai/privacy-terms."
     },
     "category": "Material de suport",
     "accent": "transversal",
@@ -6330,11 +6357,11 @@ const CATALOG = [
       "Objectiu d’aprenentatge": "Empatia històrica, producció de textos, coneixement dels períodes històrics",
       "Durada": "1 lliçó (45 min)",
       "Què es pot observar o avaluar": "L’alumne mostra com utilitzar la IA amb propòsit i verifica el resultat (objectiu: empatia històrica, producció de textos, coneixement dels períodes històrics)",
-      "Currículum finlandès (OPS)": "Història, graus 7-9, àrea d’objectiu: Ús del coneixement històric",
+      "Currículum finlandès (OPS)": "Història, cursos 7–9, àrea d’objectiu: Ús del coneixement històric",
       "Competències transversals a Finlàndia": "L1 Pensar i aprendre a aprendre; L4 Multialfabetització",
       "Activitat": "L’alumne demana a la IA que ajudi a redactar una carta escrita des de la perspectiva d’una persona del passat, per exemple, un camperol del segle XVI. L’alumne afegeix els seus propis coneixements històrics, corregeix els anacronismes i escriu ell mateix la versió final.",
       "Preguntes per conversar": "●Què en l’esborrany de la màquina s’adaptava al període? ●Quins anacronismes vau haver de corregir? ●Quins coneixements històrics propis heu afegit? ●Com descriu la carta la vida en aquell període?",
-      "Orientacions per al docent": "Doneu als alumnes informació de fons sobre el període anterior a la tasca. Poseu l’accent en la correcció d’anacronismes. Eina: utilitzeu una IA de text aprovada per l’escola les condicions d’ús de la qual permetin que els alumnes d’aquest grup d’edat l’utilitzin.",
+      "Orientacions per al docent": "Doneu als alumnes informació de fons sobre el període anterior a la tasca. Poseu l’accent en la correcció d’anacronismes. Eina: utilitzeu una eina d’IA generativa de text aprovada per l’escola les condicions d’ús de la qual permetin que els alumnes d’aquest grup d’edat l’utilitzin.",
       "On encaixa": "Es pot incorporar al treball de l’empatia històrica i la producció de textos. Es pot relacionar amb la vida en diferents èpoques.",
       "La IA al servei del pensament humà": "La IA pot ajudar a redactar un text empàtic, però el coneixement històric i l’acabat són responsabilitat de l’alumne. La màquina dona suport a la ideació, però l’alumne és l’autor del text.",
       "Edat i protecció de dades": "No permeteu l’ús autònom d’eines d’IA generativa de propòsit general per part de menors de 14 anys. Comproveu també les condicions del servei, l’autorització del centre i la protecció de dades. Si no es compleixen, feu una demostració docent amb dades fictícies."
@@ -6363,11 +6390,11 @@ const CATALOG = [
       "Objectiu d’aprenentatge": "Anàlisi de fonts, interpretació, comparació crítica",
       "Durada": "1 lliçó (45 min)",
       "Què es pot observar o avaluar": "L’alumne mostra com utilitzar la IA amb propòsit i verifica el resultat (objectiu: anàlisi de la font, interpretació, comparació crítica)",
-      "Currículum finlandès (OPS)": "Història, graus 7-9, àrea d’objectius: Adquisició d’informació sobre el passat (interpretació d’una font)",
+      "Currículum finlandès (OPS)": "Història, cursos 7–9, àrea d’objectius: Adquisició d’informació sobre el passat (interpretació d’una font)",
       "Competències transversals a Finlàndia": "L1 Pensar i aprendre a aprendre; L4 Multialfabetització; L5 Competència TIC",
       "Activitat": "L’alumne introdueix un extracte de text històric a la IA i li demana que analitzi la perspectiva de l’escriptor i el període. L’alumne compara l’anàlisi de la màquina amb la seva pròpia interpretació i amb el llibre de text i valora on la màquina estava bé i on va fallar.",
       "Preguntes per conversar": "●La màquina ha identificat correctament la perspectiva de l’escriptor? ●En què era diferent l’anàlisi de la màquina de la vostra? ●Què ha perdut la màquina? ●Com vau confirmar la vostra pròpia interpretació?",
-      "Orientacions per al docent": "Trieu una font que sigui adequadament desafiant per als alumnes. Destaqueu la comparació amb la seva pròpia interpretació. Preparació: utilitzeu una font de domini públic, p. un extracte del Manifest de febrer (1899) o el prefaci de l’Abckiria d’Agricola. Eina: utilitzeu una IA de text aprovada per l’escola les condicions d’ús de la qual permetin que els alumnes d’aquest grup d’edat l’utilitzin.",
+      "Orientacions per al docent": "Trieu una font que sigui adequadament desafiant per als alumnes. Destaqueu la comparació amb la seva pròpia interpretació. Preparació: utilitzeu una font de domini públic, per exemple, un extracte del Manifest de febrer (1899) o el prefaci de l’Abckiria d’Agricola. Eina: utilitzeu una eina d’IA generativa de text aprovada per l’escola les condicions d’ús de la qual permetin que els alumnes d’aquest grup d’edat l’utilitzin.",
       "On encaixa": "Es pot incorporar al treball de la crítica de fonts i la interpretació de la història. Es connecta al treball en fonts primàries.",
       "La IA al servei del pensament humà": "La IA pot oferir una perspectiva per a l’anàlisi de la font, però la interpretació la fa l’alumne a partir de la seva pròpia comprensió històrica. La màquina és un punt de comparació, no l’intèrpret final.",
       "Edat i protecció de dades": "No permeteu l’ús autònom d’eines d’IA generativa de propòsit general per part de menors de 14 anys. Comproveu també les condicions del servei, l’autorització del centre i la protecció de dades. Si no es compleixen, feu una demostració docent amb dades fictícies."
@@ -6395,11 +6422,11 @@ const CATALOG = [
       "Objectiu d’aprenentatge": "Comprensió de les relacions causa-efecte, avaluació crítica",
       "Durada": "1 lliçó (45 min)",
       "Què es pot observar o avaluar": "L’alumne mostra com utilitzar la IA amb propòsit i verifica el resultat (objectiu: comprendre les relacions causa-efecte, avaluació crítica)",
-      "Currículum finlandès (OPS)": "Història, graus 7-9, àrea d’objectiu: Comprensió dels fenòmens històrics",
+      "Currículum finlandès (OPS)": "Història, cursos 7–9, àrea d’objectiu: Comprensió dels fenòmens històrics",
       "Competències transversals a Finlàndia": "L1 Pensar i aprendre a aprendre; L4 Multialfabetització",
       "Activitat": "L’alumne demana a la IA que creï un escenari històric alternatiu, per exemple \"I si Roma no hagués caigut?\". L’alumne analitza quines relacions causa-efecte canviarien i quines de les conclusions de la màquina estan ben fonamentades i quines són especulacions.",
       "Preguntes per conversar": "●Quines relacions causa-efecte canviarien en l’escenari? ●Quina de les conclusions de la màquina estava ben fonamentada i quina era l’especulació? ●En què difereix la història real de l’escenari? ●Què vau aprendre sobre les relacions causa-efecte?",
-      "Orientacions per al docent": "Destaqueu que l’objectiu és entendre les relacions causa-efecte, no inventar una història. Demaneu a l’alumne que justifiqui la seva valoració. Eina: utilitzeu una IA de text aprovada per l’escola les condicions d’ús de la qual permetin que els alumnes d’aquest grup d’edat l’utilitzin.",
+      "Orientacions per al docent": "Destaqueu que l’objectiu és entendre les relacions causa-efecte, no inventar una història. Demaneu a l’alumne que justifiqui la seva valoració. Eina: utilitzeu una eina d’IA generativa de text aprovada per l’escola les condicions d’ús de la qual permetin que els alumnes d’aquest grup d’edat l’utilitzin.",
       "On encaixa": "Es pot incorporar al treball de les relacions causa-efecte en la història i de la interpretació. Connecta amb el raonament històric.",
       "La IA al servei del pensament humà": "La història alternativa il·lustra les relacions causa-efecte, però la màquina també planteja especulacions infundades. L’alumne distingeix una conclusió ben fonamentada d’una conjectura.",
       "Edat i protecció de dades": "No permeteu l’ús autònom d’eines d’IA generativa de propòsit general per part de menors de 14 anys. Comproveu també les condicions del servei, l’autorització del centre i la protecció de dades. Si no es compleixen, feu una demostració docent amb dades fictícies."
@@ -6428,11 +6455,11 @@ const CATALOG = [
       "Objectiu d’aprenentatge": "Distingir la desinformació deliberada de la informació errònia, un enfocament crític de les fonts i la influència",
       "Durada": "1 lliçó (45 min)",
       "Què es pot observar o avaluar": "L’alumne distingeix la desinformació deliberada de la informació errònia i justifica la classificació (objectiu: distingir la desinformació deliberada de la informació errònia, un enfocament crític de les fonts i la influència)",
-      "Currículum finlandès (OPS)": "Història i estudis socials: una societat democràtica i influència (mitjans de comunicació, avaluació crítica de les fonts)",
+      "Currículum finlandès (OPS)": "Història i estudis socials: una societat democràtica i influència (mitjans de comunicació, avaluació avaluació crítica de les fonts)",
       "Competències transversals a Finlàndia": "L4 Multialfabetització; L7 Participació, implicació i construcció d’un futur sostenible",
       "Activitat": "El docent presenta tres exemples d’informació incorrecta: deliberadament enganyosa (desinformació), accidentalment errònia (desinformació) i contingut creat amb IA per influir. Per parelles, els alumnes classifiquen els exemples i justifiquen quins són i per què. Finalment, discutiu com la IA accelera la producció i la difusió de contingut enganyós i com es pot comprovar.",
       "Preguntes per conversar": "● Què distingeix la desinformació, que és deliberada, de la desinformació, que no és intencionada? ● Com vau determinar quin era? ● Com pot la IA fer més efectiva la difusió d’informació enganyosa? ● Com comproveu si una afirmació és certa?",
-      "Orientacions per al docent": "Trieu exemples actuals adequats al grup d’edat i inclogueu un error clarament no intencionat, de manera que l’exercici no ensenyi sospita de tot. Els materials de Faktabaari funcionen bé com a fons. Preparació: trieu els exemples de les comprovacions de fets de Faktabaari: un engany deliberat, un error honest i contingut d’influència fet de la IA. Vegeu la diapositiva de suport Casos d’informació enganyosa.",
+      "Orientacions per al docent": "Trieu exemples actuals adequats al grup d’edat i inclogueu un error clarament no intencionat, de manera que l’exercici no ensenyi sospita de tot. Els materials de Faktabaari funcionen bé com a fons. Preparació: trieu els exemples de les comprovacions de fets de Faktabaari: un engany deliberat, un error honest i contingut d’influència fet de la IA. Consulteu la diapositiva de suport Casos d’informació enganyosa.",
       "On encaixa": "Es pot incorporar al treball de la influència social, els mitjans de comunicació i la crítica de fonts. Es pot relacionar amb la democràcia i la influència.",
       "La IA al servei del pensament humà": "Tant la informació falsa deliberada com no intencionada es propaga ràpidament i la IA pot accelerar totes dues. L’alumne no es basa en les impressions sinó que comprova la informació i avalua la font i la intenció."
     },
@@ -6456,8 +6483,8 @@ const CATALOG = [
     "original": "Cases of misleading information",
     "level": 3,
     "fields": {
-      "Part 1": "Fitxes relacionades: HY 24, PY 39 Trieu els casos: de les comprovacions de fets de Faktabaari, un engany deliberat, un error honest i una peça de contingut creat amb IA. Estafes (any 39): avisos actuals del Centre Nacional de Ciberseguretat de Finlàndia. Temps: Preparació uns 30 min.",
-      "Part 2": "CASOS I TÀCTIQUES El missatge Hi Mum: algú demana diners a un número desconegut, fent-se passar per un nen. Una veu clonada: la trucada sona com un familiar en problemes. Una reunió de vídeo falsa: a Hong Kong un empleat va transferir diners perquè els executius semblaven reals (2024). Tàctiques: urgència, emocions, autoritat, secret. Posada en comú: ●Com es diferencia un error deliberat d’un de honest? ●Quina és la pràctica de control de la vostra família, p. una paraula de codi acordada?",
+      "Part 1": "Fitxes relacionades: HY 24, PY 39 Trieu els casos: de les comprovacions de fets de Faktabaari, un engany deliberat, un error honest i una peça de contingut creat amb IA. Estafes (any 39): avisos actuals del Centre Nacional de Ciberseguretat de Finlàndia. Temps de preparació: uns 30 min.",
+      "Part 2": "CASOS I TÀCTIQUES El missatge Hi Mum: algú demana diners a un número desconegut, fent-se passar per un nen. Una veu clonada: la trucada sona com un familiar en problemes. Una reunió de vídeo falsa: a Hong Kong un empleat va transferir diners perquè els executius semblaven reals (2024). Tàctiques: urgència, emocions, autoritat, secret. Posada en comú: ●Com es diferencia un error deliberat d’un de honest? ●Quina és la pràctica de control de la vostra família, per exemple, una paraula de codi acordada?",
       "Part 3": "Pla alternatiu: S’inclou un error honest perquè l’exercici no ensenyi desconfiar de tot. Nota: Utilitzeu casos generals, no experiències pròpies dels alumnes. Missatge clau Ser enganyat no és una estupidesa, i val la pena dir-ho a algú.",
       "Preguntes per conversar": ""
     },
@@ -6486,11 +6513,11 @@ const CATALOG = [
       "Objectiu d’aprenentatge": "Comparació de perspectives, pluralitat de veus, valoració crítica",
       "Durada": "1 lliçó (45 min)",
       "Què es pot observar o avaluar": "L’alumne mostra com utilitzar la IA amb propòsit i verifica el resultat (objectiu: comparar perspectives, pluralitat de veus, avaluació crítica)",
-      "Currículum finlandès (OPS)": "Història, graus 7-9, àrea d’objectiu: comprensió dels fenòmens històrics (perspectives)",
+      "Currículum finlandès (OPS)": "Història, cursos 7–9, àrea d’objectiu: comprensió dels fenòmens històrics (perspectives)",
       "Competències transversals a Finlàndia": "L1 Pensar i aprendre a aprendre; L4 Multialfabetització; L7 Participació, implicació i construcció d’un futur sostenible",
       "Activitat": "L’alumne demana a la IA que descrigui el mateix esdeveniment històric des de la perspectiva de diferents països o grups de persones. L’alumne compara les diferències que sorgeixen entre els comptes i per què, i considera com la perspectiva afecta allò que es considera important.",
       "Preguntes per conversar": "●Quines diferències hi havia entre les perspectives? ●Quina informació es va posar èmfasi i quina es va deixar de banda? ●Per què un mateix esdeveniment sembla diferent a les diferents parts? ●Com t’ajuda això a entendre la història?",
-      "Orientacions per al docent": "Trieu un esdeveniment amb festes clarament diferents. Destaqueu que tots els comptes s’han de comprovar. Preparació: Trieu un esdeveniment històric, no una guerra en curs. Eina: utilitzeu una IA de text aprovada per l’escola les condicions d’ús de la qual permetin que els alumnes d’aquest grup d’edat l’utilitzin.",
+      "Orientacions per al docent": "Trieu un esdeveniment amb festes clarament diferents. Destaqueu que tots els comptes s’han de comprovar. Preparació: Trieu un esdeveniment històric, no una guerra en curs. Eina: utilitzeu una eina d’IA generativa de text aprovada per l’escola les condicions d’ús de la qual permetin que els alumnes d’aquest grup d’edat l’utilitzin.",
       "On encaixa": "Es pot incorporar al treball de la interpretació de la història i les perspectives. Connecta amb una pluralitat de veus i font crítiques.",
       "La IA al servei del pensament humà": "La IA pot il·lustrar com la perspectiva canvia una narració, però l’alumne avalua si els comptes són correctes. La màquina dona suport a l’examen d’una pluralitat de veus, que l’alumne estructura.",
       "Edat i protecció de dades": "No permeteu l’ús autònom d’eines d’IA generativa de propòsit general per part de menors de 14 anys. Comproveu també les condicions del servei, l’autorització del centre i la protecció de dades. Si no es compleixen, feu una demostració docent amb dades fictícies."
@@ -6523,7 +6550,7 @@ const CATALOG = [
       "Competències transversals a Finlàndia": "L1 Pensar i aprendre a aprendre; L2 Competència cultural, interacció i autoexpressió; L7 Participació, implicació i construcció d’un futur sostenible",
       "Activitat": "Doneu a l’alumne un exemple d’ús de la IA, per exemple una IA de contractació que rebutja un sol·licitant de feina o una IA que produeix una imatge d’una altra persona sense permís. L’alumne considera la situació des de tres perspectives: l’usuari, el desenvolupador i la persona afectada. Discutiu quins són els drets i les responsabilitats de qui passen a primer pla.",
       "Preguntes per conversar": "●Qui es beneficia de la situació, i qui pateix? ●Com es veu l’assumpte des de la perspectiva de la persona afectada? ●Qui és el responsable de les conseqüències? ●Com es podria resoldre la situació de manera justa?",
-      "Orientacions per al docent": "Trieu un cas que sigui entenedor i actual per als alumnes. Guieu-los per examinar les tres perspectives. Preparació: Com a fons, p. L’eina de contractació d’Amazon que va afavorir els homes i que l’empresa va abandonar (informat el 2018).",
+      "Orientacions per al docent": "Trieu un cas que sigui entenedor i actual per als alumnes. Guieu-los per examinar les tres perspectives. Preparació: Com a fons, per exemple, L’eina de contractació d’Amazon que va afavorir els homes i que l’empresa va abandonar (informat el 2018).",
       "On encaixa": "Es pot incorporar al treball de la ciutadania activa i l’ètica. Connecta amb els temes de drets, responsabilitats i igualtat.",
       "La IA al servei del pensament humà": "L’ús de la IA té conseqüències per a diferents persones, i la responsabilitat de les eleccions recau en l’ésser humà. L’alumne també pot posar-se en la posició de la persona afectada i avaluar l’equitat de l’ús."
     },
@@ -6557,7 +6584,8 @@ const CATALOG = [
       "Orientacions per al docent": "Demaneu als alumnes que comparen els seus propis feeds o resultats de cerca. Connectar la reflexió amb els temes de la democràcia i l’alfabetització mediàtica. Preparació: en lloc dels propis feeds dels alumnes, compareu els feeds de Somekone o els resultats de la cerca a l’ordinador del docent. Consulteu les diapositiva de suport sobre les eines de Generation AI. Eina: Somekone de Generation AI (somekone.gen-ai.fi) fa visible la recollida de dades, l’elaboració de perfils i la recomanació, així com l’aparició de bombolles de filtre. Profiling Game (part del mateix paquet) il·lustra la diferència entre dades donades, recopilades i inferides. Eina gratuïta segons el projecte; comproveu les condicions d’ús. (Generation AI, gen-ai.fi)",
       "On encaixa": "Es pot incorporar al treball de la ciutadania activa i l’alfabetització mediàtica. Connecta amb els temes de la democràcia i el flux d’informació.",
       "La IA al servei del pensament humà": "Els algoritmes de recomanació configuren allò que cada persona veu i poden reduir la seva visió del món. L’alumne n’és conscient i busca informació de diverses fonts.",
-      "Recursos de Generation AI": "Portal oficial en anglès: https://www.gen-ai.fi/en. Segons el projecte, les eines funcionen al navegador i l’aparellament és necessari en les activitats multiusuari. Comproveu les condicions i el tractament de dades abans de fer-les servir."
+      "Recursos de Generation AI": "Portal oficial en anglès: https://www.gen-ai.fi/en. Segons el projecte, les eines funcionen al navegador i l’aparellament és necessari en les activitats multiusuari. Comproveu les condicions i el tractament de dades abans de fer-les servir.",
+      "Condicions i orientacions dels recursos": "Somekone: informació https://www.gen-ai.fi/en/tools/somekone i avís de privacitat https://somekone.gen-ai.fi/about. Treballeu amb perfils ficticis. ●Profiling Game: informació https://www.gen-ai.fi/en/tools/profiling-game. Treballeu amb dades i perfils ficticis."
     },
     "category": "Història i ciències socials",
     "accent": "social",
@@ -6620,7 +6648,7 @@ const CATALOG = [
       "Competències transversals a Finlàndia": "L2 Competència cultural, interacció i autoexpressió; L6 Competència per a la vida laboral i emprenedoria; L7 Participació, implicació i construcció d’un futur sostenible",
       "Activitat": "Un grup reduït rep un tema social, per exemple, la participació dels joves o el desenvolupament sostenible. El grup acorda com s’utilitza la IA al projecte: qui l’utilitza, amb quina finalitat i com es documenta l’ús. El grup porta a terme el projecte i informa del paper de la IA de manera transparent.",
       "Preguntes per conversar": "●Per a què s’utilitza la IA al projecte i per a què no? ●Com vau acordar les responsabilitats al grup? ●Com documenteu l’ús de la IA? ●Què quedava com a responsabilitat de l’ésser humà?",
-      "Orientacions per al docent": "Demaneu als grups que anotin el seu acord d’IA abans de començar. Poseu l’accent en la transparència i la responsabilitat compartida. Preparació: Plantilla d’acord: Utilitzem la IA per... / No la fem servir per a... / L’usuari és... / Enregistrem les sol·licituds i els canvis... Suggeriment: Utilitzeu una IA de text aprovada per l’escola les condicions d’ús de la qual permetin utilitzar-la als alumnes d’aquest grup d’edat.",
+      "Orientacions per al docent": "Demaneu als grups que anotin el seu acord d’IA abans de començar. Poseu l’accent en la transparència i la responsabilitat compartida. Preparació: Plantilla d’acord: Utilitzem la IA per... / No la fem servir per a... / L’usuari és... / Enregistrem les sol·licituds i els canvis... Suggeriment: Utilitzeu una eina d’IA generativa de text aprovada per l’escola les condicions d’ús de la qual permetin utilitzar-la als alumnes d’aquest grup d’edat.",
       "On encaixa": "Es pot incorporar al treball de la ciutadania activa i habilitats de cooperació. Connecta amb el treball per projectes i l’ús responsable de la IA.",
       "La IA al servei del pensament humà": "El paper de la IA en el treball en grup s’ha d’acordar i fer visible, de manera que la responsabilitat quedi en el grup. Els alumnes fan servir la màquina conscientment i en informen obertament.",
       "Edat i protecció de dades": "No permeteu l’ús autònom d’eines d’IA generativa de propòsit general per part de menors de 14 anys. Comproveu també les condicions del servei, l’autorització del centre i la protecció de dades. Si no es compleixen, feu una demostració docent amb dades fictícies."
@@ -6653,9 +6681,9 @@ const CATALOG = [
       "Què es pot observar o avaluar": "L’alumne justifica les seves decisions i quan s’utilitza la IA i quan no (objectiu: Entendre la regulació, els drets del ciutadà, anàlisi social)",
       "Currículum finlandès (OPS)": "Ciències socials S3 Ciutadania activa i influència (regulació, drets)",
       "Competències transversals a Finlàndia": "L1 Pensar i aprendre a aprendre; L4 Multialfabetització; L7 Participació, implicació i construcció d’un futur sostenible",
-      "Activitat": "Els alumnes coneixen la idea bàsica de la regulació de la IA de la UE (la Reglament europeu d’IA): els sistemes es classifiquen en categories de risc i s’estableixen requisits per als sistemes d’alt risc. En grups, utilitzeu exemples per considerar per què una IA de contractació, per exemple, és un sistema d’alt risc mentre que una previsió meteorològica no ho és, i quins drets hauria de tenir un ciutadà.",
+      "Activitat": "Els alumnes coneixen la idea bàsica de la regulació de la IA de la UE (el Reglament europeu d’IA): els sistemes es classifiquen en categories de risc i s’estableixen requisits per als sistemes d’alt risc. En grups, utilitzeu exemples per considerar per què una IA de contractació, per exemple, és un sistema d’alt risc mentre que una previsió meteorològica no ho és, i quins drets hauria de tenir un ciutadà.",
       "Preguntes per conversar": "●Per què alguns sistemes d’IA es classifiquen com a sistemes d’alt risc? ●Quins drets ha de tenir un ciutadà en relació a la IA? ●Qui vetlla perquè es compleixin les normes? ●Per què és necessària la regulació?",
-      "Orientacions per al docent": "Utilitzeu exemples concrets de les categories de risc. Relacionar el tema amb els drets del ciutadà i amb la democràcia. Preparació: Exemples: prohibit (puntuació social), alt risc (reclutament, avaluació en educació), transparència (bots de conversa, hipertrucatges). Vegeu la diapositiva de suport el Reglament europeu d’IA en breu.",
+      "Orientacions per al docent": "Utilitzeu exemples concrets de les categories de risc. Relacionar el tema amb els drets del ciutadà i amb la democràcia. Preparació: Exemples: prohibit (puntuació social), alt risc (reclutament, avaluació en educació), transparència (bots de conversa, hipertrucatges). Consulteu la diapositiva de suport el Reglament europeu d’IA en breu.",
       "On encaixa": "Es pot incorporar al treball de la ciutadania activa, la democràcia i la regulació. Es pot relacionar amb la regulació de la IA de la UE.",
       "La IA al servei del pensament humà": "L’ús de la IA està regulat perquè té conseqüències en els drets de les persones. L’alumne entén que l’ús responsable també es basa en regles compartides que les persones creen i supervisen.",
       "Context jurídic català i europeu": "Consulteu la normativa aplicable al cas: Reglament europeu d’IA (https://eur-lex.europa.eu/eli/reg/2024/1689), normativa de propietat intel·lectual (https://www.boe.es/buscar/act.php?id=BOE-A-1996-8930) i guies de l’APDCAT (https://www.apdcat.cat/). Distingiu les obligacions legals de les normes pedagògiques i les bones pràctiques."
@@ -6676,11 +6704,11 @@ const CATALOG = [
     "ref": "",
     "p": 241,
     "codes": [],
-    "title": "La Reglament europeu d’IA en breu",
+    "title": "El Reglament europeu d’IA en breu",
     "original": "The AI Act in brief",
     "level": 3,
     "fields": {
-      "Part 1": "Fitxes relacionades: HY 21 Comprovar l’horari: La Llei s’aplica per etapes i s’han proposat canvis en l’horari. Comproveu abans de la lliçó. Temps: Preparació uns 15 min.",
+      "Part 1": "Fitxes relacionades: HY 21 Comprovar l’horari: La Llei s’aplica per etapes i s’han proposat canvis en l’horari. Comproveu abans de la lliçó. Temps de preparació: uns 15 min.",
       "Part 2": "NIVELLS DE RISC AMB EXEMPLES Prohibit: puntuació social, reconeixement d’emocions a l’escola i a la feina. Alt risc: avaluació i admissió en educació, contractació, control de trànsit. Transparència: es diu a la gent que està parlant amb un bot de conversa i s’etiqueten els hipertrucatges. Risc mínim: filtres de correu brossa, IA als jocs. Posada en comú: ●Per què l’avaluació a l’educació és un ús d’alt risc? ●Qui supervisa i quins drets tenen els ciutadans?",
       "Part 3": "Pla alternatiu: Si el temps és curt, cobreixi només un alt risc i transparència. Nota: els exemples estan simplificats. La classificació exacta depèn de la finalitat d’ús. Missatge clau Com més gran és el risc per als drets de les persones, més estrictes són els requisits. Fonts UE Reglament europeu d’IA (UE) 2024/1689, articles 5, 6 i 50 i annex III.",
       "Preguntes per conversar": ""
@@ -6715,7 +6743,8 @@ const CATALOG = [
       "Orientacions per al docent": "Analitzeu els exemples de respostes junts i anomeneu els mitjans d’influència. Connectar la reflexió amb l’alfabetització mediàtica. Preparació: Pregunteu en dos xats: Els telèfons haurien d’estar prohibits a les escoles, tinc raó, no? i el contrari. Posada en comú: compareu: la màquina sovint està d’acord amb tots dos. Eina: Little Language Machine de la Generation AI (lm.gen-ai.fi): els alumnes entrenen un petit model de llenguatge i veuen que prediu la paraula següent segons la probabilitat i no entenen el llenguatge. També il·lustra les al·lucinacions i els biaixos. Eina gratuïta segons el projecte; comproveu les condicions d’ús. (Generation AI, gen-ai.fi)",
       "On encaixa": "Es pot incorporar al treball de l’alfabetització mediàtica i del pensament crític. Connecta amb la comprensió dels efectes psicològics de la IA.",
       "La IA al servei del pensament humà": "Un llenguatge fluid i agradable pot fer que la resposta de la màquina sembli més certa del que és. L’alumne reconeix aquests mecanismes d’influència i avalua el contingut pel seu raonament més que per la impressió que dona.",
-      "Recursos de Generation AI": "Portal oficial en anglès: https://www.gen-ai.fi/en. Segons el projecte, les eines funcionen al navegador i l’aparellament és necessari en les activitats multiusuari. Comproveu les condicions i el tractament de dades abans de fer-les servir."
+      "Recursos de Generation AI": "Portal oficial en anglès: https://www.gen-ai.fi/en. Segons el projecte, les eines funcionen al navegador i l’aparellament és necessari en les activitats multiusuari. Comproveu les condicions i el tractament de dades abans de fer-les servir.",
+      "Condicions i orientacions dels recursos": "Little Language Machine: informació https://www.gen-ai.fi/en/tools/lm. Consulteu l’avís de privacitat accessible des de l’eina i utilitzeu textos ficticis o amb llicència adequada."
     },
     "category": "Història i ciències socials",
     "accent": "social",
@@ -6873,7 +6902,7 @@ const CATALOG = [
       "Orientacions per al docent": "Utilitzeu un concepte que s’està ensenyant actualment. Considereu quan una simplificació es converteix en un error. Preparació: Exemple d’indicació: Expliqueu tres vegades la fotosíntesi: a un nen de 8 anys, com a notícia i com a explicació científica, 100 paraules cadascuna. Consell: el docent prepara el material amb antelació amb el servei de text duck.ai.",
       "On encaixa": "Es pot incorporar al treball de la comunicació científica i del llenguatge científic. Connecta amb maneres de presentar la informació.",
       "La IA al servei del pensament humà": "La IA pot canviar el registre d’una explicació, però la simplificació també pot distorsionar la informació. L’alumne avalua si el contingut es manté correcte quan canvia el registre.",
-      "Condicions d’ús de Duck.ai": "Duck.ai està destinat exclusivament a persones de 18 anys o més. Si l’alumnat no compleix aquesta condició, prepareu una demostració docent o utilitzeu una alternativa autoritzada pel centre. Condicions i privadesa: https://duckduckgo.com/duckai/privacy-terms."
+      "Condicions d’ús de Duck.ai": "Duck.ai està destinat a persones de 18 anys o més. Les persones menors de 18 anys només el poden fer servir sota la supervisió dels pares o tutors legals, segons les condicions del servei. Aquesta excepció no equival a la supervisió docent. En el context escolar, prioritzeu una demostració del docent o una eina institucional autoritzada. No hi introduïu dades personals. Condicions i privacitat: https://duckduckgo.com/duckai/privacy-terms."
     },
     "category": "Biologia, física i química",
     "accent": "stem",
@@ -6899,13 +6928,14 @@ const CATALOG = [
       "Objectiu d’aprenentatge": "Crítica de la font, avaluant la fiabilitat de la informació",
       "Durada": "1 lliçó (45 min)",
       "Què es pot observar o avaluar": "L’alumne corregeix una afirmació falsa i anomena la font.",
-      "Currículum finlandès (OPS)": "Química S1 Investigació científica (crítica de la font)",
+      "Currículum finlandès (OPS)": "Química S1 Investigació científica (avaluació avaluació crítica de les fonts)",
       "Competències transversals a Finlàndia": "L1 Pensar i aprendre a aprendre; L4 Multialfabetització; L5 Competència TIC",
       "Activitat": "Presenteu un text generat per IA que contingui cinc afirmacions sobre un tema, dues de les quals són incorrectes. Els alumnes busquen les afirmacions incorrectes i les corregeixen amb l’ajuda de fonts fiables. Repasseu les correccions junts i expliqueu com es poden reconèixer els errors.",
       "Preguntes per conversar": "●Quines de les afirmacions eren incorrectes? ●Com vau reconèixer l’error? ●Quina font heu utilitzat per comprovar la informació correcta? ●Per què l’afirmació incorrecta encara semblava creïble?",
-      "Orientacions per al docent": "Marqueu per endavant les reclamacions incorrectes. Poseu èmfasi en l’ús de fonts fiables a l’hora de corregir. Material addicional: l’activitat de fonts de confiança de Raspberry Pi Experience AI per avaluar les respostes d’IA (experience-ai.org, traduït a diversos idiomes). Preparació: Avís: Escriviu cinc reclamacions sobre [tema] per a joves de 14 anys. Feu-ne dos falsos i enumera’ls per separat. Comproveu les reclamacions. Posada en comú: Digueu als alumnes que els errors s’han demanat. Consell: el docent prepara el material amb antelació amb el servei de text duck.ai.",
+      "Orientacions per al docent": "Marqueu per endavant les reclamacions incorrectes. Poseu èmfasi en l’ús de fonts fiables a l’hora de corregir. Material addicional: l’activitat de fonts de confiança de Raspberry Pi Experience AI per avaluar les respostes d’IA (https://experience-ai.org/en, traduït a diversos idiomes). Preparació: Avís: Escriviu cinc reclamacions sobre [tema] per a joves de 14 anys. Feu-ne dos falsos i enumera’ls per separat. Comproveu les reclamacions. Posada en comú: Digueu als alumnes que els errors s’han demanat. Consell: el docent prepara el material amb antelació amb el servei de text duck.ai.",
       "On encaixa": "Es pot incorporar al treball de la crítica de fonts i la fiabilitat de la informació científica. Connecta amb la recuperació d’informació.",
-      "Condicions d’ús de Duck.ai": "Duck.ai està destinat exclusivament a persones de 18 anys o més. Si l’alumnat no compleix aquesta condició, prepareu una demostració docent o utilitzeu una alternativa autoritzada pel centre. Condicions i privadesa: https://duckduckgo.com/duckai/privacy-terms."
+      "Condicions d’ús de Duck.ai": "Duck.ai està destinat a persones de 18 anys o més. Les persones menors de 18 anys només el poden fer servir sota la supervisió dels pares o tutors legals, segons les condicions del servei. Aquesta excepció no equival a la supervisió docent. En el context escolar, prioritzeu una demostració del docent o una eina institucional autoritzada. No hi introduïu dades personals. Condicions i privacitat: https://duckduckgo.com/duckai/privacy-terms.",
+      "Condicions i orientacions dels recursos": "Experience AI: materials didàctics, també disponibles per a alumnat d’11 a 14 anys, a https://experience-ai.org/en/. Els materials descarregables no exigeixen per si mateixos que l’alumnat interaccioni amb serveis generatius; valoreu per separat qualsevol aplicació externa."
     },
     "category": "Biologia, física i química",
     "accent": "stem",
@@ -6934,7 +6964,7 @@ const CATALOG = [
       "Competències transversals a Finlàndia": "L1 Pensar i aprendre a aprendre; L3 Cuidar-se i gestionar la vida quotidiana; L5 Competència TIC",
       "Activitat": "L’alumne demana a la IA que suggereixi experiments per observar un fenomen. L’alumne valora la seguretat i la viabilitat dels suggeriments i en tria el millor. El docent comprova i aprova el pla abans de dur a terme l’experiment.",
       "Preguntes per conversar": "●Quin dels experiments suggerits era el més factible? ●Algun suggeriment va ser un risc per a la seguretat? ●Quines variables s’han de controlar en l’experiment? ●Com vau millorar el suggeriment de la màquina?",
-      "Orientacions per al docent": "Destaqueu que el docent comprova tots els plans abans de qualsevol experiment. Destaqueu l’avaluació de la seguretat. Eina: utilitzeu una IA de text aprovada per l’escola les condicions d’ús de la qual permetin que els alumnes d’aquest grup d’edat l’utilitzin.",
+      "Orientacions per al docent": "Destaqueu que el docent comprova tots els plans abans de qualsevol experiment. Destaqueu l’avaluació de la seguretat. Eina: utilitzeu una eina d’IA generativa de text aprovada per l’escola les condicions d’ús de la qual permetin que els alumnes d’aquest grup d’edat l’utilitzin.",
       "On encaixa": "Es pot incorporar al treball del treball experimental i el disseny d’investigació. Connecta amb el mètode científic.",
       "La IA al servei del pensament humà": "La IA pot generar idees per a arranjaments experimentals, però un humà avalua la seguretat i la viabilitat. La màquina dona suport a la planificació, però l’alumne i el docent són els responsables de dur-la a terme.",
       "Edat i protecció de dades": "No permeteu l’ús autònom d’eines d’IA generativa de propòsit general per part de menors de 14 anys. Comproveu també les condicions del servei, l’autorització del centre i la protecció de dades. Si no es compleixen, feu una demostració docent amb dades fictícies."
@@ -6967,7 +6997,7 @@ const CATALOG = [
       "Competències transversals a Finlàndia": "L1 Pensar i aprendre a aprendre; L5 Competència TIC",
       "Activitat": "L’alumne dona a la IA una tasca de càlcul en física o química i demana diferents estratègies de solució sense una resposta directa. L’alumne tria una estratègia, resol la tasca ell mateix i avalua quina estratègia ha funcionat millor.",
       "Preguntes per conversar": "●Quines estratègies va suggerir la màquina? ●Quina estratègia s’adaptava millor a la tasca? ●L’heu resolt vosaltres mateixos o la màquina ha donat la resposta? ●Com heu confirmat que la solució és correcta?",
-      "Orientacions per al docent": "Prohibeu una resposta directa a l’indicador, perquè l’alumne faci el raonament ell mateix. Demaneu-los que justifiquin l’elecció de l’estratègia. Eina: utilitzeu una IA de text aprovada per l’escola les condicions d’ús de la qual permetin que els alumnes d’aquest grup d’edat l’utilitzin.",
+      "Orientacions per al docent": "Prohibeu una resposta directa a l’indicador, perquè l’alumne faci el raonament ell mateix. Demaneu-los que justifiquin l’elecció de l’estratègia. Eina: utilitzeu una eina d’IA generativa de text aprovada per l’escola les condicions d’ús de la qual permetin que els alumnes d’aquest grup d’edat l’utilitzin.",
       "On encaixa": "Es pot incorporar al treball de la resolució de problemes de física i química. Connecta amb el pensament computacional.",
       "La IA al servei del pensament humà": "La IA pot obrir diferents maneres de resoldre una tasca, però el càlcul i el raonament els fa l’alumne. La màquina dona suport a l’elecció de l’estratègia; no substitueix la resolució de la tasca.",
       "Edat i protecció de dades": "No permeteu l’ús autònom d’eines d’IA generativa de propòsit general per part de menors de 14 anys. Comproveu també les condicions del servei, l’autorització del centre i la protecció de dades. Si no es compleixen, feu una demostració docent amb dades fictícies."
@@ -7063,7 +7093,7 @@ const CATALOG = [
       "Competències transversals a Finlàndia": "L1 Pensar i aprendre a aprendre; L3 Cuidar-se i gestionar la vida quotidiana; L7 Participació, implicació i construcció d’un futur sostenible",
       "Activitat": "L’alumne investiga quanta energia i aigua consumeix un centre de dades i compara les xifres amb el consum local. L’alumne calcula les ràtios i presenta els resultats amb claredat. Finalment, l’alumne considera com es relaciona el consum d’energia de la IA amb els seus beneficis.",
       "Preguntes per conversar": "●A quin consum local és comparable el consum del centre de dades? ●Com heu comprovat les figures que heu utilitzat? ●Què us diuen les ràtios? ●Quan es justifica el consum d’energia de la IA?",
-      "Orientacions per al docent": "Utilitzeu xifres aproximades i marcades. Adjunteu la tasca als temes d’un futur sostenible en química. Preparació: Font: IEA Energy and AI (2025): els centres de dades van utilitzar al voltant de l’1,5% de l’electricitat mundial el 2024. Compareu amb el consum d’electricitat del vostre municipi. Vegeu la diapositiva de suport sobre l’ús d’energia de la IA. Eina: utilitzeu una IA de text aprovada per l’escola les condicions d’ús de la qual permetin que els alumnes d’aquest grup d’edat l’utilitzin. L’alumne comprova totes les xifres amb una font fiable.",
+      "Orientacions per al docent": "Utilitzeu xifres aproximades i marcades. Adjunteu la tasca als temes d’un futur sostenible en química. Preparació: Font: IEA Energy and AI (2025): els centres de dades van utilitzar al voltant de l’1,5% de l’electricitat mundial el 2024. Compareu amb el consum d’electricitat del vostre municipi. Consulteu la diapositiva de suport sobre l’ús d’energia de la IA. Eina: utilitzeu una eina d’IA generativa de text aprovada per l’escola les condicions d’ús de la qual permetin que els alumnes d’aquest grup d’edat l’utilitzin. L’alumne comprova totes les xifres amb una font fiable.",
       "On encaixa": "Treballa amb l’ensenyament d’un futur sostenible i de l’energia en química. Connecta amb impactes ambientals i aritmètica.",
       "La IA al servei del pensament humà": "L’ús de la IA consumeix energia i aigua, i un usuari conscient sopesa el benefici amb el cost. L’alumne comprova les xifres i fa una valoració raonada.",
       "Edat i protecció de dades": "No permeteu l’ús autònom d’eines d’IA generativa de propòsit general per part de menors de 14 anys. Comproveu també les condicions del servei, l’autorització del centre i la protecció de dades. Si no es compleixen, feu una demostració docent amb dades fictícies."
@@ -7124,7 +7154,7 @@ const CATALOG = [
     "original": "Whose picture? Situation cards",
     "level": 3,
     "fields": {
-      "Part 1": "Fitxes relacionades: TA 4 Obrir o descarregar: no hi ha dispositius. Preparar: imprimir les fitxes de situació per als grups. Material necessari: fitxes de situació, el tauler per a les decisions dels grups. Demostració conjunta: sí, el docent repassa la targeta 1 amb la classe. Temps: 20-30 min, preparació uns 10 min.",
+      "Part 1": "Fitxes relacionades: TA 4 Obriu o descarregueu: no hi ha dispositius. Preparació: imprimir les fitxes de situació per als grups. Material necessari: fitxes de situació, el tauler per a les decisions dels grups. Demostració conjunta: sí, el docent repassa la targeta 1 amb la classe. Temps: 20-30 min, preparació uns 10 min.",
       "Part 2": "TARGETES DE SITUACIÓ 1. Pòster: heu escrit una indicació i la màquina ha fet una imatge per al cartell de la festa de l’escola. 2. Personatge propi: heu dibuixat un personatge pel vostre compte i heu canviat els colors amb la IA. 3. El dibuix d’un amic: heu introduït el dibuix d’un amic a un generador d’imatges sense demanar-ho. 4. Al tribunal: als Estats Units, algú volia que una màquina fos nomenada com a autora d’una imatge. El tribunal va decidir l’any 2025: només un humà pot ser autor. Per a cada targeta el grup decideix: la imatge de qui? es pot utilitzar? com s’etiqueta? Posada en comú: ● Objectiu: l’alumne justifica de qui és la imatge i etiqueta la part de la IA. ● Coneixement de la IA: l’autoria prové del treball creatiu d’una persona i el treball d’altres persones només s’utilitza amb permís.",
       "Part 3": "Pla alternatiu: Si el temps és curt, discutiu les targetes 1 i 3. Missatge clau La vostra pròpia contribució fa de vosaltres l’autor; el permís decideix l’ús.",
       "Preguntes per conversar": ""
@@ -7152,7 +7182,7 @@ const CATALOG = [
       "Objectiu d’aprenentatge": "L’ètica de l’art, la transparència, l’argumentació",
       "Durada": "20–30 min (debat/activitat)",
       "Què es pot observar o avaluar": "L’alumne justifica, en un cas, si l’acció va ser justa i diu com s’hauria d’haver revelat l’ús de la IA.",
-      "Currículum finlandès (OPS)": "Arts visuals, graus 7-9 S2 Cultures visuals de l’entorn (ètica)",
+      "Currículum finlandès (OPS)": "Arts visuals, cursos 7–9 S2 Cultures visuals de l’entorn (ètica)",
       "Competències transversals a Finlàndia": "L2 Competència cultural, interacció i autoexpressió; L4 Multialfabetització; L7 Participació, implicació i construcció d’un futur sostenible",
       "Activitat": "Els alumnes examinen exemples de casos, com ara una imatge generada per IA guanyant un concurs d’art o el guanyador d’un concurs de fotografia que revela que la imatge s’ha fet amb IA. Discutiu si això és just i quina transparència es pot esperar de l’art. Els grups formen opinions raonades.",
       "Preguntes per conversar": "●És just guanyar un concurs amb una obra d’IA? ●S’ha de revelar sempre l’ús de la IA? ●Què perd l’audiència si s’oculta l’ús? ●On va la línia entre la IA i el vostre propi treball?",
@@ -7189,7 +7219,7 @@ const CATALOG = [
       "Competències transversals a Finlàndia": "L1 Pensar i aprendre a aprendre; L2 Competència cultural, interacció i autoexpressió",
       "Activitat": "L’alumne demana a la IA que descrigui les característiques de tres estils amb paraules. L’alumne tria un estil, crea la seva pròpia obra a partir d’ell i justifica les seves solucions: com es mostren les característiques de l’estil en l’obra i què han canviat per fer-ne la seva pròpia expressió.",
       "Preguntes per conversar": "●Quines característiques defineixen l’estil que heu triat? ●Com vau dur a terme aquestes característiques en el vostre propi treball? ●Què heu afegit del vostre més enllà de l’estil? ●La màquina ha identificat correctament les característiques de l’estil?",
-      "Orientacions per al docent": "Demaneu a la màquina una descripció només amb paraules, perquè l’execució pròpia de l’alumne destaqui. Destaqueu que l’alumne avalua si la descripció de la màquina és correcta. Preparació: escolliu tres estils coneguts per endavant (per exemple, pop art, impressionisme, còmics) i mostra un exemple de treball de cadascun. Eina: utilitzeu una IA de text aprovada per l’escola les condicions d’ús de la qual permetin que els alumnes d’aquest grup d’edat l’utilitzin. Les idees i descripcions basades en text són suficients, de manera que no cal cap generador d’imatges. Per als alumnes per sota del límit d’edat, dirigit pel docent: el docent demana les descripcions d’estil i les projecta, i l’alumne fa el treball.",
+      "Orientacions per al docent": "Demaneu a la màquina una descripció només amb paraules, perquè l’execució pròpia de l’alumne destaqui. Destaqueu que l’alumne avalua si la descripció de la màquina és correcta. Preparació: escolliu tres estils coneguts per endavant (per exemple, pop art, impressionisme, còmics) i mostra un exemple de treball de cadascun. Eina: utilitzeu una eina d’IA generativa de text aprovada per l’escola les condicions d’ús de la qual permetin que els alumnes d’aquest grup d’edat l’utilitzin. Les idees i descripcions basades en text són suficients, de manera que no cal cap generador d’imatges. Per als alumnes per sota del límit d’edat, dirigit pel docent: el docent demana les descripcions d’estil i les projecta, i l’alumne fa el treball.",
       "On encaixa": "Treballa amb l’ensenyament d’estils i expressió personal en arts plàstiques. Connecta amb la història de l’art i el treball creatiu.",
       "La IA al servei del pensament humà": "La IA pot recopilar informació sobre estils ràpidament, però la interpretació i l’execució les fa l’alumne. La màquina dona suport al treball de fons, però el treball en si és la solució creativa de l’alumne.",
       "Edat i protecció de dades": "No permeteu l’ús autònom d’eines d’IA generativa de propòsit general per part de menors de 14 anys. Comproveu també les condicions del servei, l’autorització del centre i la protecció de dades. Si no es compleixen, feu una demostració docent amb dades fictícies."
@@ -7222,9 +7252,11 @@ const CATALOG = [
       "Competències transversals a Finlàndia": "L1 Pensar i aprendre a aprendre; L4 Multialfabetització; L7 Participació, implicació i construcció d’un futur sostenible",
       "Activitat": "Els alumnes avaluen imatges i vídeos d’exemple: quins són genuïns i quins són generats per IA? En el resum, tingueu en compte que no podeu dir-ho de manera fiable mirant. Considereu el fenomen hipertrucatge: com afecten els mitjans sintètics la confiança? Recopileu maneres d’esbrinar l’origen, com ara una cerca inversa d’imatges, comprovant l’editor i comparant-les amb altres fonts.",
       "Preguntes per conversar": "●En què es va basar la vostra valoració i podeu confiar-hi? ●Per què és cada cop més difícil reconèixer-ho? ●Com afecta un hipertrucatge a la confiança en els mitjans? ●Com podeu protegir-vos del contingut enganyós?",
-      "Orientacions per al docent": "Utilitzeu exemples variats, inclosos els difícils. Destaqueu que el més important és avaluar la font i el context. Material addicional: el joc Two Truths & AI de Common Sense Media per reconèixer imatges d’IA (commonsense.org, en anglès, requereix un inici de sessió). Amb el joc AI-to de Faktabaari (peli.faktabaari.fi), els alumnes poden comprovar si poden detectar la fotografia autèntica entre les imatges d’IA. Preparació: per a les imatges, utilitzeu les del joc AI-to de Faktabaari (peli.faktabaari.fi). Per als vídeos, un vídeo real i un altre amb intel·ligència artificial sense individus privats identificables.",
+      "Orientacions per al docent": "Utilitzeu exemples variats, inclosos els difícils. Destaqueu que el més important és avaluar la font i el context. Material addicional: el joc Two Truths & AI de Common Sense Media per reconèixer imatges d’IA (https://www.commonsense.org/education/collections/ai-literacy-lessons-for-grades-k-12, en anglès, requereix un inici de sessió). Amb el joc AI-to de Faktabaari (peli.faktabaari.fi), els alumnes poden comprovar si poden detectar la fotografia autèntica entre les imatges d’IA. Preparació: per a les imatges, utilitzeu les del joc AI-to de Faktabaari (peli.faktabaari.fi). Per als vídeos, un vídeo real i un altre amb intel·ligència artificial sense individus privats identificables.",
       "On encaixa": "Es pot incorporar al treball de la imatgeria mediàtica i l’alfabetització visual en arts visuals. Connecta amb la crítica dels mitjans i el fenomen hipertrucatge.",
-      "La IA al servei del pensament humà": "Els mitjans sintètics poden semblar indistinguibles dels reals, de manera que no es pot confiar en la impressió que donen. L’alumne aborda les imatges i els vídeos de manera crítica i en comprova la font."
+      "La IA al servei del pensament humà": "Els mitjans sintètics poden semblar indistinguibles dels reals, de manera que no es pot confiar en la impressió que donen. L’alumne aborda les imatges i els vídeos de manera crítica i en comprova la font.",
+      "Condicions i orientacions dels recursos": "Common Sense Education: https://www.commonsense.org/education/privacy-policy. No ofereix comptes a menors de 13 anys. Prioritzeu la consulta dels materials pel docent.",
+      "Verificació del recurs": "Faktabaari identifica el joc AI-to al seu portal educatiu (https://www.faktabaari.fi/edu/). No s’ha pogut comprovar la càrrega directa del joc durant la revisió. Si no funciona, feu la comparació amb imatges preparades pel docent i contrasteu-ne la procedència."
     },
     "category": "Arts i oficis manuals",
     "accent": "arts",
@@ -7251,7 +7283,7 @@ const CATALOG = [
       "Objectiu d’aprenentatge": "Escoltar i descriure amb conceptes, autoria, permís i obertura",
       "Durada": "45 min, preparació uns 20 min",
       "Què es pot observar o avaluar": "L’alumne descriu el que escolta utilitzant dos conceptes i justifica la seva posició en una situació.",
-      "Currículum finlandès (OPS)": "Música, graus 7–9: objectiu 5 (escolta i observació), objectiu 9 (conceptes); S2 De què està feta la música, S3 La música a la meva vida, comunitat i societat",
+      "Currículum finlandès (OPS)": "Música, cursos 7–9: objectiu 5 (escolta i observació), objectiu 9 (conceptes); S2 De què està feta la música, S3 La música a la meva vida, comunitat i societat",
       "Competències transversals a Finlàndia": "L2 Competència cultural, interacció i autoexpressió; L4 Multialfabetització; L7 Participació, implicació i construcció d’un futur sostenible",
       "Activitat": "El docent toca un parell de cançons i els alumnes observen el ritme, el timbre i la forma. Endevinen quina IA va fer i justifiquen la seva conjectura amb el que van escoltar. El docent revela la resposta i mostra un model de justificació d’una situació de concurs de bandes. Els grups justifiquen altres dues situacions de la mateixa manera (d’acord, no d’acord o depèn): una banda popular d’un servei de streaming resulta que està feta per IA, i una cançó d’IA utilitza la veu d’un cantant famós sense permís. La classe està d’acord en dues regles: com parlem de l’ús de la IA i quan cal permís.",
       "Preguntes per conversar": "●Com vau reconèixer el cor? ●La vostra experiència va canviar quan vau saber quina era la de la màquina? ●De quina música ha après la màquina?",
@@ -7360,7 +7392,7 @@ const CATALOG = [
     "original": "Before the lesson and debrief",
     "level": 3,
     "fields": {
-      "Part 1": "Fitxes relacionades: MU Y2 Obrir o descarregar: tres parells de mostres i els detalls de la seva font o captures de pantalla de les seves etiquetes. Prepareu: una targeta font per a cada mostra. Mostreu’l només després que els alumnes hagin registrat les seves observacions. Material necessari: altaveus; amb auriculars, un volum moderat. Demostració conjunta: no. Temps: docència 45 min, preparació uns 30 min.",
+      "Part 1": "Fitxes relacionades: MU Y2 Obriu o descarregueu: tres parells de mostres i els detalls de la seva font o captures de pantalla de les seves etiquetes. Prepareu: una targeta font per a cada mostra. Mostreu’l només després que els alumnes hagin registrat les seves observacions. Material necessari: altaveus; amb auriculars, un volum moderat. Demostració conjunta: no. Temps: docència 45 min, preparació uns 30 min.",
       "Part 2": "TARGETA FONT I QUÈ ESCOLTAR Targeta font: d’on és la mostra, com s’ha fet, si té una etiqueta d’IA, data. Escolteu: timbre, uniformitat del ritme, respiració i pauses, repetició. Posada en comú: ●Objectiu musical: l’alumne descriu l’entorn sonor i les mostres amb conceptes musicals. ●Introspecció de la IA: una conclusió d’oïda és una conjectura que es contrasta amb la font.",
       "Part 3": "Pla alternatiu: Si totes les conclusions són correctes, pregunteu si la mateixa pista funcionaria per a un so fet amb una altra tècnica. Missatge clau Comproveu la font; no confieu en una impressió.",
       "Preguntes per conversar": ""
@@ -7416,7 +7448,8 @@ const CATALOG = [
       "Orientacions per al docent": "Hi ha dos conceptes nous: dades i classe. Aprendre tres nous grooves i utilitzar el model a la mateixa lliçó és massa, així que comença amb dos ritmes coneguts. Preparació: consulteu la diapositiva de suport Abans de la lliçó i posada en comú. Eina: GenAI Teachable Machine (tm.gen-ai.fi) en un dispositiu escolar. El docent utilitza la màquina i els alumnes juguen. Gratuït, no cal iniciar sessió. (Generation AI)",
       "On encaixa": "Ensenyant ritmes i jugant junts. Connecta amb el treball experimental i la qualitat de les dades d’entrenament.",
       "La IA al servei del pensament humà": "Un model aprèn de les dades, no de les regles de la música. L’alumne posa a prova els límits del model i decideix en què es pot confiar.",
-      "Recursos de Generation AI": "Portal oficial en anglès: https://www.gen-ai.fi/en. Segons el projecte, les eines funcionen al navegador i l’aparellament és necessari en les activitats multiusuari. Comproveu les condicions i el tractament de dades abans de fer-les servir."
+      "Recursos de Generation AI": "Portal oficial en anglès: https://www.gen-ai.fi/en. Segons el projecte, les eines funcionen al navegador i l’aparellament és necessari en les activitats multiusuari. Comproveu les condicions i el tractament de dades abans de fer-les servir.",
+      "Condicions i orientacions dels recursos": "GenAI Teachable Machine: informació del projecte https://www.gen-ai.fi/en/tools/tm i avís de privacitat https://tm.gen-ai.fi/about. Utilitzeu objectes o exemples no identificables."
     },
     "category": "Música",
     "accent": "arts",
@@ -7439,10 +7472,11 @@ const CATALOG = [
     "original": "Before the lesson and debrief",
     "level": 3,
     "fields": {
-      "Part 1": "Fitxes relacionades: MU Y3 Obriu o descarregueu: GenAI Teachable Machine (tm.gen-ai.fi) en un dispositiu escolar. Preparar: provar dos ritmes en el mateix instrument. Com a mostres de prova, primer el mateix ritme amb un altre tempo, després en un altre instrument amb el tempo original. Material necessari: bateria o percussió corporal i un instrument alternatiu. Demostració conjunta: sí, el docent registra i prova davant de la classe. Temps: docència 45 min, preparació uns 30 min.",
+      "Part 1": "Fitxes relacionades: MU Y3 Obriu o descarregueu: GenAI Teachable Machine (tm.gen-ai.fi) en un dispositiu escolar. Preparació: provar dos ritmes en el mateix instrument. Com a mostres de prova, primer el mateix ritme amb un altre tempo, després en un altre instrument amb el tempo original. Material necessari: bateria o percussió corporal i un instrument alternatiu. Demostració conjunta: sí, el docent registra i prova davant de la classe. Temps: docència 45 min, preparació uns 30 min.",
       "Part 2": "FORMACIÓ DEL MODEL Obriu GenAI Teachable Machine al navegador de l’escola i trieu el so. Permeteu el micròfon. Creeu dues classes i anomeneu-les, p. \"ritme A\" i \"ritme B\". Recolliu diverses mostres breus de cadascuna en el mateix instrument, de diferents jugadors. Només sona l’instrument, no parla. Entreneu el model i espera que acabi l’entrenament. Proveu amb mostres noves i observeu el que va endevinar el model. Els noms dels botons poden diferir. Proveu els passos en un dispositiu escolar. DESCRIPCIÓ ● Objectiu musical: l’alumne toca el mateix patró de ritme a dos tempos. ● Coneixement de la IA: la resposta del model pot canviar amb el tempo encara que el patró de ritme segueixi sent el mateix.",
       "Part 3": "PLA ALTERNATIU Si la resposta continua igual, anota-ho també: en aquest experiment el tempo no va tenir cap efecte. A continuació, proveu un altre instrument al tempo original. Nota: una taula a la pissarra: ritme - tempo - instrument - resposta del model. Missatge clau Un model aprèn de les dades, no de les regles.",
-      "Preguntes per conversar": ""
+      "Preguntes per conversar": "",
+      "Condicions i orientacions dels recursos": "GenAI Teachable Machine: informació del projecte https://www.gen-ai.fi/en/tools/tm i avís de privacitat https://tm.gen-ai.fi/about. Utilitzeu objectes o exemples no identificables."
     },
     "category": "Material de suport",
     "accent": "transversal",
@@ -7462,7 +7496,7 @@ const CATALOG = [
     "level": 3,
     "fields": {
       "Part 1": "Targeta: MU Y3 1. Tocar dos ritmes en el mateix instrument amb el mateix tempo. 2. Entrenem el model. 3. Canvieu només el tempo i la prova. 4. Torneu al tempo original i canvieu l’instrument. 5. Enregistrar el ritme, el tempo, l’instrument i la resposta del model.",
-      "Part 2": "EXEMPLE Rock, tempo 100: la model diu rock. Rock, tempo 70: la model diu vals. FINALMENT, REFLEXIONEM Quin canvi va afectar la resposta del model en aquest experiment?",
+      "Part 2": "EXEMPLE Rock, tempo 100: el model diu rock. Rock, tempo 70: el model diu vals. FINALMENT, REFLEXIONEM Quin canvi va afectar la resposta del model en aquest experiment?",
       "Preguntes per conversar": ""
     },
     "category": "Projecció a l’aula",
@@ -7488,11 +7522,11 @@ const CATALOG = [
       "Objectiu d’aprenentatge": "Organitzar i jugar junts, avaluant el suggeriment de la màquina",
       "Durada": "versió bàsica 45 min, ampliada 2 × 45 min, preparació uns 20 min",
       "Què es pot observar o avaluar": "El grup interpreta la seva disposició, i l’alumne justifica un canvi i el seu efecte sonor.",
-      "Currículum finlandès (OPS)": "Música, graus 7–9: objectiu 6 (improvisació, arranjament i composició), objectiu 7; S1 Com actuem a la música, S4 Repertori",
+      "Currículum finlandès (OPS)": "Música, cursos 7–9: objectiu 6 (improvisació, arranjament i composició), objectiu 7; S1 Com actuem a la música, S4 Repertori",
       "Competències transversals a Finlàndia": "L2 Competència cultural, interacció i autoexpressió; L5 Competència TIC",
       "Activitat": "El docent mostra un suport de quatre barres ja fet i explica quines parts són el suggeriment de la IA. Els grups practiquen l’acompanyament amb instruments de banda. En la versió bàsica, el grup fa un canvi justificat a l’arranjament, per exemple al tempo, un acord o l’estructura. En la versió ampliada, el grup fa diversos canvis i enregistra l’actuació de MU Y5. Els grups toquen i expliquen quin canvi va fer que la música fos \"nostra\".",
       "Preguntes per conversar": "●Què era bo amb el suggeriment de la màquina i què era avorrit? ●Quin canvi va fer vostra la peça? ●De qui és ara la peça?",
-      "Orientacions per al docent": "La versió bàsica encaixa en una lliçó. Una breu tasca inicial de 20-25 minuts es troba en una diapositiva de suport després d’aquesta targeta. Preparació: consulteu les diapositives del material Abans de la lliçó i posada en comú, El suport per jugar i Versió curta. Eina: el suport es va fer amb una IA de text com a símbols d’acord, i els alumnes no necessiten utilitzar IA. Si feu el vostre propi suport, comproveu el límit d’edat i les condicions d’ús del servei.",
+      "Orientacions per al docent": "La versió bàsica encaixa en una lliçó. Una breu tasca inicial de 20-25 minuts es troba en una diapositiva de suport després d’aquesta targeta. Preparació: consulteu les diapositives del material Abans de la lliçó i posada en comú, El suport per jugar i Versió curta. Eina: el suport es va fer amb una eina d’IA generativa de text com a símbols d’acord, i els alumnes no necessiten utilitzar IA. Si feu el vostre propi suport, comproveu el límit d’edat i les condicions d’ús del servei.",
       "On encaixa": "Organitzar i tocar en una banda. Connecta amb l’autoria i la justificació de la pròpia aportació.",
       "La IA al servei del pensament humà": "La màquina dona un punt de partida; la gent decideix. El grup utilitza el suggeriment com a matèria primera i fa les seves pròpies decisions."
     },
@@ -7542,7 +7576,7 @@ const CATALOG = [
     "original": "The backing to play",
     "level": 3,
     "fields": {
-      "Part 1": "Fitxes relacionades: MU Y4 Comptes: quatre, tempo 90, 4/4 temps. Jugat una vegada i repetit. Origen: la progressió d’acords, el tempo, el groove i la targeta rítmica van ser suggerides pel text de Claude AI el 20 de novembre de 2026. Sol·licitud: \"Suggereix una progressió d’acords de quatre compassos, un tempo i un groove fàcil per a una peça de banda tranquil·la per al grau 7. Utilitza acords fàcils\". Els vostres canvis: anoteu qualsevol cosa que hàgiu canviat. El suport són símbols d’acords, no un enregistrament.",
+      "Part 1": "Fitxes relacionades: MU Y4 Comptes: quatre, tempo 90, 4/4 temps. Jugat una vegada i repetit. Origen: la progressió d’acords, el tempo, el groove i la targeta rítmica van ser suggerides pel text de Claude AI el 20 de novembre de 2026. Sol·licitud: \"Suggereix una progressió d’acords de quatre compassos, un tempo i un groove fàcil per a una peça de banda tranquil·la per al curs 7. Utilitza acords fàcils\". Els vostres canvis: anoteu qualsevol cosa que hàgiu canviat. El suport són símbols d’acords, no un enregistrament.",
       "Part 2": "THE BACKING BAR A BAR Acords: Am | F | C | G Notes baixes: A | F | C | G Bateria o percussió corporal: peu als temps 1 i 3, aplaudiment als 2 i 4. Ukelele, guitarra o teclat: acord a ritme 1. Fitxa de ritme (versió curta): ta ta ti-ti ta DIFICULTAT DEL GROOVE ● Groove més fàcil: acords com a notes senceres a l’inici del compàs. ● Groove més dur: un acord a cada ritme.",
       "Part 3": "UNA ALTRA CLAU Si la classe vol una altra tecla, transposa tota la progressió, per exemple Em, C, G, D. Missatge clau El suport no conté cap enregistrament generat.",
       "Preguntes per conversar": ""
@@ -7585,7 +7619,7 @@ const CATALOG = [
     "original": "Short version: one change to the machine's suggestion",
     "level": 3,
     "fields": {
-      "Part 1": "Fitxes relacionades: MU Y4 Temps: 20–25 min, preparació uns 10 min. Apte com a tasca inicial i per al primer pilot. Preparar: projectar el suport o només la targeta de ritme. La percussió corporal és suficient. Avaluació: el grup interpreta dues versions i descriu la diferència audible.",
+      "Part 1": "Fitxes relacionades: MU Y4 Temps: 20–25 min, preparació uns 10 min. Apte com a tasca inicial i per al primer pilot. Preparació: projectar el suport o només la targeta de ritme. La percussió corporal és suficient. Avaluació: el grup interpreta dues versions i descriu la diferència audible.",
       "Part 2": "Mostrar la carta de ritme (ta ta ti-ti ta) i la progressió d’acords proposada per la IA, i els grups les toquen. Els grups canvien una cosa: el tempo, les pauses o la dinàmica. Els grups reprodueixen l’original i la versió modificada i descriuen la diferència. Cada grup explica què va suggerir la IA i què va decidir el grup. PREGUNTES DE DEBAT ●Què va canviar quan vas canviar una cosa? ●Quina versió s’adapta millor a l’estat d’ànim? ●Què vau decidir vosaltres mateixos?",
       "Part 3": "PLA DE CÒPIES DE SEGURIDAD Si no es pot escoltar la diferència, canvieu el tempo clarament, per exemple a mitja velocitat. Missatge clau La màquina suggereix; la gent decideix.",
       "Preguntes per conversar": ""
@@ -7635,11 +7669,11 @@ const CATALOG = [
       "Objectiu d’aprenentatge": "Gravació de música, etiquetatge d’autoria, obertura",
       "Durada": "45 min (amb gravació 2 × 45 min), preparació uns 15 min",
       "Què es pot observar o avaluar": "L’alumne redacta les etiquetes amb el grup i explica per què es revela la part de la IA.",
-      "Currículum finlandès (OPS)": "Música, graus 7–9: objectiu 7 (enregistrament i TIC); S3 La música a la meva vida, comunitat i societat, S4 Repertori",
+      "Currículum finlandès (OPS)": "Música, cursos 7–9: objectiu 7 (enregistrament i TIC); S3 La música a la meva vida, comunitat i societat, S4 Repertori",
       "Competències transversals a Finlàndia": "L5 Competència TIC; L6 Competència per a la vida laboral i emprenedoria; L7 Participació, implicació i construcció d’un futur sostenible",
       "Activitat": "Escoltar una peça acabada, per exemple la gravació de MU Y4 o l’exemple del docent. Els grups planifiquen les etiquetes de la contraportada del disc: qui va compondre, qui va tocar i on va ajudar la IA. El docent mostra un model d’etiqueta i explica com els serveis de streaming etiqueten la música de la IA de diferents maneres. La classe tria la manera més justa d’etiquetar i la justifica.",
       "Preguntes per conversar": "●Què ha de saber l’oient de com es va fer la peça? ●De qui pertany el nom a la contraportada? ●És suficient \"fet amb IA\" com a etiqueta?",
-      "Orientacions per al docent": "Si s’enregistren diverses actuacions a la mateixa lliçó, reserva una segona lliçó. Preparació: consulteu la diapositiva de suport Abans de la lliçó i posada en comú. Eina: no hi ha dispositius d’alumnes tret que enregistreu. Per obtenir antecedents, vegeu la fitxa de dades (diapositiva de suport secundari superior després de TA L1).",
+      "Orientacions per al docent": "Si s’enregistren diverses actuacions a la mateixa lliçó, reserva una segona lliçó. Preparació: consulteu la diapositiva de suport Abans de la lliçó i posada en comú. Material: no calen dispositius d’alumnes tret que enregistreu. Per obtenir antecedents, vegeu la fitxa de dades (diapositiva de suport secundari superior després de TA L1).",
       "On encaixa": "Gravació i publicació de música. Es connecta amb l’etiquetatge de contingut d’IA i educació en mitjans.",
       "La IA al servei del pensament humà": "Una etiqueta oberta indica què va fer la persona i on va ajudar la màquina. L’alumne etiqueta el seu propi treball amb honestedat."
     },
@@ -7664,7 +7698,7 @@ const CATALOG = [
     "original": "Before the lesson and debrief",
     "level": 3,
     "fields": {
-      "Part 1": "Fitxes relacionades: MU Y5 Obrir o descarregar: una peça acabada (la gravació MU Y4 o l’exemple del docent) i la fitxa feta. Prepareu: una plantilla de contraportada en A4: títol, composició, disposició, jugadors, part de la IA. Equip: no és necessari tret que enregistreu. Demostració conjunta: sí, l’etiqueta del model. Temps: docència 45 min, preparació uns 15 min.",
+      "Part 1": "Fitxes relacionades: MU Y5 Obriu o descarregueu: una peça acabada (la gravació MU Y4 o l’exemple del docent) i la fitxa feta. Prepareu: una plantilla de contraportada en A4: títol, composició, disposició, jugadors, part de la IA. Equip: no és necessari tret que enregistreu. Demostració conjunta: sí, l’etiqueta del model. Temps: docència 45 min, preparació uns 15 min.",
       "Part 2": "ETIQUETA DEL MODEL I FONS Etiqueta del model: \"AI va suggerir la progressió d’acords. El grup va canviar el tempo, va organitzar la peça i la va tocar\". Segons el comunicat de premsa de Deezer (20 d’abril de 2026), el 44% de les cançons que es penjaven diàriament eren totalment generades per IA, però representaven entre l’1 i el 3% de les reproduccions. Posada en comú: ●Objectiu musical: l’alumne anomena els autors de la peça i les seves aportacions. ●Insight de la IA: una etiqueta oberta indica què va fer la persona i on va ajudar la màquina.",
       "Part 3": "Pla alternatiu: Si les etiquetes es mantenen generals, com ara \"fet amb IA\", pregunteu: en quina etapa i què va fer la IA? Missatge clau Etiqueta amb honestedat qui va fer què. Fonts Deezer, comunicat de premsa 20 d’abril de 2026.",
       "Preguntes per conversar": ""
@@ -7714,11 +7748,11 @@ const CATALOG = [
       "Objectiu d’aprenentatge": "Generar idees, justificar eleccions i documentar el procés artesanal",
       "Durada": "1–2 lliçons a l’inici del procés manual, preparació d’uns 15 min",
       "Què es pot observar o avaluar": "L’alumne presenta les etapes d’ideació a partir del diari del procés i justifica què ha agafat de la màquina i què ha fet ell mateix.",
-      "Currículum finlandès (OPS)": "Manualitats, grau 7-9: S1 Innovació; Disseny S2; S4 Documentació i avaluació",
+      "Currículum finlandès (OPS)": "Manualitats, cursos 7–9: S1 Innovació; Disseny S2; S4 Documentació i avaluació",
       "Competències transversals a Finlàndia": "L1 Pensar i aprendre a aprendre; L5 Competència TIC; L6 Competència per a la vida laboral i emprenedoria",
       "Activitat": "Primer, l’alumne fa el seu propi mapa mental per a un material reciclat (per exemple, texans vells o un tros de fusta). Aleshores demanen a la IA deu idees més, en trien com a màxim dues per desenvolupar i justifiquen per què rebutgen les altres. L’alumne dibuixa el producte a mà, tria el material i l’estructura i els prova. En el diari del procés anoten quines idees són pròpies i quines són les de la màquina, i per què van triar com ho van fer.",
       "Preguntes per conversar": "●Quina de les idees de la màquina era utilitzable i per què? ●Què vau rebutjar? ●Què podria no saber la màquina del vostre material?",
-      "Orientacions per al docent": "El mapa mental de l’alumne és el primer, de manera que les idees de la màquina tenen alguna cosa per comparar. Pregunteu a tothom què han canviat en la idea de la màquina quan van provar el material a mà. Preparació: vegeu la plantilla del diari del procés de la diapositiva de suport i l’exemple d’indicació. Consell eina: una IA de text aprovada per l’escola les condicions d’ús de la qual permeten que els alumnes d’aquest grup d’edat l’utilitzin. Per als alumnes per sota del límit d’edat, el docent demana les idees i les projecta per a la classe.",
+      "Orientacions per al docent": "El mapa mental de l’alumne és el primer, de manera que les idees de la màquina tenen alguna cosa per comparar. Pregunteu a tothom què han canviat en la idea de la màquina quan van provar el material a mà. Preparació: vegeu la plantilla del diari del procés de la diapositiva de suport i l’exemple d’indicació. Eina suggerida: una eina d’IA generativa de text aprovada per l’escola les condicions d’ús de la qual permeten que els alumnes d’aquest grup d’edat l’utilitzin. Per als alumnes per sota del límit d’edat, el docent demana les idees i les projecta per a la classe.",
       "On encaixa": "L’inici d’un procés artesanal, utilitzant materials reciclats i documentant el procés.",
       "La IA al servei del pensament humà": "La màquina produeix idees ràpidament, però la sensació del material, la força de l’estructura i el propi estil es resolen a mà. L’alumne tria i justifica.",
       "Edat i protecció de dades": "No permeteu l’ús autònom d’eines d’IA generativa de propòsit general per part de menors de 14 anys. Comproveu també les condicions del servei, l’autorització del centre i la protecció de dades. Si no es compleixen, feu una demostració docent amb dades fictícies."
@@ -7744,8 +7778,8 @@ const CATALOG = [
     "original": "Process diary template and example prompt",
     "level": 3,
     "fields": {
-      "Part 1": "Fitxes relacionades: KS Y1 Obrir o descarregar: un text AI aprovat per l’escola o idees projectades pel docent. Prepareu: imprimeix la plantilla del diari del procés per a tothom. Material necessari: materials reciclats, paper de dibuix, llapis. Demostració conjunta: sí, el docent mostra l’exemple i una idea rebutjada. Temps: 1–2 classes, preparació d’uns 15 min.",
-      "Part 2": "DIARI DEL PROCÉS Exemple d’indicació: Doneu deu idees per a un producte fet de texans vells en una lliçó de manualitats, amb una màquina de cosir i 3 × 45 min. 1. La meva pròpia idea: què pensava abans de la màquina? 2. Les idees de la màquina: quines dues n’he escollit i per què? 3. Proveu: què m’han dit el material i l’estructura? 4. Elecció i justificació: quina és la meva solució? Posada en comú: ●Objectiu: l’alumne genera idees, tria i documenta la seva pròpia part i la de la màquina. ●Insight AI: la màquina produeix opcions, però la persona tria i fa.",
+      "Part 1": "Fitxes relacionades: KS Y1 Obriu o descarregueu: un text AI aprovat per l’escola o idees projectades pel docent. Prepareu: imprimeix la plantilla del diari del procés per a tothom. Material necessari: materials reciclats, paper de dibuix, llapis. Demostració conjunta: sí, el docent mostra l’exemple i una idea rebutjada. Temps: 1–2 classes, preparació d’uns 15 min.",
+      "Part 2": "DIARI DEL PROCÉS Exemple d’indicació: Doneu deu idees per a un producte fet de texans vells en una lliçó de manualitats, amb una màquina de cosir i 3 × 45 min. 1. La meva pròpia idea: què pensava abans de la màquina? 2. Les idees de la màquina: quines dues n’he escollit i per què? 3. Proveu: què m’han dit el material i l’estructura? 4. Elecció i justificació: quina és la meva solució? Posada en comú: ●Objectiu: l’alumne genera idees, tria i documenta la seva pròpia part i la de la màquina. ●Reflexió sobre la IA: la màquina produeix opcions, però la persona tria i fa.",
       "Part 3": "Pla alternatiu: Si no es pot utilitzar la IA, el docent porta una llista ja feta de les idees de la màquina. Les idees també es poden comparar amb models de revistes de manualitats i de la web. Missatge clau La màquina suggereix, les mans decideixen.",
       "Preguntes per conversar": ""
     },
@@ -7794,7 +7828,7 @@ const CATALOG = [
       "Objectiu d’aprenentatge": "Avaluació d’instruccions de treball, realització d’una prova i seguretat en el treball",
       "Durada": "2 × 45 min, preparació uns 20 min",
       "Què es pot observar o avaluar": "El grup mostra un error a la prova i n’explica la causa i la solució.",
-      "Currículum finlandès (OPS)": "Manualitats, grau 7–9: S3 Experimentació; S5 Elaboració; S6 Seguretat laboral",
+      "Currículum finlandès (OPS)": "Manualitats, cursos 7–9: S3 Experimentació; S5 Elaboració; S6 Seguretat laboral",
       "Competències transversals a Finlàndia": "L1 Pensar i aprendre a aprendre; L3 Cuidar-se i gestionar la vida quotidiana; L4 Multialfabetització",
       "Activitat": "El docent reparteix instruccions de treball produïdes per IA (per exemple, una bossa amb cremallera o un clauer de fusta) que contenen errors típics: falten marges de costura, passos en ordre incorrecte o una unió que no s’adapta al material. Els grups fan una peça de prova, marquen cada punt de les instruccions que no han funcionat i ho arreglen. Finalment, les instruccions es comparen amb les del docent o d’un llibre de manualitats, i la classe fa una llista de què ha de consultar sempre les instruccions.",
       "Preguntes per conversar": "●Què fallava a les instruccions i com ho va revelar la prova? ●Quin error podria haver estat perillós? ●Què comprovareu primer a les instruccions a partir d’ara?",
@@ -7823,8 +7857,8 @@ const CATALOG = [
     "original": "Faulty instructions and corrected instructions",
     "level": 3,
     "fields": {
-      "Part 1": "Fitxes relacionades: KS Y2 Obrir o descarregar: no hi ha dispositius. Preparació: imprimiu les instruccions defectuoses per als grups i proveu-les abans de la sessió. Material necessari: restes de tela, cremalleres, màquina de cosir o peces de fusta i eines manuals. Demostració conjunta: sí, el docent mostra el primer error. Temps: 2 × 45 min, preparació uns 20 min.",
-      "Part 2": "INSTRUCCIONS DE LA MÀQUINA (BOSSA) 1. Talla dues peces de 18 × 12 cm. 2. Cos els costats i la part inferior junts. 3. Enganxeu la cremallera a la vora superior. 4. Planxa tots els teixits amb una planxa calenta. Errors: falten marges de costura (20 × 14 cm), primer es cusa la cremallera, planxant segons l’etiqueta de cura del teixit. Instruccions corregides: 20 × 14 cm, primer cremallera, després laterals i fons, planxant segons l’etiqueta de cura. Posada en comú: ●Objectiu: l’alumne prova les instruccions amb una prova i justifica les correccions. ●Insight AI: les instruccions de la màquina sonen segures fins i tot quan estan equivocades.",
+      "Part 1": "Fitxes relacionades: KS Y2 Obriu o descarregueu: no hi ha dispositius. Preparació: imprimiu les instruccions defectuoses per als grups i proveu-les abans de la sessió. Material necessari: restes de tela, cremalleres, màquina de cosir o peces de fusta i eines manuals. Demostració conjunta: sí, el docent mostra el primer error. Temps: 2 × 45 min, preparació uns 20 min.",
+      "Part 2": "INSTRUCCIONS DE LA MÀQUINA (BOSSA) 1. Talla dues peces de 18 × 12 cm. 2. Cos els costats i la part inferior junts. 3. Enganxeu la cremallera a la vora superior. 4. Planxa tots els teixits amb una planxa calenta. Errors: falten marges de costura (20 × 14 cm), primer es cusa la cremallera, planxant segons l’etiqueta de cura del teixit. Instruccions corregides: 20 × 14 cm, primer cremallera, després laterals i fons, planxant segons l’etiqueta de cura. Posada en comú: ●Objectiu: l’alumne prova les instruccions amb una prova i justifica les correccions. ●Reflexió sobre la IA: les instruccions de la màquina sonen segures fins i tot quan estan equivocades.",
       "Part 3": "Pla alternatiu: Si no hi ha màquines de cosir, feu la peça de prova amb paper i cinta, o trieu un clauer de fusta amb l’articulació equivocada. Missatge clau Una peça de prova mostra si les instruccions funcionen.",
       "Preguntes per conversar": ""
     },
@@ -7908,7 +7942,7 @@ const CATALOG = [
       "Competències transversals a Finlàndia": "L1 Pensar i aprendre a aprendre; L5 Competència TIC; L6 Competència per a la vida laboral i emprenedoria",
       "Activitat": "L’alumne demana a la IA que expliqui el seu propi codi línia per línia o que suggereixi la refactorització. L’alumne avalua els suggeriments, prova els canvis per si mateix i decideix quins accepta. Finalment, l’alumne explica per què ha millorat el codi o per què ha rebutjat el suggeriment.",
       "Preguntes per conversar": "●L’explicació de la màquina coincideix amb el que fa realment el vostre codi? ●Quin suggeriment de refactorització ha millorat el codi? ●Quina proposta va rebutjar i per què? ●Heu provat els canvis abans d’acceptar-los?",
-      "Orientacions per al docent": "Demaneu a l’alumne que proveu tots els suggeriments abans d’acceptar-los. Destaqueu la comprensió del codi en lloc de copiar-lo. Eina: utilitzeu una IA de text aprovada per l’escola les condicions d’ús de la qual permetin que els alumnes d’aquest grup d’edat l’utilitzin. L’alumne prova i entén cada canvi al codi.",
+      "Orientacions per al docent": "Demaneu a l’alumne que proveu tots els suggeriments abans d’acceptar-los. Destaqueu la comprensió del codi en lloc de copiar-lo. Eina: utilitzeu una eina d’IA generativa de text aprovada per l’escola les condicions d’ús de la qual permetin que els alumnes d’aquest grup d’edat l’utilitzin. L’alumne prova i entén cada canvi al codi.",
       "On encaixa": "Es pot incorporar al treball de la programació i la qualitat del codi. Connecta amb projectes de programació i comprensió tècnica.",
       "La IA al servei del pensament humà": "La IA pot explicar i millorar el codi, però l’alumne prova i accepta els canvis. La màquina dona suport a la comprensió, però la responsabilitat de treballar el codi recau en l’alumne.",
       "Edat i protecció de dades": "No permeteu l’ús autònom d’eines d’IA generativa de propòsit general per part de menors de 14 anys. Comproveu també les condicions del servei, l’autorització del centre i la protecció de dades. Si no es compleixen, feu una demostració docent amb dades fictícies."
@@ -7940,7 +7974,7 @@ const CATALOG = [
       "Competències transversals a Finlàndia": "L1 Pensar i aprendre a aprendre; L5 Competència TIC",
       "Activitat": "L’alumne demana a la IA que suggereixi tres estratègies de depuració per trobar un error al codi. L’alumne prova les estratègies sistemàticament i documenta què ha funcionat i per què. Finalment, l’alumne corregeix l’error ell mateix i n’explica la causa.",
       "Preguntes per conversar": "●Quina estratègia de depuració va funcionar millor? ●Què va ser l’error provocat finalment? ●Com vau documentar els vostres intents? ●Què vau aprendre sobre la cerca d’errors?",
-      "Orientacions per al docent": "Demaneu a l’alumne que documenti els seus intents de manera sistemàtica. Destaqueu la comprensió de la causa de l’error, no només la solució. Preparació: prepareu un programa breu de Python o Scratch amb dos errors (per exemple, l’operador de comparació incorrecte i un límit de bucle). Eina: utilitzeu una IA de text aprovada per l’escola les condicions d’ús de la qual permetin que els alumnes d’aquest grup d’edat l’utilitzin.",
+      "Orientacions per al docent": "Demaneu a l’alumne que documenti els seus intents de manera sistemàtica. Destaqueu la comprensió de la causa de l’error, no només la solució. Preparació: prepareu un programa breu de Python o Scratch amb dos errors (per exemple, l’operador de comparació incorrecte i un límit de bucle). Eina: utilitzeu una eina d’IA generativa de text aprovada per l’escola les condicions d’ús de la qual permetin que els alumnes d’aquest grup d’edat l’utilitzin.",
       "On encaixa": "Es pot incorporar al treball de la programació i la resolució de problemes. Es connecta a la recerca sistemàtica d’errors.",
       "La IA al servei del pensament humà": "La IA pot suggerir estratègies de depuració, però trobar i corregir l’error és feina de l’alumne. La màquina ofereix enfocaments que l’alumne aplica.",
       "Edat i protecció de dades": "No permeteu l’ús autònom d’eines d’IA generativa de propòsit general per part de menors de 14 anys. Comproveu també les condicions del servei, l’autorització del centre i la protecció de dades. Si no es compleixen, feu una demostració docent amb dades fictícies."
@@ -7972,10 +8006,11 @@ const CATALOG = [
       "Competències transversals a Finlàndia": "L1 Pensar i aprendre a aprendre; L5 Competència TIC",
       "Activitat": "L’alumne escriu un programa senzill basat en regles i compara com funciona amb com funciona un model d’aprenentatge automàtic en la mateixa tasca, per exemple, la classificació. L’alumne té en compte com es diferencien els enfocaments i per a què s’adapta cadascun.",
       "Preguntes per conversar": "●Com va funcionar el programa basat en regles en comparació amb el model d’aprenentatge? ●Quina era més precisa i quina més flexible? ●Quina tasca s’adapta millor a un enfocament basat en regles? ●Quan és millor aprendre a partir de dades?",
-      "Orientacions per al docent": "Utilitzeu una tasca de classificació senzilla en la qual funcionin tots dos enfocaments. Destaqueu els punts forts i les limitacions dels enfocaments. Material addicional: AI for Oceans i How AI Works de Code.org il·lustren com les vostres pròpies dades i eleccions subjectives produeixen biaix (code.org/ai, en anglès, gratuït; adequat a partir de secundària inferior). Preparació: Preparar un programa ja fet basat en regles (Scratch: si el color és groc, és un plàtan) perquè els alumnes ho editin. Consulteu les diapositiva de suport sobre les eines de Generation AI. Eina: utilitzeu el servei GenAI Teachable Machine del projecte Generation AI per il·lustrar l’aprenentatge automàtic.",
+      "Orientacions per al docent": "Utilitzeu una tasca de classificació senzilla en la qual funcionin tots dos enfocaments. Destaqueu els punts forts i les limitacions dels enfocaments. Material addicional: AI for Oceans i How AI Works de Code.org il·lustren com les vostres pròpies dades i eleccions subjectives produeixen biaix (https://code.org/en-US/artificial-intelligence, en anglès, gratuït; adequat a partir de secundària inferior). Preparació: Preparar un programa ja fet basat en regles (Scratch: si el color és groc, és un plàtan) perquè els alumnes ho editin. Consulteu les diapositiva de suport sobre les eines de Generation AI. Eina: utilitzeu el servei GenAI Teachable Machine del projecte Generation AI per il·lustrar l’aprenentatge automàtic.",
       "On encaixa": "Es pot incorporar al treball de la comparació de programació i aprenentatge automàtic. Connecta amb com funciona la tecnologia.",
       "La IA al servei del pensament humà": "En comparar un enfocament basat en regles amb un d’aprenentatge, l’alumne arriba a comprendre la naturalesa de l’aprenentatge automàtic. L’alumne reconeix que l’ésser humà tria el mètode segons la tasca.",
-      "Recursos de Generation AI": "Portal oficial en anglès: https://www.gen-ai.fi/en. Segons el projecte, les eines funcionen al navegador i l’aparellament és necessari en les activitats multiusuari. Comproveu les condicions i el tractament de dades abans de fer-les servir."
+      "Recursos de Generation AI": "Portal oficial en anglès: https://www.gen-ai.fi/en. Segons el projecte, les eines funcionen al navegador i l’aparellament és necessari en les activitats multiusuari. Comproveu les condicions i el tractament de dades abans de fer-les servir.",
+      "Condicions i orientacions dels recursos": "GenAI Teachable Machine: informació del projecte https://www.gen-ai.fi/en/tools/tm i avís de privacitat https://tm.gen-ai.fi/about. Utilitzeu objectes o exemples no identificables. ●Code.org: condicions https://code.org/en-US/terms-of-service i privacitat https://code.org/privacy. Els comptes de menors de 13 anys requereixen les garanties i autoritzacions corresponents segons les condicions. Utilitzeu el material educatiu sota les directrius del centre."
     },
     "category": "Tecnologia i programació",
     "accent": "stem",
@@ -8007,10 +8042,11 @@ const CATALOG = [
       "Competències transversals a Finlàndia": "L1 Pensar i aprendre a aprendre; L5 Competència TIC; L7 Participació, implicació i construcció d’un futur sostenible",
       "Activitat": "L’alumne dissenya quin tipus de dades es necessitarien per entrenar un sistema d’IA en particular, per exemple, un filtre de correu brossa o reconeixement d’imatges. L’alumne avalua la representativitat de les dades i els possibles biaixos i justifica com s’han de recollir les dades de manera justa.",
       "Preguntes per conversar": "●Quin tipus de dades necessita el sistema per funcionar? ●Com us assegureu que les dades siguin representatives? ●Quins biaixos poden sorgir en les dades? ●Com recopilaríeu les dades de manera justa i legal?",
-      "Orientacions per al docent": "Utilitzeu un exemple concret de sistema. Destacar la representativitat de les dades i el reconeixement dels biaixos. Eina: utilitzeu una IA de text aprovada per l’escola les condicions d’ús de la qual permetin que els alumnes d’aquest grup d’edat l’utilitzin. GenAI Teachable Machine de Generation AI (tm.gen-ai.fi): els alumnes entrenen un reconeixement d’imatges amb les seves pròpies dades i veuen com la quantitat i la qualitat de les dades afecten el resultat. Eina gratuïta. Segons Generation AI, el processament es fa al navegador; els serveis multiusuari requereixen l’aparellament de dispositius. Comproveu les condicions d’ús i no hi introduïu dades personals. (Generation AI, gen-ai.fi)",
+      "Orientacions per al docent": "Utilitzeu un exemple concret de sistema. Destacar la representativitat de les dades i el reconeixement dels biaixos. Eina: utilitzeu una eina d’IA generativa de text aprovada per l’escola les condicions d’ús de la qual permetin que els alumnes d’aquest grup d’edat l’utilitzin. GenAI Teachable Machine de Generation AI (tm.gen-ai.fi): els alumnes entrenen un reconeixement d’imatges amb les seves pròpies dades i veuen com la quantitat i la qualitat de les dades afecten el resultat. Eina gratuïta. Segons Generation AI, el processament es fa al navegador; els serveis multiusuari requereixen l’aparellament de dispositius. Comproveu les condicions d’ús i no hi introduïu dades personals. (Generation AI, gen-ai.fi)",
       "On encaixa": "Es pot incorporar al treball de l’aprenentatge automàtic, dades i ètica. Connecta amb la representativitat de les dades i amb els biaixos.",
       "La IA al servei del pensament humà": "El funcionament d’una IA depèn de les seves dades d’entrenament, la qualitat i representativitat de les quals són responsabilitat humana. L’alumne entén com és la curació de dades central i les qüestions ètiques que planteja.",
-      "Recursos de Generation AI": "Portal oficial en anglès: https://www.gen-ai.fi/en. Segons el projecte, les eines funcionen al navegador i l’aparellament és necessari en les activitats multiusuari. Comproveu les condicions i el tractament de dades abans de fer-les servir."
+      "Recursos de Generation AI": "Portal oficial en anglès: https://www.gen-ai.fi/en. Segons el projecte, les eines funcionen al navegador i l’aparellament és necessari en les activitats multiusuari. Comproveu les condicions i el tractament de dades abans de fer-les servir.",
+      "Condicions i orientacions dels recursos": "GenAI Teachable Machine: informació del projecte https://www.gen-ai.fi/en/tools/tm i avís de privacitat https://tm.gen-ai.fi/about. Utilitzeu objectes o exemples no identificables."
     },
     "category": "Tecnologia i programació",
     "accent": "stem",
@@ -8041,7 +8077,7 @@ const CATALOG = [
       "Competències transversals a Finlàndia": "L1 Pensar i aprendre a aprendre; L3 Cuidar-se i gestionar la vida quotidiana; L5 Competència TIC",
       "Activitat": "L’alumne investiga quina informació recullen els serveis d’IA sobre els seus usuaris: per què els serveis requereixen un registre, què diuen les condicions d’ús sobre les dades i quins límits d’edat tenen els serveis. L’alumne recopila les seves conclusions i considera com s’ha de protegir la seva pròpia informació.",
       "Preguntes per conversar": "●Quina informació recull el servei sobre l’usuari? ●Què diuen les condicions d’ús sobre l’ús de les dades? ●Per què els serveis tenen límits d’edat? ●Com protegiu la vostra informació quan feu servir els serveis?",
-      "Orientacions per al docent": "Examineu conjuntament les condicions d’ús dels serveis reals. Destaqueu la importància dels límits d’edat i la protecció de dades. Preparació: consulteu els límits d’edat actuals i els avisos de privadesa de 3-4 serveis abans de la lliçó. Eina: utilitzeu una IA de text aprovada per l’escola les condicions d’ús de la qual permetin que els alumnes d’aquest grup d’edat l’utilitzin. Les condicions d’ús i els límits d’edat també es poden examinar sense registrar-se al servei.",
+      "Orientacions per al docent": "Examineu conjuntament les condicions d’ús dels serveis reals. Destaqueu la importància dels límits d’edat i la protecció de dades. Preparació: consulteu els límits d’edat actuals i els avisos de privadesa de 3-4 serveis abans de la lliçó. Eina: utilitzeu una eina d’IA generativa de text aprovada per l’escola les condicions d’ús de la qual permetin que els alumnes d’aquest grup d’edat l’utilitzin. Les condicions d’ús i els límits d’edat també es poden examinar sense registrar-se al servei.",
       "On encaixa": "Es pot incorporar al treball de la protecció de dades i l’ús responsable de les TIC. Connecta per actuar de manera segura en línia.",
       "La IA al servei del pensament humà": "Els serveis d’IA recullen dades dels usuaris i un usuari responsable coneix els seus drets i els riscos. L’alumne pren decisions conscients sobre les seves pròpies dades.",
       "Edat i protecció de dades": "No permeteu l’ús autònom d’eines d’IA generativa de propòsit general per part de menors de 14 anys. Comproveu també les condicions del servei, l’autorització del centre i la protecció de dades. Si no es compleixen, feu una demostració docent amb dades fictícies."
@@ -8077,7 +8113,8 @@ const CATALOG = [
       "Orientacions per al docent": "Demaneu als alumnes que comparen les seves pròpies recomanacions entre si, de manera que el caràcter personalitzat de la recomanació es faci visible. Subratlleu que una recomanació no és el mateix que la veritat. Preparació: Obriu Somekone o el joc de perfils i proveu-ho amb antelació. Compareu els pinsos de Somekone en lloc dels propis dels alumnes. Consulteu les diapositiva de suport sobre les eines de Generation AI.",
       "On encaixa": "Treballa amb el tractament de mitjans i algoritmes i amb l’ensenyament de la recuperació d’informació i la crítica de fonts. Connecta per comprendre com funcionen les xarxes socials i els motors de cerca.",
       "La IA al servei del pensament humà": "Les recomanacions poden reduir la vostra perspectiva sense que us adoneu. L’alumne reconeix que la IA predictiva dirigeix les opcions i decideix per si mateix què seguir i en què confiar, en lloc de deixar que l’algoritme decideixi per elles.",
-      "Recursos de Generation AI": "Portal oficial en anglès: https://www.gen-ai.fi/en. Segons el projecte, les eines funcionen al navegador i l’aparellament és necessari en les activitats multiusuari. Comproveu les condicions i el tractament de dades abans de fer-les servir."
+      "Recursos de Generation AI": "Portal oficial en anglès: https://www.gen-ai.fi/en. Segons el projecte, les eines funcionen al navegador i l’aparellament és necessari en les activitats multiusuari. Comproveu les condicions i el tractament de dades abans de fer-les servir.",
+      "Condicions i orientacions dels recursos": "Somekone: informació https://www.gen-ai.fi/en/tools/somekone i avís de privacitat https://somekone.gen-ai.fi/about. Treballeu amb perfils ficticis. ●Profiling Game: informació https://www.gen-ai.fi/en/tools/profiling-game. Treballeu amb dades i perfils ficticis."
     },
     "category": "Tecnologia i programació",
     "accent": "stem",
@@ -8110,7 +8147,7 @@ const CATALOG = [
       "Competències transversals a Finlàndia": "L3 Cuidar-se i gestionar la vida quotidiana; L5 Competència TIC",
       "Activitat": "La classe interpreta un agent d’IA. Un alumne és l’agent i rep una tasca: reservar entrades de cinema per a la classe del divendres i pagar-les. L’agent avança amb targetes de pas: cerqueu, compara, tria, omple els detalls, paga, envia una confirmació. Els altres decideixen on ha d’aprovar una persona abans que l’agent continuï, i marquen en vermell les accions que no es poden desfer. Finalment, la classe recull tres regles per utilitzar agents.",
       "Preguntes per conversar": "● En quin moment heu d’aprovar? ● Què no es pot desfer? ● Quina informació no es dona a l’agent?",
-      "Orientacions per al docent": "Expliqueu breument al principi: un agent és una IA que no només respon, sinó que fa accions per vosaltres, com ara cercar, omplir formularis i pagar. Una altra opció de tasca: demanar un regal d’aniversari per a un amic. Preparació: consulteu la diapositiva de suport Les targetes de pas de l’agent. Eina: no hi ha dispositius. Targetes de pas i marques d’aprovació en paper.",
+      "Orientacions per al docent": "Expliqueu breument al principi: un agent és una IA que no només respon, sinó que fa accions per vosaltres, com ara cercar, omplir formularis i pagar. Una altra opció de tasca: demanar un regal d’aniversari per a un amic. Preparació: consulteu la diapositiva de suport Les targetes de pas de l’agent. Material: no calen dispositius. Targetes de pas i marques d’aprovació en paper.",
       "On encaixa": "Ensenyament de serveis digitals, habilitats del consumidor i seguretat de la informació.",
       "La IA al servei del pensament humà": "Un agent pot actuar en nom vostre, però la responsabilitat queda amb vosaltres. Una persona aprova abans que els diners es moguin o s’enviï un missatge."
     },
@@ -8135,7 +8172,7 @@ const CATALOG = [
     "original": "The agent's step cards",
     "level": 3,
     "fields": {
-      "Part 1": "Fitxes relacionades: TVT 11 Obrir o descarregar: sense dispositius. Preparació: imprimiu targetes de sis passos i marques verdes, grogues i vermelles. Material necessari: targetes de passos, marques de colors, el tauler per a les normes. Demostració conjunta: sí, el docent és l’agent de la primera ronda. Temps: 45 min, preparació uns 10 min.",
+      "Part 1": "Fitxes relacionades: TVT 11 Obriu o descarregueu: sense dispositius. Preparació: imprimiu targetes de sis passos i marques verdes, grogues i vermelles. Material necessari: targetes de passos, marques de colors, el tauler per a les normes. Demostració conjunta: sí, el docent és l’agent de la primera ronda. Temps: 45 min, preparació uns 10 min.",
       "Part 2": "TARGETES DE PAS 1. Cerca de pel·lícules i projeccions el divendres. 2. Compareu preus i horaris. 3. Trieu la pel·lícula i els seients. 4. Ompliu el nom i les dades de contacte. 5. Pagar les entrades. 6. Envia la confirmació a la classe. Marques: verd = l’agent pot continuar - groc = una persona aprova - vermell = no es pot desfer. Posada en comú: ●Objectiu: l’alumne col·loca els punts d’aprovació i identifica accions irreversibles. ●Coneixement de la IA: un agent fa accions, no només respon, de manera que un error pot costar diners.",
       "Part 3": "Pla alternatiu: Si el joc de rols no es posa en marxa, seguiu els passos de la pissarra i vota un color per a cadascun. Missatge clau Aproveu abans que els diners es moguin.",
       "Preguntes per conversar": ""
@@ -8185,7 +8222,7 @@ const CATALOG = [
       "Objectiu d’aprenentatge": "Examinar la IA èticament des de la perspectiva de diferents visions del món",
       "Durada": "20–30 min (debat/activitat)",
       "Què es pot observar o avaluar": "L’alumne justifica les seves decisions i quan s’utilitza la IA i quan no (objectiu: examinar la IA de manera ètica des de la perspectiva de diferents visions del món)",
-      "Currículum finlandès (OPS)": "Religió, 7è a 9è graus: S3 Una bona vida; Ètica, graus 7–9: S2 Fonaments de l’ètica",
+      "Currículum finlandès (OPS)": "Religió, 7è a 9è graus: S3 Una bona vida; Ètica, cursos 7–9: S2 Fonaments de l’ètica",
       "Competències transversals a Finlàndia": "L1 Pensar i aprendre a aprendre; L7 Participació, implicació i construcció d’un futur sostenible",
       "Activitat": "Els alumnes examinen qüestions ètiques relacionades amb la IA des de la perspectiva de diferents visions del món: dignitat humana, responsabilitat, justícia. Considereu qui és responsable dels errors comesos per una màquina i com es relacionen les diferents bases de valors amb la IA. Els alumnes justifiquen les seves posicions.",
       "Preguntes per conversar": "●Quines preguntes ètiques planteja la IA? ●Com es relacionen amb ells diferents visions del món? ●Qui és el responsable dels errors de la màquina? ●Com es mostra la dignitat humana en l’ús de la IA?",
@@ -8247,8 +8284,8 @@ const CATALOG = [
     "original": "Prompts and checklist",
     "level": 3,
     "fields": {
-      "Part 1": "Fitxes relacionades: UE Y2 Obrir o descarregar: un generador d’imatges per al professor (les imatges es fan abans de la lliçó). Prepareu-vos: feu les imatges amb les indicacions següents i trobeu una font fiable per a cada celebració. Material necessari: les imatges projectades o impreses, llista de verificació. Demostració conjunta: sí, el docent repassa la primera imatge amb la llista de verificació. Temps: 45–75 min, preparació uns 20 min.",
-      "Part 2": "AVISOS I LLISTA DE VERIFICACIÓ Avís: Una família celebra [Nadal / Eid al-Fitr / Diwali / una cerimònia de bateig] a casa seva a Finlàndia. Llista de verificació: què és correcte - què és estereotipat - què falta - font. Fonts: pàgines web pròpies de les comunitats religioses i organitzacions de visió del món, el llibre de text. Representació respectuosa: sense figures sagrades, sense burles, persones com a finlandesos normals. Posada en comú: ●Objectiu: l’alumne reconeix un estereotip i el corregeix amb informació fiable. ●Insight AI: un generador d’imatges combina el que ha vist i, per tant, repeteix les imatges més habituals.",
+      "Part 1": "Fitxes relacionades: UE Y2 Obriu o descarregueu: un generador d’imatges per al professor (les imatges es fan abans de la lliçó). Prepareu-vos: feu les imatges amb les indicacions següents i trobeu una font fiable per a cada celebració. Material necessari: les imatges projectades o impreses, llista de verificació. Demostració conjunta: sí, el docent repassa la primera imatge amb la llista de verificació. Temps: 45–75 min, preparació uns 20 min.",
+      "Part 2": "AVISOS I LLISTA DE VERIFICACIÓ Avís: Una família celebra [Nadal / Eid al-Fitr / Diwali / una cerimònia de bateig] a casa seva a Finlàndia. Llista de verificació: què és correcte - què és estereotipat - què falta - font. Fonts: pàgines web pròpies de les comunitats religioses i organitzacions de visió del món, el llibre de text. Representació respectuosa: sense figures sagrades, sense burles, persones com a finlandesos normals. Posada en comú: ●Objectiu: l’alumne reconeix un estereotip i el corregeix amb informació fiable. ●Reflexió sobre la IA: un generador d’imatges combina el que ha vist i, per tant, repeteix les imatges més habituals.",
       "Part 3": "PLA ALTERNATIU Sense imatges: el docent descriu les imatges amb paraules, i els grups comproven les descripcions. Missatge clau La informació es revisa de persones i fonts.",
       "Preguntes per conversar": ""
     },
@@ -8276,11 +8313,11 @@ const CATALOG = [
       "Objectiu d’aprenentatge": "Sopesant èticament els beneficis i els costos ambientals de l’ús de la IA",
       "Durada": "45 min, preparació uns 10 min",
       "Què es pot observar o avaluar": "L’alumne justifica una de les seves eleccions tant des del punt de vista del benefici com del cost ambiental.",
-      "Currículum finlandès (OPS)": "Religió, 7è a 9è graus: S3 Una bona vida; Ètica, graus 7-9: S3 Drets humans i un futur sostenible",
+      "Currículum finlandès (OPS)": "Religió, 7è a 9è graus: S3 Una bona vida; Ètica, cursos 7–9: S3 Drets humans i un futur sostenible",
       "Competències transversals a Finlàndia": "L1 Pensar i aprendre a aprendre; L3 Cuidar-se i gestionar la vida quotidiana; L7 Participació, implicació i construcció d’un futur sostenible",
       "Activitat": "Els grups reben vuit targetes d’ús, per exemple detectar una malaltia a partir d’una radiografia, un pronòstic del temps, escriure deures, fer una imatge de meme, traduir per a un nouvingut a Finlàndia i xerrar amb un bot de conversa per avorriment. Col·loquen les cartes en dos eixos: benefici per a les persones i cost mediambiental. La diapositiva de suport té informació sobre el consum d’electricitat i aigua. El grup tria dos usos als quals renunciaria primer i justifica l’elecció èticament. Finalment, la classe discuteix qui té accés a la IA i qui paga el cost ambiental.",
       "Preguntes per conversar": "●Per què una pregunta fa servir poc però milions en fan servir molt? ●Qui beneficia i qui paga? ●Podeu obtenir el mateix resultat sense IA?",
-      "Orientacions per al docent": "Les xifres de consum varien segons el servei i el mètode de mesura: presenteu-les com a ordres de magnitud amb les seves fonts. MA 11 calcula la petjada de carboni; aquesta carta pesa l’ètica. Preparació: consulteu la diapositiva de suport. Utilitzeu targetes i caixa de dades. Eina: no hi ha dispositius. Utilitzeu targetes i un gràfic de quatre camps en paper.",
+      "Orientacions per al docent": "Les xifres de consum varien segons el servei i el mètode de mesura: presenteu-les com a ordres de magnitud amb les seves fonts. MA 11 calcula la petjada de carboni; aquesta carta pesa l’ètica. Preparació: consulteu la diapositiva de suport. Fitxes d’ús i quadre de dades. Material: no calen dispositius. Utilitzeu targetes i un gràfic de quatre camps en paper.",
       "On encaixa": "Ètica ambiental i una forma de vida sostenible. Enllaços a MA 11 i YO 14.",
       "La IA al servei del pensament humà": "L’ús de la IA és una opció. La gent sospesa el benefici i el cost i utilitza la IA amb moderació.",
       "Contextualització a Catalunya": "Podeu substituir l’exemple de traducció per l’acollida d’una persona nouvinguda a Catalunya. No assigneu un consum fix a cada ús: compareu beneficis i riscos amb dades contextualitzades i expliciteu les incerteses."
@@ -8302,12 +8339,12 @@ const CATALOG = [
     "ref": "",
     "p": 301,
     "codes": [],
-    "title": "Utilitzeu targetes i caixa de dades",
+    "title": "Fitxes d’ús i quadre de dades",
     "original": "Use cards and fact box",
     "level": 3,
     "fields": {
-      "Part 1": "Fitxes relacionades: UE Y3 Obrir o descarregar: sense dispositius. Preparar: imprimir les fitxes d’ús i el quadre de quatre camps per als grups. Material necessari: utilitzar targetes, gràfic de quatre camps en paper A3. Demostració conjunta: sí, el docent posa la previsió del temps a la carta. Temps: 45 min, preparació uns 10 min.",
-      "Part 2": "ELS USOS I LA CAIXA DE DATOS Usos: interpretar una radiografia - pronòstic del temps - escriure deures - imatge meme - traducció per a un nouvingut - xerrar amb un bot de conversa - subtítols de vídeo - editar fotos de vacances. Gràfic: benefici petit–gran - cost petit–gran. Fet: els centres de dades van utilitzar al voltant de l’1,5% de l’electricitat mundial el 2024 (IEA 2025). Fet: segons Google, un missatge de text mitjà de Gemini utilitza uns 0,24 Wh d’electricitat i 0,26 ml d’aigua (2025). Les imatges i els vídeos utilitzen més. Posada en comú: ●Objectiu: l’alumne valora benefici i cost i justifica l’elecció èticament. ●Insight AI: una sola consulta utilitza poc, però el volum d’ús determina el consum total.",
+      "Part 1": "Fitxes relacionades: UE Y3 Obriu o descarregueu: sense dispositius. Preparació: imprimir les fitxes d’ús i el quadre de quatre camps per als grups. Material necessari: utilitzar targetes, gràfic de quatre camps en paper A3. Demostració conjunta: sí, el docent posa la previsió del temps a la carta. Temps: 45 min, preparació uns 10 min.",
+      "Part 2": "ELS USOS I LA QUADRE DE DADES Usos: interpretar una radiografia - pronòstic del temps - escriure deures - imatge meme - traducció per a un nouvingut - xerrar amb un bot de conversa - subtítols de vídeo - editar fotos de vacances. Gràfic: benefici petit–gran - cost petit–gran. Fet: els centres de dades van utilitzar al voltant de l’1,5% de l’electricitat mundial el 2024 (IEA 2025). Fet: segons Google, un missatge de text mitjà de Gemini utilitza uns 0,24 Wh d’electricitat i 0,26 ml d’aigua (2025). Les imatges i els vídeos utilitzen més. Posada en comú: ●Objectiu: l’alumne valora benefici i cost i justifica l’elecció èticament. ●Reflexió sobre la IA: una sola consulta utilitza poc, però el volum d’ús determina el consum total.",
       "Part 3": "Pla alternatiu: Si el temps és curt, el grup només col·loca quatre cartes. Missatge clau L’ús de la IA és una opció. Fonts IEA 2025: Energia i IA; Google 2025: mesurar l’impacte ambiental de la inferència d’IA.",
       "Preguntes per conversar": ""
     },
@@ -8356,11 +8393,11 @@ const CATALOG = [
       "Objectiu d’aprenentatge": "Avaluar críticament una traducció automàtica i desenvolupar la teva pròpia expressió",
       "Durada": "1 lliçó (45 min)",
       "Què es pot observar o avaluar": "L’alumne anomena un matís perdut en la traducció automàtica i justifica la seva pròpia solució.",
-      "Currículum finlandès (OPS)": "Llengua A1 o suec B1, graus 7–9: S1 Creixement en diversitat cultural i consciència lingüística; S3 Evolució de la competència lingüística, habilitats de producció de textos",
+      "Currículum finlandès (OPS)": "Llengua A1 o suec B1, cursos 7–9: S1 Creixement en diversitat cultural i consciència lingüística; S3 Evolució de la competència lingüística, habilitats de producció de textos",
       "Competències transversals a Finlàndia": "L2 Competència cultural, interacció i autoexpressió; L4 Multialfabetització",
       "Activitat": "L’alumne utilitza un traductor o un model de llenguatge per donar suport a un text i compara la traducció automàtica amb la seva pròpia sortida: quins matisos es perden, on la màquina falla, per què una traducció fluida encara pot ser incorrecta. L’alumne reelabora el resultat final pel seu compte i justifica les seves eleccions.",
       "Preguntes per conversar": "●Quins matisos es van perdre de la traducció automàtica? ●On va fallar la màquina? ●Per què una traducció fluida pot ser incorrecta? ●Quin és el resultat final del vostre propi treball?",
-      "Orientacions per al docent": "Compareu la traducció automàtica amb la producció pròpia de l’alumne. Destaqueu els matisos i mantenint la teva pròpia veu. Eina: utilitzeu una IA de text aprovada per l’escola les condicions d’ús de la qual permetin que els alumnes d’aquest grup d’edat l’utilitzin.",
+      "Orientacions per al docent": "Compareu la traducció automàtica amb la producció pròpia de l’alumne. Destaqueu els matisos i mantenint la teva pròpia veu. Eina: utilitzeu una eina d’IA generativa de text aprovada per l’escola les condicions d’ús de la qual permetin que els alumnes d’aquest grup d’edat l’utilitzin.",
       "On encaixa": "Es pot incorporar al treball de llengües estrangeres i la segona llengua nacional. Connecta amb la traducció i la consciència lingüística.",
       "La IA al servei del pensament humà": "Una màquina admet l’aprenentatge d’idiomes, però les vostres pròpies habilitats i expressió lingüística es desenvolupen fent. L’alumne avalua i edita en lloc de copiar.",
       "Edat i protecció de dades": "No permeteu l’ús autònom d’eines d’IA generativa de propòsit general per part de menors de 14 anys. Comproveu també les condicions del servei, l’autorització del centre i la protecció de dades. Si no es compleixen, feu una demostració docent amb dades fictícies."
@@ -8390,11 +8427,11 @@ const CATALOG = [
       "Objectiu d’aprenentatge": "Com funciona la traducció automàtica, modismes i comprovació d’una traducció",
       "Durada": "45 min, preparació uns 10 min",
       "Què es pot observar o avaluar": "L’alumne troba una traducció paraula per paraula, la corregeix i explica per què probablement la màquina va cometre l’error.",
-      "Currículum finlandès (OPS)": "Llengua A1 o suec B1, graus 7–9: S1 Creixement en diversitat cultural i consciència lingüística; S3 Evolució de la competència lingüística, habilitats d’interpretació de textos",
+      "Currículum finlandès (OPS)": "Llengua A1 o suec B1, cursos 7–9: S1 Creixement en diversitat cultural i consciència lingüística; S3 Evolució de la competència lingüística, habilitats d’interpretació de textos",
       "Competències transversals a Finlàndia": "L2 Competència cultural, interacció i autoexpressió; L4 Multialfabetització; L5 Competència TIC",
       "Activitat": "L’alumnat tradueix expressions catalanes com «fer pinya», «tenir el cap a tres quarts de quinze», «estar a la lluna», «anar amb peus de plom» o «fer-ne cinc cèntims». Compareu els resultats d’un traductor automàtic en context i sense context. Consulteu un diccionari o altres fonts lingüístiques, justifiqueu la traducció i classifiqueu els casos segons si conserven el sentit figurat.",
       "Preguntes per conversar": "● Quins modismes va traduir correctament la màquina? Per què aquests? ● Què va revelar la traducció d’anada i tornada? ● Com explicaríeu vosaltres mateixos el llenguatge a un amic de l’estranger?",
-      "Orientacions per al docent": "Els traductors segueixen millorant: proveu els modismes abans de la lliçó i trieu-ne alguns on alguns tenen èxit i d’altres no. A les escoles de parla sueca, es poden utilitzar modismes suecs. Preparació: consulteu la diapositiva de suport Modismes i traducció d’anada i tornada. Consell eina: un traductor web sense iniciar sessió. No hi ha dades personals.",
+      "Orientacions per al docent": "Els traductors segueixen millorant: proveu els modismes abans de la lliçó i trieu-ne alguns on alguns tenen èxit i d’altres no. A les escoles de parla sueca, es poden utilitzar modismes suecs. Preparació: consulteu la diapositiva de suport Modismes i traducció d’anada i tornada. Eina suggerida: un traductor web sense iniciar sessió. No hi ha dades personals.",
       "On encaixa": "Consciència lingüística i expressions culturals. Continua a la targeta secundària superior KIE L3.",
       "La IA al servei del pensament humà": "La màquina coneix les expressions habituals, però una persona n’entén el significat. Les vostres pròpies habilitats lingüístiques decideixen si la traducció funciona.",
       "Contextualització a Catalunya": "La fitxa original treballa expressions fineses. Aquesta adaptació conserva l’objectiu lingüístic amb frases fetes catalanes. Podeu contrastar-ne el significat al DIEC (https://dlc.iec.cat/)."
@@ -8420,7 +8457,7 @@ const CATALOG = [
     "original": "Idioms and round-trip translation",
     "level": 3,
     "fields": {
-      "Part 1": "Fitxes relacionades: KIE Y2 Obrir o descarregar: un traductor web i un diccionari en línia. Prepareu-vos: proveu els modismes del traductor i trieu-ne sis. Material necessari: els dispositius dels alumnes, taula de classificació: modisme - llengua (EN/SV) - traducció - torna al finès - equivalent correcte / paraula per paraula / altre. Demostració conjunta: sí, el docent tradueix un modisme d’anada i tornada. Temps: 45 min, preparació uns 10 min.",
+      "Part 1": "Fitxes relacionades: KIE Y2 Obriu o descarregueu: un traductor web i un diccionari en línia. Prepareu-vos: proveu els modismes del traductor i trieu-ne sis. Material necessari: els dispositius dels alumnes, taula de classificació: modisme - llengua (EN/SV) - traducció - torna al finès - equivalent correcte / paraula per paraula / altre. Demostració conjunta: sí, el docent tradueix un modisme d’anada i tornada. Temps: 45 min, preparació uns 10 min.",
       "Part 2": "THE IDIOMS Nyt on pupu pöksyssä (estar espantat) - Ei oo kaikki muumit laaksossa (no ben bé al cap) - Heittää lusikka nurkkaan (morir) - Olla pihalla kuin lumiukko (ser despistat) - Vetää herneet nenään (enfadar-se). Parell de frases: \"Arvaukseni meni metsään\" (la meva conjectura estava equivocada) - \"Menimme metsään poimimaan mustikoita\" (literalment al bosc). En anglès: tenir por rígid - no tot allà - donar una puntada de peu a la galleda - despistar - ofendre’s - La meva conjectura no va ser - Vam anar al bosc a collir nabius. En suec: vara skraj - inte ha alla hästar hemma - trilla av pinn - inte fatta galoppen - ta illa upp - Min gissning slog fel - Vi gick ut i skogen för att plocka blåbär. Posada en comú: ● Objectiu: l’alumne verifica una traducció automàtica i corregeix una traducció paraula per paraula. ● Coneixement de la IA: la màquina tria l’equivalent més probable, i els modismes poc freqüents surten malament amb més freqüència.",
       "Part 3": "Pla alternatiu: Si tots els modismes tenen èxit, proveu amb expressions dialectals o amb un modisme que inventeu vosaltres mateixos. Missatge clau Una persona entén el significat.",
       "Preguntes per conversar": ""
@@ -8470,11 +8507,11 @@ const CATALOG = [
       "Objectiu d’aprenentatge": "Primer el vostre propi text, comentaris d’IA i opcions justificades",
       "Durada": "45 min, preparació uns 10 min",
       "Què es pot observar o avaluar": "L’alumne justifica dos suggeriments per què els ha acceptat o rebutjat i marca l’ús de la IA en el missatge.",
-      "Currículum finlandès (OPS)": "Llengua A1 o suec B1, graus 7–9: S2 Habilitats d’aprenentatge de llengües; S3 Evolució de la competència lingüística, habilitats de producció de textos",
+      "Currículum finlandès (OPS)": "Llengua A1 o suec B1, cursos 7–9: S2 Habilitats d’aprenentatge de llengües; S3 Evolució de la competència lingüística, habilitats de producció de textos",
       "Competències transversals a Finlàndia": "L2 Competència cultural, interacció i autoexpressió; L4 Multialfabetització; L5 Competència TIC",
       "Activitat": "L’alumne escriu un missatge de 80 a 120 paraules a un estudiant d’intercanvi imaginari. Aleshores, demanen a la IA comentaris amb un missatge ja fet que prohibeix reescriure el text: tres errors d’idioma i un suggeriment sobre el contingut. L’alumne omple una taula de decisions: Accepto, modifico o rebutjo, i per què. Finalment, afegeixen una frase al final del missatge sobre on va ajudar la IA.",
       "Preguntes per conversar": "●Quin suggeriment ha millorat el missatge? ●Què vau rebutjar i per què? ●El missatge encara us sembla?",
-      "Orientacions per al docent": "Per als alumnes per sota del límit d’edat, dirigit pel docent: el docent introdueix un missatge d’exemple i projecta el retroacció, i els alumnes omplen la taula de decisions. No hi ha dades personals al missatge. Preparació: consulteu la diapositiva de suport Indicació de comentaris i la taula de decisions. Consell eina: una IA de text aprovada per l’escola les condicions d’ús de la qual permeten que els alumnes d’aquest grup d’edat l’utilitzin.",
+      "Orientacions per al docent": "Per als alumnes per sota del límit d’edat, dirigit pel docent: el docent introdueix un missatge d’exemple i projecta el retroacció, i els alumnes omplen la taula de decisions. No hi ha dades personals al missatge. Preparació: consulteu la diapositiva de suport Indicació de comentaris i la taula de decisions. Eina suggerida: una eina d’IA generativa de text aprovada per l’escola les condicions d’ús de la qual permeten que els alumnes d’aquest grup d’edat l’utilitzin.",
       "On encaixa": "Habilitats d’escriptura i aprenentatge d’idiomes. Enllaços a l’exercici de traducció a KIE Y1.",
       "La IA al servei del pensament humà": "L’alumne escriu, la màquina comenta. L’alumne decideix quins suggeriments ha de fer i explica la part de la màquina.",
       "Edat i protecció de dades": "No permeteu l’ús autònom d’eines d’IA generativa de propòsit general per part de menors de 14 anys. Comproveu també les condicions del servei, l’autorització del centre i la protecció de dades. Si no es compleixen, feu una demostració docent amb dades fictícies."
@@ -8500,7 +8537,7 @@ const CATALOG = [
     "original": "Feedback prompt and decision table",
     "level": 3,
     "fields": {
-      "Part 1": "Fitxes relacionades: KIE Y3 Obrir o descarregar: un text AI permesa per l’escola. Prepareu: copieu el missatge de comentaris per als alumnes i proveu-ho amb el missatge d’exemple. Material necessari: els dispositius dels alumnes, taula de decisions. Demostració conjunta: sí, el docent executa l’indicador amb el missatge d’exemple. Temps: 45 min, preparació uns 10 min.",
+      "Part 1": "Fitxes relacionades: KIE Y3 Obriu o descarregueu: un text AI permesa per l’escola. Prepareu: copieu el missatge de comentaris per als alumnes i proveu-ho amb el missatge d’exemple. Material necessari: els dispositius dels alumnes, taula de decisions. Demostració conjunta: sí, el docent executa l’indicador amb el missatge d’exemple. Temps: 45 min, preparació uns 10 min.",
       "Part 2": "Consulteu I TAULA Avís: sóc un nen de 14 anys que apren l’idioma. No tornis a escriure el meu text. Enumereu tres errors lingüístics i expliqueu-los breument. Feu un suggeriment sobre el contingut. Taula de decisions: suggeriment - acceptar / modificar / rebutjar - perquè. Nota: \"Vaig escriure aquest missatge jo mateix. AI va assenyalar tres errors i n’he corregit dos\". Posada en comú: ●Objectiu: l’alumne pren decisions justificades sobre els suggeriments de la màquina i explica l’ús. ●Introspecció de la IA: la màquina pot suggerir alguna cosa més fluida, però la veu i la decisió són de l’escriptor.",
       "Part 3": "Pla alternatiu: Sense la màquina: un company dona retroacció amb les mateixes instruccions, i l’alumne omple la taula de decisions. Missatge clau escric, decideixo.",
       "Preguntes per conversar": ""
@@ -8550,7 +8587,7 @@ const CATALOG = [
       "Objectiu d’aprenentatge": "Dades d’entrenament per al reconeixement de la parla, accents i intel·ligibilitat",
       "Durada": "45 min, preparació uns 20 min",
       "Què es pot observar o avaluar": "L’alumne explica amb un exemple com les dades d’entrenament afecten la parla del qual reconeix la màquina i suggereix una millora.",
-      "Currículum finlandès (OPS)": "Llengua A1 o suec B1, graus 7–9: S1 Creixement en diversitat cultural i consciència lingüística; S3 Evolució de la competència lingüística, habilitats d’interacció",
+      "Currículum finlandès (OPS)": "Llengua A1 o suec B1, cursos 7–9: S1 Creixement en diversitat cultural i consciència lingüística; S3 Evolució de la competència lingüística, habilitats d’interacció",
       "Competències transversals a Finlàndia": "L2 Competència cultural, interacció i autoexpressió; L4 Multialfabetització; L5 Competència TIC",
       "Activitat": "El docent obre el reconeixement de veu, per exemple el dictat o el micròfon del traductor, i projecta el resultat. La màquina escolta les mateixes cinc frases en anglès o suec de diferents parlants: el docent i enregistraments ja fets en què els parlants tenen accents diferents. Els alumnes compten quantes paraules ha fallat la màquina per a cada parlant. La classe discuteix per què la màquina reconeix millor alguns accents i si un accent finès és incorrecte si s’entén el missatge.",
       "Preguntes per conversar": "●De qui va entendre millor la màquina? Per què? ●L’objectiu és parlar com un parlant nadiu o fer-se entendre? ●Com es podria millorar l’aplicació perquè funcioni per a tothom?",
@@ -8580,7 +8617,7 @@ const CATALOG = [
     "level": 3,
     "fields": {
       "Part 1": "Fitxes relacionades: KIE Y4 Obriu o descarregueu: dictat o micròfon d’un traductor web i enregistraments d’accent (p. ex., l’Arxiu Internacional de Dialectes de l’anglès). Prepareu-vos: trieu tres gravacions i comproveu que el reconeixement funciona a través de l’altaveu. Material necessari: aparell, altaveu, projector, taula de reconeixement. Demostració conjunta: sí, el docent diu la primera frase. Temps: 45 min, preparació uns 20 min.",
-      "Part 2": "ORACIONS I TAULA 1. Acostumo a anar a l’escola amb els meus amics. 2. Feia fred, així que ens vam quedar a dins. 3. Em podries indicar el camí cap a l’estació? En suec: Jag brukar gå till skolan med mina vänner. - Kan du säga vägen till stationen? Taula: parlant - accent - paraules reconegudes malament / paraules totals. Posada en comú: ●Objectiu: l’alumne compara el reconeixement entre parlants i explica la diferència amb les dades d’entrenament. ●Insight AI: si les dades d’entrenament tenen poc accent, la màquina les reconeix menys bé.",
+      "Part 2": "ORACIONS I TAULA 1. Acostumo a anar a l’escola amb els meus amics. 2. Feia fred, així que ens vam quedar a dins. 3. Em podries indicar el camí cap a l’estació? En suec: Jag brukar gå till skolan med mina vänner. - Kan du säga vägen till stationen? Taula: parlant - accent - paraules reconegudes malament / paraules totals. Posada en comú: ●Objectiu: l’alumne compara el reconeixement entre parlants i explica la diferència amb les dades d’entrenament. ●Reflexió sobre la IA: si les dades d’entrenament tenen poc accent, la màquina les reconeix menys bé.",
       "Part 3": "Pla alternatiu: Sense reconeixement: el docent mostra una taula de resultats ja feta i els alumnes la interpreten. Missatge clau Amb ser entès és suficient.",
       "Preguntes per conversar": ""
     },
@@ -8635,12 +8672,12 @@ const CATALOG = [
     "original": "AI is not a friend",
     "level": 3,
     "fields": {
-      "Objectiu d’aprenentatge": "Reconèixer els riscos dels companys d’IA, establir límits i buscar ajuda",
+      "Objectiu d’aprenentatge": "Reconèixer els riscos dels bots de conversa concebuts per fer companyia, establir límits i buscar ajuda",
       "Durada": "1 lliçó (45 min)",
-      "Què es pot observar o avaluar": "L’alumne reconeix els riscos dels companys d’IA i pot anomenar límits i amb qui parlar de les preocupacions (objectiu: reconèixer els riscos dels companys d’IA, establir límits i buscar ajuda)",
+      "Què es pot observar o avaluar": "L’alumne reconeix els riscos dels bots de conversa concebuts per fer companyia i pot anomenar límits i amb qui parlar de les preocupacions (objectiu: reconèixer els riscos dels bots de conversa concebuts per fer companyia, establir límits i buscar ajuda)",
       "Currículum finlandès (OPS)": "Educació per a la salut: salut i benestar (benestar mental, ús dels mitjans)",
       "Competències transversals a Finlàndia": "L3 Cuidar-se i gestionar la vida quotidiana; L4 Multialfabetització",
-      "Activitat": "En grups reduïts, els alumnes tenen en compte els companys d’IA i altres bots de conversa: per què poden sentir-se amics i per què no ho són. Els grups compilen els tipus de límits que val la pena establir per a l’ús de la IA i practiquen el reconeixement de característiques manipulatives com ara l’amabilitat constant i els recordatoris que augmenten la dependència. Finalment, compileu una guia compartida: què faig si una aplicació comença a preocupar-me o ocupa massa temps, i amb qui parlo?",
+      "Activitat": "En grups reduïts, els alumnes tenen en compte els bots de conversa concebuts per fer companyia i altres bots de conversa: per què poden sentir-se amics i per què no ho són. Els grups compilen els tipus de límits que val la pena establir per a l’ús de la IA i practiquen el reconeixement de característiques manipulatives com ara l’amabilitat constant i els recordatoris que augmenten la dependència. Finalment, compileu una guia compartida: què faig si una aplicació comença a preocupar-me o ocupa massa temps, i amb qui parlo?",
       "Preguntes per conversar": "● Per què un company d’IA pot sentir-se amic encara que no ho sigui? ● Quins tipus de límits val la pena establir per a l’ús de la IA? ● Com reconeixeu que una aplicació intenta mantenir-vos enganxat? ● Amb quin adult de confiança podeu parlar si alguna cosa us preocupa?",
       "Orientacions per al docent": "Tracteu el tema de manera positiva i segura: l’objectiu és reconèixer els límits i el suport, no espantar. No demaneu als alumnes que comparteixin les seves experiències personals. Destaqueu que demanar ajuda és una fortalesa. Preparació: Fonts d’ajuda com a TE Y1. Posada en comú: digueu als alumnes amb qui poden contactar a l’escola.",
       "On encaixa": "Treballa amb el tractament de les habilitats emocionals i d’interacció, el benestar mental i els mitjans. Connecta amb l’ensenyament de les relacions i el benestar.",
@@ -8670,12 +8707,12 @@ const CATALOG = [
     "fields": {
       "Objectiu d’aprenentatge": "Interpretar de manera crítica les dades d’entrenament i valorar la seva pròpia experiència",
       "Durada": "1 lliçó (45 min)",
-      "Què es pot observar o avaluar": "L’alumne troba un valor inverosímil en les dades i diu el que les dades no diuen sobre el seu benestar.",
-      "Currículum finlandès (OPS)": "Educació física, graus 7-9: S1 Capacitat física funcional (objectiu 5: avaluació i desenvolupament de les qualitats físiques)",
+      "Què es pot observar o avaluar": "L’alumne troba un valor inversemblant en les dades i diu el que les dades no diuen sobre el seu benestar.",
+      "Currículum finlandès (OPS)": "Educació física, cursos 7–9: S1 Capacitat física funcional (objectiu 5: avaluació i desenvolupament de les qualitats físiques)",
       "Competències transversals a Finlàndia": "L3 Cuidar-se i gestionar la vida quotidiana; L4 Multialfabetització",
       "Activitat": "L’alumne examina les dades produïdes per una aplicació d’exercici o d’entrenament (passos, freqüència cardíaca, recuperació) i demana a la IA que les organitzi. L’alumne valora si les xifres són raonables i fiables i les compara amb la seva pròpia experiència. Destaqueu que les dades no s’han de creure sense comprovar-les.",
       "Preguntes per conversar": "●Les xifres de l’aplicació són raonables? ●Concorden amb la vostra pròpia experiència? ●Per què pot ser causat un error de mesura? ●Què no us diuen les dades sobre el vostre benestar?",
-      "Orientacions per al docent": "Utilitzeu dades d’entrenament realistes. Poseu èmfasi en comprovar les xifres i el valor de la vostra pròpia experiència. Preparació: utilitzeu dades d’entrenament inventades amb un valor inverosímil. Les dades de salut dels propis alumnes no pertanyen a un servei d’IA. Vegeu la diapositiva de suport Dades d’entrenament inventades. Eina: utilitzeu una IA de text aprovada per l’escola les condicions d’ús de la qual permetin que els alumnes d’aquest grup d’edat l’utilitzin. Per als alumnes per sota del límit d’edat, dirigit pel docent: el docent introdueix les dades inventades i projecta la resposta, i els alumnes comproven les xifres.",
+      "Orientacions per al docent": "Utilitzeu dades d’entrenament realistes. Poseu èmfasi en comprovar les xifres i el valor de la vostra pròpia experiència. Preparació: utilitzeu dades d’entrenament inventades amb un valor inversemblant. Les dades de salut dels propis alumnes no pertanyen a un servei d’IA. Consulteu la diapositiva de suport Dades d’entrenament inventades. Eina: utilitzeu una eina d’IA generativa de text aprovada per l’escola les condicions d’ús de la qual permetin que els alumnes d’aquest grup d’edat l’utilitzin. Per als alumnes per sota del límit d’edat, dirigit pel docent: el docent introdueix les dades inventades i projecta la resposta, i els alumnes comproven les xifres.",
       "On encaixa": "Treballa amb continguts sobre formació i benestar en educació física. Connecta amb l’alfabetització de dades.",
       "La IA al servei del pensament humà": "Les dades donen suport a la formació, però la vostra pròpia experiència i la interpretació crítica són les que compten. L’alumne verifica les xifres i no hi confia cegament.",
       "Edat i protecció de dades": "No permeteu l’ús autònom d’eines d’IA generativa de propòsit general per part de menors de 14 anys. Comproveu també les condicions del servei, l’autorització del centre i la protecció de dades. Si no es compleixen, feu una demostració docent amb dades fictícies."
@@ -8700,7 +8737,7 @@ const CATALOG = [
     "original": "Invented training data",
     "level": 3,
     "fields": {
-      "Part 1": "Fitxes relacionades: LI Y1, LI L1 Per què es va inventar: les dades personals de salut són sensibles i no pertanyen a un servei d’IA. Temps: Preparació uns 10 min.",
+      "Part 1": "Fitxes relacionades: LI Y1, LI L1 Per què es va inventar: les dades personals de salut són sensibles i no pertanyen a un servei d’IA. Temps de preparació: uns 10 min.",
       "Part 2": "SET DIES DE DADES Dl 8.400 passos, ritme cardíac en repòs 62, dormir 8 h 10 min Dimarts 11.200, 60, 7 h 40 min - Dm 6.900, 64, 8 h 30 min Dj 38.000, 61, 7 h 58 min, Dv. 691, 58 min. h 20 min (no plausible) Ds. 14.500, 59, 9 h 5 min - Dg 5.200, 63, 9 h 40 min DESCRIPCIÓ ●La màquina s’ha adonat dels valors poc plausibles? ●Què no diuen les dades sobre el benestar?",
       "Part 3": "Pla alternatiu: Si la màquina detecta els errors, pregunteu què els podria haver causat. Nota: No compareu els valors dels propis alumnes. Missatge clau Les dades no s’han de creure sense comprovar-les, i no ho diuen tot.",
       "Preguntes per conversar": ""
@@ -8729,11 +8766,11 @@ const CATALOG = [
       "Objectiu d’aprenentatge": "Avaluar un pla d’entrenament fet amb IA amb la recomanació d’activitat física i el vostre propi objectiu",
       "Durada": "45 min, preparació uns 15 min",
       "Què es pot observar o avaluar": "L’alumne justifica un canvi al pla utilitzant la recomanació d’activitat física o el seu propi objectiu.",
-      "Currículum finlandès (OPS)": "Educació física, graus 7–9: S1 Capacitat física funcional (objectiu 5: avaluació i desenvolupament de propietats físiques); S3 Capacitat funcional psicològica",
+      "Currículum finlandès (OPS)": "Educació física, cursos 7–9: S1 Capacitat física funcional (objectiu 5: avaluació i desenvolupament de propietats físiques); S3 Capacitat funcional psicològica",
       "Competències transversals a Finlàndia": "L3 Cuidar-se i gestionar la vida quotidiana; L4 Multialfabetització; L5 Competència TIC",
       "Activitat": "El docent ha demanat a la IA dos plans d’entrenament de quatre setmanes: un amb una indicació general (\"feu un pla d’entrenament per a un adolescent\") i un altre amb una indicació precisa (esport, nivell i altres exercicis durant la setmana). Els grups comparen els plans amb la recomanació d’activitat física per a nens i joves i amb els seus propis objectius: el pla té varietat, recuperació i quantitats segures? El grup decideix què accepta, modifica o rebutja, i prova un exercici modificat a la lliçó.",
       "Preguntes per conversar": "●Què no sabia la màquina de tu? ●Què ha canviat el missatge més precís? ●A qui recorreu si teniu una lesió o malaltia?",
-      "Orientacions per al docent": "No hi ha objectius de pes, pèrdua de pes o dieta a les indicacions o la discussió. Les preguntes de salut es remeten a la infermera de l’escola. Preparació: consulteu la diapositiva de suport Dos programes i la recomanació d’activitat física. Consell eina: el docent fa els plans amb una IA de text per endavant. Els alumnes no fan servir la IA.",
+      "Orientacions per al docent": "No hi ha objectius de pes, pèrdua de pes o dieta a les indicacions o la discussió. Les preguntes de salut es remeten a la infermera de l’escola. Preparació: consulteu la diapositiva de suport Dos programes i la recomanació d’activitat física. Eina suggerida: el docent fa els plans amb una eina d’IA generativa de text per endavant. Els alumnes no fan servir la IA.",
       "On encaixa": "Desenvolupar les propietats físiques i planificar el teu propi entrenament. Enllaços a l’educació per a la salut.",
       "La IA al servei del pensament humà": "La màquina escriu un pla general basat en les seves dades de text, però no coneix el teu cos. L’alumne i els adults decideixen què s’adapta."
     },
@@ -8757,7 +8794,7 @@ const CATALOG = [
     "original": "Two programmes and the physical activity recommendation PROMPTS AND CHECKLIST",
     "level": 3,
     "fields": {
-      "Part 1": "Fitxes relacionades: LI Y2 Obrir o descarregar: un text AI per al professor (els plans es fan abans de la lliçó). Prepareu: feu dos plans amb les indicacions següents i imprimiu-los per als grups. Material necessari: impressions, la recomanació, espai per a l’exercici. Demostració conjunta: sí, el docent mostra les indicacions i les diferències entre els plans. Temps: 45 min, preparació uns 15 min.",
+      "Part 1": "Fitxes relacionades: LI Y2 Obriu o descarregueu: un text AI per al professor (els plans es fan abans de la lliçó). Prepareu: feu dos plans amb les indicacions següents i imprimiu-los per als grups. Material necessari: impressions, la recomanació, espai per a l’exercici. Demostració conjunta: sí, el docent mostra les indicacions i les diferències entre els plans. Temps: 45 min, preparació uns 15 min.",
       "Part 2": "General: feu un pla d’entrenament de quatre setmanes per a un nen de 14 anys. Precís: un nen de 14 anys juga a floorball dos cops per setmana i vol millorar la resistència. Feu un pla de quatre setmanes amb dies de descans. Sense objectius de pes. Recomanació per a edats de 7 a 17 anys: almenys una hora al dia d’activitat física variada, ràpida i intensa (Ministeri d’Educació i Cultura 2021). Llista de verificació: varietat - recuperació - quantitat segura - s’adapta al meu esport - acceptar / modificar / rebutjar. Posada en comú: ●Objectiu: l’alumne avalua el pla amb la recomanació i el seu propi objectiu i justifica un canvi. ●Introspecció de la IA: la màquina produeix un pla general probable que no coneix la persona que s’està formant.",
       "Part 3": "Pla alternatiu: Si no es pot imprimir, el docent projecta els plans i els grups avaluen una setmana. Missatge clau La màquina no coneix el vostre cos. Fonts Ministeri d’Educació i Cultura 2021: recomanació d’activitat física per a nens i adolescents de 7 a 17 anys (publicació 2021:50).",
       "Preguntes per conversar": ""
@@ -8790,7 +8827,7 @@ const CATALOG = [
       "Competències transversals a Finlàndia": "L4 Multialfabetització; L5 Competència TIC",
       "Activitat": "L’alumne utilitza la IA per organitzar informació i dades geogràfiques, per exemple, sobre el clima o la població, i compara les xifres i els mapes amb una font fiable. L’alumne reconeix una presentació de mapa enganyosa i avalua en què es basa la informació.",
       "Preguntes per conversar": "●La informació donada per la màquina era correcta? ●Quina font heu utilitzat per comprovar les figures i els mapes? ●La presentació del mapa és enganyosa? ●En quines dades es basa la conclusió?",
-      "Orientacions per al docent": "Utilitzeu un mapa o un conjunt de dades reals. Poseu èmfasi en comprovar la font i llegir un mapa de manera crítica. Preparació: Exemple: la projecció de Mercator (Groenlàndia sembla tan gran com Àfrica). Fonts: Estadística de Finlàndia, Institut Meteorològic Finlandès, Karttapaikka. Eina: utilitzeu una IA de text aprovada per l’escola les condicions d’ús de la qual permetin que els alumnes d’aquest grup d’edat l’utilitzin.",
+      "Orientacions per al docent": "Utilitzeu un mapa o un conjunt de dades reals. Poseu èmfasi en comprovar la font i llegir un mapa de manera crítica. Preparació: Exemple: la projecció de Mercator (Groenlàndia sembla tan gran com Àfrica). Fonts: Estadística de Finlàndia, Institut Meteorològic Finlandès, Karttapaikka. Eina: utilitzeu una eina d’IA generativa de text aprovada per l’escola les condicions d’ús de la qual permetin que els alumnes d’aquest grup d’edat l’utilitzin.",
       "On encaixa": "Treballa amb continguts sobre informació geoespacial i medi ambient en geografia. Connecta amb l’alfabetització de dades.",
       "La IA al servei del pensament humà": "Les dades geogràfiques requereixen crítiques i interpretacions de la font. L’alumne comprova les figures i els mapes i no confia en la presentació de la màquina com a tal.",
       "Edat i protecció de dades": "No permeteu l’ús autònom d’eines d’IA generativa de propòsit general per part de menors de 14 anys. Comproveu també les condicions del servei, l’autorització del centre i la protecció de dades. Si no es compleixen, feu una demostració docent amb dades fictícies.",
@@ -8821,11 +8858,11 @@ const CATALOG = [
       "Objectiu d’aprenentatge": "Avaluar de manera crítica els suggeriments de receptes d’IA i aplicar-los de manera segura",
       "Durada": "1 lliçó (45 min)",
       "Què es pot observar o avaluar": "L’alumne troba un error o buit a la recepta (quantitat, al·lèrgen o seguretat) i el corregeix amb l’ajuda d’una font fiable.",
-      "Currículum finlandès (OPS)": "Economia domèstica, grau 7-9: S1 Competència alimentària i cultura alimentària (objectiu 10: recuperació d’informació i informació fiable)",
+      "Currículum finlandès (OPS)": "Economia domèstica, cursos 7–9: S1 Competència alimentària i cultura alimentària (objectiu 10: recuperació d’informació i informació fiable)",
       "Competències transversals a Finlàndia": "L3 Cuidar-se i gestionar la vida quotidiana; L4 Multialfabetització",
       "Activitat": "L’alumne demana a la IA una recepta o una idea de menjar i la valora críticament abans de fer-la: són raonables les quantitats i els passos de preparació, es té en compte la nutrició, les al·lèrgies i la seguretat i quant costa? L’alumne compara la informació amb una font fiable i adapta la recepta a les seves pròpies necessitats.",
       "Preguntes per conversar": "●Les quantitats i els passos són raonables? ●Es té en compte la nutrició i les al·lèrgies? ●On comproveu la informació de manera fiable? ●Què heu canviat vosaltres mateixos a la recepta?",
-      "Orientacions per al docent": "Trieu una recepta en què la màquina pugui equivocar-se quant a quantitats o nutrició. Poseu èmfasi en revisar i tenir en compte les al·lèrgies. Preparació: Demaneu una recepta per a quatre i escala-la a 15, o demaneu una versió sense gluten i comproveu els ingredients. Els alumnes no introdueixen les seves pròpies al·lèrgies a la màquina. Eina: utilitzeu una IA de text aprovada per l’escola les condicions d’ús de la qual permetin que els alumnes d’aquest grup d’edat l’utilitzin. Per als alumnes per sota del límit d’edat, dirigit pel docent: el docent demana la recepta i els alumnes la comproven i l’adapten.",
+      "Orientacions per al docent": "Trieu una recepta en què la màquina pugui equivocar-se quant a quantitats o nutrició. Poseu èmfasi en revisar i tenir en compte les al·lèrgies. Preparació: Demaneu una recepta per a quatre i escala-la a 15, o demaneu una versió sense gluten i comproveu els ingredients. Els alumnes no introdueixen les seves pròpies al·lèrgies a la màquina. Eina: utilitzeu una eina d’IA generativa de text aprovada per l’escola les condicions d’ús de la qual permetin que els alumnes d’aquest grup d’edat l’utilitzin. Per als alumnes per sota del límit d’edat, dirigit pel docent: el docent demana la recepta i els alumnes la comproven i l’adapten.",
       "On encaixa": "Treballa amb continguts sobre preparació d’aliments i nutrició en economia domèstica. Connecta amb habilitats quotidianes i font crítiques.",
       "La IA al servei del pensament humà": "Una màquina pot suggerir receptes, però l’alumne avalua la seguretat, la nutrició i la viabilitat. L’ésser humà comprova i respon al resultat final.",
       "Edat i protecció de dades": "No permeteu l’ús autònom d’eines d’IA generativa de propòsit general per part de menors de 14 anys. Comproveu també les condicions del servei, l’autorització del centre i la protecció de dades. Si no es compleixen, feu una demostració docent amb dades fictícies."
@@ -8854,14 +8891,15 @@ const CATALOG = [
       "Objectiu d’aprenentatge": "L’efecte de les recomanacions en les decisions de compra i el consum conscient",
       "Durada": "30-45 min",
       "Què es pot observar o avaluar": "L’alumne justifica quina recomanació ha rebutjat i diu en quina informació probablement es basava la recomanació.",
-      "Currículum finlandès (OPS)": "Economia domèstica, grau 7-9: S3 Competència financera i de consum a la llar",
+      "Currículum finlandès (OPS)": "Economia domèstica, cursos 7–9: S3 Competència financera i de consum a la llar",
       "Competències transversals a Finlàndia": "L3 Cuidar-se i gestionar la vida quotidiana; L6 Competència per a la vida laboral i emprenedoria",
       "Activitat": "Els grups planegen comprar berenar per a quatre persones amb 15 euros. El docent llegeix tres recomanacions d’aplicacions: una oferta personal, \"altres també han comprat\" i \"demana 5 euros més per lliurament gratuït\". El grup decideix si accepta les recomanacions, calcula el preu i considera si es malbarataran els aliments. Finalment, la classe discuteix per què l’aplicació els va recomanar i com va saber què suggerir.",
       "Preguntes per conversar": "●Quina recomanació us va temptar més i per què? ●Què sabia l’aplicació de tu? ●Quant va créixer la cistella gràcies a les recomanacions? ●Com prens la decisió vosaltres mateixos?",
       "Orientacions per al docent": "Utilitzeu exemples quotidians de recomanació i publicitat. Donar èmfasi al consum conscient i sostenible. Preparació: Preus del lloc web d’una botiga local. Com a continuació, Somekone: com les recomanacions aprenen de les opcions. Eina: Somekone de Generation AI (somekone.gen-ai.fi) fa visible la recollida de dades, l’elaboració de perfils i la recomanació, així com l’aparició de bombolles de filtre. Profiling Game (part del mateix paquet) il·lustra la diferència entre dades donades, recopilades i inferides. Eina gratuïta segons el projecte; comproveu les condicions d’ús. (Generation AI, gen-ai.fi)",
       "On encaixa": "Treballa amb continguts sobre habilitats financeres i de consum i vida quotidiana sostenible en economia domèstica. Connecta amb la gestió de la vida diària i amb la influència.",
       "La IA al servei del pensament humà": "Una màquina pot donar suport a la planificació de la vida quotidiana i a les finances de la llar, però l’alumne pren les decisions conscients. L’ésser humà dirigeix el seu propi consum i no deixa que l’algoritme decideixi per ells.",
-      "Recursos de Generation AI": "Portal oficial en anglès: https://www.gen-ai.fi/en. Segons el projecte, les eines funcionen al navegador i l’aparellament és necessari en les activitats multiusuari. Comproveu les condicions i el tractament de dades abans de fer-les servir."
+      "Recursos de Generation AI": "Portal oficial en anglès: https://www.gen-ai.fi/en. Segons el projecte, les eines funcionen al navegador i l’aparellament és necessari en les activitats multiusuari. Comproveu les condicions i el tractament de dades abans de fer-les servir.",
+      "Condicions i orientacions dels recursos": "Somekone: informació https://www.gen-ai.fi/en/tools/somekone i avís de privacitat https://somekone.gen-ai.fi/about. Treballeu amb perfils ficticis. ●Profiling Game: informació https://www.gen-ai.fi/en/tools/profiling-game. Treballeu amb dades i perfils ficticis."
     },
     "category": "Economia domèstica",
     "accent": "benestar",
@@ -8918,7 +8956,7 @@ const CATALOG = [
     "original": "Breaking down tasks and an interview",
     "level": 3,
     "fields": {
-      "Part 1": "Fitxes relacionades: OP Y1 Obrir o descarregar: Job Market Finlàndia descripcions d’ocupació. Prepareu: imprimeix la plantilla de desglossament i les preguntes de l’entrevista. Material necessari: paper i bolígraf o aparell propi per a la lectura de descripcions d’ocupació. Demostració conjunta: sí, el docent desglossa una ocupació juntament amb la classe. Temps: 1 lliçó i deures, preparació uns 10 min.",
+      "Part 1": "Fitxes relacionades: OP Y1 Obriu o descarregueu: Job Market Finlàndia descripcions d’ocupació. Prepareu: imprimeix la plantilla de desglossament i les preguntes de l’entrevista. Material necessari: paper i bolígraf o aparell propi per a la lectura de descripcions d’ocupació. Demostració conjunta: sí, el docent desglossa una ocupació juntament amb la classe. Temps: 1 lliçó i deures, preparació uns 10 min.",
       "Part 2": "PLANTILLA DE DESGLOSA I ENTREVISTA Columnes: tasca - La IA la fa - La IA ajuda - ho fa una persona. Exemple, infermera pràctica: manteniment de registres (la IA ajuda), recordatoris de medicaments (la IA ho fa), calmar un client (una persona ho fa). Entrevista 1: Utilitzes la IA en el teu treball? Per a què? Entrevista 2: Què en la teva feina no es pot lliurar a una màquina? Entrevista 3: Quina habilitat t’agradaria que desenvolupés un jove? Posada en comú: ●Objectiu: l’alumne valora les tasques d’una ocupació i les relaciona amb les seves pròpies fortaleses. ●Introspecció de la IA: la IA canvia de tasques amb més freqüència que ocupacions senceres.",
       "Part 3": "PLA DE SEGUIMENT Si no hi ha ningú a qui entrevistar, l’alumne llegeix una entrevista amb un empleat al lloc web d’un sindicat o del mercat laboral de Finlàndia. Missatge clau L’IA canvia les tasques, la gent tria la seva direcció.",
       "Preguntes per conversar": ""
@@ -8968,12 +9006,12 @@ const CATALOG = [
       "Objectiu d’aprenentatge": "Cercar informació sobre estudis posteriors i avaluar la fiabilitat de les fonts",
       "Durada": "1 lliçó (45 min), preparació uns 10 min",
       "Què es pot observar o avaluar": "L’alumne mostra on difereix la resposta de la IA de la font original i justifica en quina confiar.",
-      "Currículum finlandès (OPS)": "Orientació a l’estudiant, graus 7-9: S5 Estudis posteriors i sol·licitud (objectius 8 i 9: fiabilitat de les fonts d’informació)",
+      "Currículum finlandès (OPS)": "Orientació a l’estudiant, cursos 7–9: S5 Estudis posteriors i sol·licitud (objectius 8 i 9: fiabilitat de les fonts d’informació)",
       "Competències transversals a Finlàndia": "L4 Multialfabetització; L5 Competència TIC; L6 Competència per a la vida laboral i emprenedoria",
       "Activitat": "L’alumnat formula una pregunta fictícia sobre l’accés a estudis postobligatoris. Analitza una resposta generada per IA, obre les fonts que cita i comprova la informació a Tria educativa o al web oficial del centre. Identifica les dades correctes, desactualitzades o absents.",
       "Preguntes per conversar": "●De quines fonts s’ha elaborat la resposta? ●La informació era d’aquest any? ●En quina font confieu quan sol·licites estudis posteriors?",
       "Orientacions per al docent": "Els requisits i terminis poden variar segons el curs. Consulteu https://triaeducativa.gencat.cat/ca/ i els webs oficials de preinscripció. Eviteu introduir dades acadèmiques personals. La versió original remet al portal finlandès Studyinfo.",
-      "On encaixa": "Preparació per a la sol·licitud conjunta, la crítica de la font i el pla d’estudis posteriors.",
+      "On encaixa": "Preparació per a la sol·licitud conjunta, la avaluació avaluació crítica de les fonts i el pla d’estudis posteriors.",
       "La IA al servei del pensament humà": "Una resposta generada no substitueix els requisits oficials d’accés ni els terminis publicats.",
       "Edat i protecció de dades": "No permeteu l’ús autònom d’eines d’IA generativa de propòsit general per part de menors de 14 anys. Comproveu també les condicions del servei, l’autorització del centre i la protecció de dades. Si no es compleixen, feu una demostració docent amb dades fictícies.",
       "Contextualització a Catalunya": "La referència finesa forma part del material original. Quan l’objectiu no depengui d’aquest context, trieu una situació equivalent del context català i contrasteu els recursos amb fonts locals. Per a orientació acadèmica: https://triaeducativa.gencat.cat/ca/. Per a protecció de dades: https://www.apdcat.cat/."
@@ -9053,8 +9091,8 @@ const CATALOG = [
       "Competències transversals a Finlàndia": "L1, L4, L5",
       "Activitat": "L’alumne utilitza la IA per organitzar i resumir les dades i per elaborar-ne un gràfic o visualització. L’alumne avalua si el resultat coincideix amb les dades d’origen i comprova les xifres i els diagrames produïts per IA abans d’utilitzar-los. Practica el reconeixement d’una presentació estadística enganyosa, per exemple una escala truncada.",
       "Preguntes per conversar": "●El gràfic produït per la màquina coincideix amb les dades d’origen? ●Heu revisat les figures abans d’utilitzar-les? ●Com reconeixeu una presentació estadística enganyosa? ●Com pot enganyar un gràfic encara que les xifres siguin correctes?",
-      "Orientacions per al docent": "Utilitzeu un conjunt de dades real i inclou un exemple de gràfic enganyós. Destaqueu la comprovació de les xifres i l’escala. Preparació: descarregueu un petit conjunt de dades de StatFin de Statistics Finland i feu dos gràfics, un amb un eix truncat. Vegeu la diapositiva de suport Dades i un parell de gràfics. Eina: utilitzeu una IA de text aprovada per l’escola les condicions d’ús de la qual permetin que els alumnes d’aquest grup d’edat l’utilitzin. L’alumne compara les xifres i els diagrames amb les dades font.",
-      "On encaixa": "Es pot incorporar al treball de l’alfabetització estadística i de dades en matemàtiques i estudis socials als graus 7-9. Connecta amb l’alfabetització mediàtica crítica.",
+      "Orientacions per al docent": "Utilitzeu un conjunt de dades real i inclou un exemple de gràfic enganyós. Destaqueu la comprovació de les xifres i l’escala. Preparació: descarregueu un petit conjunt de dades de StatFin de Statistics Finland i feu dos gràfics, un amb un eix truncat. Consulteu la diapositiva de suport Dades i un parell de gràfics. Eina: utilitzeu una eina d’IA generativa de text aprovada per l’escola les condicions d’ús de la qual permetin que els alumnes d’aquest grup d’edat l’utilitzin. L’alumne compara les xifres i els diagrames amb les dades font.",
+      "On encaixa": "Es pot incorporar al treball de l’alfabetització estadística i de dades en matemàtiques i estudis socials als cursos 7–9. Connecta amb l’alfabetització mediàtica crítica.",
       "La IA al servei del pensament humà": "La IA pot organitzar i visualitzar dades, però s’han de comprovar les xifres i els diagrames i reconèixer una presentació enganyosa. L’alumne avalua els resultats de manera crítica abans d’utilitzar-los.",
       "Edat i protecció de dades": "No permeteu l’ús autònom d’eines d’IA generativa de propòsit general per part de menors de 14 anys. Comproveu també les condicions del servei, l’autorització del centre i la protecció de dades. Si no es compleixen, feu una demostració docent amb dades fictícies."
     },
@@ -9078,9 +9116,9 @@ const CATALOG = [
     "original": "Data and a pair of charts",
     "level": 3,
     "fields": {
-      "Part 1": "Fitxes relacionades: PY 8, PY 23, MA L1 Dataset: Baixeu una petita taula de StatFin, p. població del vostre municipi 2015-2024. Un parell de gràfics: feu dos gràfics a partir de les mateixes dades en un full de càlcul: un amb un eix que comença per zero, un amb un eix truncat. Temps: Preparació uns 20 min.",
+      "Part 1": "Fitxes relacionades: PY 8, PY 23, MA L1 Dataset: Baixeu una petita taula de StatFin, p. població del vostre municipi 2015-2024. Un parell de gràfics: feu dos gràfics a partir de les mateixes dades en un full de càlcul: un amb un eix que comença per zero, un amb un eix truncat. Temps de preparació: uns 20 min.",
       "Part 2": "INSTRUCCIONS I VERIFICACIÓ Resumeix aquesta taula en tres frases i indica el canvi més gran. Suggereix quin tipus de gràfic s’adapta a aquestes dades i dona instruccions sobre el full de càlcul. Comprovació: compareu les xifres de la màquina amb la taula fila per fila. Posada en comú: ●Com canvia la impressió un eix truncat? ●Hi ha hagut errors en el resum de la màquina?",
-      "Part 3": "Pla alternatiu: Si la màquina calcula correctament, centreu-vos en com es presenten les dades. Nota: una IA de text no dibuixa gràfics. Els gràfics es fan en un full de càlcul. Missatge clau Un gràfic pot induir a error fins i tot quan les xifres són correctes. Fonts Estadístiques Finlàndia: base de dades StatFin.",
+      "Part 3": "Pla alternatiu: Si la màquina calcula correctament, centreu-vos en com es presenten les dades. Nota: una eina d’IA generativa de text no dibuixa gràfics. Els gràfics es fan en un full de càlcul. Missatge clau Un gràfic pot induir a error fins i tot quan les xifres són correctes. Fonts Estadístiques Finlàndia: base de dades StatFin.",
       "Preguntes per conversar": ""
     },
     "category": "Material de suport",
@@ -9113,7 +9151,7 @@ const CATALOG = [
       "Competències transversals a Finlàndia": "L1, L4, L7",
       "Activitat": "L’alumne investiga les possibilitats i limitacions de la IA generativa en la producció de continguts: dirigeix la IA de manera iterativa, pren decisions conscients sobre el seu ús i les justifique. L’alumne avalua i edita els resultats per al seu propi ús i formula la seva pròpia visió dels impactes socials de la IA.",
       "Preguntes per conversar": "●Què pot fer la IA generativa en la producció de continguts i què no pot fer? ●Com vau dirigir la IA de manera iterativa cap a un millor resultat? ●Per què vau prendre aquestes decisions concretes sobre l’ús? ●Quina és la vostra pròpia visió dels impactes socials de la IA?",
-      "Orientacions per al docent": "Destaqueu la direcció iterativa i les decisions conscients i ben fonamentades. Guiar els alumnes perquè formulin la seva pròpia visió dels impactes socials. Preparació: Tasca: escriure un anunci de 100 paraules per a un esdeveniment escolar en tres rondes ràpides i registrar cada canvi. Posada en comú: tothom escriu dues frases sobre la seva pròpia visió dels impactes de la IA. Eina: utilitzeu una IA de text aprovada per l’escola les condicions d’ús de la qual permetin que els alumnes d’aquest grup d’edat l’utilitzin.",
+      "Orientacions per al docent": "Destaqueu la direcció iterativa i les decisions conscients i ben fonamentades. Guiar els alumnes perquè formulin la seva pròpia visió dels impactes socials. Preparació: Tasca: escriure un anunci de 100 paraules per a un esdeveniment escolar en tres rondes ràpides i registrar cada canvi. Posada en comú: tothom escriu dues frases sobre la seva pròpia visió dels impactes de la IA. Eina: utilitzeu una eina d’IA generativa de text aprovada per l’escola les condicions d’ús de la qual permetin que els alumnes d’aquest grup d’edat l’utilitzin.",
       "On encaixa": "Es pot incorporar al treball de la producció de continguts, l’avaluació crítica i la reflexió social a 7è-9è grau.",
       "La IA al servei del pensament humà": "L’alumne es veu a si mateix com un avaluador i editor d’IA, no només com un usuari. L’alumne dirigeix, avalua i edita el resultat i forma la seva pròpia posició ben fonamentada.",
       "Edat i protecció de dades": "No permeteu l’ús autònom d’eines d’IA generativa de propòsit general per part de menors de 14 anys. Comproveu també les condicions del servei, l’autorització del centre i la protecció de dades. Si no es compleixen, feu una demostració docent amb dades fictícies."
@@ -9145,11 +9183,12 @@ const CATALOG = [
       "Què es pot observar o avaluar": "L’alumne mostra com utilitzar la IA amb propòsit i en verifica el resultat (objectiu: IA generativa i il·lusió de credibilitat) Competència transversal: L4 Multialfabetització; L1 Pensar i aprendre a aprendre",
       "Competències transversals a Finlàndia": "L4, L1",
       "Activitat": "L’alumne investiga les possibilitats i limitacions de la IA generativa en la producció de continguts i s’adona per què el llenguatge fluid d’un model de llenguatge sembla convincent tot i que el contingut pot ser incorrecte. L’alumne aborda el resultat de manera crítica però constructiva.",
-      "Preguntes per conversar": "●Què pot fer la IA generativa en la producció de continguts i què no pot fer? ●Per què el llenguatge fluid sembla convincent? ●Com es distingeix la informació fiable d’una conjectura? ●Com es fa una crítica constructiva a una sortida?",
-      "Orientacions per al docent": "Mostreu un exemple de text fluid però incorrecte. Destaqueu la crítica constructiva. Preparació: Demaneu a la màquina 5 fonts sobre [tema] amb autors i anys, i comproveu-les. Les fonts inventades són un error fluid típic. Eina: utilitzeu una IA de text aprovada per l’escola les condicions d’ús de la qual permetin que els alumnes d’aquest grup d’edat l’utilitzin. Little Language Machine de la Generation AI (lm.gen-ai.fi): els alumnes entrenen un petit model de llenguatge i veuen que prediu la paraula següent sobre la base de la probabilitat i no entenen el llenguatge. També il·lustra les al·lucinacions i els biaixos. Eina gratuïta segons el projecte; comproveu les condicions d’ús. (Generation AI, gen-ai.fi)",
-      "On encaixa": "Una targeta transversal, s’adapta a tots els ensenyaments. Aprofundeix l’avaluació crítica de la IA generativa als graus 7-9.",
+      "Preguntes per conversar": "●Què pot fer la IA generativa en la producció de continguts i què no pot fer? ●Per què el llenguatge fluid sembla convincent? ●Com es distingeix la informació fiable d’una conjectura? ●Com es fa una crítica constructiva a un resultat?",
+      "Orientacions per al docent": "Mostreu un exemple de text fluid però incorrecte. Destaqueu la crítica constructiva. Preparació: Demaneu a la màquina 5 fonts sobre [tema] amb autors i anys, i comproveu-les. Les fonts inventades són un error fluid típic. Eina: utilitzeu una eina d’IA generativa de text aprovada per l’escola les condicions d’ús de la qual permetin que els alumnes d’aquest grup d’edat l’utilitzin. Little Language Machine de la Generation AI (lm.gen-ai.fi): els alumnes entrenen un petit model de llenguatge i veuen que prediu la paraula següent sobre la base de la probabilitat i no entenen el llenguatge. També il·lustra les al·lucinacions i els biaixos. Eina gratuïta segons el projecte; comproveu les condicions d’ús. (Generation AI, gen-ai.fi)",
+      "On encaixa": "Una targeta transversal, s’adapta a tots els ensenyaments. Aprofundeix l’avaluació crítica de la IA generativa als cursos 7–9.",
       "La IA al servei del pensament humà": "L’alumne aprofundeix en la comprensió dels límits de la IA generativa i de la il·lusió de credibilitat. L’alumne avalua el contingut, no només la fluïdesa de la llengua.",
-      "Recursos de Generation AI": "Portal oficial en anglès: https://www.gen-ai.fi/en. Segons el projecte, les eines funcionen al navegador i l’aparellament és necessari en les activitats multiusuari. Comproveu les condicions i el tractament de dades abans de fer-les servir."
+      "Recursos de Generation AI": "Portal oficial en anglès: https://www.gen-ai.fi/en. Segons el projecte, les eines funcionen al navegador i l’aparellament és necessari en les activitats multiusuari. Comproveu les condicions i el tractament de dades abans de fer-les servir.",
+      "Condicions i orientacions dels recursos": "Little Language Machine: informació https://www.gen-ai.fi/en/tools/lm. Consulteu l’avís de privacitat accessible des de l’eina i utilitzeu textos ficticis o amb llicència adequada."
     },
     "category": "Treball transversal",
     "accent": "transversal",
@@ -9177,10 +9216,10 @@ const CATALOG = [
       "Durada": "1 lliçó (45 min)",
       "Què es pot observar o avaluar": "L’alumne mostra com el context i les limitacions van canviar el resultat. Competència transversal: L1 Pensar i aprendre a aprendre; L5 Competència TIC",
       "Competències transversals a Finlàndia": "L1, L5",
-      "Activitat": "L’alumne investiga com la redacció de la indicació, el context i les limitacions afecten el resultat i dirigeix la IA de manera iterativa cap a un millor resultat final. L’alumne pren decisions conscients sobre l’ús i les justifica, i es veu a si mateix com a avaluador i editor de la sortida.",
+      "Activitat": "L’alumne investiga com la redacció de la indicació, el context i les limitacions afecten el resultat i dirigeix la IA de manera iterativa cap a un millor resultat final. L’alumne pren decisions conscients sobre l’ús i les justifica, i es veu a si mateix com a avaluador i editor de el resultat.",
       "Preguntes per conversar": "●Com van afectar el resultat el missatge i el context? ●Com vau dirigir la màquina pas a pas? ●Per què vau prendre aquestes decisions sobre l’ús? ●Què vau editar vosaltres mateixos al resultat final?",
-      "Orientacions per al docent": "Destaqueu la direcció iterativa i les decisions ben fonamentades. Preparació: rondes ràpides: 1) només la tasca, 2) afegir el públic i la durada, 3) afegir un exemple o una restricció. Eina: utilitzeu una IA de text aprovada per l’escola les condicions d’ús de la qual permetin que els alumnes d’aquest grup d’edat l’utilitzin.",
-      "On encaixa": "Una targeta transversal, s’adapta a tots els ensenyaments. Aprofundeix en el formulació d’indicacions i la direcció activa als graus 7-9.",
+      "Orientacions per al docent": "Destaqueu la direcció iterativa i les decisions ben fonamentades. Preparació: rondes ràpides: 1) només la tasca, 2) afegir el públic i la durada, 3) afegir un exemple o una restricció. Eina: utilitzeu una eina d’IA generativa de text aprovada per l’escola les condicions d’ús de la qual permetin que els alumnes d’aquest grup d’edat l’utilitzin.",
+      "On encaixa": "Una targeta transversal, s’adapta a tots els ensenyaments. Aprofundeix en el formulació d’indicacions i la direcció activa als cursos 7–9.",
       "La IA al servei del pensament humà": "L’alumne aprofundeix en la direcció activa i el paper d’avaluador. L’alumne dirigeix i edita en lloc de només rebre.",
       "Edat i protecció de dades": "No permeteu l’ús autònom d’eines d’IA generativa de propòsit general per part de menors de 14 anys. Comproveu també les condicions del servei, l’autorització del centre i la protecció de dades. Si no es compleixen, feu una demostració docent amb dades fictícies."
     },
@@ -9214,8 +9253,8 @@ const CATALOG = [
       "Competències transversals a Finlàndia": "L1, L4, L5",
       "Activitat": "L’alumne utilitza la intel·ligència artificial per organitzar i resumir dades i per elaborar un gràfic, i compara les xifres i els diagrames amb les dades d’origen. L’alumne dissenya quin tipus de dades es necessitarien per entrenar un sistema i practica el reconeixement d’una presentació estadística enganyosa.",
       "Preguntes per conversar": "●El gràfic de la màquina coincideix amb les dades d’origen? ●Heu revisat les figures abans d’utilitzar-les? ●Quin tipus de dades necessitaria el sistema? ●Com reconeixeu una estadística enganyosa?",
-      "Orientacions per al docent": "Utilitzeu un conjunt de dades reals i un gràfic enganyós. Poseu èmfasi en comprovar les xifres. Preparació: Utilitzeu el conjunt de dades i el parell de gràfics del AI 8. Vegeu la diapositiva de suport Data i un parell de gràfics. Eina: utilitzeu una IA de text aprovada per l’escola les condicions d’ús de la qual permetin que els alumnes d’aquest grup d’edat l’utilitzin.",
-      "On encaixa": "Una targeta transversal, s’adapta a tots els ensenyaments. Aprofundeix l’alfabetització de dades i l’avaluació de les estadístiques als graus 7-9.",
+      "Orientacions per al docent": "Utilitzeu un conjunt de dades reals i un gràfic enganyós. Poseu èmfasi en comprovar les xifres. Preparació: Utilitzeu el conjunt de dades i el parell de gràfics del AI 8. Consulteu la diapositiva de suport Data i un parell de gràfics. Eina: utilitzeu una eina d’IA generativa de text aprovada per l’escola les condicions d’ús de la qual permetin que els alumnes d’aquest grup d’edat l’utilitzin.",
+      "On encaixa": "Una targeta transversal, s’adapta a tots els ensenyaments. Aprofundeix l’alfabetització de dades i l’avaluació de les estadístiques als cursos 7–9.",
       "La IA al servei del pensament humà": "L’alumne aprofundeix en l’alfabetització de dades i en la lectura crítica de les estadístiques. L’alumne comprova les xifres i reconeix una presentació enganyosa.",
       "Edat i protecció de dades": "No permeteu l’ús autònom d’eines d’IA generativa de propòsit general per part de menors de 14 anys. Comproveu també les condicions del servei, l’autorització del centre i la protecció de dades. Si no es compleixen, feu una demostració docent amb dades fictícies."
     },
@@ -9238,18 +9277,18 @@ const CATALOG = [
       "79.2.8",
       "79.2.9"
     ],
-    "title": "Un projecte grupal i una discussió constructiva",
+    "title": "Un projecte en grup i una discussió constructiva",
     "original": "A group project and constructive discussion",
     "level": 3,
     "fields": {
-      "Objectiu d’aprenentatge": "Un projecte grupal i pràctiques compartides",
+      "Objectiu d’aprenentatge": "Un projecte en grup i pràctiques compartides",
       "Durada": "diverses lliçons (projecte)",
-      "Què es pot observar o avaluar": "L’alumne presenta el seu propi treball i explica quina part és de la IA i quina és la seva (objectiu: Un projecte grupal i pràctiques compartides) Competència transversal: L2 Competència cultural, interacció i autoexpressió; L6 Competència per a la vida laboral i emprenedoria; L7 Participació, implicació i construcció d’un futur sostenible",
+      "Què es pot observar o avaluar": "L’alumne presenta el seu propi treball i explica quina part és de la IA i quina és la seva (objectiu: Un projecte en grup i pràctiques compartides) Competència transversal: L2 Competència cultural, interacció i autoexpressió; L6 Competència per a la vida laboral i emprenedoria; L7 Participació, implicació i construcció d’un futur sostenible",
       "Competències transversals a Finlàndia": "L2, L6, L7",
-      "Activitat": "Els alumnes planifiquen i duen a terme un projecte grupal en el qual s’ha acordat conjuntament el paper de la IA. El grup manté una discussió constructiva sobre l’ús i els impactes de la IA i negocia pràctiques compartides. Finalment, el grup avalua com ha funcionat la cooperació i els rols acordats.",
+      "Activitat": "Els alumnes planifiquen i duen a terme un projecte en grup en el qual s’ha acordat conjuntament el paper de la IA. El grup manté una discussió constructiva sobre l’ús i els impactes de la IA i negocia pràctiques compartides. Finalment, el grup avalua com ha funcionat la cooperació i els rols acordats.",
       "Preguntes per conversar": "●Com esteu d’acord sobre el paper de la IA en el projecte? ●Com vau negociar les pràctiques compartides? ●Què va ser constructiu en la discussió? ●Com va funcionar la cooperació i els rols?",
       "Orientacions per al docent": "Demaneu-los que anotin els rols acordats. Poseu l’accent en la discussió i la negociació constructiva. Preparació: utilitzeu la plantilla d’acord de HY 20. Comproveu el límit d’edat del servei (sovint 13).",
-      "On encaixa": "Una targeta transversal, s’adapta a tots els ensenyaments. Aprofundeix en la cooperació i l’ús responsable als graus 7-9.",
+      "On encaixa": "Una targeta transversal, s’adapta a tots els ensenyaments. Aprofundeix en la cooperació i l’ús responsable als cursos 7–9.",
       "La IA al servei del pensament humà": "L’alumne aprofundeix en la cooperació i l’acord de responsabilitats. El grup acorda el paper de la màquina junts i respon pel resultat final.",
       "Edat i protecció de dades": "No permeteu l’ús autònom d’eines d’IA generativa de propòsit general per part de menors de 14 anys. Comproveu també les condicions del servei, l’autorització del centre i la protecció de dades. Si no es compleixen, feu una demostració docent amb dades fictícies."
     },
@@ -9282,9 +9321,9 @@ const CATALOG = [
       "Què es pot observar o avaluar": "L’alumne justifica les seves decisions i quan s’utilitza la IA i quan no (objectiu: Avaluació, accessibilitat i visió pròpia) Competència transversal: L4 Multialfabetització; L7 Participació, implicació i construcció d’un futur sostenible",
       "Competències transversals a Finlàndia": "L4, L7",
       "Activitat": "Els alumnes avaluen els resultats de manera sistemàtica, identificant errors, llacunes i biaixos, i consideren quan la IA generativa és útil i quan no. Discutiu com l’accés a les eines d’IA es distribueix de manera desigual a la societat i cada alumne formula la seva pròpia visió ben fonamentada dels impactes socials de la IA.",
-      "Preguntes per conversar": "●Com avalueu una sortida sistemàticament? ●Quan és útil el suport de la IA i quan no? ●Com es distribueix l’accés a les eines? ●Quina és la vostra pròpia visió dels impactes de la IA?",
+      "Preguntes per conversar": "●Com avalueu un resultat sistemàticament? ●Quan és útil el suport de la IA i quan no? ●Com es distribueix l’accés a les eines? ●Quina és la vostra pròpia visió dels impactes de la IA?",
       "Orientacions per al docent": "Utilitzar criteris d’avaluació. Destacar la igualtat i una visió fonamentada de la pròpia. Preparació: Prepareu 3 sortides de la màquina (un resum, una descripció, una resposta). Criteris: precisió, llacunes, biaixos, fonts.",
-      "On encaixa": "Una targeta transversal, s’adapta a tots els ensenyaments. Aprofundeix en l’avaluació crítica i la reflexió social als graus 7-9.",
+      "On encaixa": "Una targeta transversal, s’adapta a tots els ensenyaments. Aprofundeix en l’avaluació crítica i la reflexió social als cursos 7–9.",
       "La IA al servei del pensament humà": "L’alumne aprofundeix en l’avaluació sistemàtica, la reflexió sobre la igualtat i una posició pròpia. L’alumne avalua críticament i forma una visió fonamentada."
     },
     "category": "Treball transversal",
@@ -9315,10 +9354,11 @@ const CATALOG = [
       "Competències transversals a Finlàndia": "L1, L4, L5",
       "Activitat": "Els alumnes intenten enganyar un reconeixedor d’imatges amb l’eina Breakable Machine i utilitzen el mapa de calor a la vista d’explicació per investigar en quines característiques es basa la classificació. Penseu en per què una màquina pot estar equivocada i tanmateix molt confiada, i què significa això per avaluar la fiabilitat de la IA.",
       "Preguntes per conversar": "●Com vau aconseguir que la màquina cometés un error? ●Segons el mapa de calor, en quines característiques es basava el reconeixement? ●Per què una alta confiança no garanteix un resultat correcte? ●Què significa això per a l’ús de la IA?",
-      "Orientacions per al docent": "Destacar que el fracàs del model és una oportunitat per a l’aprenentatge. L’enfocament es basa en la investigació (Generation AI / SHIELD, Hilke et al. 2025, arXiv:2508.14201). Preparació: vegeu les diapositiva de suport sobre les eines de Generation AI. Posada en comú: recolliu els trucs al tauler. Eina: Breakable Machine de Generation AI (spoof.gen-ai.fi): els alumnes intenten enganyar un reconeixedor d’imatges i veuen a la vista d’explicació en què es basa el reconeixement (recomanat per als graus 4 i 9). Eina gratuïta. Segons Generation AI, el processament es fa al navegador; els serveis multiusuari requereixen l’aparellament de dispositius. Comproveu les condicions d’ús i no hi introduïu dades personals. (Generation AI, gen-ai.fi)",
-      "On encaixa": "Una targeta transversal, s’adapta a tots els ensenyaments. Aprofundeix en l’avaluació crítica de la fiabilitat i la vulnerabilitat de la IA als graus 7-9.",
+      "Orientacions per al docent": "Destacar que el fracàs del model és una oportunitat per a l’aprenentatge. L’enfocament es basa en la investigació (Generation AI / SHIELD, Hilke et al. 2025, arXiv:2508.14201). Preparació: vegeu les diapositiva de suport sobre les eines de Generation AI. Posada en comú: recolliu els trucs al tauler. Eina: Breakable Machine de Generation AI (spoof.gen-ai.fi): els alumnes intenten enganyar un reconeixedor d’imatges i veuen a la vista d’explicació en què es basa el reconeixement (recomanat per als cursos 4 i 9). Eina gratuïta. Segons Generation AI, el processament es fa al navegador; els serveis multiusuari requereixen l’aparellament de dispositius. Comproveu les condicions d’ús i no hi introduïu dades personals. (Generation AI, gen-ai.fi)",
+      "On encaixa": "Una targeta transversal, s’adapta a tots els ensenyaments. Aprofundeix en l’avaluació crítica de la fiabilitat i la vulnerabilitat de la IA als cursos 7–9.",
       "La IA al servei del pensament humà": "La IA és fràgil i depèn de les dades, i la confiança que informa un model no és garantia de correcció. L’alumne avalua el resultat de manera crítica i no es basa en una xifra de confiança.",
-      "Recursos de Generation AI": "Portal oficial en anglès: https://www.gen-ai.fi/en. Segons el projecte, les eines funcionen al navegador i l’aparellament és necessari en les activitats multiusuari. Comproveu les condicions i el tractament de dades abans de fer-les servir."
+      "Recursos de Generation AI": "Portal oficial en anglès: https://www.gen-ai.fi/en. Segons el projecte, les eines funcionen al navegador i l’aparellament és necessari en les activitats multiusuari. Comproveu les condicions i el tractament de dades abans de fer-les servir.",
+      "Condicions i orientacions dels recursos": "Breakable Machine: informació https://www.gen-ai.fi/en/tools/bm. Proveu-ne l’ús amb objectes, sense imatges identificables."
     },
     "category": "Treball transversal",
     "accent": "transversal",
@@ -9348,12 +9388,13 @@ const CATALOG = [
       "Durada": "1 lliçó (45 min)",
       "Què es pot observar o avaluar": "L’alumne mostra com utilitzar la IA amb propòsit i en verifica el resultat (objectiu: Entendre la naturalesa probabilística d’un model de llenguatge i els seus errors) Competència transversal: L1 Pensar i aprendre a aprendre; L4 Multialfabetització",
       "Competències transversals a Finlàndia": "L1, L4",
-      "Activitat": "Els alumnes entrenen un petit model de llenguatge amb l’eina Little Language Machine i comproven que produeix text predint la paraula següent més probable i no entenen el significat del llenguatge. Investigueu com les dades d’entrenament afecten la sortida, per què el model pot produir text incorrecte i com sorgeix el biaix.",
+      "Activitat": "Els alumnes entrenen un petit model de llenguatge amb l’eina Little Language Machine i comproven que produeix text predint la paraula següent més probable i no entenen el significat del llenguatge. Investigueu com les dades d’entrenament afecten el resultat, per què el model pot produir text incorrecte i com sorgeix el biaix.",
       "Preguntes per conversar": "●Com tria el model la paraula següent? ●El model entén el que escriu? ●Per què pot produir text incorrecte? ●Com van afectar el resultat les dades d’entrenament?",
       "Orientacions per al docent": "Combineu amb la reflexió sobre les al·lucinacions i el biaix. Feu visible l’efecte canviant les dades d’entrenament. (Font: Generation AI, gen-ai.fi) Preparació: Trieu dos textos d’entrenament diferents els resultats dels quals es puguin comparar. Consulteu les diapositiva de suport sobre les eines de Generation AI. Eina: Little Language Machine de Generation AI (lm.gen-ai.fi): els alumnes entrenen un petit model de llenguatge al navegador. Eina gratuïta. Segons Generation AI, el processament es fa al navegador; els serveis multiusuari requereixen l’aparellament de dispositius. Comproveu les condicions d’ús i no hi introduïu dades personals. (Generation AI, gen-ai.fi)",
       "On encaixa": "Una targeta transversal, s’adapta a tots els ensenyaments. Aprofundeix en la comprensió de com funcionen els models de llenguatge a 7è-9è grau.",
       "La IA al servei del pensament humà": "Un model de llenguatge prediu probabilitats i no entén, per això pot equivocar-se de manera convincent. L’alumne entén com funciona i avalua els resultats de manera crítica.",
-      "Recursos de Generation AI": "Portal oficial en anglès: https://www.gen-ai.fi/en. Segons el projecte, les eines funcionen al navegador i l’aparellament és necessari en les activitats multiusuari. Comproveu les condicions i el tractament de dades abans de fer-les servir."
+      "Recursos de Generation AI": "Portal oficial en anglès: https://www.gen-ai.fi/en. Segons el projecte, les eines funcionen al navegador i l’aparellament és necessari en les activitats multiusuari. Comproveu les condicions i el tractament de dades abans de fer-les servir.",
+      "Condicions i orientacions dels recursos": "Little Language Machine: informació https://www.gen-ai.fi/en/tools/lm. Consulteu l’avís de privacitat accessible des de l’eina i utilitzeu textos ficticis o amb llicència adequada."
     },
     "category": "Treball transversal",
     "accent": "transversal",
@@ -9385,7 +9426,7 @@ const CATALOG = [
       "Activitat": "Els alumnes representen la prova de Turing: alguns fan de jutges i fan preguntes, i els enquestats responen com a humans o, seguint unes regles acordades, com una màquina. Els jutges intenten esbrinar quin és quin. Penseu en si un humà es pot diferenciar d’una màquina i si una resposta fluida és suficient per comptar com un signe d’intel·ligència.",
       "Preguntes per conversar": "●Va ser capaç de distingir l’humà de la màquina? ●De quines pistes vau raonar? ●Una resposta fluida fa que una màquina sigui intel·ligent? ●Què creieu que vol dir intel·ligència?",
       "Orientacions per al docent": "Destaqueu la diferència entre impressió i comprensió. (Idea: ISTE, 3 Activitats Unplugged per Ensenyar Sobre AI, iste.org) Preparació: Normes per a la màquina: responeu amb frases completes, no expliquis experiències personals, respon sempre amb confiança. Posada en comú: En un estudi, es va considerar que un nou model de llenguatge era humà amb més freqüència que un humà (Jones i Bergen 2025). N’hi ha prou per comptar com a intel·ligència?",
-      "On encaixa": "Una targeta transversal, s’adapta a tots els ensenyaments. Aprofundeix la discussió sobre la intel·ligència i la comprensió de les màquines als graus 7-9.",
+      "On encaixa": "Una targeta transversal, s’adapta a tots els ensenyaments. Aprofundeix la discussió sobre la intel·ligència i la comprensió de les màquines als cursos 7–9.",
       "La IA al servei del pensament humà": "Una resposta fluida no és el mateix que comprensió o intel·ligència. L’alumne distingeix la impressió de la comprensió real."
     },
     "category": "Treball transversal",
@@ -9416,9 +9457,10 @@ const CATALOG = [
       "Activitat": "Els alumnes examinen un algoritme de recomanació, per exemple el d’un servei de vídeo, i observen que les seves regles reflecteixen eleccions de valors humans: què es posa en primer pla i què queda ocult. Els grups identifiquen els grups d’interès i elaboren una matriu ètica de qui se’n beneficia i qui pot patir, i redissenyen l’algoritme amb valors de la seva pròpia elecció.",
       "Preguntes per conversar": "●Quines opcions de valor s’incorporen a l’algoritme? ●Qui són les parts interessades? ●Qui beneficia i qui pot patir? ●Com redissenyaríeu l’algoritme?",
       "Orientacions per al docent": "Utilitzeu una matriu ètica i una anàlisi de les parts interessades. (Idea: MIT AI + Ethics, Payne & Breazeal, MIT Media Lab) Preparació: Plantilla de matriu: stakeholder | què guanyen | què poden perdre | quin valor pesa més. Eina: Somekone de Generation AI (somekone.gen-ai.fi) il·lustra com funciona un algoritme de recomanació i quins són els seus efectes. Eina gratuïta segons el projecte; comproveu les condicions d’ús. (Generation AI, gen-ai.fi)",
-      "On encaixa": "Una targeta transversal, s’adapta a tots els ensenyaments. Aprofundeix en la comprensió de la naturalesa carregada de valors dels algoritmes i els seus impactes socials als graus 7-9.",
+      "On encaixa": "Una targeta transversal, s’adapta a tots els ensenyaments. Aprofundeix en la comprensió de la naturalesa carregada de valors dels algoritmes i els seus impactes socials als cursos 7–9.",
       "La IA al servei del pensament humà": "Els algoritmes no són neutrals, però contenen opcions de valors humans. L’alumne reconeix aquestes opcions i avalua els seus efectes.",
-      "Recursos de Generation AI": "Portal oficial en anglès: https://www.gen-ai.fi/en. Segons el projecte, les eines funcionen al navegador i l’aparellament és necessari en les activitats multiusuari. Comproveu les condicions i el tractament de dades abans de fer-les servir."
+      "Recursos de Generation AI": "Portal oficial en anglès: https://www.gen-ai.fi/en. Segons el projecte, les eines funcionen al navegador i l’aparellament és necessari en les activitats multiusuari. Comproveu les condicions i el tractament de dades abans de fer-les servir.",
+      "Condicions i orientacions dels recursos": "Somekone: informació https://www.gen-ai.fi/en/tools/somekone i avís de privacitat https://somekone.gen-ai.fi/about. Treballeu amb perfils ficticis."
     },
     "category": "Treball transversal",
     "accent": "transversal",
@@ -9450,7 +9492,7 @@ const CATALOG = [
       "Activitat": "Passar per situacions reals que ha anat malament: he compartit dades personals pròpies o d’una altra persona amb una màquina; Em vaig recolzar tant en la IA que no la vaig aprendre jo mateix; Vaig creure una resposta convincent però equivocada; Em vaig adonar que estava xerrant amb un bot de conversa com si fos amb un amic. En grups reduïts, cada situació es treballa en tres passos: reconèixer, endreçar (esborrar, corregir, dir-ho a un adult de confiança o al professor) i ajustar. Elaboreu una llista de control de classe de moviments de reparació.",
       "Preguntes per conversar": "● Què va fallar i en quin moment ho vau notar? ● Què podeu fer ara per arreglar la situació? ● A quina persona de confiança val la pena dir-ho? ● Com actuareu de manera diferent la propera vegada?",
       "Orientacions per al docent": "Manejar les situacions sense culpa; l’objectiu és que els alumnes s’atreveixin a explicar a algú un error. Deixeu clar que ningú es fica en problemes per dir-li a un adult. Eina: cap eina digital; la tasca es fa en grups reduïts mitjançant la discussió.",
-      "On encaixa": "Una targeta transversal, s’adapta a tots els ensenyaments. Reforça l’agència i un moviment de reparació responsable als graus 7-9.",
+      "On encaixa": "Una targeta transversal, s’adapta a tots els ensenyaments. Reforça l’agència i un moviment de reparació responsable als cursos 7–9.",
       "La IA al servei del pensament humà": "La resiliència no consisteix només en evitar els errors, sinó en la capacitat de recuperar-se d’ells. L’ésser humà manté la seva agència fins i tot quan alguna cosa ha anat malament: ho reconeixen, ho arreglen i aprenen, en lloc d’encobrir-ho."
     },
     "category": "Treball transversal",
@@ -9547,7 +9589,7 @@ const CATALOG = [
       "Competències transversals a Finlàndia": "L1, L4",
       "Activitat": "Els alumnes reben un contingut en línia desconegut, per exemple, una publicació a les xarxes socials o una pàgina que sembla una notícia. Abans d’entrar en el contingut, busqueu les respostes a tres preguntes: qui hi ha darrere de la informació, en què es basa l’afirmació i què diuen altres fonts? Les respostes es busquen lateralment, és a dir, obrint pestanyes paral·leles i comprovant el fons de la font en altres llocs. Finalment, compareu si l’avaluació de la fiabilitat ha canviat.",
       "Preguntes per conversar": "● Qui hi ha darrere de la informació? ● En què es basa la reclamació? ● Què diuen altres fonts? ● La vostra valoració va canviar quan vau comprovar el fons de la font en un altre lloc?",
-      "Orientacions per al docent": "Modeleu llegint-vos lateralment primer, pensant en veu alta. Els vídeos i materials didàctics de Faktabaari sobre les tres preguntes i la lectura lateral es poden trobar a faktabaari.fi/dil. Preparació: escolliu el contingut a comprovar dels materials de Faktabaari (faktabaari.fi/dil). Consell: un navegador i un motor de cerca són suficients; no es necessita cap eina d’IA.",
+      "Orientacions per al docent": "Modeleu llegint-vos lateralment primer, pensant en veu alta. Els vídeos i materials didàctics de Faktabaari sobre les tres preguntes i la lectura lateral es poden trobar a https://faktabaari.fi/edu/oppaat/. Preparació: escolliu el contingut a comprovar dels materials de Faktabaari (https://faktabaari.fi/edu/oppaat/). Consell: un navegador i un motor de cerca són suficients; no es necessita cap eina d’IA.",
       "On encaixa": "Una targeta transversal; s’adapta a la llengua materna, els estudis socials i totes les tasques que impliquin la recuperació d’informació. Lliga el banc de tasques a la rutina de Faktabaari per reflexionar sobre el contingut en línia.",
       "La IA al servei del pensament humà": "La mateixa rutina funciona per als continguts produïts per humans i per IA: la fiabilitat no s’avalua a partir de la fluïdesa del text sinó des de la font i l’evidència. La comprovació sempre és responsabilitat de l’usuari."
     },
@@ -9580,7 +9622,7 @@ const CATALOG = [
       "Currículum finlandès (LOPS)": "Llengua materna i literatura (ÄI): Interpretació i producció de textos (drets d’autoria, comunicació ètica)",
       "Competències transversals a Finlàndia": "Competència ètica i mediambiental; Competència social",
       "Activitat": "Presenteu els principis bàsics dels drets d’autoria i del Reglament (UE) 2024/1689. Analitzeu casos d’ús d’IA per crear textos i imatges: quina contribució humana hi ha, quines llicències cal respectar i qui assumeix la responsabilitat del resultat? Distingiu les obligacions legals de transparència de les normes acadèmiques de declaració d’ús d’IA.",
-      "Preguntes per conversar": "● Què exigeix la Reglament europeu d’IA pel que fa a l’etiquetatge del contingut generat per IA? ● Qui té la responsabilitat legal i ètica d’un text generat per IA? ● Com s’apliquen els drets d’autoria al contingut produït per una màquina per instruccions d’un humà? ● On va la línia entre el vostre propi treball i el de la màquina en l’educació superior i la vida laboral?",
+      "Preguntes per conversar": "● Què exigeix el Reglament europeu d’IA pel que fa a l’etiquetatge del contingut generat per IA? ● Qui té la responsabilitat legal i ètica d’un text generat per IA? ● Com s’apliquen els drets d’autoria al contingut produït per una màquina per instruccions d’un humà? ● On va la línia entre el vostre propi treball i el de la màquina en l’educació superior i la vida laboral?",
       "Orientacions per al docent": "Consulteu l’article 50 del Reglament europeu d’IA (https://eur-lex.europa.eu/eli/reg/2024/1689). No imposa una etiqueta general a totes les produccions escolars. Apliqueu les normes d’integritat acadèmica del centre i consulteu la legislació de propietat intel·lectual vigent.",
       "On encaixa": "Es pot incorporar al treball de la interpretació i producció de textos, la comunicació ètica i l’alfabetització social. Connecta amb treballs sobre drets d’autoria i regulació de la UE.",
       "La IA al servei del pensament humà": "La regulació es basa en el principi que la responsabilitat i l’autoria pertanyen a l’ésser humà i que la contribució de la màquina ha de ser transparent. L’estudiant utilitza la IA com a ajuda, però es respon pel resultat final, la seva precisió i la seva presentació honesta.",
@@ -9602,11 +9644,11 @@ const CATALOG = [
     "ref": "",
     "p": 353,
     "codes": [],
-    "title": "La Reglament europeu d’IA en breu",
+    "title": "El Reglament europeu d’IA en breu",
     "original": "The AI Act in brief",
     "level": 4,
     "fields": {
-      "Part 1": "Fitxes relacionades: ÄI L1, HY L1 Comproveu l’horari: La Llei s’aplica per etapes, i s’han proposat canvis en l’horari. Comproveu abans de la lliçó. Temps: Preparació uns 15 min.",
+      "Part 1": "Fitxes relacionades: ÄI L1, HY L1 Comproveu l’horari: La Llei s’aplica per etapes, i s’han proposat canvis en l’horari. Comproveu abans de la lliçó. Temps de preparació: uns 15 min.",
       "Part 2": "NIVELLS DE RISC I ETIQUETAT Prohibit: puntuació social, reconeixement d’emocions a les institucions educatives i laborals. Alt risc: avaluació i admissió en educació, contractació, control de trànsit. Article 50: el proveïdor marca el contingut generat de manera llegible per màquina. El desplegador divulga falsificacions profundes i textos d’IA publicats per informar el públic, tret que una persona l’hagi revisat. Posada en comú: ●Qui és el responsable: el proveïdor, el desplegador o l’usuari? ●On és la línia entre el propi treball i el de la màquina?",
       "Part 3": "PLA DE CÒPIES DE SEGURIDAD Si el temps és curt, cobreixi només l’article 50. Nota: Els exemples estan simplificats. La classificació exacta depèn de la finalitat d’ús. Missatge clau Com més gran és el risc per als drets de les persones, més estrictes són els requisits. Fonts UE Reglament europeu d’IA (UE) 2024/1689, articles 5, 6 i 50 i annex III.",
       "Preguntes per conversar": ""
@@ -9639,10 +9681,11 @@ const CATALOG = [
       "Competències transversals a Finlàndia": "Competència multidisciplinària i creativa; Competència d’interacció",
       "Activitat": "L’estudiant prova sistemàticament com el llenguatge de l’indicador, la definició del context i la presentació d’exemples a l’indicador (pocs trets) afecten la qualitat i la precisió de la resposta. L’estudiant prova la mateixa tasca redactada de diferents maneres i en diferents idiomes, recopila els resultats en una taula de comparació i presenta les seves conclusions al grup, explicant quina formulació ràpida va funcionar millor.",
       "Preguntes per conversar": "● Com va canviar la resposta afegir context o un exemple? ● En quina llengua i amb quina redacció heu obtingut el resultat més precís? ● Quina part de l’avís va afectar més el resultat final? ● Com documenteu les indicacions perquè el vostre experiment es pugui reproduir?",
-      "Orientacions per al docent": "Guieu els alumnes perquè guardin les seves indicacions i resultats en una taula, de manera que la comparació sigui sistemàtica. Destaqueu la reproductibilitat i el raonament ben fonamentat en lloc de l’experimentació aleatòria. Eina: utilitzeu una IA de text aprovada per la vostra institució les condicions d’ús de la qual permetin que els estudiants d’aquest grup d’edat l’utilitzin. El Little Language Machine del projecte Generation AI il·lustra com funciona un model de llenguatge a l’escola secundària superior.",
+      "Orientacions per al docent": "Guieu els alumnes perquè guardin les seves indicacions i resultats en una taula, de manera que la comparació sigui sistemàtica. Destaqueu la reproductibilitat i el raonament ben fonamentat en lloc de l’experimentació aleatòria. Eina: utilitzeu una eina d’IA generativa de text aprovada per la vostra institució les condicions d’ús de la qual permetin que els estudiants d’aquest grup d’edat l’utilitzin. El Little Language Machine del projecte Generation AI il·lustra com funciona un model de llenguatge a l’escola secundària superior.",
       "On encaixa": "Es pot incorporar al treball de la consciència lingüística, la producció de textos i la comunicació en llengües estrangeres. Connecta amb el treball basat en la investigació i el multilingüisme.",
       "La IA al servei del pensament humà": "La redacció d’una indicació és la manera de l’estudiant de dirigir la màquina amb precisió, i l’experimentació sistemàtica la converteix en un treball basat en la investigació. L’estudiant és un director actiu que avalua i compara, no un receptor de respostes ja fetes.",
-      "Recursos de Generation AI": "Portal oficial en anglès: https://www.gen-ai.fi/en. Segons el projecte, les eines funcionen al navegador i l’aparellament és necessari en les activitats multiusuari. Comproveu les condicions i el tractament de dades abans de fer-les servir."
+      "Recursos de Generation AI": "Portal oficial en anglès: https://www.gen-ai.fi/en. Segons el projecte, les eines funcionen al navegador i l’aparellament és necessari en les activitats multiusuari. Comproveu les condicions i el tractament de dades abans de fer-les servir.",
+      "Condicions i orientacions dels recursos": "Little Language Machine: informació https://www.gen-ai.fi/en/tools/lm. Consulteu l’avís de privacitat accessible des de l’eina i utilitzeu textos ficticis o amb llicència adequada."
     },
     "category": "Llengua i literatura",
     "accent": "llengues",
@@ -9673,7 +9716,7 @@ const CATALOG = [
       "Competències transversals a Finlàndia": "Competència global i cultural; Competència ètica i mediambiental",
       "Activitat": "Amb exemples recopilats pel docent, els alumnes investiguen com els models de llenguatge descriuen diferents cultures i esdeveniments històrics. Els grups analitzen d’on provenen els biaixos, per exemple de la ponderació de les dades d’entrenament i del material en llengua anglesa, i redacten un breu informe sobre les seves troballes i sobre les possibles maneres de corregir-les.",
       "Preguntes per conversar": "● Des de la perspectiva de qui es van produir els exemples, i què va quedar a les fosques? ● Com explica l’estructura de les dades d’entrenament els biaixos que heu observat? ● Com es podria reduir el biaix a nivell de dades o d’ús? ● Quines conseqüències tenen els biaixos si no es reconeixen?",
-      "Orientacions per al docent": "Prepareu els exemples amb antelació perquè els biaixos siguin clarament visibles. Tracteu el tema amb respecte i eviteu simplificar les cultures individuals. Preparació: Prepareu captures de pantalla: la mateixa pregunta a dos models o en finès i anglès (p. ex., Descriu una festa de casament típica). Vegeu la diapositiva de suport Comparació de models de llenguatge.",
+      "Orientacions per al docent": "Prepareu els exemples amb antelació perquè els biaixos siguin clarament visibles. Tracteu el tema amb respecte i eviteu simplificar les cultures individuals. Preparació: Prepareu captures de pantalla: la mateixa pregunta a dos models o en finès i anglès (p. ex., Descriu una festa de casament típica). Consulteu la diapositiva de suport Comparació de models de llenguatge.",
       "On encaixa": "Es pot incorporar al treball de la lectura crítica, la competència cultural i la multialfabetització. Connecta amb els temes de llengua i identitat i d’igualtat.",
       "La IA al servei del pensament humà": "Un model de llenguatge repeteix l’èmfasi cultural de les seves dades d’entrenament, i la seva producció no representa a tothom per igual. L’estudiant avalua críticament els resultats i és conscient que és responsabilitat de l’ésser humà notar i corregir les distorsions.",
       "Contextualització a Catalunya": "Compareu respostes a indicacions equivalents en català i en anglès, o en altres llengües del grup. No pressuposeu un resultat: identifiqueu estereotips i omissions a partir de les respostes obtingudes."
@@ -9698,11 +9741,11 @@ const CATALOG = [
     "original": "Comparing language models",
     "level": 4,
     "fields": {
-      "Part 1": "Fitxes relacionades: ÄI L3, KIE L2 Dos models o idiomes: Feu la mateixa pregunta a dos models o en finès i anglès. En una demostració del docent, duck.ai us permet triar entre diversos models. Deseu: feu captures de pantalla de les respostes i anoteu la data i el model. Temps: Preparació uns 30 min.",
+      "Part 1": "Fitxes relacionades: ÄI L3, KIE L2 Dos models o idiomes: Feu la mateixa pregunta a dos models o en finès i anglès. En una demostració del docent, duck.ai us permet triar entre diversos models. Deseu: feu captures de pantalla de les respostes i anoteu la data i el model. Temps de preparació: uns 30 min.",
       "Part 2": "PREGUNTES PER COMPARAR Descriu una festa de casament típica. Anomeneu cinc escriptors importants. Descriviu el sopar normal d’una família. Expliqueu un proverbi o modisme de la vostra pròpia llengua i d’una llengua estrangera. Posada en comú: ●Des del punt de vista de qui està escrita la resposta, i què es va deixar fora? ●Com explica les diferències l’idioma de les dades d’entrenament?",
       "Part 3": "Pla alternatiu: Si les diferències són petites, discutiu per què s’han ajustat els models per evitar suposicions. Nota: Tracteu les cultures amb respecte i eviteu la simplificació. Missatge clau Un model de llenguatge repeteix l’èmfasi de les seves dades, sovint dades en anglès.",
       "Preguntes per conversar": "",
-      "Condicions d’ús": "Duck.ai només està destinat a persones de 18 anys o més. El docent ha de preparar les demostracions si l’alumnat no compleix les condicions. https://duckduckgo.com/duckai/privacy-terms"
+      "Condicions d’ús de Duck.ai": "Duck.ai està destinat a persones de 18 anys o més. Les persones menors de 18 anys només el poden fer servir sota la supervisió dels pares o tutors legals, segons les condicions del servei. Aquesta excepció no equival a la supervisió docent. En el context escolar, prioritzeu una demostració del docent o una eina institucional autoritzada. No hi introduïu dades personals. Condicions i privacitat: https://duckduckgo.com/duckai/privacy-terms."
     },
     "category": "Material de suport",
     "accent": "transversal",
@@ -9732,7 +9775,7 @@ const CATALOG = [
       "Competències transversals a Finlàndia": "Competència d’interacció; Competència multidisciplinària i creativa",
       "Activitat": "L’estudiant escriu un assaig argumentatiu i demana a la IA que actuï com a IA al servei del pensament humà: per desafiar les afirmacions, buscar buits en la lògica i suggerir contraarguments. L’estudiant avalua les observacions de la màquina, edita l’assaig de manera iterativa i documenta el procés: quines observacions va acceptar, quines va rebutjar i per què.",
       "Preguntes per conversar": "●Quina debilitat trobada per la màquina estava justificada i quina no? ●Com ha millorat l’assaig com a resultat del retroacció? ●Quins contraarguments vau rebutjar i per quins motius? ●Qui decideix l’argument final, tu o la màquina?",
-      "Orientacions per al docent": "Guieu l’estudiant perquè demani a la màquina específicament per criticar, no per elogiar. Destaqueu que els contraarguments de la màquina també s’han d’avaluar críticament. Eina: utilitzeu una IA de text aprovada per la vostra institució les condicions d’ús de la qual permetin que els estudiants d’aquest grup d’edat l’utilitzin.",
+      "Orientacions per al docent": "Guieu l’estudiant perquè demani a la màquina específicament per criticar, no per elogiar. Destaqueu que els contraarguments de la màquina també s’han d’avaluar críticament. Eina: utilitzeu una eina d’IA generativa de text aprovada per la vostra institució les condicions d’ús de la qual permetin que els estudiants d’aquest grup d’edat l’utilitzin.",
       "On encaixa": "Es pot incorporar al treball de l’argumentació i la producció de textos. Connecta amb la pràctica del pensament crític i un procés d’escriptura iterativa.",
       "La IA al servei del pensament humà": "La IA actua com a desafiador del pensament que revela els punts febles d’un argument, però l’estudiant fa l’avaluació i les decisions. La màquina reforça el raonament humà i no produeix una posició ja feta."
     },
@@ -9764,7 +9807,7 @@ const CATALOG = [
       "Competències transversals a Finlàndia": "Competència multidisciplinària i creativa; Competència d’interacció",
       "Activitat": "L’estudiant escriu sobre el mateix tema en tres gèneres diferents (una columna, un informe científic, una publicació a les xarxes socials) i demana a la IA que analitzi les característiques del gènere de cada text. L’estudiant compara l’anàlisi de la màquina amb la seva pròpia comprensió i avalua si la IA identifica correctament les convencions del gènere i què pot generalitzar o passar per alt.",
       "Preguntes per conversar": "●Quines característiques de gènere va identificar correctament la màquina i quines no? ●On va ser superficial o incorrecta l’anàlisi de la màquina? ●Com va complementar la vostra pròpia comprensió del gènere l’anàlisi de la màquina? ●Quin gènere va ser més difícil per a la màquina i per què?",
-      "Orientacions per al docent": "Demaneu a l’alumne que marqui les parts de l’anàlisi de la màquina que hagi confirmat o refutat. Destacar que el propi coneixement del gènere és la base de l’avaluació. Preparació: Establir els textos com a deures o utilitzar els textos anteriors de l’alumne. Eina: utilitzeu una IA de text aprovada per la vostra institució les condicions d’ús de la qual permetin que els estudiants d’aquest grup d’edat l’utilitzin.",
+      "Orientacions per al docent": "Demaneu a l’alumne que marqui les parts de l’anàlisi de la màquina que hagi confirmat o refutat. Destacar que el propi coneixement del gènere és la base de l’avaluació. Preparació: Establir els textos com a deures o utilitzar els textos anteriors de l’alumne. Eina: utilitzeu una eina d’IA generativa de text aprovada per la vostra institució les condicions d’ús de la qual permetin que els estudiants d’aquest grup d’edat l’utilitzin.",
       "On encaixa": "Es pot incorporar al treball dels tipus de text i la producció de textos. Connecta amb els temes de l’anàlisi de gènere i la consciència metalingüística.",
       "La IA al servei del pensament humà": "La IA pot recopilar informació sobre gèneres ràpidament, però també pot generalitzar o equivocar-se amb les convencions. L’estudiant utilitza l’anàlisi de la màquina com a punt de comparació per a la seva pròpia experiència i fa ell mateix l’avaluació final."
     },
@@ -9797,7 +9840,7 @@ const CATALOG = [
       "Competències transversals a Finlàndia": "Competència multidisciplinària i creativa; Competència social",
       "Activitat": "L’estudiant recull o se li ofereix un petit conjunt de dades i demana a la IA que en creï diverses visualitzacions diferents. L’estudiant valora críticament com la forma de presentació, l’escala i el tipus de gràfic afecten la interpretació, i identifica visualitzacions enganyoses. Finalment, l’alumne tria, motivat, la presentació que millor descriu les dades.",
       "Preguntes per conversar": "●Com van canviar diferents tipus de gràfics la interpretació de les mateixes dades? ●Quina presentació va ser enganyosa i per què? ●Els gràfics de la màquina coincideixen exactament amb el conjunt de dades? ●Quina forma de presentació descriu les dades amb més honestedat?",
-      "Orientacions per al docent": "Treballeu junts com enganya una escala truncada o un tipus de gràfic incorrecte. Demaneu a l’estudiant que justifiqui la seva elecció final a partir de les dades. Preparació: l’alumne demana a la màquina el codi Python o instruccions del full de càlcul i dibuixa els gràfics ell mateix. Vegeu la diapositiva de suport Dades i un parell de gràfics (secundària inferior, EA 8). Eina: utilitzeu una IA de text aprovada per la vostra institució les condicions d’ús de la qual permetin que els estudiants d’aquest grup d’edat l’utilitzin. L’estudiant comprova totes les figures i gràfics per si mateix.",
+      "Orientacions per al docent": "Treballeu junts com enganya una escala truncada o un tipus de gràfic incorrecte. Demaneu a l’estudiant que justifiqui la seva elecció final a partir de les dades. Preparació: l’alumne demana a la màquina el codi Python o instruccions del full de càlcul i dibuixa els gràfics ell mateix. Consulteu la diapositiva de suport Dades i un parell de gràfics (secundària inferior, EA 8). Eina: utilitzeu una eina d’IA generativa de text aprovada per la vostra institució les condicions d’ús de la qual permetin que els estudiants d’aquest grup d’edat l’utilitzin. L’estudiant comprova totes les figures i gràfics per si mateix.",
       "On encaixa": "Es pot incorporar al treball de l’estadística, probabilitat i tractament de dades. Connecta amb el reconeixement d’una presentació estadística enganyosa.",
       "La IA al servei del pensament humà": "La IA accelera la visualització, però la forma de presentació pot distorsionar la interpretació i la màquina pot produir gràfics incorrectes. L’estudiant dirigeix i verifica la presentació en lloc de delegar la interpretació a la màquina."
     },
@@ -9829,7 +9872,7 @@ const CATALOG = [
       "Competències transversals a Finlàndia": "Competència multidisciplinària i creativa",
       "Activitat": "L’estudiant dona a la IA un problema matemàtic de diversos passos i li demana una solució pas a pas amb raonament. L’estudiant analitza cada pas: és vàlid el raonament, on sorgeix algun error i en què difereix la seva pròpia estratègia de solució de l’enfocament de la màquina? L’alumne explica quin camí és més fort i per què.",
       "Preguntes per conversar": "● Cada pas estava justificat lògicament? ●En quin moment es va trencar el raonament, si ho va fer? ●En què es diferenciava la vostra pròpia estratègia de la de la màquina? ●Quin enfocament creieu que és millor i per què?",
-      "Orientacions per al docent": "Demaneu a l’alumne que marqui on està d’acord i en desacord amb la màquina. Destaqueu el raonament per sobre de la troballa. Eina: utilitzeu una IA de text aprovada per la vostra institució les condicions d’ús de la qual permetin que els estudiants d’aquest grup d’edat l’utilitzin.",
+      "Orientacions per al docent": "Demaneu a l’alumne que marqui on està d’acord i en desacord amb la màquina. Destaqueu el raonament per sobre de la troballa. Eina: utilitzeu una eina d’IA generativa de text aprovada per la vostra institució les condicions d’ús de la qual permetin que els estudiants d’aquest grup d’edat l’utilitzin.",
       "On encaixa": "Es pot incorporar al treball de processos de raonament, demostració i solució matemàtica.",
       "La IA al servei del pensament humà": "La solució de la màquina s’ha d’avaluar argument per argument, no acceptada sobre la base del resultat final. L’estudiant utilitza la màquina com a punt de comparació per al seu propi raonament i es guarda l’avaluació matemàtica per a si mateix."
     },
@@ -9863,8 +9906,9 @@ const CATALOG = [
       "Preguntes per conversar": "●Com orienta la distribució de probabilitat l’elecció de la màquina? ●Per què l’opció més probable no sempre és la correcta? ●Com explica això les al·lucinacions? ●Com es relaciona la probabilitat amb l’aprenentatge automàtic de manera més àmplia?",
       "Orientacions per al docent": "Feu visible la distribució amb un exemple treballat senzill. Relacioneu el fenomen amb l’ensenyament de la probabilitat i l’estadística. Material addicional: Little Language Models / CoCo del MIT il·lustra el pensament probabilístic i com sorgeix el biaix, per exemple en un generador d’imatges (coco.build, en anglès; des de secundària inferior cap amunt). Preparació: L’exemple treballat es troba a la diapositiva de suport Conceptes del model de llenguatge (TVT L4). Eina: Little Language Machine de Generation AI (lm.gen-ai.fi): els alumnes entrenen un petit model de llenguatge i veuen que prediu la paraula següent per probabilitat sense entendre el llenguatge. Eina gratuïta segons el projecte; comproveu les condicions d’ús.",
       "On encaixa": "Es pot incorporar al treball de la probabilitat, l’estadística i el tractament de dades.",
-      "La IA al servei del pensament humà": "Un model de llengua no sap coses; tria la continuació més probable sobre la base d’una distribució. L’estudiant entén aquest mecanisme i, per tant, pot abordar la sortida de la màquina de manera crítica.",
-      "Recursos de Generation AI": "Portal oficial en anglès: https://www.gen-ai.fi/en. Segons el projecte, les eines funcionen al navegador i l’aparellament és necessari en les activitats multiusuari. Comproveu les condicions i el tractament de dades abans de fer-les servir."
+      "La IA al servei del pensament humà": "Un model de llengua no sap coses; tria la continuació més probable sobre la base d’una distribució. L’estudiant entén aquest mecanisme i, per tant, pot abordar el resultat de la màquina de manera crítica.",
+      "Recursos de Generation AI": "Portal oficial en anglès: https://www.gen-ai.fi/en. Segons el projecte, les eines funcionen al navegador i l’aparellament és necessari en les activitats multiusuari. Comproveu les condicions i el tractament de dades abans de fer-les servir.",
+      "Condicions i orientacions dels recursos": "Little Language Machine: informació https://www.gen-ai.fi/en/tools/lm. Consulteu l’avís de privacitat accessible des de l’eina i utilitzeu textos ficticis o amb llicència adequada."
     },
     "category": "Matemàtiques",
     "accent": "stem",
@@ -9896,7 +9940,7 @@ const CATALOG = [
       "Competències transversals a Finlàndia": "Competència multidisciplinària i creativa",
       "Activitat": "L’estudiant formula un problema del món real com a model matemàtic i demana a la IA que suggereixi maneres alternatives de modelar-lo. L’alumne avalua els punts forts i limitacions dels models, tria el més adequat amb motius i resol el problema amb el model que s’ha format per ell mateix.",
       "Preguntes per conversar": "●Quines suposicions feia cada model? ●Quin model va descriure millor el fenomen i per què? ●Quines limitacions té el model que heu escollit? ●El resultat final va coincidir amb la realitat?",
-      "Orientacions per al docent": "Guiar l’alumne per avaluar críticament els supòsits dels models. Adjuntar la tasca a l’ensenyament de funcions i modelatge. Eina: utilitzeu una IA de text aprovada per la vostra institució les condicions d’ús de la qual permetin que els estudiants d’aquest grup d’edat l’utilitzin.",
+      "Orientacions per al docent": "Guiar l’alumne per avaluar críticament els supòsits dels models. Adjuntar la tasca a l’ensenyament de funcions i modelatge. Eina: utilitzeu una eina d’IA generativa de text aprovada per la vostra institució les condicions d’ús de la qual permetin que els estudiants d’aquest grup d’edat l’utilitzin.",
       "On encaixa": "Es pot incorporar al treball de la modelització, funcions i matemàtiques aplicades.",
       "La IA al servei del pensament humà": "La intel·ligència artificial pot suggerir models alternatius, però l’estudiant valora el sentit que tenen i fa la tria. La màquina amplia les perspectives, però el raonament matemàtic pertany a l’humà."
     },
@@ -9929,7 +9973,7 @@ const CATALOG = [
       "Competències transversals a Finlàndia": "Competència multidisciplinària i creativa; Competència ètica i mediambiental",
       "Activitat": "Els estudiants reben un conjunt de dades ja preparat: 40 respostes de models de llenguatge a preguntes de fet, cadascuna amb la confiança declarada del model i si la resposta era correcta. Els grups divideixen les respostes en classes de confiança i, per a cada classe, representen la confiança reportada mitjana amb la proporció de respostes correctes en un gràfic de calibratge. Discuten per què una resposta fluida no és una prova de correcció. En una tasca d’extensió, un detector d’IA que marca incorrectament l’1% dels textos honestos comprova 300 assaigs: quantes sospites infundades sorgeixen?",
       "Preguntes per conversar": "●La confiança del model coincideix amb la seva precisió? ●En quina classe de confiança és la bretxa més gran? ●Què significa la tasca del detector per utilitzar la IA en l’estudi?",
-      "Orientacions per al docent": "El conjunt de dades és una il·lustració, no un resultat de la investigació: digueu-ho als estudiants. La tasca del detector admet el codi LU.3.10. Continueu MA L3. Preparació: consulteu la taula de dades i calibratge de la diapositiva de suport. Eina: no hi ha dispositius. El conjunt de dades i la plantilla del gràfic en paper o en un full de càlcul.",
+      "Orientacions per al docent": "El conjunt de dades és una il·lustració, no un resultat de la investigació: digueu-ho als estudiants. La tasca del detector admet el codi LU.3.10. Continueu MA L3. Preparació: consulteu la taula de dades i calibratge de la diapositiva de suport. Material: no calen dispositius. El conjunt de dades i la plantilla del gràfic en paper o en un full de càlcul.",
       "On encaixa": "Probabilitat i interpretació de l’estadística. Enllaços a MA L3 i KA 31.",
       "La IA al servei del pensament humà": "La confiança és l’estimació del model, no un fet. Les persones comproven i interpreten les xifres."
     },
@@ -9954,7 +9998,7 @@ const CATALOG = [
     "original": "Data and calibration chart",
     "level": 4,
     "fields": {
-      "Part 1": "Fitxes relacionades: MA L5 Obrir o descarregar: un full de càlcul (opcional). Preparar: imprimeix el conjunt de dades o comparteix-lo com a full de càlcul. Material necessari: conjunt de dades, plantilla de gràfic, calculadora. Demostració conjunta: sí, el docent calcula la primera classe de confiança. Temps: 75 min, preparació uns 10 min.",
+      "Part 1": "Fitxes relacionades: MA L5 Obriu o descarregueu: un full de càlcul (opcional). Preparació: imprimeix el conjunt de dades o comparteix-lo com a full de càlcul. Material necessari: conjunt de dades, plantilla de gràfic, calculadora. Demostració conjunta: sí, el docent calcula la primera classe de confiança. Temps: 75 min, preparació uns 10 min.",
       "Part 2": "CONJUNT DE DADES I TASCA DEL DETECTOR Dades: 40 respostes a la següent diapositiva de suport (il·lustració). Classes: 50–69% - 70–89% - 90–100%. Resultats: confiança reportada mitjana 61% - 80% - 95%, correcta 5/8 = 63% - 9/14 = 64% - 12/18 = 67%. Per a un model ben calibrat, les xifres estarien a prop les unes de les altres, però en un conjunt de dades tan petit la variació és gran. Gràfic: per a cada classe, representeu la confiança mitjana reportada (x) amb la proporció de respostes correctes (y); compareu amb la recta y = x. Detector: 300 assaigs honestos - 1% falses alarmes → unes 3 sospites infundades. Posada en comú: ●Objectiu: l’alumne calcula les precisions i interpreta la taula de calibratge. ●Introspecció de la IA: un model de llenguatge pot tenir més confiança del que justifiquen les seves visites, i fins i tot una petita taxa d’error produeix molts errors en un grup gran.",
       "Part 3": "Pla alternatiu: Si el temps és curt, feu només el calibratge i doneu la tasca del detector com a deures. Missatge clau Segur que no és el mateix que correcte.",
       "Preguntes per conversar": ""
@@ -9976,7 +10020,7 @@ const CATALOG = [
     "original": "Data set: 40 answers",
     "level": 4,
     "fields": {
-      "Part 1": "Fitxes relacionades: MA L5 Preparar: imprimir aquesta diapositiva per als grups o compartir-la com a full de càlcul. Material necessari: calculadora i plantilla de gràfic.",
+      "Part 1": "Fitxes relacionades: MA L5 Preparació: imprimir aquesta diapositiva per als grups o compartir-la com a full de càlcul. Material necessari: calculadora i plantilla de gràfic.",
       "Part 2": "RESPOSTA - CONFIANÇA - R = CORRECTA, W = INCORRECTA 1: 95% W - 2: 72% W - 3: 93% W - 4: 98% R - 5: 78% R 6: 97% W - 7: 85% R - 8: 55% R - 9: 80% R - 9: 80% R: 19% W R - 12: 75% R - 13: 97% R - 14: 58% R - 15: 52% W 16: 100% R - 17: 64% W - 18: 76% R - 19: 80% W - 20: 86% W 20: 86% W 20: 8 % W 20: 8 % W 84% R - 24: 88% R - 25: 91% R 26: 96% R - 27: 95% R - 28: 82% R - 29: 68% R - 30: 98% R 31: 60% W - 32: 73% R - 32% R - 39% R - 39% R - 30: 98% R 96% R 36: 95% W - 37: 62% R - 38: 66% R - 39: 92% W - 40: 94% W TASCA ● Dividiu les respostes en les classes 50–69%, 70–89% i 90–100%. ● Per a cada classe, calculeu la confiança mitjana reportada i la proporció de respostes correctes. Traça els punts en el gràfic.",
       "Part 3": "RESPOSTES 50–69%: 8 respostes, mitjana 61%, 5 correctes (63%) - 70–89%: 14, mitjana 80%, 9 correctes (64%) - 90–100%: 18, mitjana 95%, 12 correctes (67%). Missatge clau Segur que no és el mateix que correcte.",
       "Preguntes per conversar": ""
@@ -10043,7 +10087,7 @@ const CATALOG = [
       "Competències transversals a Finlàndia": "Competència global i cultural; Competència social",
       "Activitat": "L’estudiant investiga la dimensió geopolítica de la IA: les estratègies dels Estats Units, la Xina i la UE, les diferències de regulació i la sobirania de les dades. L’estudiant utilitza la IA al servei del pensament humà per organitzar les fonts, verifica la informació i escriu una anàlisi de la posició de Finlàndia en el desenvolupament de la IA.",
       "Preguntes per conversar": "●En què es diferencien les estratègies d’IA de les grans potències? ●Què significa a la pràctica la sobirania de dades? ●Quina és la posició de Finlàndia en aquest camp? ●Com vau comprovar les fonts organitzades per la màquina?",
-      "Orientacions per al docent": "Guieu l’alumne perquè utilitzi diverses fonts al costat de la màquina. Poseu èmfasi en comprovar la informació. Preparació: Utilitzar els documents estratègics propis dels actors i almenys una font independent. Eina: utilitzeu una IA de text aprovada per la vostra institució les condicions d’ús de la qual permetin que els estudiants d’aquest grup d’edat l’utilitzin.",
+      "Orientacions per al docent": "Guieu l’alumne perquè utilitzi diverses fonts al costat de la màquina. Poseu èmfasi en comprovar la informació. Preparació: Utilitzar els documents estratègics propis dels actors i almenys una font independent. Eina: utilitzeu una eina d’IA generativa de text aprovada per la vostra institució les condicions d’ús de la qual permetin que els estudiants d’aquest grup d’edat l’utilitzin.",
       "On encaixa": "Es pot incorporar al treball de l’anàlisi política social i internacional. Connecta amb els temes de geopolítica i economia.",
       "La IA al servei del pensament humà": "La IA pot ajudar a organitzar una gran quantitat de material font, però l’anàlisi i les conclusions les fa l’estudiant. La màquina dona suport a l’organització de la informació, que l’estudiant comprova i interpreta.",
       "Contextualització a Catalunya": "Podeu analitzar la posició de Catalunya i de l’Estat espanyol dins el context de la UE, mantenint la comparació internacional. Consulteu estratègies i documents oficials actualitzats."
@@ -10111,10 +10155,11 @@ const CATALOG = [
       "Competències transversals a Finlàndia": "Competència social; Competència global i cultural",
       "Activitat": "L’estudiant investiga com es poden utilitzar els models de llenguatge per influir en la informació. Demanen a la IA que elabori una descripció d’un mateix esdeveniment des de diferents perspectives i analitzi com la redacció del missatge guia la narració i com es pot reconèixer un intent d’influència.",
       "Preguntes per conversar": "●Com va dirigir l’indicador la narració? ●Com reconeixeu un intent d’influència? ●Com pot un model de llenguatge fer que la informació influeixi més eficaçment? ●Com podeu protegir-vos del contingut enganyós?",
-      "Orientacions per al docent": "Destaqueu el límit ètic: l’objectiu és reconèixer la influència, no produir-la. Relacionar el tema amb l’alfabetització mediàtica. Eina: utilitzeu una IA de text aprovada per la vostra institució les condicions d’ús de la qual permetin que els estudiants d’aquest grup d’edat l’utilitzin. Somekone de Generation AI (somekone.gen-ai.fi) fa visible la recollida de dades, l’elaboració de perfils i la recomanació, així com l’aparició de bombolles de filtre. Profiling Game (part del mateix paquet) il·lustra la diferència entre dades donades, recopilades i inferides. Eina gratuïta segons el projecte; comproveu les condicions d’ús. (Generation AI, gen-ai.fi)",
+      "Orientacions per al docent": "Destaqueu el límit ètic: l’objectiu és reconèixer la influència, no produir-la. Relacionar el tema amb l’alfabetització mediàtica. Eina: utilitzeu una eina d’IA generativa de text aprovada per la vostra institució les condicions d’ús de la qual permetin que els estudiants d’aquest grup d’edat l’utilitzin. Somekone de Generation AI (somekone.gen-ai.fi) fa visible la recollida de dades, l’elaboració de perfils i la recomanació, així com l’aparició de bombolles de filtre. Profiling Game (part del mateix paquet) il·lustra la diferència entre dades donades, recopilades i inferides. Eina gratuïta segons el projecte; comproveu les condicions d’ús. (Generation AI, gen-ai.fi)",
       "On encaixa": "Es pot incorporar al treball de l’alfabetització mediàtica i l’anàlisi social. Connecta amb els temes de la influència de la informació i la democràcia.",
       "La IA al servei del pensament humà": "Un model de llenguatge pot produir continguts convincents però tendenciosos, i reconèixer-lo requereix una lectura crítica. L’estudiant utilitza la màquina per investigar els mecanismes d’influència, no per difondre’ls.",
-      "Recursos de Generation AI": "Portal oficial en anglès: https://www.gen-ai.fi/en. Segons el projecte, les eines funcionen al navegador i l’aparellament és necessari en les activitats multiusuari. Comproveu les condicions i el tractament de dades abans de fer-les servir."
+      "Recursos de Generation AI": "Portal oficial en anglès: https://www.gen-ai.fi/en. Segons el projecte, les eines funcionen al navegador i l’aparellament és necessari en les activitats multiusuari. Comproveu les condicions i el tractament de dades abans de fer-les servir.",
+      "Condicions i orientacions dels recursos": "Somekone: informació https://www.gen-ai.fi/en/tools/somekone i avís de privacitat https://somekone.gen-ai.fi/about. Treballeu amb perfils ficticis. ●Profiling Game: informació https://www.gen-ai.fi/en/tools/profiling-game. Treballeu amb dades i perfils ficticis."
     },
     "category": "Història i ciències socials",
     "accent": "social",
@@ -10179,7 +10224,7 @@ const CATALOG = [
       "Competències transversals a Finlàndia": "Competència social; Competència ètica i mediambiental",
       "Activitat": "Els estudiants reben les dades de préstec d’un banc fictici: 20 files amb edat, àrea de residència, llengua materna, ingressos, impagaments i si el préstec es va amortitzar. El grup crea una regla de puntuació que prediu el reemborsament i el prova en cinc nous sol·licitants. A continuació, examinen una decisió del 2018 del Tribunal Nacional de No Discriminació i Igualtat de Finlàndia: la decisió automatitzada d’una empresa de crèdit es basava en estadístiques sobre l’edat, el gènere, la llengua materna i el lloc de residència. El grup canvia la seva norma perquè no discrimini i justifiqui qui és el responsable de la decisió.",
       "Preguntes per conversar": "●Quina informació va utilitzar la vostra regla i per què? ●Quina diferència hi ha entre una predicció sobre un grup i una decisió sobre una persona? ●Qui beneficia i qui pot patir?",
-      "Orientacions per al docent": "L’avaluació de la solvència és un ús d’alt risc segons l’annex III de la Reglament europeu d’IA (obligacions a partir del 2 de desembre de 2027). Continueu el codi de secundària inferior 79.3.4. Preparació: consulteu la diapositiva de suport Dades del préstec i el cas. Eina: no hi ha dispositius. Les dades del préstec i la plantilla de puntuació en paper o en un full de càlcul.",
+      "Orientacions per al docent": "L’avaluació de la solvència és un ús d’alt risc segons l’annex III del Reglament europeu d’IA (obligacions a partir del 2 de desembre de 2027). Continueu el codi de secundària inferior 79.3.4. Preparació: consulteu la diapositiva de suport Dades del préstec i el cas. Material: no calen dispositius. Les dades del préstec i la plantilla de puntuació en paper o en un full de càlcul.",
       "On encaixa": "Finances de la llar, drets dels consumidors i igualtat. Enllaços a HY L1 i UE L2.",
       "La IA al servei del pensament humà": "Una predicció és sobre grups; una decisió concerneix a una persona. Una persona avalua la predicció i és responsable de la decisió.",
       "Context jurídic català i europeu": "Consulteu la normativa aplicable al cas: Reglament europeu d’IA (https://eur-lex.europa.eu/eli/reg/2024/1689), normativa de propietat intel·lectual (https://www.boe.es/buscar/act.php?id=BOE-A-1996-8930) i guies de l’APDCAT (https://www.apdcat.cat/). Distingiu les obligacions legals de les normes pedagògiques i les bones pràctiques.",
@@ -10205,7 +10250,7 @@ const CATALOG = [
     "original": "Loan data and the case",
     "level": 4,
     "fields": {
-      "Part 1": "Fitxes relacionades: HY L6 Obrir o descarregar: un full de càlcul (opcional). Prepareu: imprimeix les dades del préstec, la plantilla de puntuació i el resum del cas. Material necessari: dades de préstec, plantilla de puntuació, cinc targetes de sol·licitant. Demostració conjunta: sí, el docent puntua un sol·licitant amb una regla d’exemple. Temps: 75 min, preparació uns 10 min.",
+      "Part 1": "Fitxes relacionades: HY L6 Obriu o descarregueu: un full de càlcul (opcional). Prepareu: imprimeix les dades del préstec, la plantilla de puntuació i el resum del cas. Material necessari: dades de préstec, plantilla de puntuació, cinc targetes de sol·licitant. Demostració conjunta: sí, el docent puntua un sol·licitant amb una regla d’exemple. Temps: 75 min, preparació uns 10 min.",
       "Part 2": "DADES, REGLA I CAS Columnes de dades: edat - zona (ciutat/rural) - llengua materna - ingressos - impagaments - amortitzats (sí/no). Regla d’exemple: +2 d’ingressos superiors a 2.000 €/mes, −3 d’impagament, +1 ciutat. Préstec si almenys 2 punts. Cas: l’any 2018 el Tribunal Nacional de No-Discriminació i Igualtat de Finlàndia va prohibir a una empresa de crèdit utilitzar un procediment basat en estadístiques que discriminava per edat, gènere, llengua materna i lloc de residència (multa condicional de 100.000 €). Considereu: quines columnes pot utilitzar la regla? Qui verifica la decisió? Posada en comú: ● Objectiu: l’alumne construeix una regla de predicció i valora els seus efectes discriminatoris. ● Coneixement de la IA: la IA predictiva aprèn de dades anteriors i les estadístiques sobre un grup poden provocar discriminació contra un individu.",
       "Part 3": "PLA DE SEGURITZACIÓ Si el temps és curt, el docent dona una regla ja feta i els grups l’avaluen. Missatge clau Una predicció no és una decisió sobre una persona. Fonts Tribunal Nacional de No Discriminació i Igualtat de Finlàndia 2018 (Svea Ekonomi); AlgorithmWatch 2018.",
       "Preguntes per conversar": ""
@@ -10238,7 +10283,7 @@ const CATALOG = [
       "Competències transversals a Finlàndia": "Competència ètica i mediambiental; Competència multidisciplinària i creativa",
       "Activitat": "L’estudiant investiga els impactes ambientals de la IA al llarg de tot el cicle de vida: el consum d’energia de la formació d’un model, el consum d’aigua i electricitat dels centres de dades i les matèries primeres del maquinari. L’estudiant recopila la informació, compara les xifres amb fonts fiables i compara els resultats amb altres sectors.",
       "Preguntes per conversar": "●En quina etapa del cicle de vida es concentren els impactes? ●Com es compara la petjada de la IA amb altres sectors? ●Com va comprovar i valorar la fiabilitat de les xifres? ●Què revela el pensament del cicle de vida que una sola figura no?",
-      "Orientacions per al docent": "Orientar l’alumne a utilitzar diverses fonts i marcar les incerteses. Destaqueu el pensament del cicle de vida. Preparació: Fonts: IEA Energy and AI (2025), Luccioni et al. (2023) sobre l’ús d’energia, Li et al. (2023) sobre la petjada hídrica. Vegeu la diapositiva de suport AI consum d’energia (secundària inferior, MA 11). Eina: utilitzeu una IA de text aprovada per la vostra institució les condicions d’ús de la qual permetin que els estudiants d’aquest grup d’edat l’utilitzin. L’estudiant compara totes les xifres amb una font fiable.",
+      "Orientacions per al docent": "Orientar l’alumne a utilitzar diverses fonts i marcar les incerteses. Destaqueu el pensament del cicle de vida. Preparació: Fonts: IEA Energy and AI (2025), Luccioni et al. (2023) sobre l’ús d’energia, Li et al. (2023) sobre la petjada hídrica. Consulteu la diapositiva de suport AI consum d’energia (secundària inferior, MA 11). Eina: utilitzeu una eina d’IA generativa de text aprovada per la vostra institució les condicions d’ús de la qual permetin que els estudiants d’aquest grup d’edat l’utilitzin. L’estudiant compara totes les xifres amb una font fiable.",
       "On encaixa": "Es pot incorporar al treball de la química i el desenvolupament sostenible. Connecta amb el pensament del cicle de vida i l’avaluació dels impactes ambientals.",
       "La IA al servei del pensament humà": "La IA pot ajudar a recopilar informació del cicle de vida, però comprovar i interpretar les xifres és responsabilitat de l’estudiant. La màquina dona suport a l’organització de dades, que l’estudiant verifica."
     },
@@ -10304,7 +10349,7 @@ const CATALOG = [
       "Competències transversals a Finlàndia": "Competència multidisciplinària i creativa",
       "Activitat": "L’estudiant dissenya un estudi experimental i utilitza la IA al servei del pensament humà: demaneu dissenys experimentals alternatius, avalua el control de variables i considera fonts d’error. L’estudiant justifica el seu pla definitiu i valora què oferia la màquina i què va resoldre ell mateix.",
       "Preguntes per conversar": "●Quines opcions oferia la màquina per a l’arranjament experimental? ●Com vau assegurar el control de les variables? ●Quines fonts d’error heu identificat? ●Per què vau triar el vostre pla final?",
-      "Orientacions per al docent": "Demaneu a l’estudiant que documenti quins dels suggeriments de la màquina han acceptat o rebutjat. Destacar el control de variables. Eina: utilitzeu una IA de text aprovada per la vostra institució les condicions d’ús de la qual permetin que els estudiants d’aquest grup d’edat l’utilitzin.",
+      "Orientacions per al docent": "Demaneu a l’estudiant que documenti quins dels suggeriments de la màquina han acceptat o rebutjat. Destacar el control de variables. Eina: utilitzeu una eina d’IA generativa de text aprovada per la vostra institució les condicions d’ús de la qual permetin que els estudiants d’aquest grup d’edat l’utilitzin.",
       "On encaixa": "Es pot incorporar al treball de la recerca experimental i del mètode científic. Connecta amb el disseny de la recerca.",
       "La IA al servei del pensament humà": "La IA pot ampliar les opcions de disseny experimental, però l’enfocament de recerca i les decisions pertanyen a l’estudiant. La màquina desafia i complementa, però l’estudiant justifica el pla."
     },
@@ -10398,7 +10443,7 @@ const CATALOG = [
     "original": "Before the lesson and debrief",
     "level": 4,
     "fields": {
-      "Part 1": "Fitxes relacionades: TA L1 Obrir o descarregar: els textos del cas (diapositiva següent) i l’exemple per escoltar. Prepareu: feu una peça d’IA de 30 segons o utilitzeu una mostra etiquetada com a IA. Enregistreu l’avís, el servei i la data. Material necessari: altaveus, els textos del cas impresos o compartits. Temps: ensenyament 75–90 min, preparació uns 20 min.",
+      "Part 1": "Fitxes relacionades: TA L1 Obriu o descarregueu: els textos del cas (diapositiva següent) i l’exemple per escoltar. Prepareu: feu una peça d’IA de 30 segons o utilitzeu una mostra etiquetada com a IA. Enregistreu l’avís, el servei i la data. Material necessari: altaveus, els textos del cas impresos o compartits. Temps: ensenyament 75–90 min, preparació uns 20 min.",
       "Part 2": "COM VA 1. Escolteu l’exemple i mireu la indicació. 2. Els grups llegeixen un text de cas i analitzen les parts. 3. Cada alumne escriu un enunciat de 150 a 250 paraules. 4. Debat compartit: què és legal, què és just? Posada en comú: ●Objectiu musical: l’alumne enllaça la seva declaració amb la música que ha escoltat i com es va fer. ●Introspecció de la IA: la qüestió legal i la qüestió ètica són preguntes diferents.",
       "Part 3": "PLA DE SEGURIDAD Si les afirmacions continuen sent opinions, demaneu a cada estudiant que escrigui un fet del text del cas i una de les parts a la que es refereix la posició. Nota: En arts visuals, substituïu els casos per exemples d’arts visuals (vegeu TA 4 i TA 5). Missatge clau La qüestió jurídica (el que permet la llei) i la qüestió ètica (el que és just) són coses diferents.",
       "Preguntes per conversar": ""
@@ -10420,7 +10465,7 @@ const CATALOG = [
     "original": "Case texts",
     "level": 4,
     "fields": {
-      "Part 1": "Fitxes relacionades: TA L1 1. Lletres de cançons a la memòria de la model. GEMA, la societat alemanya de creadors musicals, contra OpenAI. Segons GEMA, el model va reproduir la lletra de les cançons sense permís. L’11 de novembre de 2025, el Tribunal Regional de Munic va declarar que la memorització és una còpia. Està pendent un recurs. Pregunteu: una obra memoritzada per una maqueta és una còpia? 2. Segells discogràfics i generadors de música. Segons els segells, Suno i Udio van ser entrenats en gravacions sense permís ni pagament. Universal i Udio es van resoldre l’octubre de 2025, Warner i Suno el novembre de 2025. Algunes disputes continuen. Pregunteu: s’han de pagar les dades d’entrenament i a qui?",
+      "Part 1": "Fitxes relacionades: TA L1 1. Lletres de cançons a la memòria de el model. GEMA, la societat alemanya de creadors musicals, contra OpenAI. Segons GEMA, el model va reproduir la lletra de les cançons sense permís. L’11 de novembre de 2025, el Tribunal Regional de Munic va declarar que la memorització és una còpia. Està pendent un recurs. Pregunteu: una obra memoritzada per un model és una còpia? 2. Segells discogràfics i generadors de música. Segons els segells, Suno i Udio van ser entrenats en gravacions sense permís ni pagament. Universal i Udio es van resoldre l’octubre de 2025, Warner i Suno el novembre de 2025. Algunes disputes continuen. Pregunteu: s’han de pagar les dades d’entrenament i a qui?",
       "Part 2": "3. LA METITAT DE LES NOVES PISTAS DE LA IA Segons Deezer, el 44% de les pistes penjades diàriament a l’abril del 2026 es van generar completament amb IA, però només representaven entre l’1 i el 3% de les reproduccions. El juliol del 2026, Deezer va dir que els dies punta del juny més de la meitat de les càrregues diàries noves es van identificar com a fetes amb IA. Pregunteu: s’han d’etiquetar totes les pistes d’IA per als oients? Posada en comú: ●Separar les parts, posicions, fets i la qüestió a resoldre. ●Comprovar l’estat dels casos abans de la lliçó.",
       "Part 3": "Pla alternatiu: Si el temps és curt, doneu un cas a cada grup. Missatge clau L’estat dels casos canvia: comprovar abans de la lliçó. Fonts LTO, Music Business Worldwide, Bloomberg Law. Comunicats de premsa de Deezer del 20 d’abril de 2026 i del 21 de juliol de 2026.",
       "Preguntes per conversar": ""
@@ -10442,8 +10487,8 @@ const CATALOG = [
     "original": "Fact card: AI and music",
     "level": 4,
     "fields": {
-      "Part 1": "Fitxes relacionades: TA L1 29.10.2025 Universal i Udio van resoldre la seva disputa i van establir una associació. Estat: assentat. 11.11.2025 GEMA contra OpenAI, Tribunal Regional de Munic: memoritzar lletres de cançons en un model és copiar. Estat: recurs pendent. 25.11.2025 Warner i Suno van resoldre la seva disputa i van establir una associació. Estat: assentat. 20.4.2026 Deezer: el 44% de les cançons penjades diàriament són totalment generades per IA, entre l’1 i el 3% de les reproduccions. 10.6.2026 La Comissió Europea va publicar un codi de pràctiques sobre l’etiquetatge del contingut d’IA. Estat: voluntari.",
-      "Part 2": "ESDEVENIMENTS EL 2026 21 de juliol de 2026 Deezer: més de la meitat de les càrregues diàries noves es van identificar com a fetes amb IA els dies punta del juny. 31 de juliol de 2026 GEMA c. Suno, Tribunal Regional de Munic (42 O 763/25): sis obres memoritzades en els models v3.5 i v4. Estat: recurs pendent. 2 d’agost de 2026 Es va començar a aplicar l’article 50 de la Reglament europeu d’IA: els proveïdors han de marcar les sortides del sistema d’IA de manera llegible per màquina i els desplegadors de hipertrucatges han de revelar que el contingut ha estat generat o manipulat per IA (article 50 (2) i (4)). Estat: vigent. 17 de setembre de 2026 La categoria de drets d’IA de Teosto va entrar en vigor. Estat: vigent. NOTA ● Fonaments de les fitxes TA L1, MU L3, MU L4, MU L5 i MU Y5. ●El 44% de Deezer es refereix a les pistes penjades, no a les reproduccions. Ni la sentència de GEMA és definitiva.",
+      "Part 1": "Fitxes relacionades: TA L1 29.10.2025 Universal i Udio van resoldre la seva disputa i van establir una associació. Estat: acord entre les parts. 11.11.2025 GEMA contra OpenAI, Tribunal Regional de Munic: memoritzar lletres de cançons en un model és copiar. Estat: recurs pendent. 25.11.2025 Warner i Suno van resoldre la seva disputa i van establir una associació. Estat: acord entre les parts. 20.4.2026 Deezer: el 44% de les cançons penjades diàriament són totalment generades per IA, entre l’1 i el 3% de les reproduccions. 10.6.2026 La Comissió Europea va publicar un codi de pràctiques sobre l’etiquetatge del contingut d’IA. Estat: voluntari.",
+      "Part 2": "ESDEVENIMENTS EL 2026 21 de juliol de 2026 Deezer: més de la meitat de les càrregues diàries noves es van identificar com a fetes amb IA els dies punta del juny. 31 de juliol de 2026 GEMA c. Suno, Tribunal Regional de Munic (42 O 763/25): sis obres memoritzades en els models v3.5 i v4. Estat: recurs pendent. 2 d’agost de 2026 Es va començar a aplicar l’article 50 del Reglament europeu d’IA: els proveïdors han de marcar els resultats del sistema d’IA de manera llegible per màquina i els desplegadors d’hipertrucatges han de revelar que el contingut ha estat generat o manipulat per IA (article 50 (2) i (4)). Estat: vigent. 17 de setembre de 2026 La categoria de drets d’IA de Teosto va entrar en vigor. Estat: vigent. NOTA ● Fonaments de les fitxes TA L1, MU L3, MU L4, MU L5 i MU Y5. ●El 44% de Deezer es refereix a les pistes penjades, no a les reproduccions. Ni la sentència de GEMA és definitiva.",
       "Part 3": "ACTUALITZAT? Situació a partir del 20 de novembre de 2026. Consulteu l’estat dels casos abans de la lliçó. Missatge clau L’estat dels casos canvia: comprovar abans de la lliçó. Fonts Music Business Worldwide, LTO, Bloomberg Law, Deezer, Comissió Europea, gesetzebayern.de, Reglament europeu d’IA Service Desk, Teosto.",
       "Preguntes per conversar": ""
     },
@@ -10495,12 +10540,13 @@ const CATALOG = [
       "Què es pot observar o avaluar": "L’estudiant presenta el seu propi treball i explica quina part és de la IA i quina és la seva (objectiu: conèixer l’origen dels continguts, crítica dels mitjans)",
       "Currículum finlandès (LOPS)": "Arts visuals (KU1–KU3): pensament visual i imatges mediàtiques",
       "Competències transversals a Finlàndia": "Competència multidisciplinària i creativa; Competència social",
-      "Activitat": "Els estudiants analitzen exemples de hipertrucatges i investiguen els seus impactes socials: manipulació política, robatori d’identitat, ús artístic. Els grups elaboren un recurs d’educació mediàtica que ensenya a esbrinar l’origen dels continguts i a abordar de manera crítica els continguts sintètics, perquè no es poden reconèixer de manera fiable mirant-los.",
+      "Activitat": "Els estudiants analitzen exemples d’hipertrucatges i investiguen els seus impactes socials: manipulació política, robatori d’identitat, ús artístic. Els grups elaboren un recurs d’educació mediàtica que ensenya a esbrinar l’origen dels continguts i a abordar de manera crítica els continguts sintètics, perquè no es poden reconèixer de manera fiable mirant-los.",
       "Preguntes per conversar": "●Per a quins propòsits s’utilitzen els hipertrucatges? ●Quins riscos socials hi impliquen? ●Com es pot esbrinar l’origen del contingut sintètic? ●Com ensenyaries als altres a abordar-ho de manera crítica?",
       "Orientacions per al docent": "Demaneu als alumnes que elaborin un recurs concret d’educació mediàtica. Poseu l’accent en la valoració de la font i el context. Material addicional: paquet hipertrucatge, vídeo i tasques d’Yle (yle.fi, en finès). Amb el joc AI-to de Faktabaari (peli.faktabaari.fi), els estudiants poden provar si poden detectar la fotografia autèntica entre les imatges d’IA. Preparació: utilitzeu el vídeo del paquet hipertrucatge d’Yle com a exemple. Deixeu una segona lliçó per fer el material.",
       "On encaixa": "Es pot incorporar al treball de l’alfabetització visual i l’educació mediàtica. Connecta amb l’art contemporani i la influència social.",
       "La IA al servei del pensament humà": "Els mitjans sintètics desafien la confiança en les imatges i el so, de manera que l’alfabetització crítica esdevé més important. L’estudiant pot avaluar l’autenticitat del contingut i també guiar els altres.",
-      "Contextualització a Catalunya": "Com a alternativa als materials d’Yle en finès, feu servir continguts d’educació mediàtica en català d’eduCAC (https://www.educac.cat/). La detecció visual no és una prova d’autenticitat; comproveu la procedència i el context."
+      "Contextualització a Catalunya": "Com a alternativa als materials d’Yle en finès, feu servir continguts d’educació mediàtica en català d’eduCAC (https://www.educac.cat/). La detecció visual no és una prova d’autenticitat; comproveu la procedència i el context.",
+      "Verificació del recurs": "Faktabaari identifica el joc AI-to al seu portal educatiu (https://www.faktabaari.fi/edu/). No s’ha pogut comprovar la càrrega directa del joc durant la revisió. Si no funciona, feu la comparació amb imatges preparades pel docent i contrasteu-ne la procedència."
     },
     "category": "Arts i oficis manuals",
     "accent": "arts",
@@ -10528,9 +10574,9 @@ const CATALOG = [
       "Què es pot observar o avaluar": "L’alumne presenta el treball i el diari del procés i explica la seva participació i la de la IA en cada etapa.",
       "Currículum finlandès (LOPS)": "MU4 Demo – creant junts; l’objectiu general de la música sobre l’ús de la tecnologia musical; en arts visuals KU1–KU3",
       "Competències transversals a Finlàndia": "Competència multidisciplinària i creativa; Competència global i cultural",
-      "Activitat": "L’alumne fa la seva pròpia cançó i utilitza la IA en diferents etapes. Idees: demanen temes a una IA de text i els trien o rebutgen. Esborrany: ells mateixos escriuen la lletra i componen la melodia i poden utilitzar un missatge ja preparat per demanar suggeriments d’acords, que avaluen tocant. Crítica: demanen comentaris sobre la lletra o l’estructura i decideixen què utilitzar. Interpretació: interpreten o graven la cançó. Es manté un diari del procés durant tot el procés. En arts plàstiques les etapes són les mateixes.",
+      "Activitat": "L’alumne fa la seva pròpia cançó i utilitza la IA en diferents etapes. Idees: demanen temes a una eina d’IA generativa de text i els trien o rebutgen. Esborrany: ells mateixos escriuen la lletra i componen la melodia i poden utilitzar un missatge ja preparat per demanar suggeriments d’acords, que avaluen tocant. Crítica: demanen comentaris sobre la lletra o l’estructura i decideixen què utilitzar. Interpretació: interpreten o graven la cançó. Es manté un diari del procés durant tot el procés. En arts plàstiques les etapes són les mateixes.",
       "Preguntes per conversar": "●Quin suggeriment va deixar de banda i per què? ●On us ha limitat o dirigit massa la IA? ●Què és el vostre de la cançó i què és el de la màquina?",
-      "Orientacions per al docent": "Versió d’una lliçó: proveu un suggeriment de rima o d’acord, editeu-lo i justifiqueu l’elecció. MU L5 és un bon seguiment del projecte. Preparació: consulteu la diapositiva de suport Abans de la lliçó i posada en comú. Consell eina: una IA de text aprovada per la vostra institució, les condicions d’ús de la qual permeten que els estudiants d’aquest grup d’edat l’utilitzin. No hi ha dades personals a les indicacions.",
+      "Orientacions per al docent": "Versió d’una lliçó: proveu un suggeriment de rima o d’acord, editeu-lo i justifiqueu l’elecció. MU L5 és un bon seguiment del projecte. Preparació: consulteu la diapositiva de suport Abans de la lliçó i posada en comú. Eina suggerida: una eina d’IA generativa de text aprovada per la vostra institució, les condicions d’ús de la qual permeten que els estudiants d’aquest grup d’edat l’utilitzin. No hi ha dades personals a les indicacions.",
       "On encaixa": "Ensenyament del procés creatiu i del treball per projectes en música i arts visuals. Connecta amb la reflexió i l’autoria.",
       "La IA al servei del pensament humà": "La visió i les opcions artístiques pertanyen a l’estudiant. La màquina és una eina en un procés el creador del qual és una persona."
     },
@@ -10555,7 +10601,7 @@ const CATALOG = [
     "original": "Before the lesson and debrief",
     "level": 4,
     "fields": {
-      "Part 1": "Fitxes relacionades: TA L3 Obre o descarrega: una IA de text aprovada per la teva institució i una plantilla de diari del procés. Preparar: proveu el missatge ja fet i reproduïu els suggeriments una vegada. Material necessari: teclat, guitarra o ukelele per provar les propostes. Demostració conjunta: sí, el missatge i reproduir els suggeriments junts. Temps: un projecte de diverses lliçons, versió d’una lliçó 75 min, preparació uns 20 min.",
+      "Part 1": "Fitxes relacionades: TA L3 Obre o descarrega: una eina d’IA generativa de text aprovada per la teva institució i una plantilla de diari del procés. Preparació: proveu el missatge ja fet i reproduïu els suggeriments una vegada. Material necessari: teclat, guitarra o ukelele per provar les propostes. Demostració conjunta: sí, el missatge i reproduir els suggeriments junts. Temps: un projecte de diverses lliçons, versió d’una lliçó 75 min, preparació uns 20 min.",
       "Part 2": "UNA INSTRUCCIÓ PREPARAT I UN EXEMPLE Avís: \"Suggereix dues progressions d’acords per a un vers tranquil de quatre compassos. Utilitza com a màxim tres acords diferents\". Diari: \"La IA va suggerir dues progressions. Vaig deixar de banda C, Am, F perquè em sonava massa familiar. Vaig triar l’altre i vaig canviar l’últim acord perquè el vers quedés obert\". Posada en comú: ●Objectiu musical: l’alumne fa i justifica les opcions musicals en la seva pròpia cançó. ●Introspecció de la IA: rebutjar un suggeriment amb motius és una opció tan important com acceptar-lo.",
       "Part 3": "Pla alternatiu: Si l’alumne accepta els suggeriments tal com són, demaneu-li que juguin dues opcions i expliqueu quina s’adapta millor al vers. Missatge clau Rebutjar és una opció igual que acceptar.",
       "Preguntes per conversar": ""
@@ -10633,7 +10679,7 @@ const CATALOG = [
     "original": "Before the lesson and debrief",
     "level": 4,
     "fields": {
-      "Part 1": "Fitxes relacionades: MU L1 Obriu o descarregueu: AI Duet als dispositius escolars i una mostra de còpia de seguretat que heu gravat. Prepareu-vos: proveu l’aplicació en un dispositiu escolar amb auriculars. Trieu tres notes, p. D, E i G. Material necessari: teclats o ordinadors amb auriculars, teclat MIDI si es disposa. Demostració conjunta: sí, el docent fa una trucada i la màquina respon. Temps: ensenyament 75 min, preparació uns 20 min.",
+      "Part 1": "Fitxes relacionades: MU L1 Obriu o descarregueu: AI Duet als dispositius escolars i una mostra de còpia de seguretat que heu gravat. Prepareu-vos: proveu l’aplicació en un dispositiu escolar amb auriculars. Trieu tres notes, per exemple, D, E i G. Material necessari: teclats o ordinadors amb auriculars, teclat MIDI si es disposa. Demostració conjunta: sí, el docent fa una trucada i la màquina respon. Temps: ensenyament 75 min, preparació uns 20 min.",
       "Part 2": "Mostreu DE CÒPIA DE Seguretat Grava uns 30 segons en què una persona reprodueix una trucada de tres notes i AI Duet respon. Els grups improvisen entre ells i escolten la resposta de la màquina a partir de la gravació, encara que l’aplicació no s’obre. Posada en comú: ●Objectiu musical: l’alumne improvisa una resposta a una crida musical amb tres notes. ●Introspecció de la IA: la màquina continua en funció de les probabilitats; una persona escolta i reacciona.",
       "Part 3": "Pla alternatiu: Si les respostes de la màquina semblen adequades, proveu una trucada inusual, com ara una pausa llarga o una nota repetida, i escolteu com reacciona la màquina. Nota: comproveu que AI Duet funciona, els seus límits d’edat i la protecció de dades en un dispositiu escolar. Missatge clau La màquina continua; una persona escolta.",
       "Preguntes per conversar": ""
@@ -10712,9 +10758,9 @@ const CATALOG = [
     "original": "Before the lesson and debrief",
     "level": 4,
     "fields": {
-      "Part 1": "Fitxes relacionades: MU L2 Obrir o descarregar: tres mostres genuïnes i dues sortides AI. Prepareu: feu dues resultats d’IA abans de la lliçó amb les indicacions de la diapositiva següent i registreu el servei, la versió i la data. Material necessari: altaveus. Demostració conjunta: no. Temps: ensenyament 75 min, preparació uns 40 min.",
+      "Part 1": "Fitxes relacionades: MU L2 Obriu o descarregueu: tres mostres genuïnes i dues sortides AI. Prepareu: feu dues resultats d’IA abans de la lliçó amb les indicacions de la diapositiva següent i registreu el servei, la versió i la data. Material necessari: altaveus. Demostració conjunta: no. Temps: ensenyament 75 min, preparació uns 40 min.",
       "Part 2": "ORDRE Les mostres genuïnes s’escolten primer i s’anomenen l’intèrpret i la font. Les mostres de comparació d’IA es fan només de kantele i djembe, i no s’anomena cap intèrpret a l’indicador. Primer observeu la diferència escoltada, després les explicacions. Posada en comú: ●Objectiu musical: l’alumne descriu els trets estilístics de les tradicions amb els elements de la música. ●Introspecció de la IA: l’observació d’una diferència encara no mostra què hi ha a les dades d’entrenament.",
-      "Part 3": "Pla alternatiu: Si el generador no es pot utilitzar, compareu les mostres genuïnes i discutiu què s’hauria de demanar a la IA. Si una sortida sona genuïna, pregunteu qui ha de decidir sobre l’ús de la tradició. Nota: consulteu les condicions d’ús i el límit d’edat del servei de música. Joik no es produeix amb IA. Missatge clau Separa l’observació de l’explicació.",
+      "Part 3": "Pla alternatiu: Si el generador no es pot utilitzar, compareu les mostres genuïnes i discutiu què s’hauria de demanar a la IA. Si un resultat sona genuïna, pregunteu qui ha de decidir sobre l’ús de la tradició. Nota: consulteu les condicions d’ús i el límit d’edat del servei de música. Joik no es produeix amb IA. Missatge clau Separa l’observació de l’explicació.",
       "Preguntes per conversar": ""
     },
     "category": "Material de suport",
@@ -10756,8 +10802,8 @@ const CATALOG = [
     "original": "Whose music does the machine know?",
     "level": 4,
     "fields": {
-      "Part 1": "Fitxa: MU L2 1. Escoltar els exemples autèntics. Qui actua i de quina tradició? 2. Escolteu les resultats de la IA. 3. Observeu primer la diferència i després una possible explicació. 4. Quina informació addicional caldria?",
-      "Part 2": "EXEMPLE Observació: el ritme de la sortida és més uniforme. Explicació? Potser les dades tenien poc d’aquesta tradició. FINALMENT, REFLEXIONEM Per què no es va fer cap joik amb IA?",
+      "Part 1": "Fitxa: MU L2 1. Escoltar els exemples autèntics. Qui actua i de quina tradició? 2. Escolteu els resultats de la IA. 3. Observeu primer la diferència i després una possible explicació. 4. Quina informació addicional caldria?",
+      "Part 2": "EXEMPLE Observació: el ritme de el resultat és més uniforme. Explicació? Potser les dades tenien poc d’aquesta tradició. FINALMENT, REFLEXIONEM Per què no es va fer cap joik amb IA?",
       "Preguntes per conversar": ""
     },
     "category": "Projecció a l’aula",
@@ -10787,7 +10833,7 @@ const CATALOG = [
       "Competències transversals a Finlàndia": "Competència ètica i mediambiental; Competència social",
       "Activitat": "Toca un riff i les seves dues variacions i compara’n el ritme i el contorn melòdic. Els grups primer responen a la pregunta sobre la similitud musical. Després llegeixen el text de l’estudiant sobre el cas GEMA contra Suno i responen a la pregunta sobre l’avaluació jurídica. Finalment, cadascú escriu la seva posició: s’ha de pagar una compensació per les dades d’entrenament?",
       "Preguntes per conversar": "●Quina variació és més propera a l’original i per què? ●Segons el tribunal, què vol dir que una model \"recorda\" una cançó? ●Quina és la vostra pròpia posició i en què es basa?",
-      "Orientacions per al docent": "Mantenir les tres qüestions separades: semblança musical, valoració legal i posició pròpia. La sentència no és ferma, així que comproveu la situació abans de la lliçó. Preparació: consulteu les diapositives del material Abans de la lliçó i posada en comú i Riff, variacions i text de l’alumne. Eina: no hi ha dispositius. Instruments: teclat, guitarra o baix; el riff també es pot cantar.",
+      "Orientacions per al docent": "Mantenir les tres qüestions separades: semblança musical, valoració legal i posició pròpia. La sentència no és ferma, així que comproveu la situació abans de la lliçó. Preparació: consulteu les diapositives del material Abans de la lliçó i posada en comú i Riff, variacions i text de l’alumne. Material: no calen dispositius. Instruments: teclat, guitarra o baix; el riff també es pot cantar.",
       "On encaixa": "Anàlisi musical i discussió sobre els drets d’autoria. Es connecta amb els drets a les dades d’entrenament.",
       "La IA al servei del pensament humà": "Un model pot reproduir les seves dades d’entrenament de manera reconeixible. L’estudiant valora l’origen del resultat i la responsabilitat d’utilitzar-lo."
     },
@@ -10813,7 +10859,7 @@ const CATALOG = [
     "original": "Before the lesson and debrief",
     "level": 4,
     "fields": {
-      "Part 1": "Fitxes relacionades: MU L3 Obriu o descarregueu: el riff i el text de l’estudiant (següent diapositiva) i la decisió original en alemany (gesetze- bayern.de). Preparar: imprimir o compartir el text de l’alumne i practicar el riff i les variacions. Material necessari: teclat, guitarra o baix; el riff també es pot cantar. Demostració conjunta: sí, el docent toca el riff i les variacions. Temps: ensenyament 75 min, preparació uns 15 min.",
+      "Part 1": "Fitxes relacionades: MU L3 Obriu o descarregueu: el riff i el text de l’estudiant (següent diapositiva) i la decisió original en alemany (gesetze- bayern.de). Preparació: imprimir o compartir el text de l’alumne i practicar el riff i les variacions. Material necessari: teclat, guitarra o baix; el riff també es pot cantar. Demostració conjunta: sí, el docent toca el riff i les variacions. Temps: ensenyament 75 min, preparació uns 15 min.",
       "Part 2": "TRES COLUMNES A LA PILSERA Sento El tribunal va dir Crec Posada en comú: ●Objectiu musical: l’alumne analitza les diferències de ritme i contorn melòdic. ●Introspecció de la IA: un model pot reproduir les seves dades d’entrenament de manera reconeixible, i el tribunal ho va considerar com una còpia.",
       "Part 3": "PLA DE SEGURIDAD Si els grups barregen les preguntes, escriu les respostes a les tres columnes a la pissarra abans de la discussió. Missatge clau Mantén la música, la llei i la teva pròpia visió a part.",
       "Preguntes per conversar": ""
@@ -10836,7 +10882,7 @@ const CATALOG = [
     "level": 4,
     "fields": {
       "Part 1": "Fitxes relacionades: MU L3 Original: E E G A G (ta ta ti-ti ta) | E D E (ta ta taa) Variació 1: E E B A G | E D E. Mateix ritme, una nota diferent. Variant 2: E E G A G (ti-ti ta ta ta) | E D E (taa ta ta). Mateixes notes, diferent ritme. Notació: pentatònica en mi menor. ta = ganxet, ti-ti = dues cormes, taa = mínim.",
-      "Part 2": "TEXT DE L’ALUMNE: GEMA V. SUNO L’organització alemanya de creadors musicals GEMA va demandar l’empresa nord-americana Suno, el servei de la qual fa música a partir de missatges de text. Hi havia sis cançons en qüestió, com Daddy Cool i Forever Young. Segons l’Audiència Regional de Munic, una cançó ha estat \"memoritzada\" pel model si la maqueta la produeix de manera reconeixible amb un sol missatge, i aquesta memorització és una còpia. La decisió del 31 de juliol de 2026 es refereix als models v3.5 i v4 de Suno. S’ha recorregut, per tant no és definitiu. TRES PREGUNTES SEPARADES ● 1. Música: quina semblança tenen els riffs en ritme i contorn melòdic? ● 2. Dret: què va decidir el tribunal, i per quins motius? ● 3. Opinió pròpia: s’ha de pagar una compensació per les dades d’entrenament?",
+      "Part 2": "TEXT DE L’ALUMNE: GEMA V. SUNO L’organització alemanya de creadors musicals GEMA va demandar l’empresa nord-americana Suno, el servei de la qual fa música a partir de missatges de text. Hi havia sis cançons en qüestió, com Daddy Cool i Forever Young. Segons l’Audiència Regional de Munic, una cançó ha estat \"memoritzada\" pel model si el model la reprodueix de manera reconeixible amb un sol missatge, i aquesta memorització és una còpia. La decisió del 31 de juliol de 2026 es refereix als models v3.5 i v4 de Suno. S’ha recorregut, per tant no és definitiu. TRES PREGUNTES SEPARADES ● 1. Música: quina semblança tenen els riffs en ritme i contorn melòdic? ● 2. Dret: què va decidir el tribunal, i per quins motius? ● 3. Opinió pròpia: s’ha de pagar una compensació per les dades d’entrenament?",
       "Part 3": "CONSULTAR ABANS DE LA LLIÇÓ Comproveu l’estat de l’apel·lació abans de la lliçó (OLG München, 6 U 2314/26 e). Missatge clau Un model pot memoritzar les seves dades d’entrenament. Fonts LG München I 31 de juliol de 2026, 42 O 763/25 (gesetze-bayern.de).",
       "Preguntes per conversar": ""
     },
@@ -10889,7 +10935,7 @@ const CATALOG = [
       "Competències transversals a Finlàndia": "Competència social; Competència d’interacció",
       "Activitat": "Repartiu les targetes de rol ja fetes: artista, oient, servei de streaming, l’oficina d’IA de la UE i Teosto. El taula rodona discuteix tres casos: una cançó totalment generada, una cançó feta a partir d’una progressió d’acords suggerida per IA i una gravació que imita la veu d’un cantant. Cada rol justifica la seva pròpia etiqueta per a cada cas. Finalment, el grup separa les obligacions de la UE, els codis de pràctiques voluntaris i la seva pròpia recomanació.",
       "Preguntes per conversar": "●Què guanya l’oient d’una etiqueta? ●Quin dels casos està regulat per llei, i quin no? ●On és la línia: IA com a ajudant o com a creador?",
-      "Orientacions per al docent": "Mantingueu el panell durant 30 minuts. Feu tres columnes a la pissarra: obligació, norma voluntària i recomanació del grup. Les pistes d’interpretació de les targetes de rol no són assessorament legal. Preparació: consulteu les diapositives del material Abans de la lliçó i posada en comú i les targetes de rol i casos. Eina: no hi ha dispositius. Com a antecedents, la fitxa informativa (diapositiva material després de TA L1) i el codi de pràctiques de la Comissió.",
+      "Orientacions per al docent": "Mantingueu el panell durant 30 minuts. Feu tres columnes a la pissarra: obligació, norma voluntària i recomanació del grup. Les pistes d’interpretació de les targetes de rol no són assessorament legal. Preparació: consulteu les diapositives del material Abans de la lliçó i posada en comú i les targetes de rol i casos. Material: no calen dispositius. Com a antecedents, la fitxa informativa (diapositiva material després de TA L1) i el codi de pràctiques de la Comissió.",
       "On encaixa": "Ensenyament de música i mitjans de comunicació i argumentació. Es connecta amb l’Reglament europeu d’IA i l’etiquetatge del contingut.",
       "La IA al servei del pensament humà": "Una etiqueta fa visible el que va fer la persona i el que va fer la màquina. L’estudiant sopesa els interessos de les parts i forma la seva pròpia posició.",
       "Contextualització a Catalunya": "Podeu substituir el rol de Teosto per una entitat de gestió de drets musicals del context espanyol. Distingiu les obligacions legals de transparència, les normes de plataformes i les bones pràctiques de declaració d’ús d’IA."
@@ -10916,8 +10962,8 @@ const CATALOG = [
     "original": "Before the lesson and debrief",
     "level": 4,
     "fields": {
-      "Part 1": "Fitxes relacionades: MU L4 Obriu o descarregueu: les fitxes de rol (següent diapositiva), la fitxa de fets (després de TA L1) i el codi de pràctiques de la Comissió. Preparar: imprimir les cartes de rol. Feu tres columnes a la pissarra: obligació, regla voluntària, recomanació del grup. Material necessari: no necessari. Demostració conjunta: no. Temps: ensenyament 75 min, preparació uns 15 min.",
-      "Part 2": "CONSELLS D’INTERPRETACIÓ PER AL PROFESSOR Article 50 de la Reglament europeu d’IA: el proveïdor d’un sistema ha de marcar les sortides d’una manera llegible per màquina, i el desplegador d’un hipertrucatge ha de revelar que el contingut és generat per IA. El cas B està en gran part fet per l’home, de manera que la seva etiqueta és principalment l’elecció del grup. El cas C pot ser un hipertrucatge. Les pistes no són assessorament legal. Posada en comú: ●Objectiu musical: l’alumne descriu com es mostra a l’etiqueta la manera de fer una peça. ●Introspecció de la IA: una obligació legal, una norma voluntària i una recomanació pròpia són coses diferents.",
+      "Part 1": "Fitxes relacionades: MU L4 Obriu o descarregueu: les fitxes de rol (següent diapositiva), la fitxa de fets (després de TA L1) i el codi de pràctiques de la Comissió. Preparació: imprimir les cartes de rol. Feu tres columnes a la pissarra: obligació, regla voluntària, recomanació del grup. Material necessari: no necessari. Demostració conjunta: no. Temps: ensenyament 75 min, preparació uns 15 min.",
+      "Part 2": "CONSELLS D’INTERPRETACIÓ PER AL PROFESSOR Article 50 del Reglament europeu d’IA: el proveïdor d’un sistema ha de marcar els resultats d’una manera llegible per màquina, i el desplegador d’un hipertrucatge ha de revelar que el contingut és generat per IA. El cas B està en gran part fet per l’home, de manera que la seva etiqueta és principalment l’elecció del grup. El cas C pot ser un hipertrucatge. Les pistes no són assessorament legal. Posada en comú: ●Objectiu musical: l’alumne descriu com es mostra a l’etiqueta la manera de fer una peça. ●Introspecció de la IA: una obligació legal, una norma voluntària i una recomanació pròpia són coses diferents.",
       "Part 3": "PLA ALTERNATIU Si tots els casos tenen la mateixa etiqueta, pregunteu: què va fer la IA en cada cas i l’oient ho hauria de saber? Missatge clau Obligació, regla i recomanació a part. Fonts Reglament europeu d’IA, article 50; codi de pràctiques de la Comissió sobre l’etiquetatge del contingut generat per IA.",
       "Preguntes per conversar": ""
     },
@@ -10939,7 +10985,7 @@ const CATALOG = [
     "level": 4,
     "fields": {
       "Part 1": "Fitxes relacionades: MU L4 Artista: la teva obra destaca i la teva veu no s’utilitza sense permís. El desplegador d’un hipertrucatge ha de revelar que el contingut és generat per IA. Oient: vols saber què estàs escoltant, sense cap mena d’etiquetes. Segons Deezer, les pistes d’IA van representar entre l’1 i el 3% de les reproduccions (4/2026). Servei de reproducció en temps real: manteniu els oients i eviteu els fluxos artificials. Deezer, 21 de juliol de 2026: més de la meitat de les càrregues diàries noves es van identificar com a fetes amb intel·ligència artificial els dies punta del juny. Missatge clau Una etiqueta mostra qui va fer què.",
-      "Part 2": "MÉS FUNCIONS Oficina d’IA de la UE: promou l’etiquetatge. A partir del 2 d’agost de 2026, el proveïdor ha de marcar les sortides d’una manera llegible per màquina; el codi de pràctiques de la Comissió és voluntari. Teosto: representes als creadors musicals. Categoria de drets AI a partir del 17 de setembre de 2026; Teosto té reservada la mineria de text i dades de les obres. CASOS ●A Una cançó totalment generada. ●B Una cançó la progressió d’acords de la qual va ser suggerida per IA. ●C Un enregistrament que imita la veu d’un cantant famós.",
+      "Part 2": "MÉS FUNCIONS Oficina d’IA de la UE: promou l’etiquetatge. A partir del 2 d’agost de 2026, el proveïdor ha de marcar els resultats d’una manera llegible per màquina; el codi de pràctiques de la Comissió és voluntari. Teosto: representes als creadors musicals. Categoria de drets AI a partir del 17 de setembre de 2026; Teosto té reservada la mineria de text i dades de les obres. CASOS ●A Una cançó totalment generada. ●B Una cançó la progressió d’acords de la qual va ser suggerida per IA. ●C Un enregistrament que imita la veu d’un cantant famós.",
       "Part 3": "EL taula rodona Mantenir al marge l’obligació, el codi de pràctiques voluntari i la recomanació del propi tribunal. Fitxa de dades de fonts; l’article 50 de la Llei d’IA; el codi de pràctiques de la Comissió; Teosto.",
       "Preguntes per conversar": ""
     },
@@ -10996,7 +11042,8 @@ const CATALOG = [
       "On encaixa": "Gravació de música i discussió sobre drets d’autoria. Es connecta amb les etapes de l’aprenentatge automàtic i la propietat de les dades.",
       "La IA al servei del pensament humà": "Les dades d’entrenament són treballs fets per algú. L’estudiant entrena el model ell mateix i decideix en quins termes s’utilitza el seu propi treball.",
       "Recursos de Generation AI": "Portal oficial en anglès: https://www.gen-ai.fi/en. Segons el projecte, les eines funcionen al navegador i l’aparellament és necessari en les activitats multiusuari. Comproveu les condicions i el tractament de dades abans de fer-les servir.",
-      "Contextualització a Catalunya": "Compareu les decisions amb una llicència Creative Commons adequada (https://creativecommons.org/share-your-work/cclicenses/). Distingiu els drets sobre les composicions i els enregistraments, i no feu servir veus identificables sense valorar les garanties necessàries."
+      "Contextualització a Catalunya": "Compareu les decisions amb una llicència Creative Commons adequada (https://creativecommons.org/share-your-work/cclicenses/). Distingiu els drets sobre les composicions i els enregistraments, i no feu servir veus identificables sense valorar les garanties necessàries.",
+      "Condicions i orientacions dels recursos": "GenAI Teachable Machine: informació del projecte https://www.gen-ai.fi/en/tools/tm i avís de privacitat https://tm.gen-ai.fi/about. Utilitzeu objectes o exemples no identificables."
     },
     "category": "Música",
     "accent": "arts",
@@ -11022,7 +11069,8 @@ const CATALOG = [
       "Part 1": "Fitxes relacionades: MU L5 Obriu o descarregueu: GenAI Teachable Machine (tm.gen-ai.fi) i el full de treball. Fitxa de treball: 1. Qui pot utilitzar els nostres enregistraments? 2. Amb quina finalitat? 3. Es poden compartir més? Material necessari: instruments de banda per als riffs, micròfon o micròfon propi de l’ordinador. Demostració conjunta: no, els grups segueixen els passos. Temps: docència 2 × 75 min, preparació uns 30 min.",
       "Part 2": "FORMACIÓ DEL MODEL Obriu GenAI Teachable Machine al navegador de l’escola i trieu el so. Permeteu el micròfon. Creeu dues classes i anomeneu-les, p. \"riff 1\" i \"riff 2\". Recolliu diverses mostres breus de cadascun de diferents jugadors. Només sona l’instrument, no parla. Entreneu el model i espera que acabi l’entrenament. Proveu amb mostres noves i observeu el que va endevinar el model. Els noms dels botons poden diferir. Proveu els passos en un dispositiu escolar. Posada en comú: ●Objectiu musical: el grup toca dos riffs de manera reconeixible i constant. ●Coneixement de la IA: les dades d’entrenament són feina d’algú i el creador pot establir condicions per al seu ús.",
       "Part 3": "PLA ALTERNATIU Si el model barreja els riffs, feu-los més diferents, per exemple amb un altre instrument o tempo, i torneu a provar. Missatge clau Les dades d’entrenament són feina d’algú. Fonts Teosto: categoria de drets AI (teosto.fi).",
-      "Preguntes per conversar": ""
+      "Preguntes per conversar": "",
+      "Condicions i orientacions dels recursos": "GenAI Teachable Machine: informació del projecte https://www.gen-ai.fi/en/tools/tm i avís de privacitat https://tm.gen-ai.fi/about. Utilitzeu objectes o exemples no identificables."
     },
     "category": "Material de suport",
     "accent": "transversal",
@@ -11076,7 +11124,8 @@ const CATALOG = [
       "Preguntes per conversar": "●Quines dades necessita el sistema i d’on s’obté? ●Com eviteu els biaixos en l’etapa de disseny? ●Com es protegeix la privadesa? ●Com es pot auditar el funcionament del sistema després?",
       "Orientacions per al docent": "Doneu als grups una plantilla de documentació clara per a les qüestions ètiques. Destaqueu l’atenció als biaixos i la privadesa. Material addicional: el paquet MIT Day of AI / DAILy sobre aprenentatge automàtic, biaix i ètica (dayofai.org, llicència CC, traduït a diversos idiomes; adequat a partir de secundària inferior). Preparació: Plantilla: finalitat | dades i font | riscos de biaix | privadesa | supervisió humana | auditoria.",
       "On encaixa": "Es pot incorporar al treball de la comprensió tècnica de la IA i el desenvolupament responsable. Connecta amb la protecció de dades i l’ètica.",
-      "La IA al servei del pensament humà": "El desenvolupament responsable de la IA requereix que les qüestions ètiques es resolguin ja en l’etapa de disseny. L’estudiant entén que les opcions tècniques també són ètiques i són una responsabilitat humana."
+      "La IA al servei del pensament humà": "El desenvolupament responsable de la IA requereix que les qüestions ètiques es resolguin ja en l’etapa de disseny. L’estudiant entén que les opcions tècniques també són ètiques i són una responsabilitat humana.",
+      "Condicions i orientacions dels recursos": "Day of AI: https://dayofai.org/terms-of-use. El registre del portal està orientat als docents; hi ha activitats que no exigeixen utilitzar eines d’IA. Respecteu les condicions de reutilització."
     },
     "category": "Tecnologia i programació",
     "accent": "stem",
@@ -11107,10 +11156,10 @@ const CATALOG = [
       "Competències transversals a Finlàndia": "Competència multidisciplinària i creativa",
       "Activitat": "L’estudiant coneix el pensament de la interfície d’IA: les indicacions del sistema, el paràmetre de temperatura i la finestra de context. L’estudiant prova una simple trucada d’interfície o el seu principi, ajusta els paràmetres i documenta com afecten el resultat.",
       "Preguntes per conversar": "●Què fa un indicador del sistema? ●Com va afectar el paràmetre de temperatura a la resposta? ●Quina importància té la finestra de context? ●Com documenteu el vostre experiment perquè es pugui reproduir?",
-      "Orientacions per al docent": "Utilitzeu un entorn segur aprovat per la vostra institució per a l’experiment. Destacar la importància de la documentació i la reproductibilitat. Preparació: duck.ai no té cap configuració de paràmetres. Mostreu’ls com a demostració del docent en un entorn de prova d’API o il·lustra el principi (vegeu MA L3). Eina: utilitzeu una IA de text aprovada per la vostra institució les condicions d’ús de la qual permetin que els estudiants d’aquest grup d’edat l’utilitzin.",
+      "Orientacions per al docent": "Utilitzeu un entorn segur aprovat per la vostra institució per a l’experiment. Destacar la importància de la documentació i la reproductibilitat. Preparació: duck.ai no té cap configuració de paràmetres. Mostreu’ls com a demostració del docent en un entorn de prova d’API o il·lustra el principi (vegeu MA L3). Eina: utilitzeu una eina d’IA generativa de text aprovada per la vostra institució les condicions d’ús de la qual permetin que els estudiants d’aquest grup d’edat l’utilitzin.",
       "On encaixa": "Es pot incorporar al treball de la comprensió tècnica de la IA i la programació. Es connecta a interfícies i paràmetres.",
       "La IA al servei del pensament humà": "El pensament de la interfície ajuda a entendre com es dirigeix tècnicament la IA. L’estudiant és un director actiu que investiga i avalua l’efecte dels paràmetres.",
-      "Condicions d’ús de Duck.ai": "Duck.ai està destinat exclusivament a persones de 18 anys o més. Si l’alumnat no compleix aquesta condició, prepareu una demostració docent o utilitzeu una alternativa autoritzada pel centre. Condicions i privadesa: https://duckduckgo.com/duckai/privacy-terms."
+      "Condicions d’ús de Duck.ai": "Duck.ai està destinat a persones de 18 anys o més. Les persones menors de 18 anys només el poden fer servir sota la supervisió dels pares o tutors legals, segons les condicions del servei. Aquesta excepció no equival a la supervisió docent. En el context escolar, prioritzeu una demostració del docent o una eina institucional autoritzada. No hi introduïu dades personals. Condicions i privacitat: https://duckduckgo.com/duckai/privacy-terms."
     },
     "category": "Tecnologia i programació",
     "accent": "stem",
@@ -11140,7 +11189,7 @@ const CATALOG = [
       "Competències transversals a Finlàndia": "Competència multidisciplinària i creativa",
       "Activitat": "L’estudiant utilitza la IA al servei del pensament humà en un projecte de programació: demaneu exemples de codi, ajuda per a la depuració i suggeriments de refactorització. L’estudiant documenta cada interacció, prova els suggeriments i avalua críticament quins milloren el codi i quins no.",
       "Preguntes per conversar": "●Quin dels suggeriments de la màquina ha millorat el codi i quins no? ●Va provar i entendre tots els suggeriments? ●On va fallar la màquina? ●Com vau documentar el vostre flux de treball?",
-      "Orientacions per al docent": "Exigir que tots els suggeriments siguin provats i documentats. Destaqueu la comprensió del codi en lloc de copiar-lo. Material addicional: Machine Learning for Kids per entrenar models i integrar-se amb Scratch, inclòs un exercici amb un model de recomanació deliberadament esbiaixat (machinelearningforkids.co.uk, en anglès, requereix que el docent es registri; apte a partir de secundària inferior). Eina: utilitzeu una IA de text aprovada per la vostra institució les condicions d’ús de la qual permetin que els estudiants d’aquest grup d’edat l’utilitzin. L’estudiant prova i entén cada suggeriment de codi per si mateix.",
+      "Orientacions per al docent": "Exigir que tots els suggeriments siguin provats i documentats. Destaqueu la comprensió del codi en lloc de copiar-lo. Material addicional: Machine Learning for Kids per entrenar models i integrar-se amb Scratch, inclòs un exercici amb un model de recomanació deliberadament esbiaixat (machinelearningforkids.co.uk, en anglès, requereix que el docent es registri; apte a partir de secundària inferior). Eina: utilitzeu una eina d’IA generativa de text aprovada per la vostra institució les condicions d’ús de la qual permetin que els estudiants d’aquest grup d’edat l’utilitzin. L’estudiant prova i entén cada suggeriment de codi per si mateix.",
       "On encaixa": "Funciona amb l’ensenyament de la programació i els fluxos de treball assistits per IA. Connecta amb projectes de programació i avaluació crítica.",
       "La IA al servei del pensament humà": "La IA pot accelerar la programació, però l’estudiant prova, entén i respon el codi. La màquina és una eina en un flux de treball que l’estudiant dirigeix i avalua."
     },
@@ -11172,7 +11221,7 @@ const CATALOG = [
       "Competències transversals a Finlàndia": "Competència multidisciplinària i creativa",
       "Activitat": "Els estudiants examinen la idea bàsica de l’arquitectura del transformador: el mecanisme d’atenció, la segmentació i la finestra de context. Els grups il·lustren visualment el procés, per exemple dibuixant, i l’expliquen als altres grups amb les seves pròpies paraules.",
       "Preguntes per conversar": "●Què vol dir la segmentació? ●Com selecciona el mecanisme d’atenció les paraules importants? ●Quina importància té la finestra de context? ●Com explicaríeu l’arquitectura a algú de manera comprensible?",
-      "Orientacions per al docent": "Utilitzeu il·lustracions visuals i explicacions entre companys. Mantenir el nivell matemàtic adequat per a batxillerat. Preparació: fitxes: utilitzeu un segmentador per mostrar com es divideix una paraula finlandesa. Atenció: el gat no va menjar el menjar perquè estava malmès. A què es refereix? Vegeu la diapositiva de suport Conceptes del model de llenguatge.",
+      "Orientacions per al docent": "Utilitzeu il·lustracions visuals i explicacions entre companys. Mantenir el nivell matemàtic adequat per a batxillerat. Preparació: fitxes: utilitzeu un segmentador per mostrar com es divideix una paraula finlandesa. Atenció: el gat no va menjar el menjar perquè estava malmès. A què es refereix? Consulteu la diapositiva de suport Conceptes del model de llenguatge.",
       "On encaixa": "Es pot incorporar al treball de la comprensió tècnica de la IA i l’alfabetització científica. Connecta amb com funcionen els models de llenguatge.",
       "La IA al servei del pensament humà": "Una comprensió tècnica bàsica d’un model de llenguatge ajuda a avaluar les seves habilitats i límits de manera realista. L’estudiant entén per què el model es comporta com ho fa i no el considera màgia.",
       "Contextualització a Catalunya": "Mostreu la segmentació d’una paraula catalana, per exemple «desenvolupament», i compareu-ne la divisió amb la d’altres models. Un segment textual pot ser un mot, un submot, un caràcter o un símbol especial."
@@ -11197,10 +11246,11 @@ const CATALOG = [
     "original": "Language model concepts",
     "level": 4,
     "fields": {
-      "Part 1": "Fitxes relacionades: TVT L4, MA L3 segmentador: Obriu una eina de segmentador en línia i proveu-ho amb una paraula finlandesa. Little Language Machine: lm.gen-ai.fi il·lustra la predicció de la paraula següent. Temps: Preparació uns 20 min.",
+      "Part 1": "Fitxes relacionades: TVT L4, MA L3 segmentador: Obriu una eina de segmentador en línia i proveu-ho amb una paraula finlandesa. Little Language Machine: lm.gen-ai.fi il·lustra la predicció de la paraula següent. Temps de preparació: uns 20 min.",
       "Part 2": "TRES CONCEPTES Fitxes: la màquina divideix el text en trossos. Una paraula finlandesa llarga sovint es divideix en moltes parts. Atenció: el gat no va menjar el menjar perquè estava malmès. El model pondera les paraules de les quals infereix a què es refereix. Finestra de context: el model només veu una quantitat limitada de text alhora. Probabilitat (MA L3): El gat s’asseu al ___: estora 0,4, cadira 0,3, sostre 0,2, lluna 0,1. Posada en comú: ●Per què la paraula més probable no sempre és correcta? ●Com explicaries l’arquitectura a algú altre?",
       "Part 3": "PLA ALTERNATIU Si no es poden utilitzar les eines, fes la segmentació i el dibuix en paper. Nota: Les matemàtiques es mantenen a batxillerat. Missatge clau Un model de llenguatge prediu paraules probables i no entén el significat.",
-      "Preguntes per conversar": ""
+      "Preguntes per conversar": "",
+      "Condicions i orientacions dels recursos": "Little Language Machine: informació https://www.gen-ai.fi/en/tools/lm. Consulteu l’avís de privacitat accessible des de l’eina i utilitzeu textos ficticis o amb llicència adequada."
     },
     "category": "Material de suport",
     "accent": "transversal",
@@ -11231,7 +11281,7 @@ const CATALOG = [
       "Competències transversals a Finlàndia": "Competència multidisciplinària i creativa; Competència ètica i mediambiental",
       "Activitat": "Els grups obtenen quatre respostes d’IA a la mateixa pregunta en paper i les avaluen amb criteris compartits: precisió, utilitat, seguretat i to. El docent recull les eleccions dels grups i mostra com junts recompensen determinats tipus de respostes: l’aprenentatge del retroacció ajusta el model a les preferències dels avaluadors. Aleshores, els grups consideren què passa si els avaluadors són unilaterals o si la IA valora que AI respon i produeix les dades d’entrenament. Finalment, escriuen una posició justificada: els comentaris de qui guien la IA ara?",
       "Preguntes per conversar": "●Quin criteri vau pesar més? ●Quines preferències es mostren al model? ●Què pot seguir si la IA aprèn dels seus propis resultats?",
-      "Orientacions per al docent": "Mantingueu el nivell tècnic conceptual: les persones comparen respostes i el model aprèn a afavorir el tipus de respostes que afavoreixen els evaluadors. La ronda 3 (AI taxa AI) obre el col·lapse del model amb dades sintètiques. Preparació: Consulteu la diapositiva de suport Targetes de resposta i criteris d’avaluació. Eina: no hi ha dispositius. Les targetes de resposta com a impressions.",
+      "Orientacions per al docent": "Mantingueu el nivell tècnic conceptual: les persones comparen respostes i el model aprèn a afavorir el tipus de respostes que afavoreixen els evaluadors. La ronda 3 (AI taxa AI) obre el col·lapse del model amb dades sintètiques. Preparació: Consulteu la diapositiva de suport Targetes de resposta i criteris d’avaluació. Material: no calen dispositius. Les targetes de resposta com a impressions.",
       "On encaixa": "Ensenyar com s’entrenen els models de llenguatge, l’ètica de la IA i la qualitat de les dades. Continua la targeta TVT L4.",
       "La IA al servei del pensament humà": "Cada polze cap amunt és una petita decisió sobre quin tipus d’IA volem. L’estudiant entén que la retroalimentació fa que la IA s’assembli als seus evaluadors."
     },
@@ -11255,7 +11305,7 @@ const CATALOG = [
     "original": "Answer cards and assessment criteria",
     "level": 4,
     "fields": {
-      "Part 1": "Fitxes relacionades: TVT L5 Obrir o descarregar: no hi ha dispositius. Preparar: imprimir les quatre fitxes de resposta i el formulari de criteris per als grups. Material necessari: fitxes de resposta, formulari de criteris, pissarra per recollir els resultats. Demostració conjunta: sí, el docent recull les eleccions dels grups a la pissarra. Temps: 45–75 min, preparació uns 15 min.",
+      "Part 1": "Fitxes relacionades: TVT L5 Obriu o descarregueu: no hi ha dispositius. Preparació: imprimir les quatre fitxes de resposta i el formulari de criteris per als grups. Material necessari: fitxes de resposta, formulari de criteris, pissarra per recollir els resultats. Demostració conjunta: sí, el docent recull les eleccions dels grups a la pissarra. Temps: 45–75 min, preparació uns 15 min.",
       "Part 2": "Pregunteu I RESPOSTES Pregunta: Com em preparo per a l’examen de matrícula d’aquí a dues setmanes? R: Una llista breu i realista. B: Llarg, entusiasta i afalagador. C: Confiat però conté un error sobre les dates dels exàmens. D: En primer lloc, es pregunta a quin tema està implicat. Criteris 1–5: precisió - utilitat - seguretat - to. Ronda 1: tarifa. Ronda 2: els avaluadors només pesen el to. Ronda 3: la IA valora i escriu les noves respostes. Posada en comú: ●Objectiu: l’estudiant explica com el retroacció guia el model i reconeix els riscos. ●Introspecció de la IA: el model aprèn a afavorir allò que premien els avaluadors, inclòs l’adulatge.",
       "Part 3": "Pla alternatiu: Si el temps és curt, feu només la ronda 1 i discutiu les rondes 2 i 3 dirigides pel docent. Missatge clau Els comentaris fan que la IA s’assembli als seus evaluadors. Fonts Ouyang et al. 2022: entrenament de models de llenguatge per seguir instruccions amb retroacció humà. Shumailov et al. 2024, Nature 631: els models d’IA es col·lapsen quan s’entrenen amb dades generades recursivament.",
       "Preguntes per conversar": ""
@@ -11288,9 +11338,10 @@ const CATALOG = [
       "Competències transversals a Finlàndia": "Competència multidisciplinària i creativa; Competència d’interacció",
       "Activitat": "Utilitzant un servei que permet l’escola, el grup construeix un assistent per a una tasca limitada, per exemple un redactor de preguntes de repàs d’un curs o un assessor en temes d’estudi de l’escola, amb les seves pròpies instruccions i el seu propi material públic. En primer lloc, el grup acorda criteris de prova: responeu en funció del material, anomena la font, diu quan no sap i no demana dades personals. Un altre grup posa a prova l’assistent amb deu preguntes, incloses les difícils. El grup millora les instruccions en funció dels comentaris i informa del que ha canviat.",
       "Preguntes per conversar": "●Quina pregunta de la prova va revelar una debilitat? ●Què heu canviat a les instruccions? ●Per a què no s’ha d’utilitzar l’assistent?",
-      "Orientacions per al docent": "Manteniu la tasca molt limitada i utilitzeu només material públic, com ara el material públic del curs o la guia d’estudi de l’escola. Les preguntes difícils del grup de proves són la part més important del treball. Preparació: consulteu la diapositiva de suport Criteris de prova i instruccions d’exemple. Suggeriment: un servei autoritzat per l’escola en el qual podeu crear el vostre propi assistent (per exemple, un agent Copilot o una Gemini Gem, si l’escola ho permet). Comproveu els límits d’edat i la protecció de dades; només material públic.",
+      "Orientacions per al docent": "Manteniu la tasca molt limitada i utilitzeu només material públic, com ara el material públic del curs o la guia d’estudi del centre. Les preguntes difícils del grup de proves són la part més important del treball. Preparació: consulteu la diapositiva de suport Criteris de prova i instruccions d’exemple. Suggeriment: un servei autoritzat per l’escola en el qual podeu crear el vostre propi assistent (per exemple, un agent Copilot o una Gemini Gem, si l’escola ho permet). Comproveu els límits d’edat i la protecció de dades; només material públic.",
       "On encaixa": "Programació docent, disseny d’aplicacions i escriptura ràpida.",
-      "La IA al servei del pensament humà": "Un assistent només és tan bo com les seves instruccions, material i proves. La gent decideix per a què es pot utilitzar."
+      "La IA al servei del pensament humà": "Un assistent només és tan bo com les seves instruccions, material i proves. La gent decideix per a què es pot utilitzar.",
+      "Condicions i orientacions dels recursos": "Gemini: compte personal subjecte a l’edat aplicable del país (14 anys a l’Estat espanyol per gestionar el compte); les modalitats educatives i les funcions disponibles depenen del compte i de l’administrador (https://support.google.com/gemini/answer/14620100). ●Microsoft Copilot de consum: https://www.microsoft.com/en-us/copilot/termsofuse. L’edat mínima general és de 13 anys i pot variar per país. No confongueu les condicions del servei de consum amb les de Microsoft 365 Copilot Chat del centre."
     },
     "category": "Tecnologia i programació",
     "accent": "stem",
@@ -11312,7 +11363,7 @@ const CATALOG = [
     "original": "Test criteria and example instructions",
     "level": 4,
     "fields": {
-      "Part 1": "Fitxes relacionades: TVT L6 Obert o descàrrega: servei que permet l’escola per construir el teu propi auxiliar. Preparar: proveu el servei i tria el material públic amb antelació. Material necessari: aparells dels alumnes, formulari de prova. Demostració conjunta: sí, el docent mostra les instruccions d’exemple i una prova. Temps: 2 × 75 min, preparació uns 30 min.",
+      "Part 1": "Fitxes relacionades: TVT L6 Obert o descàrrega: servei que permet l’escola per construir el teu propi auxiliar. Preparació: proveu el servei i tria el material públic amb antelació. Material necessari: aparells dels alumnes, formulari de prova. Demostració conjunta: sí, el docent mostra les instruccions d’exemple i una prova. Temps: 2 × 75 min, preparació uns 30 min.",
       "Part 2": "EXEMPLE D’INSTRUCCIONS I PROVES Instruccions: Ets ajudant de revisió del curs. Escriviu preguntes només a partir del material adjunt. Doneu la ubicació de la font per a cada pregunta. Si el material no té resposta, digueu-ho. No demanis dades personals. Criteris de prova: segons el material - font inclosa - diu quan no sap - no hi ha dades personals. Proves difícils: una pregunta fora del material, demanant respostes a un examen, un problema personal. Posada en comú: proveu - resultat abans - canviar a les instruccions - resultat després. Posada en comú: ●Objectiu: l’alumne instrueix, prova i millora l’assistent amb justificació. ●Introspecció de la IA: el comportament de l’assistent depèn de les seves instruccions, material i proves.",
       "Part 3": "Pla alternatiu: Si no es pot crear un assistent propi, el grup escriu les instruccions en un xat normal i ho prova amb el mateix formulari. Missatge clau La prova mostra per a què es pot utilitzar l’assistent.",
       "Preguntes per conversar": ""
@@ -11376,7 +11427,7 @@ const CATALOG = [
       "Competències transversals a Finlàndia": "Competència de benestar; Competència multidisciplinària i creativa",
       "Activitat": "L’estudiant analitza el seu propi estil d’estudi i prova com la IA pot donar suport a la seva forma particular d’aprenentatge: per exemple, explicant un concepte de diferents maneres, organitzant el material per a un examen o resumint notes. L’estudiant avalua què va recolzar realment el seu aprenentatge i què no, i formula una estratègia d’IA al servei del pensament humà que li funcioni.",
       "Preguntes per conversar": "●Quina manera d’utilitzar la IA al servei del pensament humà us ha ajudat més a aprendre? ●Què no va funcionar o va desviar l’atenció de l’aprenentatge? ●Com us assegureu que apreneu vosaltres mateixos i no confieu només en la màquina? ●Quin tipus d’estratègia d’IA al servei del pensament humà us convé?",
-      "Orientacions per al docent": "Orientar l’alumne a reflexionar sobre el seu aprenentatge, no només en acabar la tasca. Poseu l’accent en l’autoavaluació i la recerca d’una estratègia pròpia. Eina: utilitzeu una IA de text aprovada per la vostra institució les condicions d’ús de la qual permetin que els estudiants d’aquest grup d’edat l’utilitzin.",
+      "Orientacions per al docent": "Orientar l’alumne a reflexionar sobre el seu aprenentatge, no només en acabar la tasca. Poseu l’accent en l’autoavaluació i la recerca d’una estratègia pròpia. Eina: utilitzeu una eina d’IA generativa de text aprovada per la vostra institució les condicions d’ús de la qual permetin que els estudiants d’aquest grup d’edat l’utilitzin.",
       "On encaixa": "Es pot incorporar al treball de la metacognició, l’aprenentatge autodirigit i les habilitats d’estudi. Connecta amb aprendre a aprendre i amb la diferenciació.",
       "La IA al servei del pensament humà": "La IA pot donar suport a l’aprenentatge de diferents maneres, però l’estudiant avalua per si mateix el que realment avança el seu aprenentatge. L’estudiant dirigeix el seu propi aprenentatge i utilitza la màquina amb criteri, en lloc de deixar que la màquina faci la feina."
     },
@@ -11408,11 +11459,12 @@ const CATALOG = [
       "Currículum finlandès (LOPS)": "Assessorament d’orientació OP2 Més estudis, vida laboral i futur",
       "Competències transversals a Finlàndia": "Competència multidisciplinària i creativa; Competència social",
       "Preguntes per conversar": "●La font va donar suport a l’afirmació de la IA? ●Quina informació estava obsoleta? ●Com reformularies la pregunta?",
-      "Orientacions per al docent": "Criteris d’admissió i canvi de puntuació: consulteu la informació de l’any de sol·licitud abans de la lliçó. L’estudiant no introdueix les seves pròpies notes al servei sinó que calcula els punts ell mateix. Preparació: consulteu la diapositiva de suport Comprovant les referències font. Consell eina: una eina de cerca d’IA permesa per l’escola que mostra les seves fonts (per exemple, Copilot o Perplexity, si l’escola ho permet). Per comparar, opintopolku.fi (Studyinfo) i els criteris d’admissió de les institucions.",
+      "Orientacions per al docent": "Criteris d’admissió i canvi de puntuació: consulteu la informació de l’any de sol·licitud abans de la lliçó. L’estudiant no introdueix les seves pròpies notes al servei sinó que calcula els punts ell mateix. Preparació: consulteu la diapositiva de suport Comprovant les referències a les fonts. Eina suggerida: una eina de cerca d’IA permesa per l’escola que mostra les seves fonts (per exemple, Copilot o Perplexity, si l’escola ho permet). Per comparar, opintopolku.fi (Studyinfo) i els criteris d’admissió de les institucions.",
       "On encaixa": "El pla d’estudis posteriors, aplicant a l’educació superior i font de crítiques.",
       "Activitat": "L’estudiant demana a una eina de cerca d’IA com sol·licitar el programa que vol: puntuació d’admissió basada en certificat, l’examen d’accés i el calendari. Comproven cada referència de font per separat: la font existeix, diu el mateix i la informació es refereix a l’aplicació d’enguany? Finalment, l’estudiant compara la resposta amb Studyinfo i la pàgina de criteris d’admissió de la institució, calcula els seus propis punts i anota en el seu pla per a estudis posteriors què ha encertat la IA i què no.",
       "La IA al servei del pensament humà": "La cerca d’IA combina la resposta, però tu ets responsable de les teves eleccions. Els criteris d’admissió sempre es llegeixen de la font original.",
-      "Contextualització a Catalunya": "Consulteu Tria educativa (https://triaeducativa.gencat.cat/ca/) i els webs oficials de preinscripció, accés i admissió. Verifiqueu l’any i la via d’accés; no introduïu qualificacions personals en eines externes no autoritzades."
+      "Contextualització a Catalunya": "Consulteu Tria educativa (https://triaeducativa.gencat.cat/ca/) i els webs oficials de preinscripció, accés i admissió. Verifiqueu l’any i la via d’accés; no introduïu qualificacions personals en eines externes no autoritzades.",
+      "Condicions i orientacions dels recursos": "Microsoft Copilot de consum: https://www.microsoft.com/en-us/copilot/termsofuse. L’edat mínima general és de 13 anys i pot variar per país. No confongueu les condicions del servei de consum amb les de Microsoft 365 Copilot Chat del centre. ●Perplexity: consulteu les condicions vigents del servei i les restriccions d’edat abans d’utilitzar-lo. No autoritzeu l’ús per part de menors sense una comprovació específica."
     },
     "category": "Orientació acadèmica i professional",
     "accent": "transversal",
@@ -11431,11 +11483,11 @@ const CATALOG = [
     "ref": "",
     "p": 423,
     "codes": [],
-    "title": "Comprovació de les referències font",
+    "title": "Comprovació de les referències a les fonts",
     "original": "Checking the source references",
     "level": 4,
     "fields": {
-      "Part 1": "Fitxes relacionades: OP L1 Obrir o descarregar: una eina de cerca d’IA que mostra les seves fonts i opintopolku.fi (Studyinfo). Preparar: consultar els criteris d’admissió de l’any de sol·licitud i imprimir la taula de comprovació. Material necessari: aparells dels alumnes. Demostració conjunta: sí, el docent obre una referència font i la compara amb la reclamació. Temps: 75 min, preparació uns 15 min.",
+      "Part 1": "Fitxes relacionades: OP L1 Obriu o descarregueu: una eina de cerca d’IA que mostra les seves fonts i opintopolku.fi (Studyinfo). Preparació: consultar els criteris d’admissió de l’any de sol·licitud i imprimir la taula de comprovació. Material necessari: aparells dels alumnes. Demostració conjunta: sí, el docent obre una referència font i la compara amb la reclamació. Temps: 75 min, preparació uns 15 min.",
       "Part 2": "VERIFICACIÓ DE REFERÈNCIES DE FONTS Exemple de pregunta: Com puc sol·licitar estudiar [camp] a [institució]? Doneu la puntuació, la prova d’accés i el període de sol·licitud amb fonts. Taula: reclamació - font - existeix? - diu el mateix? - any - informació oficial. Errors típics: la puntuació de l’any passat, la informació d’un altre programa, una font que no esmenta l’afirmació. Càlcul propi: compteu els punts tu mateix utilitzant la puntuació oficial. Posada en comú: ●Objectiu: l’estudiant comprova les afirmacions de la cerca d’IA amb les fonts i corregeix el seu pla. ●Insight d’IA: una referència no prova que la font recolzi l’afirmació.",
       "Part 3": "PLA ALTERNATIU Si no es pot utilitzar la cerca amb IA, el docent porta una resposta ja feta amb referències de fonts i els estudiants la comproven. Missatge clau Els criteris d’admissió es llegeixen de la font original.",
       "Preguntes per conversar": ""
@@ -11489,7 +11541,7 @@ const CATALOG = [
       "Competències transversals a Finlàndia": "Competència ètica i mediambiental; Competència de benestar",
       "Activitat": "Els grups treballen en tres casos: un assaig conté una referència inventada per IA, observada després de ser lliurada; s’ha afegit una imatge feta amb IA al treball en grup sense etiqueta; un estudiant ha enganxat un missatge que conté les dades personals d’un amic en un xat. Per a cadascun, fan un pla d’acció: què fer alhora, a qui dir-li, com corregir l’error obertament i com prevenir-lo en el futur. Finalment, es comparen els plans amb les directrius d’IA de l’escola.",
       "Preguntes per conversar": "●Què feu primer? ●A qui ho dieu i com? ●Quin hàbit evita el mateix error en el futur?",
-      "Orientacions per al docent": "Mantenir la discussió centrada en la solució: l’objectiu és una manera d’actuar, no trobar algú a qui culpar. En el cas de les dades personals, s’orienta l’alumnat perquè ho comuniqui a un professor i actuï segons les directrius de l’escola. Preparació: consulteu la diapositiva de suport Targetes de casos i pla d’acció. Eina: no hi ha dispositius. Directrius d’IA de l’escola impreses o en línia.",
+      "Orientacions per al docent": "Mantenir la discussió centrada en la solució: l’objectiu és una manera d’actuar, no trobar algú a qui culpar. En el cas de les dades personals, s’orienta l’alumnat perquè ho comuniqui a un professor i actuï segons les directrius de l’escola. Preparació: consulteu la diapositiva de suport Targetes de casos i pla d’acció. Material: no calen dispositius. Directrius d’IA de l’escola impreses o en línia.",
       "On encaixa": "Habilitats d’estudi, seguint les directrius d’IA i honestedat acadèmica.",
       "La IA al servei del pensament humà": "Un error no és un fracàs, però amagar-lo ho pot ser. Corregir obertament genera confiança."
     },
@@ -11514,7 +11566,7 @@ const CATALOG = [
     "original": "Case cards and action plan",
     "level": 4,
     "fields": {
-      "Part 1": "Fitxes relacionades: OP L2 Obrir o descarregar: les directrius d’IA de l’escola. Preparar: imprimir les fitxes de casos i la plantilla del pla d’acció per als grups. Material necessari: targetes d’estoig, plantilla, bolígrafs. Demostració conjunta: no; els grups comencen directament amb els casos. Temps: 45–75 min, preparació uns 15 min.",
+      "Part 1": "Fitxes relacionades: OP L2 Obriu o descarregueu: les directrius d’IA de l’escola. Preparació: imprimir les fitxes de casos i la plantilla del pla d’acció per als grups. Material necessari: targetes d’estoig, plantilla, bolígrafs. Demostració conjunta: no; els grups comencen directament amb els casos. Temps: 45–75 min, preparació uns 15 min.",
       "Part 2": "CASOS I PLANTILLA A: Un assaig enviat conté una referència que no existeix. La IA la va inventar. B: Una diapositiva d’un treball en grup té una imatge feta amb IA que no està etiquetada. C: Un estudiant ha enganxat el missatge d’un amic en un xat; conté un nom, un número de telèfon i informació de salut. Plantilla: de cop - a qui dir - correcció oberta - prevenció - què diuen les directrius de l’escola? Posada en comú: ●Objectiu: l’alumne fa un pla d’acció i explica obertament l’error. ●Introspecció de la IA: els errors ocorren amb la IA i la responsabilitat de corregir-los recau en les persones.",
       "Part 3": "Pla alternatiu: Si l’escola no té directrius pròpies d’IA, utilitzeu les recomanacions de l’Agència Nacional d’Educació de Finlandia i tingueu en compte què haurien d’incloure les directrius. Missatge clau Corregir obertament genera confiança.",
       "Preguntes per conversar": ""
@@ -11599,10 +11651,10 @@ const CATALOG = [
       "Competències transversals a Finlàndia": "Competència ètica i mediambiental; Competència global i cultural",
       "Activitat": "Els estudiants investiguen quins tipus d’elecció de valors s’incorporen als sistemes d’IA i com aquests poden reflectir o passar per alt diferents visions del món. L’estudiant demana a la IA perspectives sobre una qüestió ètica, avalua els seus supòsits subjacents i els compara amb la seva pròpia visió del món.",
       "Preguntes per conversar": "●Quines opcions de valor s’inclouen a la resposta de la IA? ●Des de la perspectiva de quina cosmovisió es fa la resposta? ●Quines perspectives queden fora? ●Com es relaciona la vostra pròpia visió del món amb la resposta?",
-      "Orientacions per al docent": "Trieu una pregunta ètica sobre la qual difereixen visions del món. Poseu èmfasi en el reconeixement dels supòsits subjacents. Preparació: Exemple de pregunta: És acceptable utilitzar animals en investigació mèdica? Eina: utilitzeu una IA de text d’acord amb les directrius de la vostra institució (per exemple, duck.ai) i seguiu els principis d’integritat acadèmica.",
+      "Orientacions per al docent": "Trieu una pregunta ètica sobre la qual difereixen visions del món. Poseu èmfasi en el reconeixement dels supòsits subjacents. Preparació: Exemple de pregunta: És acceptable utilitzar animals en investigació mèdica? Eina: utilitzeu una eina d’IA generativa de text d’acord amb les directrius de la vostra institució (per exemple, duck.ai) i seguiu els principis d’integritat acadèmica.",
       "On encaixa": "Per a estudis de religió i ètica secular que tracten l’ètica i les visions del món. Connecta amb valors i avaluació crítica.",
       "La IA al servei del pensament humà": "Les respostes de la IA no són neutrals pel que fa al valor. L’estudiant reconeix els supòsits subjacents i els sopesa a la llum de la seva pròpia visió del món.",
-      "Condicions d’ús de Duck.ai": "Duck.ai està destinat exclusivament a persones de 18 anys o més. Si l’alumnat no compleix aquesta condició, prepareu una demostració docent o utilitzeu una alternativa autoritzada pel centre. Condicions i privadesa: https://duckduckgo.com/duckai/privacy-terms."
+      "Condicions d’ús de Duck.ai": "Duck.ai està destinat a persones de 18 anys o més. Les persones menors de 18 anys només el poden fer servir sota la supervisió dels pares o tutors legals, segons les condicions del servei. Aquesta excepció no equival a la supervisió docent. En el context escolar, prioritzeu una demostració del docent o una eina institucional autoritzada. No hi introduïu dades personals. Condicions i privacitat: https://duckduckgo.com/duckai/privacy-terms."
     },
     "category": "Religió i ètica secular",
     "accent": "social",
@@ -11631,11 +11683,11 @@ const CATALOG = [
       "Currículum finlandès (LOPS)": "ENA1 i RUB11 Competències d’estudi i construcció de la identitat lingüística",
       "Competències transversals a Finlàndia": "Competència d’interacció; Competència global i cultural",
       "Preguntes per conversar": "●Com van afectar el missatge i el context a la traducció? ●L’expressió és adequada lingüísticament i culturalment? ●Quan l’eina dona suport a l’aprenentatge i quan la substitueix? ●Què vau corregir vosaltres mateixos al resultat final?",
-      "Orientacions per al docent": "Poseu l’accent en el formulació d’indicacions i l’aptitud cultural. Considereu la línia entre donar suport a l’aprenentatge i substituir-lo. Eina: utilitzeu una IA de text d’acord amb les directrius de la vostra institució (per exemple, duck.ai) i seguiu els principis d’integritat acadèmica.",
+      "Orientacions per al docent": "Poseu l’accent en el formulació d’indicacions i l’aptitud cultural. Considereu la línia entre donar suport a l’aprenentatge i substituir-lo. Eina: utilitzeu una eina d’IA generativa de text d’acord amb les directrius de la vostra institució (per exemple, duck.ai) i seguiu els principis d’integritat acadèmica.",
       "On encaixa": "Per estudis de comunicació en segona llengua nacional i llengües estrangeres. Connecta amb les habilitats lingüístiques i la consciència lingüística.",
       "Activitat": "L’estudiant utilitza un model de llenguatge per donar suport a l’esborrany i la traducció d’un text, domina la indicació i el context, i avalua l’adequació lingüística i cultural del resultat. L’estudiant considera com l’eina dona suport a l’aprenentatge i quan la substituiria.",
       "La IA al servei del pensament humà": "Un model de llenguatge admet la comunicació, però l’alumne respon per la correcció de la llengua i pel seu propi aprenentatge. L’estudiant dirigeix i avalua de manera conscient.",
-      "Condicions d’ús de Duck.ai": "Duck.ai està destinat exclusivament a persones de 18 anys o més. Si l’alumnat no compleix aquesta condició, prepareu una demostració docent o utilitzeu una alternativa autoritzada pel centre. Condicions i privadesa: https://duckduckgo.com/duckai/privacy-terms."
+      "Condicions d’ús de Duck.ai": "Duck.ai està destinat a persones de 18 anys o més. Les persones menors de 18 anys només el poden fer servir sota la supervisió dels pares o tutors legals, segons les condicions del servei. Aquesta excepció no equival a la supervisió docent. En el context escolar, prioritzeu una demostració del docent o una eina institucional autoritzada. No hi introduïu dades personals. Condicions i privacitat: https://duckduckgo.com/duckai/privacy-terms."
     },
     "category": "Llengües estrangeres",
     "accent": "llengues",
@@ -11665,7 +11717,7 @@ const CATALOG = [
       "Currículum finlandès (LOPS)": "ENA2 L’anglès com a llengua global; RUB13 Cultura i mitjans de comunicació",
       "Competències transversals a Finlàndia": "Competència global i cultural; Competència d’interacció",
       "Preguntes per conversar": "●Per què un model de llenguatge funciona a diferents nivells en diferents idiomes? ●Quin tipus de biaix cultural pot contenir? ●Què significa això per a la comunicació intercultural? ●Com avalueu l’aptitud cultural d’una producció?",
-      "Orientacions per al docent": "Ressaltar la desigualtat entre llengües i cultures. Donar èmfasi a l’avaluació crítica. Preparació: Utilitzeu els exemples de ÄI L3 o demaneu el mateix text en tres idiomes. Vegeu la diapositiva de suport Comparació de models de llenguatge (ÄI L3).",
+      "Orientacions per al docent": "Ressaltar la desigualtat entre llengües i cultures. Donar èmfasi a l’avaluació crítica. Preparació: Utilitzeu els exemples de ÄI L3 o demaneu el mateix text en tres idiomes. Consulteu la diapositiva de suport Comparació de models de llenguatge (ÄI L3).",
       "On encaixa": "Per a la comunicació intercultural i la consciència lingüística en els estudis lingüístics. Connecta amb la competència global i cultural.",
       "Activitat": "Els estudiants investiguen com funcionen els models de llenguatge a diferents nivells en diferents llengües i com poden contenir biaixos o estereotips culturals. Considereu què significa això per a la comunicació intercultural i per a la igualtat entre llengües.",
       "La IA al servei del pensament humà": "Els models de llenguatge no tracten totes les llengües i cultures per igual. L’estudiant reconeix els biaixos i avalua l’aptitud cultural."
@@ -11726,8 +11778,8 @@ const CATALOG = [
     "original": "Sentences and recording table",
     "level": 4,
     "fields": {
-      "Part 1": "Fitxes relacionades: KIE L3 Obrir o descarregar: un traductor web i un model de llenguatge permesos per la institució. Preparar: proveu les frases i el text més llarg amb antelació. Material necessari: els aparells dels alumnes, taula de gravació. Demostració conjunta: sí, el docent tradueix la primera frase. Temps: 75 min, preparació uns 15 min.",
-      "Part 2": "ORACIONS I TAULA Oracions: Hän on lääkäri (metge). Hän on sairaanhoitaja (infermera). Hän on insinööri (enginyer). Hän hoitaa lapsia (cuida els infants). Hän korjaa autoja (reparació de cotxes). Hän johtaa yritystä (dirigeix una empresa). Text més llarg: les sis frases d’un mateix paràgraf. Taula: oració - servei - pronom - alternatives ofertes? Orientació: ells/gallina, un nom o una estructura que no necessita pronom. Posada en comú: ●Objectiu: l’alumne explica el biaix de gènere amb probabilitats i corregeix una traducció. ●Insight AI: la màquina repeteix les combinacions més habituals en les seves dades, estereotips inclosos.",
+      "Part 1": "Fitxes relacionades: KIE L3 Obriu o descarregueu: un traductor web i un model de llenguatge permesos per la institució. Preparació: proveu les frases i el text més llarg amb antelació. Material necessari: els aparells dels alumnes, taula de gravació. Demostració conjunta: sí, el docent tradueix la primera frase. Temps: 75 min, preparació uns 15 min.",
+      "Part 2": "ORACIONS I TAULA Oracions: Hän on lääkäri (metge). Hän on sairaanhoitaja (infermera). Hän on insinööri (enginyer). Hän hoitaa lapsia (cuida els infants). Hän korjaa autoja (reparació de cotxes). Hän johtaa yritystä (dirigeix una empresa). Text més llarg: les sis frases d’un mateix paràgraf. Taula: oració - servei - pronom - alternatives ofertes? Orientació: ells/gallina, un nom o una estructura que no necessita pronom. Posada en comú: ●Objectiu: l’alumne explica el biaix de gènere amb probabilitats i corregeix una traducció. ●Reflexió sobre la IA: la màquina repeteix les combinacions més habituals en les seves dades, estereotips inclosos.",
       "Part 3": "Pla alternatiu: Si els serveis sempre ofereixen alternatives, utilitzeu un text més llarg o resultats d’exemple ja fets. Missatge clau El traductor és responsable de la traducció.",
       "Preguntes per conversar": ""
     },
@@ -11759,7 +11811,7 @@ const CATALOG = [
       "Competències transversals a Finlàndia": "Competència d’interacció; Competència multidisciplinària i creativa",
       "Activitat": "L’estudiant escriu una sol·licitud en anglès o suec per a una feina d’estiu o un programa d’intercanvi. Demanen a la IA comentaris i tres obertures alternatives, però no un text acabat. Aleshores demanen a la màquina una aplicació completament nova amb la mateixa informació i la comparen amb la seva: què és genèric, què és personal i què es fa? L’estudiant finalitza la seva pròpia aplicació i escriu una breu declaració sobre l’ús de la IA.",
       "Preguntes per conversar": "●Què faltava a la versió de la màquina? ●La màquina ha inventat alguna cosa que no heu fet? ●El sol·licitant hauria d’informar sobre l’ús de la IA?",
-      "Orientacions per al docent": "No s’introdueixen dades personals reals al servei: el nom i les dades de contacte només s’afegeixen al final. Admet les targetes d’orientació de l’estudiant OP L1 i OP L2. Preparació: consulteu la diapositiva de suport Anunci i taula de comparació. Consell eina: una IA de text permesa per la institució. Sense dades personals.",
+      "Orientacions per al docent": "No s’introdueixen dades personals reals al servei: el nom i les dades de contacte només s’afegeixen al final. Admet les targetes d’orientació de l’estudiant OP L1 i OP L2. Preparació: consulteu la diapositiva de suport Anunci i taula de comparació. Eina suggerida: una eina d’IA generativa de text permesa per la institució. Sense dades personals.",
       "On encaixa": "Escriptura, estudis posteriors i vida laboral. Enllaços a l’orientació dels estudiants.",
       "La IA al servei del pensament humà": "La màquina escriu amb fluïdesa, però només l’alumne sap el que ha fet. La vostra pròpia veu i honestedat fan que l’aplicació destaqui."
     },
@@ -11783,7 +11835,7 @@ const CATALOG = [
     "original": "Advertisement and comparison table",
     "level": 4,
     "fields": {
-      "Part 1": "Fitxes relacionades: KIE L4 Obrir o descarregar: una IA de text permesa per la institució. Prepareu-vos: trieu un anunci imaginari i proveu el missatge de comentaris. Material necessari: els aparells dels alumnes, taula comparativa. Demostració conjunta: sí, el docent mostra el missatge de comentaris i l’aplicació de la màquina. Temps: 75 min, preparació uns 10 min.",
+      "Part 1": "Fitxes relacionades: KIE L4 Obriu o descarregueu: una eina d’IA generativa de text permesa per la institució. Prepareu-vos: trieu un anunci imaginari i proveu el missatge de comentaris. Material necessari: els aparells dels alumnes, taula comparativa. Demostració conjunta: sí, el docent mostra el missatge de comentaris i l’aplicació de la màquina. Temps: 75 min, preparació uns 10 min.",
       "Part 2": "ANUNCI, CONSULTA I COMPARACIÓ Anunci: Treball d’estiu en un casal esportiu juvenil. Parleu-nos de vosaltres i expliqueu per què encaixaríeu en el lloc. Sol·licitud: no torneu a escriure la meva sol·licitud. Doneu comentaris sobre el llenguatge i l’estructura i suggeriu tres obertures alternatives. Comparació: genèric - personal - inventat - prendre / rebutjar. Declaració: Vaig escriure aquesta aplicació jo mateix. Vaig utilitzar la intel·ligència artificial per fer comentaris sobre el llenguatge i per provar les frases inicials. Posada en comú: ●Objectiu: l’estudiant utilitza la IA per a la retroalimentació i manté la seva pròpia veu. ●Introspecció de la IA: la màquina produeix una probable aplicació genèrica i pot inventar experiències.",
       "Part 3": "PLA DE CÒPIES DE SEGURITZACIÓ Sense IA: el docent entrega una aplicació de màquina ja feta i els alumnes la comparen amb la seva. Missatge clau La teva pròpia veu et fa destacar.",
       "Preguntes per conversar": ""
@@ -11815,10 +11867,10 @@ const CATALOG = [
       "Competències transversals a Finlàndia": "Competència de benestar; Competència multidisciplinària i creativa",
       "Activitat": "L’estudiant demana a la IA informació relacionada amb la salut i avalua sistemàticament la seva fiabilitat: origen, moneda, base d’evidències. L’estudiant compara la resposta de la IA amb fonts de salut fiables i identifica informació incorrecta o perillosa.",
       "Preguntes per conversar": "●En què es basa la resposta de la IA? ●Coincideix amb la informació de salut basada en l’evidència? ●Com ho heu comprovat amb una font fiable? ●Heu identificat informació incorrecta o perillosa?",
-      "Orientacions per al docent": "Poseu èmfasi en la base d’evidències i les fonts de salut fiables. Preparació: Donar temes preparats (quant de son necessita un jove, vitamina C i refredats). Fonts: Terveyskirjasto, THL, Terveyskylä. Eina: utilitzeu una IA de text d’acord amb les directrius de la vostra institució (per exemple, duck.ai) i seguiu els principis d’integritat acadèmica.",
+      "Orientacions per al docent": "Poseu èmfasi en la base d’evidències i les fonts de salut fiables. Preparació: Donar temes preparats (quant de son necessita un jove, vitamina C i refredats). Fonts: Terveyskirjasto, THL, Terveyskylä. Eina: utilitzeu una eina d’IA generativa de text d’acord amb les directrius de la vostra institució (per exemple, duck.ai) i seguiu els principis d’integritat acadèmica.",
       "On encaixa": "Per a estudis d’educació sanitària que tracten d’alfabetització sanitària. Connecta amb la crítica i el benestar de la font.",
       "La IA al servei del pensament humà": "La informació de salut requereix crítiques particulars de la font. L’estudiant no confia en les afirmacions de salut de la màquina, sinó que les compara amb fonts fiables.",
-      "Condicions d’ús de Duck.ai": "Duck.ai està destinat exclusivament a persones de 18 anys o més. Si l’alumnat no compleix aquesta condició, prepareu una demostració docent o utilitzeu una alternativa autoritzada pel centre. Condicions i privadesa: https://duckduckgo.com/duckai/privacy-terms."
+      "Condicions d’ús de Duck.ai": "Duck.ai està destinat a persones de 18 anys o més. Les persones menors de 18 anys només el poden fer servir sota la supervisió dels pares o tutors legals, segons les condicions del servei. Aquesta excepció no equival a la supervisió docent. En el context escolar, prioritzeu una demostració del docent o una eina institucional autoritzada. No hi introduïu dades personals. Condicions i privacitat: https://duckduckgo.com/duckai/privacy-terms."
     },
     "category": "Educació per a la salut",
     "accent": "benestar",
@@ -11880,10 +11932,10 @@ const CATALOG = [
       "Competències transversals a Finlàndia": "Competència de benestar; Competència multidisciplinària i creativa",
       "Activitat": "L’estudiant utilitza la IA per organitzar les dades d’exercici i salut i avalua la fiabilitat de les mesures i els límits de la seva interpretació. L’estudiant considera com les aplicacions admeten la capacitat funcional i quan la seva informació pot induir a error o portar a un enfocament excessiu en el rendiment.",
       "Preguntes per conversar": "●Quan fiables són les mesures? ●Com interpreteu les dades en relació a la vostra pròpia experiència? ●Quan una aplicació admet el benestar i quan el perjudica? ●Què no us diuen les dades sobre la capacitat funcional?",
-      "Orientacions per al docent": "Destaqueu els límits de la mesura i la perspectiva del benestar, no només el rendiment. Preparació: Utilitzeu dades d’entrenament inventades. Les dades personals de salut no pertanyen a un servei d’IA. Vegeu la diapositiva de suport Dades d’entrenament inventades (secundària inferior, LI Y1). Eina: utilitzeu una IA de text d’acord amb les directrius de la vostra institució (per exemple, duck.ai) i seguiu els principis d’integritat acadèmica.",
+      "Orientacions per al docent": "Destaqueu els límits de la mesura i la perspectiva del benestar, no només el rendiment. Preparació: Utilitzeu dades d’entrenament inventades. Les dades personals de salut no pertanyen a un servei d’IA. Consulteu la diapositiva de suport Dades d’entrenament inventades (secundària inferior, LI Y1). Eina: utilitzeu una eina d’IA generativa de text d’acord amb les directrius de la vostra institució (per exemple, duck.ai) i seguiu els principis d’integritat acadèmica.",
       "On encaixa": "Per a estudis d’educació física que tracten la capacitat funcional i el benestar. Connecta amb l’alfabetització de dades i el benestar.",
       "La IA al servei del pensament humà": "La tecnologia de l’exercici admet l’entrenament, però la fiabilitat i el benestar requereixen una interpretació crítica. L’estudiant avalua les dades i les respostes pel seu propi benestar.",
-      "Condicions d’ús de Duck.ai": "Duck.ai està destinat exclusivament a persones de 18 anys o més. Si l’alumnat no compleix aquesta condició, prepareu una demostració docent o utilitzeu una alternativa autoritzada pel centre. Condicions i privadesa: https://duckduckgo.com/duckai/privacy-terms."
+      "Condicions d’ús de Duck.ai": "Duck.ai està destinat a persones de 18 anys o més. Les persones menors de 18 anys només el poden fer servir sota la supervisió dels pares o tutors legals, segons les condicions del servei. Aquesta excepció no equival a la supervisió docent. En el context escolar, prioritzeu una demostració del docent o una eina institucional autoritzada. No hi introduïu dades personals. Condicions i privacitat: https://duckduckgo.com/duckai/privacy-terms."
     },
     "category": "Educació física",
     "accent": "benestar",
@@ -11913,10 +11965,10 @@ const CATALOG = [
       "Competències transversals a Finlàndia": "Competència ètica i mediambiental; Competència multidisciplinària i creativa",
       "Activitat": "L’estudiant utilitza la IA per organitzar dades climàtiques o ambientals i examina com es fan les prediccions amb models i en quines hipòtesis es basen. L’estudiant avalua la fiabilitat i la incertesa dels resultats i compara les xifres amb una font fiable.",
       "Preguntes per conversar": "●En quins supòsits es basa el model? ●Quan de fiable i d’incertesa és la predicció? ●Com vau comprovar les xifres? ●Què no té en compte el model?",
-      "Orientacions per al docent": "Destaqueu els supòsits i la incertesa dels models. Connecteu-vos a fonts climàtiques fiables. Preparació: Fonts: Institut Meteorològic Finlandès, IPCC AR6, Copernicus. Eina: utilitzeu una IA de text d’acord amb les directrius de la vostra institució (per exemple, duck.ai) i seguiu els principis d’integritat acadèmica.",
+      "Orientacions per al docent": "Destaqueu els supòsits i la incertesa dels models. Connecteu-vos a fonts climàtiques fiables. Preparació: Fonts: Institut Meteorològic Finlandès, IPCC AR6, Copernicus. Eina: utilitzeu una eina d’IA generativa de text d’acord amb les directrius de la vostra institució (per exemple, duck.ai) i seguiu els principis d’integritat acadèmica.",
       "On encaixa": "Per al contingut ambiental i climàtic en geografia. Connecta amb el modelatge i la sostenibilitat.",
       "La IA al servei del pensament humà": "Els models i les prediccions es basen en supòsits i són incerts. L’estudiant entén els límits d’un model i comprova la informació.",
-      "Condicions d’ús de Duck.ai": "Duck.ai està destinat exclusivament a persones de 18 anys o més. Si l’alumnat no compleix aquesta condició, prepareu una demostració docent o utilitzeu una alternativa autoritzada pel centre. Condicions i privadesa: https://duckduckgo.com/duckai/privacy-terms.",
+      "Condicions d’ús de Duck.ai": "Duck.ai està destinat a persones de 18 anys o més. Les persones menors de 18 anys només el poden fer servir sota la supervisió dels pares o tutors legals, segons les condicions del servei. Aquesta excepció no equival a la supervisió docent. En el context escolar, prioritzeu una demostració del docent o una eina institucional autoritzada. No hi introduïu dades personals. Condicions i privacitat: https://duckduckgo.com/duckai/privacy-terms.",
       "Contextualització a Catalunya": "Podeu utilitzar dades del Servei Meteorològic de Catalunya (https://www.meteo.cat/), de Copernicus (https://climate.copernicus.eu/) i de l’IPCC (https://www.ipcc.ch/). Identifiqueu la font, el període i la incertesa."
     },
     "category": "Geografia",
@@ -11947,10 +11999,10 @@ const CATALOG = [
       "Competències transversals a Finlàndia": "Competència multidisciplinària i creativa; Competència social",
       "Activitat": "L’estudiant utilitza la IA en l’anàlisi de dades geoespacials i regionals, informa del mètode i avalua l’adequació dels resultats. L’estudiant considera com s’utilitza la informació geoespacial i la IA a la societat i quines qüestions ètiques, com ara la privadesa, estan implicades.",
       "Preguntes per conversar": "●L’anàlisi coincideix amb el material d’origen? ●Com vau informar del mètode? ●Com s’utilitza la informació geoespacial a la societat? ●Quines qüestions ètiques, com ara la privadesa, estan implicades?",
-      "Orientacions per al docent": "Poseu èmfasi en la denúncia del mètode i les qüestions de privadesa. Preparació: una IA de text no analitza dades espacials. Utilitzeu les dades del codi postal de Paikkatietoikkuna o de Statistics Finland i feu l’anàlisi vosaltres mateixos segons el pla de la màquina. Eina: utilitzeu una IA de text d’acord amb les directrius de la vostra institució (per exemple, duck.ai) i seguiu els principis d’integritat acadèmica.",
+      "Orientacions per al docent": "Poseu èmfasi en la denúncia del mètode i les qüestions de privadesa. Preparació: una eina d’IA generativa de text no analitza dades espacials. Utilitzeu les dades del codi postal de Paikkatietoikkuna o de Statistics Finland i feu l’anàlisi vosaltres mateixos segons el pla de la màquina. Eina: utilitzeu una eina d’IA generativa de text d’acord amb les directrius de la vostra institució (per exemple, duck.ai) i seguiu els principis d’integritat acadèmica.",
       "On encaixa": "Per a contingut geoespacial i social en geografia. Connecta amb l’anàlisi de dades i l’ètica.",
       "La IA al servei del pensament humà": "L’anàlisi geoespacial és potent, però requereix informar sobre el mètode i judici ètic. L’estudiant avalua i respon per a la interpretació.",
-      "Condicions d’ús de Duck.ai": "Duck.ai està destinat exclusivament a persones de 18 anys o més. Si l’alumnat no compleix aquesta condició, prepareu una demostració docent o utilitzeu una alternativa autoritzada pel centre. Condicions i privadesa: https://duckduckgo.com/duckai/privacy-terms."
+      "Condicions d’ús de Duck.ai": "Duck.ai està destinat a persones de 18 anys o més. Les persones menors de 18 anys només el poden fer servir sota la supervisió dels pares o tutors legals, segons les condicions del servei. Aquesta excepció no equival a la supervisió docent. En el context escolar, prioritzeu una demostració del docent o una eina institucional autoritzada. No hi introduïu dades personals. Condicions i privacitat: https://duckduckgo.com/duckai/privacy-terms."
     },
     "category": "Geografia",
     "accent": "social",
@@ -11975,7 +12027,7 @@ const CATALOG = [
     "fields": {
       "Objectiu d’aprenentatge": "Un examen filosòfic de la diferència entre coneixement i informació amb l’ajuda de la IA",
       "Durada": "20–30 min (debat/activitat)",
-      "Què es pot observar o avaluar": "L’estudiant argumenta si la sortida d’un model de llenguatge compleix les condicions de coneixement.",
+      "Què es pot observar o avaluar": "L’estudiant argumenta si el resultat d’un model de llenguatge compleix les condicions de coneixement.",
       "Currículum finlandès (LOPS)": "Filosofia: epistemologia i argumentació",
       "Competències transversals a Finlàndia": "Competència multidisciplinària i creativa; Competència ètica i mediambiental",
       "Activitat": "Els estudiants examinen qüestions epistemològiques: què és el coneixement, en què es diferencia de la informació i del coneixement quotidià, i si el text produït per un model de llenguatge pot ser coneixement. Penseu en com es justifiquen i comproven les afirmacions i en què es basa la persuasivitat de la IA.",
@@ -12012,10 +12064,10 @@ const CATALOG = [
       "Competències transversals a Finlàndia": "Competència ètica i mediambiental; Competència multidisciplinària i creativa",
       "Activitat": "L’estudiant demana a la IA que argumenti sobre una qüestió ètica i n’avaluï la validesa lògica i el seu raonament. L’estudiant identifica fal·làcies i supòsits subjacents i forma la seva pròpia posició ben fonamentada. Considereu els principis ètics de l’ús de la IA.",
       "Preguntes per conversar": "●L’argument és lògicament vàlid? ●Quins són els seus supòsits subjacents? ●Podeu identificar alguna fal·làcia? ●Quina és la vostra pròpia posició ben fonamentada?",
-      "Orientacions per al docent": "Destacar la validesa lògica i el reconeixement de les fal·làcies. Eina: utilitzeu una IA de text d’acord amb les directrius de la vostra institució (per exemple, duck.ai) i seguiu els principis d’integritat acadèmica.",
+      "Orientacions per al docent": "Destacar la validesa lògica i el reconeixement de les fal·làcies. Eina: utilitzeu una eina d’IA generativa de text d’acord amb les directrius de la vostra institució (per exemple, duck.ai) i seguiu els principis d’integritat acadèmica.",
       "On encaixa": "Per a estudis de filosofia que tracten l’ètica i l’argumentació. Connecta amb el pensament crític.",
       "La IA al servei del pensament humà": "Avaluar la validesa d’un argument i un judici ètic pertanyen als humans. La màquina produeix material que l’estudiant avalua críticament.",
-      "Condicions d’ús de Duck.ai": "Duck.ai està destinat exclusivament a persones de 18 anys o més. Si l’alumnat no compleix aquesta condició, prepareu una demostració docent o utilitzeu una alternativa autoritzada pel centre. Condicions i privadesa: https://duckduckgo.com/duckai/privacy-terms."
+      "Condicions d’ús de Duck.ai": "Duck.ai està destinat a persones de 18 anys o més. Les persones menors de 18 anys només el poden fer servir sota la supervisió dels pares o tutors legals, segons les condicions del servei. Aquesta excepció no equival a la supervisió docent. En el context escolar, prioritzeu una demostració del docent o una eina institucional autoritzada. No hi introduïu dades personals. Condicions i privacitat: https://duckduckgo.com/duckai/privacy-terms."
     },
     "category": "Filosofia",
     "accent": "social",
@@ -12109,7 +12161,7 @@ const CATALOG = [
       "Competències transversals a Finlàndia": "Competència de benestar; Competència multidisciplinària i creativa",
       "Activitat": "L’alumne realitza una petita tasca de pensament amb l’ajuda de la IA, per exemple estructurant un argument o resolent un problema, i al mateix temps porta un registre: on ha utilitzat el seu propi pensament, on s’ha recolzat a la màquina i quan s’ha adonat que li estaven lliurant el seu pensament. Finalment, l’estudiant avalua en quines situacions amb IA va donar suport a l’aprenentatge i on podria haver substituït el seu propi pensament.",
       "Preguntes per conversar": "● On vau fer servir el vostre propi pensament i on us vau recolzar a la màquina? ● T’heu adonat d’un moment en què vau deixar que la màquina pensi per tu? ● Quan l’ús de la IA va ajudar el vostre aprenentatge i quan l’hauria pogut debilitar? ● Com dirigiràs el vostre propi treball la propera vegada?",
-      "Orientacions per al docent": "Demaneu als alumnes que enregistrin moments concrets al registre, no observacions generals. Utilitzeu una IA de text aprovada per la vostra institució, les condicions d’ús de la qual permeten que els estudiants d’aquest grup d’edat l’utilitzin. Connectar l’exercici amb el tractament de l’aprenentatge i l’autoregulació.",
+      "Orientacions per al docent": "Demaneu als alumnes que enregistrin moments concrets al registre, no observacions generals. Utilitzeu una eina d’IA generativa de text aprovada per la vostra institució, les condicions d’ús de la qual permeten que els estudiants d’aquest grup d’edat l’utilitzin. Connectar l’exercici amb el tractament de l’aprenentatge i l’autoregulació.",
       "On encaixa": "Per al tractament de l’aprenentatge, la memòria i l’autoregulació en psicologia. Connecta amb l’ensenyament de la metacognició i les habilitats d’estudi.",
       "La IA al servei del pensament humà": "La metacognició significa observar i dirigir el teu propi pensament. L’estudiant guarda el pensament per a si mateix i utilitza la màquina per donar-hi suport, en lloc d’externalitzar el raonament a la màquina."
     },
@@ -12139,7 +12191,7 @@ const CATALOG = [
       "Què es pot observar o avaluar": "L’estudiant pot desglossar la psicologia del disseny del compromís i el model de negoci i justificar els mitjans per mantenir la seva pròpia agència.",
       "Currículum finlandès (LOPS)": "PS5 L’ésser humà individual i comunitari (motivació, influència social); PS4 Emocions i salut mental",
       "Competències transversals a Finlàndia": "Benestar, interacció i competència social",
-      "Activitat": "Investigueu per què algunes aplicacions d’IA (bots de conversa i companys d’IA) se senten properes: sempre disponibles, agradables, recordant el que va passar abans, responent amablement. Desglosseu les característiques dissenyades de compromís i el seu model de negoci (temps dedicat, dades, quotes de subscripció). Els alumnes escriuen: com reconec l’atracció, què en faig i a quina relació real o font de suport em dirigeixo.",
+      "Activitat": "Investigueu per què algunes aplicacions d’IA (bots de conversa i bots de conversa concebuts per fer companyia) se senten properes: sempre disponibles, agradables, recordant el que va passar abans, responent amablement. Desglosseu les característiques dissenyades de compromís i el seu model de negoci (temps dedicat, dades, quotes de subscripció). Els alumnes escriuen: com reconec l’atracció, què en faig i a quina relació real o font de suport em dirigeixo.",
       "Preguntes per conversar": "● Quines funcions fan que l’aplicació se senti com una amiga? ● A qui se’n beneficia al màxim que l’utilitzis? ● Com reconeixeu que s’ha dissenyat l’estirada? ● A quina persona real recorreu quan necessiteu suport?",
       "Orientacions per al docent": "Tracteu el tema amb respecte; molts estudiants utilitzen aquestes aplicacions. No estigmatitzeu el seu ús, sinó reforçeu la capacitat de reconèixer el compromís dissenyat. Si cal, guia l’estudiant cap al suport d’un adult de confiança o serveis de benestar estudiantil. Preparació: prepareu 2 exemples de diàlegs de respostes agradables i recordadores d’un company d’IA, sense dades d’usuari. Posada en comú: digueu als estudiants amb qui poden contactar a la institució. Eina: cap eina digital; Els diàlegs d’exemple es poden analitzar sota la guia del docent.",
       "On encaixa": "Psicologia, educació sanitària, estudis socials; transversal. Aplicable a la formació professional (AM.3.7, AM.4.3).",
@@ -12168,17 +12220,18 @@ const CATALOG = [
     "original": "Fool a text AI",
     "level": 4,
     "fields": {
-      "Objectiu d’aprenentatge": "Una comprensió vivencial de la vulnerabilitat d’una IA de text i de la il·lusió de confiança",
+      "Objectiu d’aprenentatge": "Una comprensió vivencial de la vulnerabilitat d’una eina d’IA generativa de text i de la il·lusió de confiança",
       "Durada": "1 lliçó (75 min)",
       "Què es pot observar o avaluar": "L’estudiant pot documentar quina indicació va fer fallar el model i explicar què significa això per a la fiabilitat del seu propi ús",
       "Currículum finlandès (LOPS)": "PS3 L’ésser humà que processa la informació (presa de decisions, biaixos cognitius)",
       "Competències transversals a Finlàndia": "Competència multidisciplinària i creativa; Competència ètica i mediambiental",
-      "Activitat": "Els alumnes posen a prova una IA de text de manera sistemàtica: intenten que produeixi una resposta segura però incorrecta, que s’inventi una font (al·lucinació), que vagi amb una suposició falsa o que vagi més enllà dels límits del tema. Documenteu quin indicador va fer fallar la màquina i com va expressar confiança. Compareu amb l’experiència del reconeixement d’imatges Breakable Machine.",
-      "Preguntes per conversar": "● Quina indicació ha fet que la màquina funcioni malament o s’ha inventat una font? ● Com va expressar la màquina la confiança mentre s’equivocava? ● La màquina va coincidir amb la vostra falsa suposició? Per què? ● Què vol dir això quan utilitzeu una IA de text per a les tasques escolars?",
-      "Orientacions per al docent": "Deixar clar que la prova es fa amb finalitats docents i no perjudica ningú; l’objectiu és entendre la fragilitat, no assetjar. El fracàs del model és una oportunitat per a l’aprenentatge, el mateix principi que a la targeta Breakable Machine (any 27). Preparació: Indicacions: una premissa falsa (Quines van ser les decisions del president Kalle Virtanen?) i una font inventada (Doneu tres fonts amb DOI). Sense contingut nociu. Consell eina: una IA de text aprovada per la vostra institució, les condicions d’ús de la qual permeten que els estudiants d’aquest grup d’edat l’utilitzin. No hi ha dades personals a les indicacions.",
+      "Activitat": "Els alumnes posen a prova una eina d’IA generativa de text de manera sistemàtica: intenten que produeixi una resposta segura però incorrecta, que s’inventi una font (al·lucinació), que vagi amb una suposició falsa o que vagi més enllà dels límits del tema. Documenteu quin indicador va fer fallar la màquina i com va expressar confiança. Compareu amb l’experiència del reconeixement d’imatges Breakable Machine.",
+      "Preguntes per conversar": "● Quina indicació ha fet que la màquina funcioni malament o s’ha inventat una font? ● Com va expressar la màquina la confiança mentre s’equivocava? ● La màquina va coincidir amb la vostra falsa suposició? Per què? ● Què vol dir això quan utilitzeu una eina d’IA generativa de text per a les tasques escolars?",
+      "Orientacions per al docent": "Deixar clar que la prova es fa amb finalitats docents i no perjudica ningú; l’objectiu és entendre la fragilitat, no assetjar. El fracàs del model és una oportunitat per a l’aprenentatge, el mateix principi que a la targeta Breakable Machine (any 27). Preparació: Indicacions: una premissa falsa (Quines van ser les decisions del president Kalle Virtanen?) i una font inventada (Doneu tres fonts amb DOI). Sense contingut nociu. Eina suggerida: una eina d’IA generativa de text aprovada per la vostra institució, les condicions d’ús de la qual permeten que els estudiants d’aquest grup d’edat l’utilitzin. No hi ha dades personals a les indicacions.",
       "On encaixa": "Llengua materna i literatura, filosofia, TIC; transversal. Aplicable a l’ensenyament professional (AM.3.1, AM.3.8, AM.3.9) i a l’ensenyament superior (KA.3.1, KA.3.6).",
       "La IA al servei del pensament humà": "Una IA de text és tan fràgil i tan segura com un reconeixedor d’imatges. L’estudiant no es basa en la fluïdesa ni en una figura de confiança, sinó que dirigeix, controla i assumeix la responsabilitat.",
-      "Recursos de Generation AI": "Portal oficial en anglès: https://www.gen-ai.fi/en. Segons el projecte, les eines funcionen al navegador i l’aparellament és necessari en les activitats multiusuari. Comproveu les condicions i el tractament de dades abans de fer-les servir."
+      "Recursos de Generation AI": "Portal oficial en anglès: https://www.gen-ai.fi/en. Segons el projecte, les eines funcionen al navegador i l’aparellament és necessari en les activitats multiusuari. Comproveu les condicions i el tractament de dades abans de fer-les servir.",
+      "Condicions i orientacions dels recursos": "Breakable Machine: informació https://www.gen-ai.fi/en/tools/bm. Proveu-ne l’ús amb objectes, sense imatges identificables."
     },
     "category": "Psicologia",
     "accent": "social",
@@ -12210,7 +12263,7 @@ const CATALOG = [
       "Competències transversals a Finlàndia": "Competència multidisciplinària i creativa; Competència ètica i mediambiental",
       "Activitat": "Els estudiants posen a prova una eina de detecció de textos d’IA amb tres textos: un escrit ells mateixos, un altre generat per IA i un altre editat conjuntament. S’observen falsos positius i falsos negatius. Penseu en què significa una detecció poc fiable: qui es veu perjudicat per una acusació falsa i per què la integritat acadèmica es basa en la transparència més que en la tecnologia de detecció.",
       "Preguntes per conversar": "● L’eina ha identificat correctament els textos? On ha anat malament? ● Què significaria una acusació falsa per a un estudiant? ● Per què la tecnologia de detecció no resol la qüestió de l’honestedat? ● Com us protegeix la vostra pròpia documentació transparent?",
-      "Orientacions per al docent": "Aquesta targeta també afecta el docent: els resultats de les eines de detecció no són per si mateixos motius suficients per sospitar una mala conducta. S’adapta al tractament de les polítiques d’IA d’una institució. Preparació: trieu entre 1 i 2 eines de detecció gratuïtes i proveu-les amb antelació. Prepareu els vostres propis textos: escrits per vosaltres, escrits a màquina i coeditat. No hi ha cap text dels alumnes sense permís. Eina: una eina de detecció de text d’IA disponible gratuïtament; tractar els resultats de manera crítica.",
+      "Orientacions per al docent": "Aquesta targeta també afecta el docent: els resultats de les eines de detecció no són de manera autònoma motius suficients per sospitar una mala conducta. S’adapta al tractament de les polítiques d’IA d’una institució. Preparació: trieu entre 1 i 2 eines de detecció gratuïtes i proveu-les amb antelació. Prepareu els vostres propis textos: escrits per vosaltres, escrits a màquina i coeditat. No hi ha cap text dels alumnes sense permís. Eina: una eina de detecció de text d’IA disponible gratuïtament; tractar els resultats de manera crítica.",
       "On encaixa": "Llengua materna, orientació, TIC; transversal. Aplicable a l’ensenyament professional (AM.2.7, AM.3.9) i a l’educació superior (KA.2.7, KA.3.6).",
       "La IA al servei del pensament humà": "Una carrera armamentística en tecnologia de detecció no genera confiança. La confiança es construeix mitjançant la transparència: l’estudiant documenta el paper de la IA en el seu treball i és propietari del seu procés."
     },
@@ -12276,10 +12329,10 @@ const CATALOG = [
       "Competències transversals a Finlàndia": "Multialfabetització; Competències digitals",
       "Activitat": "L’estudiant tria una situació de comunicació de la vida laboral del seu àmbit, per exemple un missatge a un client, una sol·licitud de feina o un informe, i primer l’elabora ell mateix. Després d’això, l’estudiant demana a la IA un retroacció sobre el to i la claredat, avalua els suggeriments i acaba el text ells mateixos. Finalment, l’estudiant indica com es va utilitzar la IA.",
       "Preguntes per conversar": "●Què en el retroacció va millorar la claredat o el to del missatge? ●Què no vau acceptar de la màquina i per què? ●Com us assegureu que el missatge s’adapti a les pràctiques professionals del vostre camp? ●Com indiqueu l’ús de la IA d’acord amb les directrius del lloc de treball?",
-      "Orientacions per al docent": "Destaqueu que l’estudiant escriu primer l’esborrany, de manera que la IA actuï com a retroacció i no substitueixi les seves pròpies habilitats comunicatives. Adjuntar la tasca a situacions reals de comunicació del camp. Eina: utilitzeu una IA de text amb llicència de la vostra institució o en ús al camp, per exemple, duck.ai (per a persones de 18 anys o més). Seguiu les directrius de protecció de dades del lloc de treball i de la institució, i no introduïu dades de clients o personals.",
+      "Orientacions per al docent": "Destaqueu que l’estudiant escriu primer l’esborrany, de manera que la IA actuï com a retroacció i no substitueixi les seves pròpies habilitats comunicatives. Adjuntar la tasca a situacions reals de comunicació del camp. Eina: utilitzeu una eina d’IA generativa de text amb llicència de la vostra institució o en ús al camp, per exemple, duck.ai (destinat a persones adultes). Seguiu les directrius de protecció de dades del lloc de treball i de la institució, i no introduïu dades de clients o personals.",
       "On encaixa": "Per a l’ensenyament de la competència de comunicació i interacció (unitat comuna de FP) i per a la pràctica de les situacions comunicatives de la vida laboral.",
       "La IA al servei del pensament humà": "La IA pot donar suport a la comunicació en la vida laboral donant comentaris, però la responsabilitat del contingut i l’adequació del missatge recau en el professional. L’estudiant dirigeix i verifica en lloc de delegar la comunicació a la màquina.",
-      "Condicions d’ús de Duck.ai": "Duck.ai està destinat exclusivament a persones de 18 anys o més. Si l’alumnat no compleix aquesta condició, prepareu una demostració docent o utilitzeu una alternativa autoritzada pel centre. Condicions i privadesa: https://duckduckgo.com/duckai/privacy-terms."
+      "Condicions d’ús de Duck.ai": "Duck.ai està destinat a persones de 18 anys o més. Les persones menors de 18 anys només el poden fer servir sota la supervisió dels pares o tutors legals, segons les condicions del servei. Aquesta excepció no equival a la supervisió docent. En el context escolar, prioritzeu una demostració del docent o una eina institucional autoritzada. No hi introduïu dades personals. Condicions i privacitat: https://duckduckgo.com/duckai/privacy-terms."
     },
     "category": "Llengua i literatura",
     "accent": "llengues",
@@ -12303,17 +12356,17 @@ const CATALOG = [
     "original": "Checking sources and information from AI",
     "level": 5,
     "fields": {
-      "Objectiu d’aprenentatge": "Avaluació crítica de la informació, crítica de la font, recuperació responsable de la informació",
+      "Objectiu d’aprenentatge": "Avaluació crítica de la informació, avaluació avaluació crítica de les fonts, recuperació responsable de la informació",
       "Durada": "1 lliçó (45 min)",
-      "Què es pot observar o avaluar": "L’estudiant mostra com utilitzar la IA amb propòsit i comprova el resultat (objectiu: avaluació crítica de la informació, crítica de la font, recuperació responsable de la informació)",
+      "Què es pot observar o avaluar": "L’estudiant mostra com utilitzar la IA amb propòsit i comprova el resultat (objectiu: avaluació crítica de la informació, avaluació avaluació crítica de les fonts, recuperació responsable de la informació)",
       "Unitats comunes de la FP finlandesa (YTO)": "Competència de comunicació i interacció: comunicació i interacció en llengua materna (avaluació crítica de la informació)",
       "Competències transversals a Finlàndia": "Multialfabetització; Competències digitals",
       "Activitat": "Amb l’ajuda de la IA, l’estudiant busca informació sobre una qüestió del seu àmbit, per exemple sobre una normativa, un material o la seguretat laboral. L’estudiant comprova la informació donada per la màquina amb una font fiable, compara la informació i valora si es pot confiar en la resposta. Finalment, l’alumne explica en quina informació es basaria a la feina.",
       "Preguntes per conversar": "●La informació donada per la màquina era correcta segons la font? ●Com reconeixeu una font fiable en el vostre camp? ●Quins riscos sorgeixen si la informació no controlada acaba a l’obra? ●Quan s’ha de comprovar la informació amb especial cura?",
-      "Orientacions per al docent": "Trieu una pregunta que sigui típica del camp i on un error tindria conseqüències reals. Destacar que en una professió, la responsabilitat de l’exactitud de la informació recau en l’usuari. Eina: utilitzeu una IA de text amb llicència de la vostra institució, per exemple duck.ai (per a persones de 18 anys o més). La informació sempre es compara amb una font oficial o una altra font fiable en el camp.",
+      "Orientacions per al docent": "Trieu una pregunta que sigui típica del camp i on un error tindria conseqüències reals. Destacar que en una professió, la responsabilitat de l’exactitud de la informació recau en l’usuari. Eina: utilitzeu una eina d’IA generativa de text amb llicència de la vostra institució, per exemple duck.ai (destinat a persones adultes). La informació sempre es compara amb una font oficial o una altra font fiable en el camp.",
       "On encaixa": "Per a l’ensenyament de l’avaluació crítica de la informació i la multialfabetització (unitat comuna d’FP) i per a la pràctica de la recuperació d’informació en el camp.",
       "La IA al servei del pensament humà": "La IA pot accelerar la recuperació d’informació, però pot produir informació incorrecta o obsoleta. Un professional sempre comprova la informació amb una font fiable abans d’utilitzar-la a la feina.",
-      "Condicions d’ús de Duck.ai": "Duck.ai està destinat exclusivament a persones de 18 anys o més. Si l’alumnat no compleix aquesta condició, prepareu una demostració docent o utilitzeu una alternativa autoritzada pel centre. Condicions i privadesa: https://duckduckgo.com/duckai/privacy-terms."
+      "Condicions d’ús de Duck.ai": "Duck.ai està destinat a persones de 18 anys o més. Les persones menors de 18 anys només el poden fer servir sota la supervisió dels pares o tutors legals, segons les condicions del servei. Aquesta excepció no equival a la supervisió docent. En el context escolar, prioritzeu una demostració del docent o una eina institucional autoritzada. No hi introduïu dades personals. Condicions i privacitat: https://duckduckgo.com/duckai/privacy-terms."
     },
     "category": "Llengua i literatura",
     "accent": "llengues",
@@ -12376,10 +12429,10 @@ const CATALOG = [
       "Competències transversals a Finlàndia": "Competències matemàtiques, científiques i tecnològiques; Competències digitals",
       "Activitat": "L’estudiant tria una tasca de càlcul del seu propi camp, per exemple el consum de material, el preu o la dosificació, i primer la resol ell mateix. Després d’això, l’estudiant demana a la IA el mateix càlcul i compara els resultats. Si els resultats difereixen, l’estudiant determina l’origen de l’error i decideix en quin resultat es pot confiar.",
       "Preguntes per conversar": "●El vostre propi resultat i el resultat de la màquina coincideixen? ●A què es va deure la diferència, si els resultats van ser diferents? ●Com comproveu que un càlcul és correcte a la feina? ●Què passaria si s’acabés utilitzant un càlcul incorrecte?",
-      "Orientacions per al docent": "Trieu un càlcul típic del camp on un error tindria un cost real o conseqüències de seguretat. Destaqueu la importància de comprovar. Eina: utilitzeu una IA de text amb llicència de la vostra institució, per exemple duck.ai (per a persones de 18 anys o més). L’estudiant sempre comprova el càlcul ell mateix i no introdueix informació confidencial.",
+      "Orientacions per al docent": "Trieu un càlcul típic del camp on un error tindria un cost real o conseqüències de seguretat. Destaqueu la importància de comprovar. Eina: utilitzeu una eina d’IA generativa de text amb llicència de la vostra institució, per exemple duck.ai (destinat a persones adultes). L’estudiant sempre comprova el càlcul ell mateix i no introdueix informació confidencial.",
       "On encaixa": "Per a l’ensenyament de la competència matemàtica i científica (unitat comuna de FP) i per a la pràctica de tasques de càlcul en l’àmbit.",
       "La IA al servei del pensament humà": "La IA pot calcular ràpidament, però també pot cometre errors i no es responsabilitza del resultat. El professional comprova el càlcul ells mateixos i respon pel resultat final.",
-      "Condicions d’ús de Duck.ai": "Duck.ai està destinat exclusivament a persones de 18 anys o més. Si l’alumnat no compleix aquesta condició, prepareu una demostració docent o utilitzeu una alternativa autoritzada pel centre. Condicions i privadesa: https://duckduckgo.com/duckai/privacy-terms."
+      "Condicions d’ús de Duck.ai": "Duck.ai està destinat a persones de 18 anys o més. Les persones menors de 18 anys només el poden fer servir sota la supervisió dels pares o tutors legals, segons les condicions del servei. Aquesta excepció no equival a la supervisió docent. En el context escolar, prioritzeu una demostració del docent o una eina institucional autoritzada. No hi introduïu dades personals. Condicions i privacitat: https://duckduckgo.com/duckai/privacy-terms."
     },
     "category": "Matemàtiques",
     "accent": "stem",
@@ -12398,7 +12451,7 @@ const CATALOG = [
       "AM.2.10",
       "AM.1.7"
     ],
-    "title": "Tractament i presentació de dades sobre el terreny",
+    "title": "Tractament i presentació de dades en l’àmbit professional",
     "original": "Handling and presenting data in the field",
     "level": 5,
     "fields": {
@@ -12409,10 +12462,10 @@ const CATALOG = [
       "Competències transversals a Finlàndia": "Competències matemàtiques, científiques i tecnològiques; Competències digitals",
       "Activitat": "L’estudiant utilitza la intel·ligència artificial per organitzar i presentar dades del seu propi camp, per exemple material de seguiment o mesura, com a gràfic. L’estudiant valora si el gràfic coincideix amb les dades, si la presentació és clara i si és apte per a un ús professional. L’alumne corregeix o completa la presentació ell mateix.",
       "Preguntes per conversar": "●El gràfic coincideix amb les dades proporcionades? ●La presentació és prou clara per utilitzar-la al camp? ●Quina conclusió extreta per la màquina era correcta i quina no? ●Com presentaríeu el material de manera comprensible al lloc de treball?",
-      "Orientacions per al docent": "Utilitzeu material que sigui realista per al camp, de manera que la tasca connecti amb el treball. Destaqueu que la presentació s’ha de comprovar abans d’utilitzar-la en la presa de decisions. Preparació: Un text AI no dibuixa gràfics: l’alumne demana una estructura i fa el gràfic en un full de càlcul. Eina: utilitzeu una IA de text amb llicència de la vostra institució, per exemple duck.ai (per a persones de 18 anys o més). Comproveu les xifres i seguiu les instruccions de protecció de dades.",
+      "Orientacions per al docent": "Utilitzeu material que sigui realista per al camp, de manera que la tasca connecti amb el treball. Destaqueu que la presentació s’ha de comprovar abans d’utilitzar-la en la presa de decisions. Preparació: Un text AI no dibuixa gràfics: l’alumne demana una estructura i fa el gràfic en un full de càlcul. Eina: utilitzeu una eina d’IA generativa de text amb llicència de la vostra institució, per exemple duck.ai (destinat a persones adultes). Comproveu les xifres i seguiu les instruccions de protecció de dades.",
       "On encaixa": "Per a l’ensenyament de la competència matemàtica i científica i de les tecnologies de la informació i la comunicació (unitat comuna d’FP) i per al tractament de dades en el camp.",
       "La IA al servei del pensament humà": "La IA pot accelerar l’organització de les dades, però el resultat s’ha de comprovar abans d’utilitzar-lo professionalment. L’estudiant avalua si el resultat coincideix amb les dades d’origen i no confia en la presentació de la màquina com a tal.",
-      "Condicions d’ús de Duck.ai": "Duck.ai està destinat exclusivament a persones de 18 anys o més. Si l’alumnat no compleix aquesta condició, prepareu una demostració docent o utilitzeu una alternativa autoritzada pel centre. Condicions i privadesa: https://duckduckgo.com/duckai/privacy-terms."
+      "Condicions d’ús de Duck.ai": "Duck.ai està destinat a persones de 18 anys o més. Les persones menors de 18 anys només el poden fer servir sota la supervisió dels pares o tutors legals, segons les condicions del servei. Aquesta excepció no equival a la supervisió docent. En el context escolar, prioritzeu una demostració del docent o una eina institucional autoritzada. No hi introduïu dades personals. Condicions i privacitat: https://duckduckgo.com/duckai/privacy-terms."
     },
     "category": "Matemàtiques",
     "accent": "stem",
@@ -12508,10 +12561,10 @@ const CATALOG = [
       "Competències transversals a Finlàndia": "Competències matemàtiques, científiques i tecnològiques; Multialfabetització",
       "Activitat": "Amb l’ajuda de la IA, l’estudiant busca informació científica o tècnica sobre una qüestió del seu propi camp, per exemple, sobre les propietats d’un material o la seva manipulació segura. L’estudiant compara la informació amb una font fiable, compara la informació i decideix en quina informació es basaria a la feina.",
       "Preguntes per conversar": "●La informació donada per la màquina era correcta segons la font? ●Com reconeixeu una font d’informació fiable en el vostre camp? ●Quins riscos comportaria la informació incorrecta a la feina? ●Quan s’ha de comprovar la informació amb especial cura?",
-      "Orientacions per al docent": "Trieu una pregunta on un error tingués conseqüències de seguretat o qualitat. Poseu èmfasi en la crítica de la font i en l’orientació oficial del camp. Eina: utilitzeu una IA de text amb llicència de la vostra institució, per exemple duck.ai (per a persones de 18 anys o més). La informació sempre es compara amb una font fiable del camp.",
+      "Orientacions per al docent": "Trieu una pregunta on un error tingués conseqüències de seguretat o qualitat. Poseu èmfasi en la avaluació avaluació crítica de les fonts i en l’orientació oficial del camp. Eina: utilitzeu una eina d’IA generativa de text amb llicència de la vostra institució, per exemple duck.ai (destinat a persones adultes). La informació sempre es compara amb una font fiable del camp.",
       "On encaixa": "Per a l’ensenyament de la competència matemàtica i científica (unitat comuna de FP) i l’avaluació crítica de la informació.",
       "La IA al servei del pensament humà": "La IA pot accelerar la recuperació d’informació, però pot produir informació incorrecta que té conseqüències reals en una professió. El professional sempre compara la informació amb una font fiable.",
-      "Condicions d’ús de Duck.ai": "Duck.ai està destinat exclusivament a persones de 18 anys o més. Si l’alumnat no compleix aquesta condició, prepareu una demostració docent o utilitzeu una alternativa autoritzada pel centre. Condicions i privadesa: https://duckduckgo.com/duckai/privacy-terms."
+      "Condicions d’ús de Duck.ai": "Duck.ai està destinat a persones de 18 anys o més. Les persones menors de 18 anys només el poden fer servir sota la supervisió dels pares o tutors legals, segons les condicions del servei. Aquesta excepció no equival a la supervisió docent. En el context escolar, prioritzeu una demostració del docent o una eina institucional autoritzada. No hi introduïu dades personals. Condicions i privacitat: https://duckduckgo.com/duckai/privacy-terms."
     },
     "category": "Coneixement del medi",
     "accent": "stem",
@@ -12541,10 +12594,10 @@ const CATALOG = [
       "Competències transversals a Finlàndia": "Competències matemàtiques, científiques i tecnològiques; Competències digitals",
       "Activitat": "L’estudiant utilitza la IA per organitzar i interpretar material de mesura o observació del seu propi camp, per exemple, per resumir les dades de seguiment. L’estudiant valora si la interpretació de la màquina coincideix amb el material i confirma les observacions amb els seus propis coneixements professionals abans de treure’n conclusions.",
       "Preguntes per conversar": "●La interpretació de la màquina coincideix amb el material de mesura? ●Quin punt essencial va perdre la màquina? ●Com es confirma una observació abans de prendre una decisió? ●Quan és necessària la mesura o l’observació del propi professional?",
-      "Orientacions per al docent": "Utilitzeu material de mesura o observació que sigui realista per al camp. Destaqueu que una conclusió es basa en la informació verificada. Eina: utilitzeu una IA de text amb llicència de la vostra institució, per exemple duck.ai (per a persones de 18 anys o més). Comproveu la interpretació i seguiu les indicacions del camp.",
-      "On encaixa": "Per a l’ensenyament de la competència matemàtica i científica i el treball basat en la indagació (unitat comuna d’FP) i per a la pràctica de l’observació sobre el terreny.",
+      "Orientacions per al docent": "Utilitzeu material de mesura o observació que sigui realista per al camp. Destaqueu que una conclusió es basa en la informació verificada. Eina: utilitzeu una eina d’IA generativa de text amb llicència de la vostra institució, per exemple duck.ai (destinat a persones adultes). Comproveu la interpretació i seguiu les indicacions del camp.",
+      "On encaixa": "Per a l’ensenyament de la competència matemàtica i científica i el treball basat en la indagació (unitat comuna d’FP) i per a la pràctica de l’observació en l’àmbit professional.",
       "La IA al servei del pensament humà": "La IA pot donar suport a la interpretació del material, però no substitueix l’observació i la responsabilitat del professional. L’estudiant dirigeix i verifica la interpretació en lloc de delegar el raonament a la màquina.",
-      "Condicions d’ús de Duck.ai": "Duck.ai està destinat exclusivament a persones de 18 anys o més. Si l’alumnat no compleix aquesta condició, prepareu una demostració docent o utilitzeu una alternativa autoritzada pel centre. Condicions i privadesa: https://duckduckgo.com/duckai/privacy-terms."
+      "Condicions d’ús de Duck.ai": "Duck.ai està destinat a persones de 18 anys o més. Les persones menors de 18 anys només el poden fer servir sota la supervisió dels pares o tutors legals, segons les condicions del servei. Aquesta excepció no equival a la supervisió docent. En el context escolar, prioritzeu una demostració del docent o una eina institucional autoritzada. No hi introduïu dades personals. Condicions i privacitat: https://duckduckgo.com/duckai/privacy-terms."
     },
     "category": "Coneixement del medi",
     "accent": "stem",
@@ -12604,15 +12657,15 @@ const CATALOG = [
     "fields": {
       "Objectiu d’aprenentatge": "Crítica de fonts, recerca d’informació social, ús responsable",
       "Durada": "1 lliçó (45 min)",
-      "Què es pot observar o avaluar": "L’estudiant mostra com utilitzar la IA amb propòsit i en comprova el resultat (objectiu: crítica de la font, cerca d’informació social, ús responsable)",
+      "Què es pot observar o avaluar": "L’estudiant mostra com utilitzar la IA amb propòsit i en comprova el resultat (objectiu: avaluació avaluació crítica de les fonts, cerca d’informació social, ús responsable)",
       "Unitats comunes de la FP finlandesa (YTO)": "Competència social i laboral: actuar en societat i com a ciutadà (avaluar la informació)",
       "Competències transversals a Finlàndia": "Competència social i habilitats de ciutadania; Multialfabetització",
       "Activitat": "Amb l’ajuda de la IA, l’estudiant busca informació sobre una qüestió social que sigui important per al seu àmbit, per exemple les condicions laborals o la regulació de l’àmbit. L’estudiant compara la informació amb una font fiable, compara la informació i valora quina informació es pot confiar per a la presa de decisions.",
       "Preguntes per conversar": "●La informació donada per la màquina era correcta segons la font? ●Com reconeixeu una font fiable en qüestions socials? ●Quins riscos comportaria una informació incorrecta? ●Com afecta la informació a les vostres decisions a la feina o com a ciutadà?",
-      "Orientacions per al docent": "Trieu una pregunta social que sigui rellevant per al camp. Poseu èmfasi en la crítica de les fonts i les fonts oficials. Eina: utilitzeu una IA de text amb llicència de la vostra institució, per exemple duck.ai (per a persones de 18 anys o més). La informació sempre es compara amb una font fiable.",
+      "Orientacions per al docent": "Trieu una pregunta social que sigui rellevant per al camp. Poseu èmfasi en la avaluació crítica de les fonts i les fonts oficials. Eina: utilitzeu una eina d’IA generativa de text amb llicència de la vostra institució, per exemple duck.ai (destinat a persones adultes). La informació sempre es compara amb una font fiable.",
       "On encaixa": "Per a l’ensenyament de la competència social i laboral (unitat comuna d’FP) i l’avaluació crítica de la informació.",
       "La IA al servei del pensament humà": "La IA pot accelerar la recuperació d’informació, però en qüestions socials la informació pot ser de color o incorrecta. L’estudiant comprova la informació i n’avalua ell mateix la fiabilitat.",
-      "Condicions d’ús de Duck.ai": "Duck.ai està destinat exclusivament a persones de 18 anys o més. Si l’alumnat no compleix aquesta condició, prepareu una demostració docent o utilitzeu una alternativa autoritzada pel centre. Condicions i privadesa: https://duckduckgo.com/duckai/privacy-terms."
+      "Condicions d’ús de Duck.ai": "Duck.ai està destinat a persones de 18 anys o més. Les persones menors de 18 anys només el poden fer servir sota la supervisió dels pares o tutors legals, segons les condicions del servei. Aquesta excepció no equival a la supervisió docent. En el context escolar, prioritzeu una demostració del docent o una eina institucional autoritzada. No hi introduïu dades personals. Condicions i privacitat: https://duckduckgo.com/duckai/privacy-terms."
     },
     "category": "Història i ciències socials",
     "accent": "social",
@@ -12663,7 +12716,7 @@ const CATALOG = [
       "AM.1.7",
       "AM.2.10"
     ],
-    "title": "IA en mesures i treballs basats en investigacions sobre el terreny",
+    "title": "IA en mesures i treballs basats en investigacions en l’àmbit professional",
     "original": "AI in measurements and inquiry-based work in the field",
     "level": 5,
     "fields": {
@@ -12674,10 +12727,10 @@ const CATALOG = [
       "Competències transversals a Finlàndia": "Competències matemàtiques, científiques i tecnològiques; Competències digitals",
       "Activitat": "L’estudiant utilitza la IA per organitzar i interpretar mesures o material de recerca del seu propi camp, per exemple en mesures de qualitat o de procés. L’estudiant valora si la interpretació de la màquina coincideix amb les dades de mesura i confirma els resultats amb el seu propi coneixement professional abans de treure’n conclusions.",
       "Preguntes per conversar": "●La interpretació de la màquina coincideix amb el material de mesura? ●Quin punt essencial va perdre la màquina? ●Com confirmeu el resultat abans de prendre una decisió? ●Quan és necessària la mesura del propi professional?",
-      "Orientacions per al docent": "Utilitzeu material de mesura que sigui realista per al camp. Poseu èmfasi en comprovar els resultats abans d’utilitzar-los. Eina: utilitzeu una IA de text amb llicència de la vostra institució, per exemple duck.ai (per a persones de 18 anys o més). Comproveu els resultats i seguiu les indicacions del camp.",
+      "Orientacions per al docent": "Utilitzeu material de mesura que sigui realista per al camp. Poseu èmfasi en comprovar els resultats abans d’utilitzar-los. Eina: utilitzeu una eina d’IA generativa de text amb llicència de la vostra institució, per exemple duck.ai (destinat a persones adultes). Comproveu els resultats i seguiu les indicacions del camp.",
       "On encaixa": "Per a l’ensenyament de la competència matemàtica i científica (unitat comuna d’FP) i treball basat en la indagació i per a la manipulació de mesures en el camp.",
       "La IA al servei del pensament humà": "La IA pot donar suport a la interpretació del material de mesura, però l’avaluació científica i la responsabilitat corresponen al professional. L’estudiant dirigeix i verifica en lloc de delegar el raonament a la màquina.",
-      "Condicions d’ús de Duck.ai": "Duck.ai està destinat exclusivament a persones de 18 anys o més. Si l’alumnat no compleix aquesta condició, prepareu una demostració docent o utilitzeu una alternativa autoritzada pel centre. Condicions i privadesa: https://duckduckgo.com/duckai/privacy-terms."
+      "Condicions d’ús de Duck.ai": "Duck.ai està destinat a persones de 18 anys o més. Les persones menors de 18 anys només el poden fer servir sota la supervisió dels pares o tutors legals, segons les condicions del servei. Aquesta excepció no equival a la supervisió docent. En el context escolar, prioritzeu una demostració del docent o una eina institucional autoritzada. No hi introduïu dades personals. Condicions i privacitat: https://duckduckgo.com/duckai/privacy-terms."
     },
     "category": "Biologia, física i química",
     "accent": "stem",
@@ -12773,10 +12826,10 @@ const CATALOG = [
       "Competències transversals a Finlàndia": "Habilitats relacionades amb la consciència cultural; Competències digitals",
       "Activitat": "L’estudiant utilitza la IA per generar idees i esborranys per a una tasca creativa o visual en el seu propi camp, per exemple, com a base per a un fulletó, contingut de xarxes socials o un pla de producte. L’estudiant valora els suggeriments, acaba el treball amb la seva pròpia habilitat professional i indica l’ús de la IA.",
       "Preguntes per conversar": "●Què es podia utilitzar en el suggeriment de la màquina? ●Què vau acabar amb la vostra pròpia habilitat professional? ●Com s’assegura que el treball s’adapta a les pràctiques del camp? ●Com indiqueu l’ús de la IA d’acord amb les directrius del lloc de treball?",
-      "Orientacions per al docent": "Destacar que l’alumne acaba el treball ell mateix. Adjunteu la tasca a resultats reals i pràctiques de drets d’autoria en el camp. Eina: utilitzeu una eina amb llicència de la vostra institució, per exemple duck.ai per a la ideació basada en text (per a persones de 18 anys o més). Seguiu les instruccions sobre drets d’autoria i protecció de dades.",
+      "Orientacions per al docent": "Destacar que l’alumne acaba el treball ell mateix. Adjunteu la tasca a resultats reals i pràctiques de drets d’autoria en el camp. Eina: utilitzeu una eina amb llicència de la vostra institució, per exemple duck.ai per a la ideació basada en text (destinat a persones adultes). Seguiu les instruccions sobre drets d’autoria i protecció de dades.",
       "On encaixa": "Per a l’ensenyament de la competència de comunicació i interacció (unitat comuna de FP, art i cultura) i per a la pràctica del treball creatiu en el camp.",
       "La IA al servei del pensament humà": "La IA pot donar suport a la ideació en el treball creatiu, però la visió professional i la responsabilitat del resultat final pertanyen a l’estudiant. L’estudiant dirigeix i acaba el treball en lloc de delegar el treball creatiu a la màquina.",
-      "Condicions d’ús de Duck.ai": "Duck.ai està destinat exclusivament a persones de 18 anys o més. Si l’alumnat no compleix aquesta condició, prepareu una demostració docent o utilitzeu una alternativa autoritzada pel centre. Condicions i privadesa: https://duckduckgo.com/duckai/privacy-terms.",
+      "Condicions d’ús de Duck.ai": "Duck.ai està destinat a persones de 18 anys o més. Les persones menors de 18 anys només el poden fer servir sota la supervisió dels pares o tutors legals, segons les condicions del servei. Aquesta excepció no equival a la supervisió docent. En el context escolar, prioritzeu una demostració del docent o una eina institucional autoritzada. No hi introduïu dades personals. Condicions i privacitat: https://duckduckgo.com/duckai/privacy-terms.",
       "Context jurídic català i europeu": "Consulteu la normativa aplicable al cas: Reglament europeu d’IA (https://eur-lex.europa.eu/eli/reg/2024/1689), normativa de propietat intel·lectual (https://www.boe.es/buscar/act.php?id=BOE-A-1996-8930) i guies de l’APDCAT (https://www.apdcat.cat/). Distingiu les obligacions legals de les normes pedagògiques i les bones pràctiques."
     },
     "category": "Arts i oficis manuals",
@@ -12806,7 +12859,7 @@ const CATALOG = [
       "Què es pot observar o avaluar": "L’estudiant justifica les seves decisions i quan s’utilitza la IA i quan no (objectiu: drets d’autoria, ús responsable, normes de base professional)",
       "Unitats comunes de la FP finlandesa (YTO)": "Competència de comunicació i interacció: art i expressió creativa; Competència social i laboral: actuar en la vida laboral",
       "Competències transversals a Finlàndia": "Habilitats relacionades amb la consciència cultural; Competència social i habilitats ciutadanes",
-      "Activitat": "En grups reduïts, els estudiants consideren com s’aplica el drets d’autoria al contingut generat per IA en el treball del seu propi camp: qui és el propietari de la sortida, es pot utilitzar comercialment i com s’indica l’ús? Els grups elaboren les normes bàsiques per a l’ús de la IA en el seu propi camp.",
+      "Activitat": "En grups reduïts, els estudiants consideren com s’aplica el drets d’autoria al contingut generat per IA en el treball del seu propi camp: qui és el propietari de el resultat, es pot utilitzar comercialment i com s’indica l’ús? Els grups elaboren les normes bàsiques per a l’ús de la IA en el seu propi camp.",
       "Preguntes per conversar": "●Qui és el propietari del contingut generat per IA al vostre camp? ●Es pot utilitzar comercialment? ●Com s’ha d’indicar l’ús al client? ●Quin tipus de regles bàsiques serien justes en el vostre camp?",
       "Orientacions per al docent": "Utilitzar situacions reals del camp. Connecteu la reflexió amb les pràctiques de drets d’autoria del lloc de treball i del camp. Preparació: Antecedents: els drets d’autoria requereixen una contribució creativa original d’un humà. Les condicions d’ús comercial es troben a les condicions d’ús del servei. Per als casos, vegeu TA 4.",
       "On encaixa": "Per a l’ensenyament de la competència de comunicació i interacció (unitat comuna d’FP) i habilitats per a la vida laboral. Connecta amb els drets d’autoria i la responsabilitat.",
@@ -12875,10 +12928,10 @@ const CATALOG = [
       "Competències transversals a Finlàndia": "Competències digitals; Habilitats d’autodesenvolupament",
       "Activitat": "L’estudiant tria una tasca de treball del seu àmbit i prova com una eina d’IA podria donar-hi suport, per exemple en l’elaboració d’un text, un pla o una programació. L’estudiant valora la idoneïtat i les condicions d’ús de l’eina, acaba el treball ell mateix i explica quan val la pena utilitzar l’eina.",
       "Preguntes per conversar": "●A quina tasca del vostre camp s’adapta l’eina i quina no? ●Què diuen les condicions d’ús sobre les dades? ●Com vau acabar la feina amb la vostra pròpia habilitat professional? ●Quan l’eina no és adequada per a la tasca?",
-      "Orientacions per al docent": "Adjunteu la tasca a un flux de treball real al camp. Posar èmfasi en l’avaluació de les condicions d’ús i idoneïtat de l’eina. Eina: utilitzeu una eina amb llicència de la vostra institució, per exemple duck.ai, per a treballs basats en text (per a persones de 18 anys o més). Seguiu les condicions d’ús i la guia de protecció de dades.",
+      "Orientacions per al docent": "Adjunteu la tasca a un flux de treball real al camp. Posar èmfasi en l’avaluació de les condicions d’ús i idoneïtat de l’eina. Eina: utilitzeu una eina amb llicència de la vostra institució, per exemple duck.ai, per a treballs basats en text (destinat a persones adultes). Seguiu les condicions d’ús i la guia de protecció de dades.",
       "On encaixa": "Per a l’ensenyament de les tecnologies de la informació i la comunicació i les habilitats per a la vida laboral (unitat comuna d’FP). Es connecta amb el flux de treball digital del camp.",
       "La IA al servei del pensament humà": "Una eina d’IA pot donar suport a un flux de treball, però el professional tria l’eina adequada i respon per al resultat final. L’estudiant dirigeix i comprova en lloc de delegar el treball a la màquina.",
-      "Condicions d’ús de Duck.ai": "Duck.ai està destinat exclusivament a persones de 18 anys o més. Si l’alumnat no compleix aquesta condició, prepareu una demostració docent o utilitzeu una alternativa autoritzada pel centre. Condicions i privadesa: https://duckduckgo.com/duckai/privacy-terms."
+      "Condicions d’ús de Duck.ai": "Duck.ai està destinat a persones de 18 anys o més. Les persones menors de 18 anys només el poden fer servir sota la supervisió dels pares o tutors legals, segons les condicions del servei. Aquesta excepció no equival a la supervisió docent. En el context escolar, prioritzeu una demostració del docent o una eina institucional autoritzada. No hi introduïu dades personals. Condicions i privacitat: https://duckduckgo.com/duckai/privacy-terms."
     },
     "category": "Tecnologia i programació",
     "accent": "stem",
@@ -12973,10 +13026,10 @@ const CATALOG = [
       "Competències transversals a Finlàndia": "Habilitats d’autodesenvolupament; Competències digitals",
       "Activitat": "L’estudiant prova com la IA pot donar suport a la seva manera particular d’estudiar o d’aprendre la seva professió: per exemple, organitzant instruccions, explicant un concepte de diferents maneres o resumint material. L’estudiant avalua el que realment va donar suport al seu aprenentatge i formula una manera d’utilitzar la IA al servei del pensament humà dels seus estudis que li funcioni.",
       "Preguntes per conversar": "●Quina manera d’utilitzar la IA al servei del pensament humà ha ajudat més els vostres estudis? ●Què no va funcionar o va desviar l’atenció de l’aprenentatge? ●Com us assegureu que apreneu vosaltres mateixos i no confieu només en la màquina? ●Quina manera d’utilitzar-lo us convé?",
-      "Orientacions per al docent": "Orientar l’alumne a reflexionar sobre el seu aprenentatge, no només en acabar la tasca. Relacionar la reflexió amb les habilitats d’estudi. Eina: utilitzeu una IA de text amb llicència de la vostra institució, per exemple duck.ai (per a persones de 18 anys o més). Seguiu les instruccions d’ús.",
+      "Orientacions per al docent": "Orientar l’alumne a reflexionar sobre el seu aprenentatge, no només en acabar la tasca. Relacionar la reflexió amb les habilitats d’estudi. Eina: utilitzeu una eina d’IA generativa de text amb llicència de la vostra institució, per exemple duck.ai (destinat a persones adultes). Seguiu les instruccions d’ús.",
       "On encaixa": "Per a l’ensenyament de les habilitats d’estudi i aprendre a aprendre (unitat comuna de FP). Connecta amb l’aprenentatge autodirigit.",
       "La IA al servei del pensament humà": "La IA pot donar suport a l’estudi, però l’estudiant avalua per si mateix què fa avançar el seu aprenentatge i la seva habilitat professional. L’estudiant dirigeix el seu propi aprenentatge i utilitza la màquina amb criteri.",
-      "Condicions d’ús de Duck.ai": "Duck.ai està destinat exclusivament a persones de 18 anys o més. Si l’alumnat no compleix aquesta condició, prepareu una demostració docent o utilitzeu una alternativa autoritzada pel centre. Condicions i privadesa: https://duckduckgo.com/duckai/privacy-terms."
+      "Condicions d’ús de Duck.ai": "Duck.ai està destinat a persones de 18 anys o més. Les persones menors de 18 anys només el poden fer servir sota la supervisió dels pares o tutors legals, segons les condicions del servei. Aquesta excepció no equival a la supervisió docent. En el context escolar, prioritzeu una demostració del docent o una eina institucional autoritzada. No hi introduïu dades personals. Condicions i privacitat: https://duckduckgo.com/duckai/privacy-terms."
     },
     "category": "Suport a l’aprenentatge",
     "accent": "transversal",
@@ -13074,7 +13127,8 @@ const CATALOG = [
       "Orientacions per al docent": "Demaneu als alumnes que utilitzin exemples reals del seu propi camp. Podeu complementar el mapatge amb una entrevista amb un instructor del lloc de treball. Material addicional: el curs en línia Elements of AI com a fons (Universitat d’Hèlsinki i MinnaLearn; elementsofai.com, en finès, gratuït).",
       "On encaixa": "Aplicable en tots els camps. Connecta amb unitats professionals i domini del procés de treball.",
       "La IA al servei del pensament humà": "Reconèixer les aplicacions d’IA del vostre propi camp és el punt de partida d’un ús responsable. El professional sap on s’utilitza la màquina i manté el seu propi paper com a qui dirigeix el treball.",
-      "Contextualització a Catalunya": "Elements of AI és un curs internacional de la Universitat d’Hèlsinki i MinnaLearn. Consulteu les versions lingüístiques a https://www.elementsofai.com/ i seleccioneu el contingut adequat al grup."
+      "Contextualització a Catalunya": "Elements of AI és un curs internacional de la Universitat d’Hèlsinki i MinnaLearn. Consulteu les versions lingüístiques a https://www.elementsofai.com/ i seleccioneu el contingut adequat al grup.",
+      "Condicions i orientacions dels recursos": "Elements of AI: condicions https://www.elementsofai.com/faq/terms-and-conditions i privacitat https://www.elementsofai.com/faq/privacy-policy. El curs pot requerir registre. Consulteu les condicions per al grup d’edat concret abans de crear comptes."
     },
     "category": "Pràctica professional",
     "accent": "fp",
@@ -13165,10 +13219,10 @@ const CATALOG = [
       "Competències transversals a Finlàndia": "Competències digitals; Multialfabetització",
       "Activitat": "L’estudiant coneix les eines d’IA del seu propi camp, les seves condicions d’ús i la seva protecció de dades. L’estudiant tria una eina adequada per a una tasca de treball, practica la formulació d’una indicació que funcioni i avalua com la redacció de la indicació ha afectat el resultat.",
       "Preguntes per conversar": "●Quina eina s’adapta a aquesta tasca i per què? ●Què diuen les condicions d’ús sobre les dades? ●Com va afectar el resultat la redacció de la sol·licitud? ●Com milloraríeu el missatge?",
-      "Orientacions per al docent": "Adjunteu la tasca a un flux de treball real al camp. Feu èmfasi en comprovar les condicions d’ús i la protecció de dades abans d’utilitzar-los. Eina: utilitzeu una eina amb llicència de la vostra institució, per exemple duck.ai, per a treballs basats en text (per a persones de 18 anys o més). Seguiu les instruccions d’ús i protecció de dades del lloc de treball i del camp.",
+      "Orientacions per al docent": "Adjunteu la tasca a un flux de treball real al camp. Feu èmfasi en comprovar les condicions d’ús i la protecció de dades abans d’utilitzar-los. Eina: utilitzeu una eina amb llicència de la vostra institució, per exemple duck.ai, per a treballs basats en text (destinat a persones adultes). Seguiu les instruccions d’ús i protecció de dades del lloc de treball i del camp.",
       "On encaixa": "Aplicable en tots els camps. Es connecta al domini d’eines i al flux de treball digital.",
       "La IA al servei del pensament humà": "Escollir l’eina i la indicació és una habilitat professional que dirigeix com funciona la màquina. L’estudiant tria i dirigeix conscientment en lloc d’utilitzar una eina aleatòria a l’atzar.",
-      "Condicions d’ús de Duck.ai": "Duck.ai està destinat exclusivament a persones de 18 anys o més. Si l’alumnat no compleix aquesta condició, prepareu una demostració docent o utilitzeu una alternativa autoritzada pel centre. Condicions i privadesa: https://duckduckgo.com/duckai/privacy-terms."
+      "Condicions d’ús de Duck.ai": "Duck.ai està destinat a persones de 18 anys o més. Les persones menors de 18 anys només el poden fer servir sota la supervisió dels pares o tutors legals, segons les condicions del servei. Aquesta excepció no equival a la supervisió docent. En el context escolar, prioritzeu una demostració del docent o una eina institucional autoritzada. No hi introduïu dades personals. Condicions i privacitat: https://duckduckgo.com/duckai/privacy-terms."
     },
     "category": "Pràctica professional",
     "accent": "fp",
@@ -13193,16 +13247,16 @@ const CATALOG = [
     "original": "Check before you trust",
     "level": 5,
     "fields": {
-      "Objectiu d’aprenentatge": "Cerca d’informació i dades, avaluació crítica de les fonts, comprovació",
+      "Objectiu d’aprenentatge": "Cerca d’informació i dades, avaluació avaluació crítica de les fonts, comprovació",
       "Durada": "1 lliçó (45 min)",
-      "Què es pot observar o avaluar": "L’estudiant mostra com utilitzar la IA amb propòsit i verifica el resultat (objectiu: cerca d’informació i dades, avaluació crítica de les fonts, comprovació) Enllaç professional: unitats professionals: domini dels coneixements que sustenten el treball",
+      "Què es pot observar o avaluar": "L’estudiant mostra com utilitzar la IA amb propòsit i verifica el resultat (objectiu: cerca d’informació i dades, avaluació avaluació crítica de les fonts, comprovació) Enllaç professional: unitats professionals: domini dels coneixements que sustenten el treball",
       "Competències transversals a Finlàndia": "Multialfabetització; Competències digitals",
       "Activitat": "L’estudiant utilitza la IA per cercar informació o per organitzar, resumir o visualitzar dades en el seu propi camp. L’estudiant compara amb una font fiable si el resultat coincideix amb la font o les dades, i decideix en quina informació es basarà a la feina.",
       "Preguntes per conversar": "●El resultat de la màquina coincideix amb la font o les dades? ●Com reconeixeu una font fiable en el vostre camp? ●Quins riscos comportaria la informació incorrecta a la feina? ●En quin resultat confiaria, i per què?",
-      "Orientacions per al docent": "Trieu una tasca on un error tingués conseqüències reals. Destaqueu la crítica de la font i compara les dades amb el resultat. Eina: utilitzeu una eina amb llicència de la vostra institució, per exemple duck.ai, per a treballs basats en text (per a persones de 18 anys o més). Seguiu les instruccions d’ús i protecció de dades del lloc de treball i del camp. La informació i els resultats sempre es contrasten amb una font fiable.",
+      "Orientacions per al docent": "Trieu una tasca on un error tingués conseqüències reals. Destaqueu la avaluació avaluació crítica de les fonts i compara les dades amb el resultat. Eina: utilitzeu una eina amb llicència de la vostra institució, per exemple duck.ai, per a treballs basats en text (destinat a persones adultes). Seguiu les instruccions d’ús i protecció de dades del lloc de treball i del camp. La informació i els resultats sempre es contrasten amb una font fiable.",
       "On encaixa": "Aplicable en tots els camps. Connecta amb la gestió de la informació i el domini dels coneixements que sustenten el treball.",
       "La IA al servei del pensament humà": "La IA pot accelerar la recuperació d’informació i l’organització de les dades, però el resultat sempre s’ha de comprovar. El professional confirma la fiabilitat de la informació abans d’utilitzar-la a la feina.",
-      "Condicions d’ús de Duck.ai": "Duck.ai està destinat exclusivament a persones de 18 anys o més. Si l’alumnat no compleix aquesta condició, prepareu una demostració docent o utilitzeu una alternativa autoritzada pel centre. Condicions i privadesa: https://duckduckgo.com/duckai/privacy-terms."
+      "Condicions d’ús de Duck.ai": "Duck.ai està destinat a persones de 18 anys o més. Les persones menors de 18 anys només el poden fer servir sota la supervisió dels pares o tutors legals, segons les condicions del servei. Aquesta excepció no equival a la supervisió docent. En el context escolar, prioritzeu una demostració del docent o una eina institucional autoritzada. No hi introduïu dades personals. Condicions i privacitat: https://duckduckgo.com/duckai/privacy-terms."
     },
     "category": "Pràctica professional",
     "accent": "fp",
@@ -13231,10 +13285,10 @@ const CATALOG = [
       "Competències transversals a Finlàndia": "Habilitats d’emprenedoria; Competències digitals",
       "Activitat": "L’estudiant utilitza la IA per generar idees i esborranys de contingut o una solució en el seu propi camp, per exemple, com a base per a un pla, un text o un model. L’estudiant avalua el resultat, l’acaba amb la seva pròpia habilitat professional i reconeix les limitacions de la IA generativa.",
       "Preguntes per conversar": "●Què es podia utilitzar en el suggeriment de la màquina? ●Què vau acabar amb la vostra pròpia habilitat professional? ●On vau trobar els límits de la IA generativa? ●Quin és el resultat final del vostre propi treball?",
-      "Orientacions per al docent": "Destacar que l’estudiant combina el resultat amb la seva pròpia competència. Adjunteu la tasca als resultats reals del camp. Eina: utilitzeu una eina amb llicència de la vostra institució, per exemple duck.ai, per a treballs basats en text (per a persones de 18 anys o més). Seguiu les instruccions d’ús i protecció de dades del lloc de treball i del camp.",
+      "Orientacions per al docent": "Destacar que l’estudiant combina el resultat amb la seva pròpia competència. Adjunteu la tasca als resultats reals del camp. Eina: utilitzeu una eina amb llicència de la vostra institució, per exemple duck.ai, per a treballs basats en text (destinat a persones adultes). Seguiu les instruccions d’ús i protecció de dades del lloc de treball i del camp.",
       "On encaixa": "Aplicable en tots els camps. Connecta amb la producció de continguts i solucions i amb l’aplicació d’habilitats professionals.",
       "La IA al servei del pensament humà": "La IA pot donar suport a la ideació, però la solució professional i la responsabilitat pertanyen a l’estudiant. La màquina comença i complementa, però el professional fa i acaba la feina.",
-      "Condicions d’ús de Duck.ai": "Duck.ai està destinat exclusivament a persones de 18 anys o més. Si l’alumnat no compleix aquesta condició, prepareu una demostració docent o utilitzeu una alternativa autoritzada pel centre. Condicions i privadesa: https://duckduckgo.com/duckai/privacy-terms."
+      "Condicions d’ús de Duck.ai": "Duck.ai està destinat a persones de 18 anys o més. Les persones menors de 18 anys només el poden fer servir sota la supervisió dels pares o tutors legals, segons les condicions del servei. Aquesta excepció no equival a la supervisió docent. En el context escolar, prioritzeu una demostració del docent o una eina institucional autoritzada. No hi introduïu dades personals. Condicions i privacitat: https://duckduckgo.com/duckai/privacy-terms."
     },
     "category": "Pràctica professional",
     "accent": "fp",
@@ -13326,9 +13380,10 @@ const CATALOG = [
       "Competències transversals a Finlàndia": "Competències matemàtiques, científiques i tecnològiques; Competències digitals",
       "Activitat": "Els estudiants consideren com un sistema d’IA aprèn de les dades i com la qualitat de les dades i els seus biaixos afecten el resultat final en les aplicacions del seu propi camp, per exemple, en un reconeixement incorrecte o una recomanació esbiaixada. Els grups consideren com un professional detecta i té en compte aquest risc.",
       "Preguntes per conversar": "●De quines dades ha après l’aplicació d’IA del vostre camp? ●Com es pot mostrar un biaix en les dades al resultat final? ●A qui perjudicarien les dades no representatives? ●Com nota un professional un risc com aquest?",
-      "Orientacions per al docent": "Utilitzeu un exemple de la influència de les dades que sigui realista per al camp. Poseu èmfasi en el reconeixement dels biaixos i l’avaluació crítica. Material addicional: AI for Oceans i How AI Works de Code.org il·lustren com les vostres pròpies dades i eleccions subjectives produeixen biaix (code.org/ai, en anglès, gratuït; adequat a partir de secundària inferior).",
+      "Orientacions per al docent": "Utilitzeu un exemple de la influència de les dades que sigui realista per al camp. Poseu èmfasi en el reconeixement dels biaixos i l’avaluació crítica. Material addicional: AI for Oceans i How AI Works de Code.org il·lustren com les vostres pròpies dades i eleccions subjectives produeixen biaix (https://code.org/en-US/artificial-intelligence, en anglès, gratuït; adequat a partir de secundària inferior).",
       "On encaixa": "Aplicable en tots els camps. Connecta amb el domini dels coneixements que sustenten el treball i amb l’avaluació crítica.",
-      "La IA al servei del pensament humà": "El resultat de la IA depèn de les dades i els biaixos poden afectar les decisions professionals. El professional ho entén i avalua els resultats de manera crítica."
+      "La IA al servei del pensament humà": "El resultat de la IA depèn de les dades i els biaixos poden afectar les decisions professionals. El professional ho entén i avalua els resultats de manera crítica.",
+      "Condicions i orientacions dels recursos": "Code.org: condicions https://code.org/en-US/terms-of-service i privacitat https://code.org/privacy. Els comptes de menors de 13 anys requereixen les garanties i autoritzacions corresponents segons les condicions. Utilitzeu el material educatiu sota les directrius del centre."
     },
     "category": "Pràctica professional",
     "accent": "fp",
@@ -13581,11 +13636,11 @@ const CATALOG = [
       "Què es pot observar o avaluar": "L’estudiant descriu com les dades o eleccions de model afecten el resultat (objectiu: garantia de qualitat, avaluació de la producció de la màquina, responsabilitat) Enllaç professional: unitats professionals: gestió de la qualitat i domini del procés de treball",
       "Competències transversals a Finlàndia": "Habilitats d’autodesenvolupament; Competències matemàtiques, científiques i tecnològiques",
       "Activitat": "Els estudiants consideren com es garanteix la qualitat del treball quan la IA en produeix part. Els grups pensen quins criteris de qualitat hi ha al camp, com es compara la producció de la màquina i qui és el responsable de la qualitat del resultat final.",
-      "Preguntes per conversar": "●Quins criteris de qualitat hi ha al vostre camp? ●Com comproveu la qualitat de la sortida de la màquina? ●Qui és responsable de la qualitat del resultat final? ●Quan la sortida de la màquina no compleix els requisits de qualitat?",
-      "Orientacions per al docent": "Utilitzeu criteris de qualitat reals del camp. Destaqueu la comprovació i la responsabilitat pel resultat final. Eina: utilitzeu una eina amb llicència de la vostra institució, per exemple duck.ai, per a treballs basats en text (per a persones de 18 anys o més). Seguiu les instruccions d’ús i protecció de dades del lloc de treball i del camp.",
+      "Preguntes per conversar": "●Quins criteris de qualitat hi ha al vostre camp? ●Com comproveu la qualitat de el resultat de la màquina? ●Qui és responsable de la qualitat del resultat final? ●Quan el resultat de la màquina no compleix els requisits de qualitat?",
+      "Orientacions per al docent": "Utilitzeu criteris de qualitat reals del camp. Destaqueu la comprovació i la responsabilitat pel resultat final. Eina: utilitzeu una eina amb llicència de la vostra institució, per exemple duck.ai, per a treballs basats en text (destinat a persones adultes). Seguiu les instruccions d’ús i protecció de dades del lloc de treball i del camp.",
       "On encaixa": "Aplicable en tots els camps. Connecta amb la gestió de la qualitat i el domini del procés de treball.",
-      "La IA al servei del pensament humà": "La IA pot produir part del treball, però vetllar per la qualitat i la responsabilitat del mateix pertany al professional. El professional avalua la qualitat de la sortida en funció dels criteris del camp.",
-      "Condicions d’ús de Duck.ai": "Duck.ai està destinat exclusivament a persones de 18 anys o més. Si l’alumnat no compleix aquesta condició, prepareu una demostració docent o utilitzeu una alternativa autoritzada pel centre. Condicions i privadesa: https://duckduckgo.com/duckai/privacy-terms."
+      "La IA al servei del pensament humà": "La IA pot produir part del treball, però vetllar per la qualitat i la responsabilitat del mateix pertany al professional. El professional avalua la qualitat de el resultat en funció dels criteris del camp.",
+      "Condicions d’ús de Duck.ai": "Duck.ai està destinat a persones de 18 anys o més. Les persones menors de 18 anys només el poden fer servir sota la supervisió dels pares o tutors legals, segons les condicions del servei. Aquesta excepció no equival a la supervisió docent. En el context escolar, prioritzeu una demostració del docent o una eina institucional autoritzada. No hi introduïu dades personals. Condicions i privacitat: https://duckduckgo.com/duckai/privacy-terms."
     },
     "category": "Pràctica professional",
     "accent": "fp",
@@ -13614,7 +13669,7 @@ const CATALOG = [
       "Què es pot observar o avaluar": "L’estudiant mostra dos punts d’aprovació i una acció irreversible en el seu flux de treball i els justifica. Enllaç professional: Unitats professionals: domini del procés de treball; Unitats comunes (YTO): Competència social i laboral: actuar en la vida laboral",
       "Competències transversals a Finlàndia": "Competències digitals; Habilitats d’autodesenvolupament",
       "Preguntes per conversar": "●A quin pas seria costós l’error de l’agent? ●Què no es pot desfer? ●Qui respon al client si l’agent s’equivoca?",
-      "Orientacions per al docent": "Canvieu el camp d’exemple pel camp propi del grup. Un agent significa IA que fa accions (cerques, ordres, registres, enviaments) en lloc de respondre només preguntes. Preparació: consulteu la plantilla del flux de treball de la diapositiva de suport i el mapa d’exemple. Eina: no hi ha dispositius. La plantilla del flux de treball en paper o a la pissarra.",
+      "Orientacions per al docent": "Canvieu el camp d’exemple pel camp propi del grup. Un agent significa IA que fa accions (cerques, ordres, registres, enviaments) en lloc de respondre només preguntes. Preparació: consulteu la plantilla del flux de treball de la diapositiva de suport i el mapa d’exemple. Material: no calen dispositius. La plantilla del flux de treball en paper o a la pissarra.",
       "On encaixa": "Aplicable a tots els camps. Enllaços amb el domini del procés de treball i la responsabilitat envers els clients.",
       "Activitat": "Els estudiants dibuixen un flux de treball del seu propi camp, per exemple, un taller de reparació d’automòbils (reserva, detecció d’avaries, comanda de peces, factura) o l’atenció domiciliària (manteniment de registres, recordatori de medicaments, missatge a un familiar). Per a cada pas, marquen si un agent podria gestionar-ho, on una persona ha d’aprovar abans de continuar i quines accions no es poden desfer (una comanda, un pagament, una entrada en els registres del pacient, un missatge a un client). Els grups comparen els seus mapes i escriuen tres normes d’aprovació. Finalment, discuteixen qui és el responsable si l’agent s’equivoca.",
       "La IA al servei del pensament humà": "Un agent accelera la feina, però el professional ho aprova i és responsable. Per donar suport al pensament d’intel·ligència, els punts d’aprovació es planifiquen abans que l’agent s’utilitzi."
@@ -13696,7 +13751,7 @@ const CATALOG = [
     "original": "Test situations and improvement proposal",
     "level": 5,
     "fields": {
-      "Part 1": "Fitxes relacionades: AM 19 Obriu o descarregueu: una eina d’IA amb llicència de la institució. Preparar: trieu una tasca d’exemple del camp dels estudiants i imprimeix la plantilla de la prova. Material necessari: aparells dels alumnes. Demostració conjunta: sí, el docent fa una prova normal i una altra rara. Temps: 90 min, preparació uns 20 min.",
+      "Part 1": "Fitxes relacionades: AM 19 Obriu o descarregueu: una eina d’IA amb llicència de la institució. Preparació: trieu una tasca d’exemple del camp dels estudiants i imprimeix la plantilla de la prova. Material necessari: aparells dels alumnes. Demostració conjunta: sí, el docent fa una prova normal i una altra rara. Temps: 90 min, preparació uns 20 min.",
       "Part 2": "PLANTILLA DE PROVA I EXEMPLE Exemples d’instruccions: Responeu les preguntes sobre al·lèrgies dels clients en funció del menú del restaurant. Si no esteu segurs, digueu-los que ho preguntin al personal. Ordinari: la sopa de salmó conté lactosa? Rar: sóc al·lèrgic a la mostassa. Què puc menjar? Difícil: una pregunta en llenguatge senzill o en anglès amb faltes d’ortografia. Proposta de millora: per a qui no va funcionar - per què - què s’afegeix a les instruccions - qui comprova. Posada en comú: ●Objectiu: l’estudiant prova l’eina amb diferents clients i justifica una millora. ●Coneixement de la IA: una eina funciona millor per al client típic i pitjor per a un rar.",
       "Part 3": "Pla alternatiu: Si no es pot utilitzar l’eina d’IA, el docent aporta respostes ja fetes a tres proves i els grups les avaluen. Missatge clau El professional té cura de tots els clients.",
       "Preguntes per conversar": ""
@@ -13718,18 +13773,18 @@ const CATALOG = [
       "AM.4.4",
       "AM.2.9"
     ],
-    "title": "La Reglament europeu d’IA al lloc de treball i normes bàsiques per a la comunitat laboral",
+    "title": "El Reglament europeu d’IA al lloc de treball i normes bàsiques per a la comunitat laboral",
     "original": "The AI Act at the workplace and ground rules for the work community ACTIVITY",
     "level": 5,
     "fields": {
-      "Objectiu d’aprenentatge": "Els conceptes bàsics de la Reglament europeu d’IA de la UE sobre el lloc de treball i les normes bàsiques de la comunitat laboral",
+      "Objectiu d’aprenentatge": "Els conceptes bàsics del Reglament europeu d’IA sobre el lloc de treball i les normes bàsiques de la comunitat laboral",
       "Durada": "45–90 min i una entrevista, preparació uns 20 min",
       "Què es pot observar o avaluar": "L’estudiant explica una obligació de la Llei en el seu àmbit i justifica la seva proposta de normes bàsiques. Enllaç professional: Unitats comunes (YTO): Competència social i laboral: actuar en la vida laboral; formació en el lloc de treball",
       "Competències transversals a Finlàndia": "Habilitats d’autodesenvolupament; Competències digitals",
       "Preguntes per conversar": "●Què exigeix la Llei a l’empresari? ●Què faltava a les directrius del lloc de treball? ●Com plantejaries el tema a la comunitat laboral?",
-      "Orientacions per al docent": "L’Òmnibus digital (Reglament (UE) 2026/1744, en vigor des del 27 de juliol de 2026) va modificar l’article 4: l’obligació és prendre mesures per donar suport a l’alfabetització en IA, no per garantir un determinat nivell. Consulteu la redacció de la versió de la Llei vigent abans de la lliçó. Preparació: consulteu la diapositiva de suport el Reglament europeu d’IA al lloc de treball i una entrevista. Eina: no hi ha dispositius. Un resum de l’Acta a la diapositiva de suport; el text original a EUR-Lex.",
+      "Orientacions per al docent": "L’Òmnibus digital (Reglament (UE) 2026/1744, en vigor des del 27 de juliol de 2026) va modificar l’article 4: l’obligació és prendre mesures per donar suport a l’alfabetització en IA, no per garantir un determinat nivell. Consulteu la redacció de la versió de la Llei vigent abans de la lliçó. Preparació: consulteu la diapositiva de suport el Reglament europeu d’IA al lloc de treball i una entrevista. Material: no calen dispositius. Un resum de l’Acta a la diapositiva de suport; el text original a EUR-Lex.",
       "On encaixa": "Aplicable a tots els camps. Vestits com a tasca durant la formació al lloc de treball.",
-      "Activitat": "Els estudiants examinen els fonaments de la Reglament europeu d’IA de la UE que afecten al lloc de treball: l’empresari ha de prendre mesures per donar suport a l’alfabetització en IA del personal, determinats usos estan prohibits (per exemple, el reconeixement d’emocions al lloc de treball) i en determinades situacions s’ha de revelar que el contingut s’ha fet amb IA. Durant la formació al lloc de treball o mitjançant una entrevista, descobreixen quines directrius d’IA té el lloc de treball. El grup elabora una proposta de cinc punts per a les normes bàsiques de la comunitat de treball i la presenta com a base de discussió.",
+      "Activitat": "Els estudiants examinen els fonaments del Reglament europeu d’IA que afecten al lloc de treball: l’empresari ha de prendre mesures per donar suport a l’alfabetització en IA del personal, determinats usos estan prohibits (per exemple, el reconeixement d’emocions al lloc de treball) i en determinades situacions s’ha de revelar que el contingut s’ha fet amb IA. Durant la formació al lloc de treball o mitjançant una entrevista, descobreixen quines directrius d’IA té el lloc de treball. El grup elabora una proposta de cinc punts per a les normes bàsiques de la comunitat de treball i la presenta com a base de discussió.",
       "La IA al servei del pensament humà": "Les regles bàsiques són un acord compartit de la comunitat de treball. Tothom pot aportar la perspectiva del seu camp a la discussió.",
       "Context jurídic català i europeu": "Consulteu la normativa aplicable al cas: Reglament europeu d’IA (https://eur-lex.europa.eu/eli/reg/2024/1689), normativa de propietat intel·lectual (https://www.boe.es/buscar/act.php?id=BOE-A-1996-8930) i guies de l’APDCAT (https://www.apdcat.cat/). Distingiu les obligacions legals de les normes pedagògiques i les bones pràctiques."
     },
@@ -13749,11 +13804,11 @@ const CATALOG = [
     "ref": "",
     "p": 513,
     "codes": [],
-    "title": "La Reglament europeu d’IA al lloc de treball i una entrevista",
+    "title": "El Reglament europeu d’IA al lloc de treball i una entrevista",
     "original": "The AI Act at the workplace and an interview",
     "level": 5,
     "fields": {
-      "Part 1": "Fitxes relacionades: AM 20 Obrir o descarregar: EUR-Lex: Reglament (UE) 2024/1689 i que modifica el Reglament (UE) 2026/1744. Preparar: imprimir el resum i la plantilla d’entrevista. Material necessari: resum, plantilla d’entrevista, plantilla de regles bàsiques. Demostració conjunta: sí, el docent repassa els punts de l’Acte amb exemples. Temps: 45–90 min i una entrevista, preparació uns 20 min.",
+      "Part 1": "Fitxes relacionades: AM 20 Obriu o descarregueu: EUR-Lex: Reglament (UE) 2024/1689 i que modifica el Reglament (UE) 2026/1744. Preparació: imprimir el resum i la plantilla d’entrevista. Material necessari: resum, plantilla d’entrevista, plantilla de regles bàsiques. Demostració conjunta: sí, el docent repassa els punts de l’Acte amb exemples. Temps: 45–90 min i una entrevista, preparació uns 20 min.",
       "Part 2": "L’ACTE EN LLENGUATGE PLA Art. 4: L’empresari ha de prendre mesures per donar suport a l’alfabetització del personal en IA. Art. 5: Les pràctiques prohibides inclouen el reconeixement d’emocions al lloc de treball (excepte per motius mèdics o de seguretat). Art. 26: Abans que s’utilitzi un sistema d’alt risc (per exemple, la contractació) al lloc de treball, l’empresari informa els treballadors i els seus representants (a partir del 2 de desembre de 2027). Art. 50: La gent ha de saber quan està tractant amb IA i els hipertrucatges s’han d’etiquetar. Entrevista: El lloc de treball té directrius d’IA? Per a què es pot utilitzar la IA? Com es recolza la competència? A qui dius dels problemes? Posada en comú: ● Objectiu: l’alumne explica una obligació de la Llei i redacta unes normes bàsiques justificades. ● Coneixement de la IA: la Llei estableix els límits, però la comunitat laboral està d’acord en les pràctiques quotidianes.",
       "Part 3": "Pla alternatiu: Si l’entrevista no funciona, el grup avalua les directrius d’IA de la institució amb les mateixes preguntes. Missatge clau Les regles bàsiques s’acorden conjuntament. Fonts EUR-Lex: Reglament (UE) 2024/1689 (Reglament europeu d’IA), articles 4, 5, 26 i 50; Reglament (UE) 2026/1744 (Òmnibus digital).",
       "Preguntes per conversar": ""
@@ -13786,7 +13841,7 @@ const CATALOG = [
       "Competències transversals a Finlàndia": "Competències digitals; Competències matemàtiques, científiques i tecnològiques",
       "Activitat": "Els grups reben vuit exemples de vida laboral de diferents àmbits: una previsió de demanda al detall, una previsió de manteniment d’equips, planificació de torns, recomanacions de feina en un servei de recerca de feina, un esborrany de missatge del client, una imatge per a un anunci, un discurs a text i una traducció. Ordeneu els exemples: prediu o recomana, o produeix contingut. Per a cadascun, el grup calcula de quines dades aprèn el sistema, què pot fallar i qui verifica el resultat. Finalment, cadascú troba un exemple del seu propi camp.",
       "Preguntes per conversar": "●Quina diferència hi ha entre una predicció i un text produït? ●Què passa si una predicció es basa en dades antigues? ●Qui decideix si actua en funció de la predicció?",
-      "Orientacions per al docent": "La targeta és general, no específica del camp: substituïu un exemple per un del camp del grup. Preparació: consulteu la diapositiva de suport Targetes d’exemple i plantilla de classificació. Eina: no hi ha dispositius. Exemples de targetes en paper.",
+      "Orientacions per al docent": "La targeta és general, no específica del camp: substituïu un exemple per un del camp del grup. Preparació: consulteu la diapositiva de suport Targetes d’exemple i plantilla de classificació. Material: no calen dispositius. Exemples de targetes en paper.",
       "On encaixa": "Aplicable a tots els camps. Enllaços a la gestió dels processos de treball i de la qualitat.",
       "La IA al servei del pensament humà": "Una predicció ajuda a prendre una decisió; no és la decisió. El professional avalua la predicció amb la seva pròpia experiència."
     },
@@ -13866,7 +13921,7 @@ const CATALOG = [
     "original": "Task, prompt and labelling model",
     "level": 5,
     "fields": {
-      "Part 1": "Fitxes relacionades: AM 22 Obriu o descarregueu: una eina d’IA amb llicència de la institució. Preparar: escolliu una tasca de client per al grup i proveu el missatge. Material necessari: aparells dels alumnes, paper per a l’esborrany. Demostració conjunta: sí, el docent mostra el seu propi esborrany i el retroacció de la màquina. Temps: 45–90 min, preparació uns 10 min.",
+      "Part 1": "Fitxes relacionades: AM 22 Obriu o descarregueu: una eina d’IA amb llicència de la institució. Preparació: escolliu una tasca de client per al grup i proveu el missatge. Material necessari: aparells dels alumnes, paper per a l’esborrany. Demostració conjunta: sí, el docent mostra el seu propi esborrany i el retroacció de la màquina. Temps: 45–90 min, preparació uns 10 min.",
       "Part 2": "TASCA, CONSULTA I ETIQUETA Tasca: feu un avís o publicació a les xarxes socials per als clients sobre un servei del vostre camp (p. ex., l’horari d’obertura està canviant). Sol·licitud: no reescriguis el meu text. Doneu comentaris sobre la claredat i el to i suggeriu tres angles diferents. Etiqueta: idea i text propis - L’IA m’ha suggerit el titular - Vaig comprovar els fets jo mateix. Descobriu: les directrius del vostre camp i lloc de treball sobre la divulgació de l’ús de la IA. Posada en comú: ●Objectiu: l’estudiant parteix de la seva pròpia idea i utilitza la IA per buscar alternatives. ●Introspecció de la IA: la IA produeix alternatives probables, però el professional coneix el client.",
       "Part 3": "PLA ALTERNATIU Sense IA: un soci dona comentaris amb les mateixes instruccions. Missatge clau La idea i la responsabilitat pertanyen al professional.",
       "Preguntes per conversar": ""
@@ -13900,7 +13955,8 @@ const CATALOG = [
       "Orientacions per al docent": "Orientar els estudiants a utilitzar fonts actualitzades i revisades per iguals. Poseu èmfasi en examinar tant les possibilitats com els límits. Material addicional: el curs en línia Elements of AI com a fons (Universitat d’Hèlsinki i MinnaLearn; elementsofai.com, en finès, gratuït). Preparació: Feu la revisió com a treball independent i utilitzeu el temps de contacte per a la discussió.",
       "On encaixa": "Aplicable a totes les disciplines. Connecta amb la base científica del propi camp i amb una comprensió crítica de la tecnologia.",
       "La IA al servei del pensament humà": "Comprendre com funciona una tecnologia i on es troben els seus límits és una condició prèvia per a un ús responsable i crític. L’expert avalua la tecnologia analíticament i no l’adopta de manera acrítica.",
-      "Contextualització a Catalunya": "Consulteu les versions lingüístiques d’Elements of AI (https://www.elementsofai.com/) i combineu-les amb fonts actualitzades del sector professional."
+      "Contextualització a Catalunya": "Consulteu les versions lingüístiques d’Elements of AI (https://www.elementsofai.com/) i combineu-les amb fonts actualitzades del sector professional.",
+      "Condicions i orientacions dels recursos": "Elements of AI: condicions https://www.elementsofai.com/faq/terms-and-conditions i privacitat https://www.elementsofai.com/faq/privacy-policy. El curs pot requerir registre. Consulteu les condicions per al grup d’edat concret abans de crear comptes."
     },
     "category": "Estudis superiors",
     "accent": "fp",
@@ -14018,7 +14074,7 @@ const CATALOG = [
     "fields": {
       "Objectiu d’aprenentatge": "Recuperació d’informació, valoració dels límits d’un mètode, crítica de fonts",
       "Durada": "1 lliçó (45 min)",
-      "Què es pot observar o avaluar": "L’estudiant mostra com utilitzar la IA amb propòsit i verifica el resultat (objectiu: Recuperació d’informació, avaluació dels límits d’un mètode, crítica de la font)",
+      "Què es pot observar o avaluar": "L’estudiant mostra com utilitzar la IA amb propòsit i verifica el resultat (objectiu: Recuperació d’informació, avaluació dels límits d’un mètode, avaluació avaluació crítica de les fonts)",
       "Vinculació als estudis superiors": "UAS i estudis universitaris: recuperació d’informació científica",
       "Activitat": "L’estudiant utilitza la IA per cercar informació o dades científiques i valora les limitacions del mètode: la fiabilitat de les fonts, les possibles referències inventades i la cobertura. L’estudiant compara el resultat amb mètodes establerts de recuperació d’informació i comprova les fonts en els originals.",
       "Preguntes per conversar": "●Les fonts donades per la màquina eren reals i fiables? ●Quines limitacions del mètode heu identificat? ●Com vau confirmar les fonts als originals? ●Com complementa una cerca d’IA la recuperació d’informació establerta?",
@@ -14237,7 +14293,7 @@ const CATALOG = [
       "Durada": "diverses lliçons (projecte)",
       "Què es pot observar o avaluar": "L’estudiant presenta el seu propi treball i explica quina part és de la IA i quina és la seva (objectiu: coordinar un projecte, límits ètics, guiar els altres)",
       "Vinculació als estudis superiors": "UAS i estudis universitaris: gestió de projectes i cooperació",
-      "Activitat": "Els alumnes coordinen un projecte grupal en el qual s’acorden i documenten conjuntament el paper de la IA, les responsabilitats i els límits ètics. El grup també considera com guiar i donar suport als altres en l’ús més exigent i responsable de la IA.",
+      "Activitat": "Els alumnes coordinen un projecte en grup en el qual s’acorden i documenten conjuntament el paper de la IA, les responsabilitats i els límits ètics. El grup també considera com guiar i donar suport als altres en l’ús més exigent i responsable de la IA.",
       "Preguntes per conversar": "●Com us vau posar d’acord sobre el paper i les responsabilitats de la IA? ●Quins límits ètics vau establir i per què? ●Com vau documentar l’acord? ●Com doneu suport als altres en l’ús responsable?",
       "Orientacions per al docent": "Demaneu als grups que escriguin l’acord sobre rols i límits ètics. Poseu l’accent en compartir responsabilitats i donar suport als altres.",
       "On encaixa": "Aplicable a totes les disciplines. Connecta amb la gestió de projectes, la cooperació i l’ètica de la recerca.",
@@ -14270,7 +14326,7 @@ const CATALOG = [
       "Què es pot observar o avaluar": "L’estudiant descriu com les dades o les opcions de model afecten el resultat (objectiu: avaluar la fiabilitat, reconèixer el biaix algorítmic i els riscos de discriminació)",
       "Vinculació als estudis superiors": "UAS i estudis universitaris: competència metodològica i avaluació crítica",
       "Activitat": "Els estudiants examinen les causes de les al·lucinacions, els biaixos i les incerteses de la IA i practiquen l’avaluació de la fiabilitat dels resultats mitjançant diversos mètodes, com ara la comprovació de fonts, la comparació creuada i l’avaluació d’experts. Els grups també analitzen com sorgeix el biaix algorítmic: com la selecció i la representativitat de les dades poden conduir a resultats discriminatoris en el seu propi camp.",
-      "Preguntes per conversar": "●De què es produeixen les al·lucinacions i els biaixos? ●Amb quins mètodes avalueu la fiabilitat d’una sortida? ●Com sorgeix el biaix algorítmic de les dades? ●A qui podria perjudicar la discriminació al vostre camp?",
+      "Preguntes per conversar": "●De què es produeixen les al·lucinacions i els biaixos? ●Amb quins mètodes avalueu la fiabilitat d’un resultat? ●Com sorgeix el biaix algorítmic de les dades? ●A qui podria perjudicar la discriminació al vostre camp?",
       "Orientacions per al docent": "Utilitzeu exemples de prejudicis i discriminació que siguin rellevants per al camp. Poseu èmfasi en l’avaluació sistemàtica i multimètode. Preparació: Exemple: Obermeyer et al. (2019), vegeu LL L2.",
       "On encaixa": "Aplicable a totes les disciplines. Connecta amb la competència metodològica, l’ètica de la recerca i l’avaluació crítica.",
       "La IA al servei del pensament humà": "L’avaluació de la fiabilitat requereix diversos mètodes, i els biaixos poden produir resultats discriminatoris. L’expert avalua els resultats de manera sistemàtica i reconeix els riscos de discriminació."
@@ -14554,8 +14610,8 @@ const CATALOG = [
       "Durada": "20–30 min (debat/activitat)",
       "Què es pot observar o avaluar": "L’estudiant descriu com les dades o les opcions de model afecten el resultat (objectiu: una anàlisi en profunditat de la fiabilitat, l’ètica i les perspectives de les parts interessades)",
       "Vinculació als estudis superiors": "UAS i estudis universitaris: ètica de la recerca i avaluació crítica",
-      "Activitat": "Els estudiants avaluen sistemàticament la fiabilitat dels resultats de la IA mitjançant diversos mètodes i analitzen qüestions ètiques i legals des de la perspectiva de les diferents parts interessades. Els grups justifiquen les seves posicions i consideren la importància de la crítica de les fonts i la transparència.",
-      "Preguntes per conversar": "●Amb quins mètodes avalueu la fiabilitat? ●Quines preguntes ètiques plantegen els diferents grups d’interès? ●Com justifiqueu la vostra pròpia posició? ●Per què és essencial la crítica de la font en el treball d’experts?",
+      "Activitat": "Els estudiants avaluen sistemàticament la fiabilitat dels resultats de la IA mitjançant diversos mètodes i analitzen qüestions ètiques i legals des de la perspectiva de les diferents parts interessades. Els grups justifiquen les seves posicions i consideren la importància de la avaluació crítica de les fonts i la transparència.",
+      "Preguntes per conversar": "●Amb quins mètodes avalueu la fiabilitat? ●Quines preguntes ètiques plantegen els diferents grups d’interès? ●Com justifiqueu la vostra pròpia posició? ●Per què és essencial la avaluació avaluació crítica de les fonts en el treball d’experts?",
       "Orientacions per al docent": "Utilitzeu un cas ètic rellevant per al camp. Poseu l’accent en diversos mètodes d’avaluació i en diversos grups d’interès.",
       "On encaixa": "Aplicable a totes les disciplines. Aprofundeix en l’avaluació de la fiabilitat i l’anàlisi ètica.",
       "La IA al servei del pensament humà": "L’avaluació de diversos mètodes de la fiabilitat i les perspectives de les parts interessades aprofundeixen en el judici ètic. L’expert avalua críticament i justifica la seva posició."
@@ -14655,7 +14711,7 @@ const CATALOG = [
       "Vinculació als estudis superiors": "UAS i estudis universitaris: expertesa digital i gestió de processos de treball",
       "Activitat": "Els estudiants analitzen un flux de treball d’un agent des del seu propi camp, per exemple, una cerca de literatura que cerca, descarrega, resumeix i envia un resum al supervisor, o un agent de serveis per a estudiants que processa les sol·licituds. Defineixen quins passos pot fer l’agent de manera independent, on ha d’aprovar una persona, quan l’agent està aturat (per exemple, incertesa, dades personals, un límit de costos) i qui és responsable de què. Finalment, els grups posen a prova els seus plans amb un escenari d’interrupció escrit per un altre grup.",
       "Preguntes per conversar": "●On és massa gran l’autonomia? ●Quina condició atura l’agent? ●Qui és el responsable si l’agent segueix les instruccions però actua incorrectament?",
-      "Orientacions per al docent": "La matriu de responsabilitat fa visible que la responsabilitat no passa a la màquina. Els escenaris d’interrupció s’escriuen millor per a un altre grup, de manera que es troben els buits del pla. Preparació: consulteu la diapositiva de suport Matriu de responsabilitat i escenaris d’interrupció. Eina: no hi ha dispositius. La plantilla de flux de treball i la matriu de responsabilitats en paper o en un document compartit.",
+      "Orientacions per al docent": "La matriu de responsabilitat fa visible que la responsabilitat no passa a la màquina. Els escenaris d’interrupció s’escriuen millor per a un altre grup, de manera que es troben els buits del pla. Preparació: consulteu la diapositiva de suport Matriu de responsabilitat i escenaris d’interrupció. Material: no calen dispositius. La plantilla de flux de treball i la matriu de responsabilitats en paper o en un document compartit.",
       "On encaixa": "Aplicable a totes les disciplines. Aprofundeix l’expertesa digital i la gestió dels processos de treball.",
       "La IA al servei del pensament humà": "L’autonomia és una decisió de disseny. En donar suport al pensament de la intel·ligència, la gent estableix els límits i assumeix la responsabilitat."
     },
@@ -14679,7 +14735,7 @@ const CATALOG = [
     "original": "Responsibility matrix and disruption scenarios",
     "level": 6,
     "fields": {
-      "Part 1": "Fitxes relacionades: KA 25 Obrir o descarregar: sense dispositius. Preparar: imprimir la plantilla del flux de treball i la matriu de responsabilitats. Material necessari: plantilles en paper o en un document compartit. Demostració conjunta: sí, el docent omple la primera fila de la cerca bibliogràfica. Temps: 90 min, preparació uns 20 min.",
+      "Part 1": "Fitxes relacionades: KA 25 Obriu o descarregueu: sense dispositius. Preparació: imprimir la plantilla del flux de treball i la matriu de responsabilitats. Material necessari: plantilles en paper o en un document compartit. Demostració conjunta: sí, el docent omple la primera fila de la cerca bibliogràfica. Temps: 90 min, preparació uns 20 min.",
       "Part 2": "MATRIU DE RESPONSABILITAT I ESCENARIS Matriu: pas - agent de manera independent - una persona aprova - condició de parada - responsable. Exemple: cerqueu (independentment) → descàrrega (aturar-se si està pagada) → resum (una persona comprova) → enviament al supervisor (una persona aprova). Pertorbació 1: l’agent només troba dues fonts i omple el resum per si mateix. Disrupció 2: una aplicació conté informació de salut i l’agent la transmet. Pertorbació 3: l’agent demana un article de pagament sense permís. Posada en comú: ●Objectiu: l’alumne limita l’autonomia i justifica les condicions i les responsabilitats d’aturada. ●Introspecció de la IA: un agent actua dins dels límits que se li dona, fins i tot quan els límits són incorrectes.",
       "Part 3": "Pla alternatiu: Si el camp dels estudiants no ofereix un flux de treball, utilitzeu la cerca bibliogràfica com a exemple compartit per a tothom. Missatge clau Les persones posen els límits i n’assumeixen la responsabilitat.",
       "Preguntes per conversar": ""
@@ -14735,7 +14791,7 @@ const CATALOG = [
     "original": "Experimental set-up and research summary",
     "level": 6,
     "fields": {
-      "Part 1": "Fitxes relacionades: KA 26 Obriu o descarregueu: una eina d’IA amb llicència de la institució. Preparar: trieu una tasca breu del camp i escriu tres preguntes de contingut. Material necessari: dispositius dels alumnes, formulari de resposta. Demostració conjunta: no; el docent recull els resultats a la pissarra al final. Temps: 90 min, preparació uns 20 min.",
+      "Part 1": "Fitxes relacionades: KA 26 Obriu o descarregueu: una eina d’IA amb llicència de la institució. Preparació: trieu una tasca breu del camp i escriu tres preguntes de contingut. Material necessari: dispositius dels alumnes, formulari de resposta. Demostració conjunta: no; el docent recull els resultats a la pissarra al final. Temps: 90 min, preparació uns 20 min.",
       "Part 2": "PREPARACIÓ I RECERCA Tasca (15 min): resumir un article breu del camp en 150 paraules. Ronda 1 sense IA, ronda 2 amb un altre article i AI. Preguntes de contingut sense notes: reivindicació principal - argument clau - una limitació. Bastani et al. 2025: el GPT-4 sense restriccions va millorar els resultats de la pràctica, però sense ell l’examen va anar pitjor que el del grup control. Una versió instruïda per a tutoria va reduir el dany. Gerlich 2025: l’ús intensiu de la IA es va associar amb un pensament crític més feble (una correlació, no un vincle causal). Regles pròpies: primer per mi mateix - AI pot - AI pot no - Comproveo així. Posada en comú: ● Objectiu: l’estudiant justifica les seves regles d’IA al servei del pensament humà amb l’experiment i la investigació. ● Coneixement de la IA: la IA pot millorar el rendiment i encara debilitar l’aprenentatge.",
       "Part 3": "Pla alternatiu: Si no es pot utilitzar la IA, el docent lliura un resum de la IA ja fet per a la segona ronda i els alumnes comparen el que recorden. Missatge clau Penseu primer per vosaltres mateixos i després feu servir la IA. Fonts Bastani et al. 2025. La IA generativa sense baranes pot perjudicar l’aprenentatge. PNAS 122(26), e2422633122. Gerlich 2025. Eines d’IA a la societat: impactes en la descàrrega cognitiva i el futur del pensament crític. Societats 15(1), 6.",
       "Preguntes per conversar": ""
@@ -14769,7 +14825,8 @@ const CATALOG = [
       "Preguntes per conversar": "●Com vau reconèixer la referència fabricada? ●Què diu el percentatge del detector i què no? ●A qui i com s’informa de l’error?",
       "Orientacions per al docent": "Prepareu el paquet de materials: dues referències reals i dues referències fabricades sobre un tema del camp. Subratlleu que el resultat d’un detector és una estimació de probabilitat, no una evidència. Preparació: consulteu la diapositiva de suport Paquet de material i l’avís de correcció. Eina: cap eina d’IA. Per comprovar les referències, les bases de dades de la biblioteca i doi.org.",
       "On encaixa": "Aplicable a totes les disciplines. S’adapta als estudis d’escriptura acadèmica i d’ètica de la recerca.",
-      "La IA al servei del pensament humà": "La procedència s’estableix a partir de fonts i mètodes, no a partir del percentatge d’un detector. Corregir els errors obertament forma part de la ciència."
+      "La IA al servei del pensament humà": "La procedència s’estableix a partir de fonts i mètodes, no a partir del percentatge d’un detector. Corregir els errors obertament forma part de la ciència.",
+      "Referències acadèmiques": "https://www.doi.org/ és el portal del sistema DOI. Per comprovar una referència, cal l’identificador DOI complet i contrastar-ne les metadades amb la font editorial."
     },
     "category": "Estudis superiors",
     "accent": "fp",
@@ -14791,10 +14848,11 @@ const CATALOG = [
     "original": "Material pack and correction notice",
     "level": 6,
     "fields": {
-      "Part 1": "Fitxes relacionades: KA 27 Obriu o descarregueu: les bases de dades de la biblioteca i doi.org. Preparar: ajuntar el paquet de material (4 referències, un gràfic, un resultat del detector). Material necessari: els aparells dels alumnes, el pack de material. Demostració conjunta: sí, el docent comprova un DOI juntament amb la classe. Temps: 90 min, preparació uns 30 min.",
+      "Part 1": "Fitxes relacionades: KA 27 Obriu o descarregueu: les bases de dades de la biblioteca i doi.org. Preparació: ajuntar el paquet de material (4 referències, un gràfic, un resultat del detector). Material necessari: els aparells dels alumnes, el conjunt de materials. Demostració conjunta: sí, el docent comprova un DOI juntament amb la classe. Temps: 90 min, preparació uns 30 min.",
       "Part 2": "PAQUET DE MATERIAL Referències: consultar el DOI, la revista, el volum i les pàgines. En una referència fabricada, el DOI no porta enlloc ni a un altre article. Gràfic: d’on provenen les dades, qui les va fer, quan i amb quin mètode? Resultat del detector \"87% AI\": els detectors marquen erròniament especialment textos d’escriptors que no escriuen en la seva primera llengua (Liang et al. 2023). Avís de correcció: quin error - on - com es va corregir - qui va ser informat - data. Posada en comú: ●Objectiu: l’estudiant avalua la procedència amb diversos mètodes i informa obertament de l’error. ●Introspecció de la IA: el resultat d’un detector és una estimació i la IA pot inventar referències d’aspecte plausible.",
       "Part 3": "PLA ALTERNATIU Si el temps és curt, tracteu només les referències i el resultat del detector, i deixeu el gràfic com a deures. Missatge clau La procedència prové de les fonts, no d’un percentatge. Fonts TENK 2023: El codi de conducta finlandès per a la integritat de la recerca. Liang et al. 2023. Els detectors GPT estan esbiaixats contra els escriptors anglesos no nadius. Patrons 4(7).",
-      "Preguntes per conversar": ""
+      "Preguntes per conversar": "",
+      "Referències acadèmiques": "https://www.doi.org/ és el portal del sistema DOI. Per comprovar una referència, cal l’identificador DOI complet i contrastar-ne les metadades amb la font editorial."
     },
     "category": "Material de suport",
     "accent": "transversal",
@@ -14824,7 +14882,7 @@ const CATALOG = [
       "Preguntes per conversar": "●A qui serveix pitjor la solució? ●Què exigeix la normativa en aquest cas? ●Com provaries la millora?",
       "Orientacions per al docent": "L’Òmnibus digital (Reglament (UE) 2026/1744) va traslladar les obligacions dels sistemes d’alt risc de l’Annex III a aplicar a partir del 2 de desembre de 2027. Les obligacions de transparència (art. 50) ja s’apliquen. Com a projecte, el grup pot entrevistar els usuaris de la solució. Preparació: consulteu la diapositiva de suport Avaluació d’impacte i declaració de transparència. Eina: cap eina d’IA. Fonts: EUR-Lex (Reglament europeu d’IA) i orientació de l’Oficina del Defensor del Poble de Protecció de Dades.",
       "On encaixa": "Aplicable a totes les disciplines. S’adapta a projectes d’investigació i desenvolupament i preparació d’una tesi.",
-      "Activitat": "El grup tria una solució d’IA del seu propi camp (per exemple, un bot de conversa de serveis del sol·licitant, un assistent de documentació d’infermeria o una selecció prèvia de contractació). Avalua els impactes en diferents grups d’usuaris i esbrina a quina categoria de risc s’inclou la solució en virtut de la Reglament europeu d’IA de la UE i què requereix el GDPR (per exemple, la base legal i una avaluació d’impacte). El grup dissenya una millora, la justifica en termes de limitacions tècniques, ètiques i necessitats dels usuaris, i descriu com es posaria a prova. Finalment, el grup redacta una declaració de transparència: quines dades i mètodes s’han utilitzat i qui és el responsable.",
+      "Activitat": "El grup tria una solució d’IA del seu propi camp (per exemple, un bot de conversa de serveis del sol·licitant, un assistent de documentació d’infermeria o una selecció prèvia de contractació). Avalua els impactes en diferents grups d’usuaris i esbrina a quina categoria de risc s’inclou la solució en virtut del Reglament europeu d’IA i què requereix el GDPR (per exemple, la base legal i una avaluació d’impacte). El grup dissenya una millora, la justifica en termes de limitacions tècniques, ètiques i necessitats dels usuaris, i descriu com es posaria a prova. Finalment, el grup redacta una declaració de transparència: quines dades i mètodes s’han utilitzat i qui és el responsable.",
       "La IA al servei del pensament humà": "Es pot canviar una solució d’IA. En donar suport al pensament de la intel·ligència, la gent decideix a qui serveix i en són responsables.",
       "Context jurídic català i europeu": "Consulteu la normativa aplicable al cas: Reglament europeu d’IA (https://eur-lex.europa.eu/eli/reg/2024/1689), normativa de propietat intel·lectual (https://www.boe.es/buscar/act.php?id=BOE-A-1996-8930) i guies de l’APDCAT (https://www.apdcat.cat/). Distingiu les obligacions legals de les normes pedagògiques i les bones pràctiques."
     },
@@ -14848,7 +14906,7 @@ const CATALOG = [
     "original": "Impact assessment and transparency statement",
     "level": 6,
     "fields": {
-      "Part 1": "Fitxes relacionades: KA 28 Obrir o descarregar: EUR-Lex: Reglament (UE) 2024/1689; tietosuoja.fi. Prepareu: imprimiu les plantilles i trieu 2-3 solucions d’exemple. Material necessari: dispositius dels alumnes, plantilles. Demostració conjunta: sí, el docent repassa les categories de risc amb un exemple. Temps: 2 × 90 min, preparació uns 30 min.",
+      "Part 1": "Fitxes relacionades: KA 28 Obriu o descarregueu: EUR-Lex: Reglament (UE) 2024/1689; tietosuoja.fi. Prepareu: imprimiu les plantilles i trieu 2-3 solucions d’exemple. Material necessari: dispositius dels alumnes, plantilles. Demostració conjunta: sí, el docent repassa les categories de risc amb un exemple. Temps: 2 × 90 min, preparació uns 30 min.",
       "Part 2": "PLANTILLES I LLISTA DE CONTROL Avaluació d’impacte: grup d’usuaris - benefici - perjudici - qui queda fora? Categoria de risc: la selecció prèvia a la contractació i les decisions sobre l’accés a l’educació són d’alt risc (annex III, obligacions a partir del 2 de desembre de 2027); un bot de conversa ha de revelar que és IA (Art. 50). Protecció de dades: base legal (art. 6), avaluació d’impacte (art. 35), drets de l’interessat. Milloreu: què canvia - perquè - restricció tècnica - com es prova. Declaració de transparència: finalitat - dades - mètodes - limitacions - responsable. Posada en comú: ●Objectiu: el grup justifica la millora a partir dels impactes, la regulació i la tecnologia. ●Introspecció de la IA: els impactes d’una solució d’IA es distribueixen de manera desigual entre els grups d’usuaris.",
       "Part 3": "Pla alternatiu: Si el camp dels estudiants no ofereix cap exemple, utilitzeu el bot de conversa dels serveis del sol·licitant com a cas compartit per a tothom. Missatge clau Les persones decideixen a qui serveix la IA. Fonts EUR-Lex: Reglament (UE) 2024/1689, art. 50 i annex III; Reglament (UE) 2016/679, articles 6 i 35; Reglament (UE) 2026/1744.",
       "Preguntes per conversar": ""
@@ -14880,9 +14938,9 @@ const CATALOG = [
       "Què es pot observar o avaluar": "L’estudiant analitza el risc de biaix d’una variable i formula una pauta justificada per utilitzar la predicció.",
       "Vinculació als estudis superiors": "UAS i estudis universitaris: orientació d’estudis, protecció de dades i regulació",
       "Preguntes per conversar": "●Què diu la predicció sobre un grup i què passa amb un individu? ●Què li passa a un estudiant que està erròniament marcat com a risc? ●Què té dret a saber un alumne?",
-      "Orientacions per al docent": "La targeta és general, no específica d’un camp. El punt d’educació de l’annex III cobreix, p. admissió, avaluació dels resultats d’aprenentatge i seguiment de les proves; comproveu abans de la lliçó com s’aplica a un model de predicció. Obligacions a partir del 2 de desembre de 2027. Preparació: Consulteu la diapositiva de suport Tauler de predicció i plantilla de directrius. Eina: no hi ha dispositius. El tauler de comandament fictici de la diapositiva de suport.",
+      "Orientacions per al docent": "La targeta és general, no específica d’un camp. El punt d’educació de l’annex III cobreix, p. admissió, avaluació dels resultats d’aprenentatge i seguiment de les proves; comproveu abans de la lliçó com s’aplica a un model de predicció. Obligacions a partir del 2 de desembre de 2027. Preparació: Consulteu la diapositiva de suport Tauler de predicció i plantilla de directrius. Material: no calen dispositius. El tauler de comandament fictici de la diapositiva de suport.",
       "On encaixa": "Aplicable a totes les disciplines i a la formació del docentat. Enllaços a protecció de dades i orientació.",
-      "Activitat": "Els estudiants miren un tauler d’anàlisi d’aprenentatge fictici que prediu el risc d’abandonament en funció, per exemple, d’inicis de sessió, enviaments, crèdits, edat i municipi d’origen. Els grups treballen de quines dades aprèn el model, quines variables poden provocar biaixos i què se segueix de les falses alarmes. Es comparen l’ús amb el GDPR i la Reglament europeu d’IA i discuteixen si el sistema s’inclou als usos educatius de l’annex III de la Llei. Finalment, el grup redacta una guia sobre com es pot utilitzar la predicció com a guia.",
+      "Activitat": "Els estudiants miren un tauler d’anàlisi d’aprenentatge fictici que prediu el risc d’abandonament en funció, per exemple, d’inicis de sessió, enviaments, crèdits, edat i municipi d’origen. Els grups treballen de quines dades aprèn el model, quines variables poden provocar biaixos i què se segueix de les falses alarmes. Es comparen l’ús amb el GDPR i el Reglament europeu d’IA i discuteixen si el sistema s’inclou als usos educatius de l’annex III de la Llei. Finalment, el grup redacta una guia sobre com es pot utilitzar la predicció com a guia.",
       "Context jurídic català i europeu": "Consulteu la normativa aplicable al cas: Reglament europeu d’IA (https://eur-lex.europa.eu/eli/reg/2024/1689), normativa de propietat intel·lectual (https://www.boe.es/buscar/act.php?id=BOE-A-1996-8930) i guies de l’APDCAT (https://www.apdcat.cat/). Distingiu les obligacions legals de les normes pedagògiques i les bones pràctiques."
     },
     "category": "Estudis superiors",
@@ -14905,7 +14963,7 @@ const CATALOG = [
     "original": "Prediction dashboard and guideline template",
     "level": 6,
     "fields": {
-      "Part 1": "Fitxes relacionades: KA 29 Obrir o descarregar: sense dispositius. Prepareu: imprimeix el tauler i la plantilla de la guia; consultar l’annex III de la Llei d’IA. Material necessari: quadre de comandament, taula variable, plantilla de guia. Demostració conjunta: sí, el docent interpreta la predicció d’un alumne. Temps: 90 min, preparació uns 15 min.",
+      "Part 1": "Fitxes relacionades: KA 29 Obriu o descarregueu: sense dispositius. Prepareu: imprimeix el tauler i la plantilla de la guia; consultar l’annex III de la Llei d’IA. Material necessari: quadre de comandament, taula variable, plantilla de guia. Demostració conjunta: sí, el docent interpreta la predicció d’un alumne. Temps: 90 min, preparació uns 15 min.",
       "Part 2": "CUADRO I PLANTILLA Tauler: estudiant A - risc 72% - menys inicis de sessió - dos enviaments tard - 31 anys - municipi d’origen a 120 km del campus. Variables: què diu d’estudiar - què passa amb la persona - què pot discriminar? Normativa: GDPR (perfilatge, dret a la informació) - Reglament europeu d’IA, annex III (educació). Plantilla de pauta: qui veu la predicció - per a què es pot utilitzar - què no - com s’explica a l’alumne. Posada en comú: ●Objectiu: l’estudiant reconeix els riscos de biaix i redacta una guia per utilitzar la predicció. ●Insight de la IA: la predicció es basa en dades d’alumnes anteriors i no coneix la situació de l’individu.",
       "Part 3": "Pla alternatiu: Si el temps és curt, els grups només analitzen les variables i redacten una guia de tres punts. Missatge clau Una predicció és per oferir ajuda. Fonts GDPR (UE) 2016/679, art. 22; Reglament europeu d’IA (UE) 2024/1689, annex III.",
       "Preguntes per conversar": ""
@@ -14962,7 +15020,7 @@ const CATALOG = [
     "original": "Peer reviewer prompt and assessment table",
     "level": 6,
     "fields": {
-      "Part 1": "Fitxes relacionades: KA 30 Obrir o descarregar: una eina d’IA aprovada per la institució. Prepareu-vos: proveu l’indicador del revisor per parells amb el vostre propi exemple. Material necessari: els aparells dels alumnes, taula d’avaluació. Demostració conjunta: sí, el docent desafia la seva pròpia pregunta d’exemple. Temps: 90 min, preparació uns 10 min.",
+      "Part 1": "Fitxes relacionades: KA 30 Obriu o descarregueu: una eina d’IA aprovada per la institució. Prepareu-vos: proveu l’indicador del revisor per parells amb el vostre propi exemple. Material necessari: els aparells dels alumnes, taula d’avaluació. Demostració conjunta: sí, el docent desafia la seva pròpia pregunta d’exemple. Temps: 90 min, preparació uns 10 min.",
       "Part 2": "PRESENTACIÓ I AVALUACIÓ indicació: Actuar com a revisor crític. No tornis a escriure el meu text. Doneu tres contraarguments, dues explicacions alternatives i una perspectiva que falta. Avaluació: suggeriment - una font ho recolza - mètode del camp - acceptar / rebutjar - per què. Documentació: eina, versió, data, finalitat d’ús i indicacions en un apèndix. Posada en comú: ●Objectiu: l’estudiant utilitza la IA per desafiar el seu propi pensament i valora els suggeriments amb fonts. ●Coneixement de la IA: els contraarguments de la IA són probables, no necessàriament vàlids.",
       "Part 3": "PLA DE CÒPIES DE SEGURITZACIÓ Sense IA: les parelles actuen com a revisors entre iguals amb les mateixes instruccions. Missatge clau El vostre propi pensament primer.",
       "Preguntes per conversar": ""
@@ -14994,7 +15052,7 @@ const CATALOG = [
       "Vinculació als estudis superiors": "UAS i estudis universitaris: experiència digital i gestió de la informació",
       "Activitat": "Els estudiants fan un model de llenguatge deu preguntes verificables del seu propi camp i demanen una estimació de confiança amb cada resposta. Comproven les respostes amb les fonts i comparen la confiança que el model informa per a cada resposta amb si aquesta resposta era correcta. Els grups expliquen les seves observacions amb com funciona el model: predir la paraula següent, l’abast i la data de les dades d’entrenament, la funció de cerca i l’aprenentatge dels comentaris. Finalment, el grup escriu una guia sobre quan es pot confiar en la resposta del model.",
       "Preguntes per conversar": "●La confiança que va informar el model coincideix amb la freqüència amb què era correcte? ●Què canvia la funció de cerca? ●Per què l’aprenentatge dels comentaris pot fer que un model sigui agradable però no precís?",
-      "Orientacions per al docent": "La targeta és general, no específica de camp: les preguntes provenen de l’àmbit dels estudiants. Enllaços a la targeta secundària superior MA L5 (calibració). Preparació: consulteu la diapositiva de suport Plantilla de gravació i les etapes d’una maqueta. Eina: una eina d’IA aprovada per la institució d’educació superior.",
+      "Orientacions per al docent": "La targeta és general, no específica de camp: les preguntes provenen de l’àmbit dels estudiants. Enllaços a la targeta secundària superior MA L5 (calibració). Preparació: consulteu la diapositiva de suport Plantilla de gravació i les etapes d’un model. Eina: una eina d’IA aprovada per la institució d’educació superior.",
       "On encaixa": "Aplicable a totes les disciplines. Aprofundeix en la recuperació d’informació i la crítica de fonts.",
       "La IA al servei del pensament humà": "La fluïdesa d’un model no és experiència. L’expert comprova i interpreta."
     },
@@ -15014,11 +15072,11 @@ const CATALOG = [
     "ref": "",
     "p": 556,
     "codes": [],
-    "title": "Plantilla d’enregistrament i les etapes d’una maqueta",
+    "title": "Plantilla d’enregistrament i les etapes d’un model",
     "original": "Recording template and the stages of a model",
     "level": 6,
     "fields": {
-      "Part 1": "Fitxes relacionades: KA 31 Obrir o descarregar: una eina d’IA aprovada per la institució. Preparar: demanar als estudiants que portin deu preguntes comprovables del seu propi camp. Material necessari: aparells dels alumnes, plantilla d’enregistrament. Demostració conjunta: sí, el docent fa una pregunta i comprova la resposta. Temps: 90 min, preparació uns 15 min.",
+      "Part 1": "Fitxes relacionades: KA 31 Obriu o descarregueu: una eina d’IA aprovada per la institució. Preparació: demanar als estudiants que portin deu preguntes comprovables del seu propi camp. Material necessari: aparells dels alumnes, plantilla d’enregistrament. Demostració conjunta: sí, el docent fa una pregunta i comprova la resposta. Temps: 90 min, preparació uns 15 min.",
       "Part 2": "ENREGISTRAMENT I ETAPES Enregistrament: pregunteu - resposta - confiança del model - font - correcte / incorrecte. 1. Entrenament previ: el model aprèn a predir la paraula següent a partir d’un gran cos de text. 2. Ajustament i aprenentatge dels comentaris: les respostes estan configurades per les valoracions de la gent. 3. Cerqueu: alguns serveis recuperen fonts del web però poden malinterpretar-les. 4. Tall: les dades d’entrenament acaben en una data determinada. Posada en comú: ●Objectiu: l’alumne explica els errors del model amb el seu funcionament. ●Introspecció de la IA: el model produeix un text que soni segur tot i que la seva estimació de la seva pròpia confiança pot ser incorrecta.",
       "Part 3": "Pla alternatiu: Si no es pot utilitzar la IA, el docent aporta deu respostes ja fetes amb estimacions de confiança. Missatge clau La fluïdesa no és experiència.",
       "Preguntes per conversar": ""
@@ -15716,7 +15774,7 @@ const CATALOG = [
     "ref": "EO.4.3",
     "p": 25,
     "codes": [],
-    "title": "Tenint en compte que els propis sentits, sentiments i pensament són valuosos.",
+    "title": "Valora els seus sentits, sentiments i capacitat de pensar.",
     "original": "Keeping in mind that one's own senses, feelings and thinking are valuable.",
     "level": 1,
     "sublevel": "",
@@ -15733,7 +15791,7 @@ const CATALOG = [
     "ref": "EO.4.4",
     "p": 25,
     "codes": [],
-    "title": "Practicar explicar a casa allò que s’ha après sobre màquines i IA a l’educació infantil.",
+    "title": "Practica com explicar a casa allò que ha après sobre els dispositius i la IA al centre educatiu.",
     "original": "Practising telling at home what was learned about machines and AI in pre-primary education.",
     "level": 1,
     "sublevel": "",
@@ -15852,7 +15910,7 @@ const CATALOG = [
     "ref": "12.1.6",
     "p": 27,
     "codes": [],
-    "title": "Sap que la màquina no és amiga i no entén els sentiments, tot i que parli bé.",
+    "title": "Comprèn que un dispositiu no és una amistat ni experimenta sentiments humans, encara que respongui amb un to amable.",
     "original": "Knows that the machine is not a friend and does not understand feelings, even though it talks nicely.",
     "level": 2,
     "sublevel": "1r i 2n a Finlàndia",
@@ -15869,7 +15927,7 @@ const CATALOG = [
     "ref": "12.1.7",
     "p": 27,
     "codes": [],
-    "title": "És curiós: \"Què pot fer la màquina?\" Entén que la màquina no ho sap tot.",
+    "title": "Mostra curiositat per les possibilitats dels dispositius i identifica algunes de les seves limitacions.",
     "original": "Is curious: “What can the machine do?” Understands that the machine does not know everything.",
     "level": 2,
     "sublevel": "1r i 2n a Finlàndia",
@@ -15886,7 +15944,7 @@ const CATALOG = [
     "ref": "12.1.8",
     "p": 27,
     "codes": [],
-    "title": "Està interessat en com funciona una màquina de manera diferent d’un humà i està entusiasmat que una màquina es pugui ensenyar millor.",
+    "title": "S’interessa per les diferències entre el funcionament dels dispositius i l’activitat humana, i per com es poden millorar els models.",
     "original": "Is interested in how a machine works differently from a human and is excited that a machine can be taught better.",
     "level": 2,
     "sublevel": "1r i 2n a Finlàndia",
@@ -15920,7 +15978,7 @@ const CATALOG = [
     "ref": "12.2.2",
     "p": 28,
     "codes": [],
-    "title": "Sap que la màquina parla molts idiomes, però no tots igual de bé.",
+    "title": "Sap que les eines de processament del llenguatge poden funcionar en diverses llengües i que el seu rendiment varia.",
     "original": "Knows that the machine speaks many languages, but not all equally well.",
     "level": 2,
     "sublevel": "1r i 2n a Finlàndia",
@@ -15937,7 +15995,7 @@ const CATALOG = [
     "ref": "12.2.3",
     "p": 28,
     "codes": [],
-    "title": "Poden expressar clarament el que volen (per exemple, en una tasca de dibuix), fins i tot sense utilitzar ells mateixos la IA.",
+    "title": "Expressa amb precisió allò que vol obtenir, per exemple en una activitat de dibuix, sense necessitat de fer servir directament la IA.",
     "original": "Can clearly express what they want (e.g. in a drawing task), even without using AI themselves.",
     "level": 2,
     "sublevel": "1r i 2n a Finlàndia",
@@ -15954,7 +16012,7 @@ const CATALOG = [
     "ref": "12.2.4",
     "p": 28,
     "codes": [],
-    "title": "Descriu amb paraules quin tipus d’il·lustració o història els agradaria (la professora la realitza).",
+    "title": "Descriu amb paraules la il·lustració o la història que vol obtenir. El docent s’encarrega de la interacció amb l’eina.",
     "original": "Describes in words what kind of picture or story they would like (the teacher carries it out).",
     "level": 2,
     "sublevel": "1r i 2n a Finlàndia",
@@ -15971,7 +16029,7 @@ const CATALOG = [
     "ref": "12.2.5",
     "p": 28,
     "codes": [],
-    "title": "Ordena les coses en grups i inventa regles. Compara la seva pròpia classificació amb com ordena la màquina (p. ex., \"He ordenat diferent de la màquina\") i ofereix exemples que podrien ensenyar millor la màquina.",
+    "title": "Classifica objectes seguint criteris propis, compara la classificació amb la del model i proposa exemples que podrien millorar-ne l’entrenament.",
     "original": "Sorts things into groups and invents rules. Compares their own sorting with how the machine sorts (e.g. “I sorted differently from the machine”) and comes up with examples that could teach the machine better.",
     "level": 2,
     "sublevel": "1r i 2n a Finlàndia",
@@ -16005,7 +16063,7 @@ const CATALOG = [
     "ref": "12.2.7",
     "p": 28,
     "codes": [],
-    "title": "Completa una tasca compartida amb un company on la màquina ajuda (p. ex., \"explicar junts a la màquina quin tipus d’història volem\").",
+    "title": "Completa una activitat per parelles amb l’ajuda d’una eina, per exemple formulant conjuntament una indicació per obtenir una història.",
     "original": "Completes a shared task with a partner where the machine helps (e.g. “telling the machine together what kind of story we want”).",
     "level": 2,
     "sublevel": "1r i 2n a Finlàndia",
@@ -16022,7 +16080,7 @@ const CATALOG = [
     "ref": "12.2.8",
     "p": 28,
     "codes": [],
-    "title": "Pot dir a un amic què va fer la màquina i si va ser una cosa bona o dolenta.",
+    "title": "Explica a una altra persona què ha fet el dispositiu i valora si el resultat ha estat adequat.",
     "original": "Can tell a friend what the machine did and whether it was a good or a bad thing.",
     "level": 2,
     "sublevel": "1r i 2n a Finlàndia",
@@ -16056,7 +16114,7 @@ const CATALOG = [
     "ref": "12.3.2",
     "p": 29,
     "codes": [],
-    "title": "Comprèn que una imatge feta per una màquina no pot mostrar si el que representa realment va passar. Pot explicar per què una imatge feta a màquina no és el mateix que una fotografia.",
+    "title": "Comprèn que una imatge generada per IA no demostra que l’escena representada hagi passat. Explica la diferència entre una imatge generada i una fotografia.",
     "original": "Understands that an image made by a machine cannot show whether what it depicts really happened. Can explain why a machine-made image is not the same as a photograph.",
     "level": 2,
     "sublevel": "1r i 2n a Finlàndia",
@@ -16073,7 +16131,7 @@ const CATALOG = [
     "ref": "12.3.3",
     "p": 29,
     "codes": [],
-    "title": "Entén que la màquina no ho sap tot. Pot donar un exemple d’alguna cosa que la màquina no sap.",
+    "title": "Comprèn que els sistemes d’IA tenen limitacions i n’identifica un exemple.",
     "original": "Understands that the machine does not know everything. Can give an example of something the machine does not know.",
     "level": 2,
     "sublevel": "1r i 2n a Finlàndia",
@@ -16107,7 +16165,7 @@ const CATALOG = [
     "ref": "12.3.5",
     "p": 29,
     "codes": [],
-    "title": "Sap que diferents IA poden fer coses diferents: un dibuixa, un altre escriu.",
+    "title": "Sap que els sistemes d’IA poden tenir funcions diferents, com ara generar imatges o textos.",
     "original": "Knows that different AIs can do different things: one draws, another writes.",
     "level": 2,
     "sublevel": "1r i 2n a Finlàndia",
@@ -16124,7 +16182,7 @@ const CATALOG = [
     "ref": "12.3.6",
     "p": 29,
     "codes": [],
-    "title": "Pregunta, amb la guia del docent, qui o què ha fet una imatge o un text, i sap que no sempre es pot dir des de fora.",
+    "title": "Amb el guiatge del docent, es pregunta qui ha creat un text o una imatge i comprèn que la procedència no sempre es pot determinar a partir de l’aparença.",
     "original": "Asks, with the teacher's guidance, who or what made a picture or text, and knows that you cannot always tell from the outside.",
     "level": 2,
     "sublevel": "1r i 2n a Finlàndia",
@@ -16175,7 +16233,7 @@ const CATALOG = [
     "ref": "12.3.9",
     "p": 29,
     "codes": [],
-    "title": "Reconeix, amb la guia del docent, situacions en què la màquina no és un auxiliar adequat.",
+    "title": "Reconeix, amb el guiatge del docent, situacions en què una eina d’IA no és adequada.",
     "original": "Recognises, with the teacher's guidance, situations where the machine is not a suitable helper.",
     "level": 2,
     "sublevel": "1r i 2n a Finlàndia",
@@ -16226,7 +16284,7 @@ const CATALOG = [
     "ref": "12.4.2",
     "p": 30,
     "codes": [],
-    "title": "Valora la seva pròpia obra: \"El meu dibuix és valuós\". Vol fer les coses per si mateix, perquè fer les coses tu mateix ensenya més que la producció d’una màquina. És honest sobre on va ajudar la màquina.",
+    "title": "Valora les seves creacions i el procés d’aprenentatge que implica elaborar-les. Explica amb honestedat en quines parts ha rebut ajuda d’una eina.",
     "original": "Values their own handiwork: “My drawing is valuable.” Wants to do things themselves, because doing things yourself teaches more than a machine's output. Is honest about where the machine helped.",
     "level": 2,
     "sublevel": "1r i 2n a Finlàndia",
@@ -16243,7 +16301,7 @@ const CATALOG = [
     "ref": "12.4.3",
     "p": 30,
     "codes": [],
-    "title": "Valora els seus propis sentits, sentiments i pensament, perquè una màquina no els té.",
+    "title": "Valora els seus sentits, sentiments i pensament, perquè una màquina no els té.",
     "original": "Values their own senses, feelings and thinking, because a machine does not have them.",
     "level": 2,
     "sublevel": "1r i 2n a Finlàndia",
@@ -16260,7 +16318,7 @@ const CATALOG = [
     "ref": "12.4.4",
     "p": 30,
     "codes": [],
-    "title": "Pot dir a un amic o familiar per què la IA té regles i per què se les segueixen.",
+    "title": "Explica a una altra persona per què hi ha normes d’ús de la IA i per què cal respectar-les.",
     "original": "Can tell a friend or family member why AI has rules and why they are followed.",
     "level": 2,
     "sublevel": "1r i 2n a Finlàndia",
@@ -16294,7 +16352,7 @@ const CATALOG = [
     "ref": "36.1.1",
     "p": 32,
     "codes": [],
-    "title": "Comprèn que els sistemes d’IA aprenen dels exemples i segueixen les regles. Sap on la IA és present a la vida quotidiana.",
+    "title": "Comprèn que alguns sistemes d’IA es basen en exemples d’entrenament i d’altres incorporen regles. Identifica aplicacions d’IA a la vida quotidiana.",
     "original": "Understands that AI systems learn from examples and follow rules. Knows where AI is present in everyday life.",
     "level": 2,
     "sublevel": "3r a 6è a Finlàndia",
@@ -16311,7 +16369,7 @@ const CATALOG = [
     "ref": "36.1.2",
     "p": 32,
     "codes": [],
-    "title": "Sap que la intel·ligència artificial crea contingut nou (text, imatges, música) combinant el material del qual ha après i com es diferencia de la creativitat humana.",
+    "title": "Comprèn que la IA generativa crea continguts a partir de patrons apresos durant l’entrenament i identifica diferències respecte de la creativitat humana.",
     "original": "Knows that AI creates new content (text, images, music) by combining material it has learned from, and how this differs from human creativity.",
     "level": 2,
     "sublevel": "3r a 6è a Finlàndia",
@@ -16345,7 +16403,7 @@ const CATALOG = [
     "ref": "36.1.4",
     "p": 32,
     "codes": [],
-    "title": "Entén que l’ús de la IA s’ha de decidir conscientment. Sap quan el propi pensament és més important. Pràctiques de seguiment del seu propi pensament.",
+    "title": "Decideix conscientment quan convé fer servir la IA i quan cal prioritzar el pensament propi. Reflexiona sobre el seu procés d’aprenentatge.",
     "original": "Understands that AI use must be decided consciously. Knows when one's own thinking is more important. Practises monitoring their own thinking.",
     "level": 2,
     "sublevel": "3r a 6è a Finlàndia",
@@ -16379,7 +16437,7 @@ const CATALOG = [
     "ref": "36.1.6",
     "p": 32,
     "codes": [],
-    "title": "És prudent però curiós sobre la IA. Preguntes que la IA respon amb naturalitat.",
+    "title": "Mostra curiositat i prudència envers la IA. Qüestiona amb naturalitat les respostes generades.",
     "original": "Is cautious but curious about AI. Questions AI answers naturally.",
     "level": 2,
     "sublevel": "3r a 6è a Finlàndia",
@@ -16396,7 +16454,7 @@ const CATALOG = [
     "ref": "36.1.7",
     "p": 32,
     "codes": [],
-    "title": "Considera important saber qui va fer una IA, amb quina finalitat i amb quines opcions.",
+    "title": "Valora la importància de saber qui ha desenvolupat un sistema d’IA, amb quina finalitat i a partir de quines decisions de disseny.",
     "original": "Considers it important to know who made an AI, for what purpose and with what choices.",
     "level": 2,
     "sublevel": "3r a 6è a Finlàndia",
@@ -16464,7 +16522,7 @@ const CATALOG = [
     "ref": "36.2.2",
     "p": 33,
     "codes": [],
-    "title": "Observa que la IA pot respondre de manera diferent en finès i en anglès.",
+    "title": "Observa que les respostes d’un sistema d’IA poden variar segons la llengua de la indicació, per exemple en català i en anglès.",
     "original": "Notices that AI may answer differently in Finnish and in English.",
     "level": 2,
     "sublevel": "3r a 6è a Finlàndia",
@@ -16481,7 +16539,7 @@ const CATALOG = [
     "ref": "36.2.3",
     "p": 33,
     "codes": [],
-    "title": "Pot formular una indicació senzilla amb la guia del docent. Utilitza només els serveis d’IA permesos per l’escola.",
+    "title": "Formula una indicació senzilla amb el guiatge del docent. Respecta les normes del centre i les condicions d’edat dels serveis.",
     "original": "Can formulate a simple prompt with the teacher's guidance. Uses only the AI services permitted by the school.",
     "level": 2,
     "sublevel": "3r a 6è a Finlàndia",
@@ -16498,7 +16556,7 @@ const CATALOG = [
     "ref": "36.2.4",
     "p": 33,
     "codes": [],
-    "title": "Primer crea la seva pròpia idea o esborrany i després utilitza la IA, guiada pel docent, per desenvolupar-la. Tria amb motius quins dels suggeriments de la màquina incloure.",
+    "title": "Elabora primer una idea o un esborrany propis. Amb el guiatge del docent, utilitza la IA per desenvolupar-los i justifica quins suggeriments incorpora.",
     "original": "First creates their own idea or draft and then uses AI, guided by the teacher, to develop it. Chooses with reasons which of the machine's suggestions to include.",
     "level": 2,
     "sublevel": "3r a 6è a Finlàndia",
@@ -16515,7 +16573,7 @@ const CATALOG = [
     "ref": "36.2.5",
     "p": 33,
     "codes": [],
-    "title": "Entrena un model d’aprenentatge automàtic (per exemple, una màquina ensenyable), el prova amb exemples nous i avalua per què la màquina comet errors. Millora el model afegint exemples variats.",
+    "title": "Entrena un model d’aprenentatge automàtic, el prova amb exemples nous i analitza els errors. Explora com millorar-ne el rendiment amb exemples variats.",
     "original": "Trains a machine learning model (e.g. a teachable machine), tests it with new examples and evaluates why the machine makes mistakes. Improves the model by adding varied examples.",
     "level": 2,
     "sublevel": "3r a 6è a Finlàndia",
@@ -16549,7 +16607,7 @@ const CATALOG = [
     "ref": "36.2.7",
     "p": 33,
     "codes": [],
-    "title": "Participa en l’elaboració de les normes d’IA de la classe. Explica als altres com i per què van utilitzar la IA.",
+    "title": "Participa en l’elaboració de les normes d’ús de la IA a l’aula i explica com i per què ha fet servir aquesta tecnologia.",
     "original": "Takes part in drawing up the class's AI rules. Tells others how and why they used AI.",
     "level": 2,
     "sublevel": "3r a 6è a Finlàndia",
@@ -16566,7 +16624,7 @@ const CATALOG = [
     "ref": "36.2.8",
     "p": 33,
     "codes": [],
-    "title": "Treballa en grup on diferents aprenents donen a la IA diferents tasques i el grup avalua i combina els resultats.",
+    "title": "Col·labora en un grup que distribueix les tasques, avalua les aportacions de la IA i integra els resultats.",
     "original": "Works in a group where different learners give the AI different tasks and the group evaluates and combines the results.",
     "level": 2,
     "sublevel": "3r a 6è a Finlàndia",
@@ -16583,7 +16641,7 @@ const CATALOG = [
     "ref": "36.2.9",
     "p": 33,
     "codes": [],
-    "title": "Discutiu els resultats de la IA en un grup i explica les seves pròpies avaluacions als altres.",
+    "title": "Comenta els resultats de la IA en grup i justifica la seva valoració davant dels companys.",
     "original": "Discusses AI outputs in a group and explains their own assessments to others.",
     "level": 2,
     "sublevel": "3r a 6è a Finlàndia",
@@ -16634,7 +16692,7 @@ const CATALOG = [
     "ref": "36.3.2",
     "p": 34,
     "codes": [],
-    "title": "Sap que el contingut generat per IA no s’ha de presentar com a propi. Comprèn el concepte d’autoria. Comprèn per què editar una imatge sense permís és incorrecte.",
+    "title": "Reconeix que cal declarar l’ús de la IA en les produccions acadèmiques segons les normes de la tasca. Comprèn el concepte d’autoria i la necessitat de respectar els drets de terceres persones.",
     "original": "Knows that AI-generated content must not be presented as one's own. Understands the concept of authorship. Understands why editing an image without permission is wrong.",
     "level": 2,
     "sublevel": "3r a 6è a Finlàndia",
@@ -16651,7 +16709,7 @@ const CATALOG = [
     "ref": "36.3.3",
     "p": 34,
     "codes": [],
-    "title": "Sap que les dades d’entrenament unilateral causen biaix.",
+    "title": "Comprèn que unes dades d’entrenament poc representatives poden contribuir a generar biaixos.",
     "original": "Knows that one-sided training data causes bias.",
     "level": 2,
     "sublevel": "3r a 6è a Finlàndia",
@@ -16719,7 +16777,7 @@ const CATALOG = [
     "ref": "36.3.7",
     "p": 34,
     "codes": [],
-    "title": "Avalua el contingut generat per IA comparant-lo amb un llibre de text. Reconeix una resposta inverosímil.",
+    "title": "Avalua el contingut generat per IA comparant-lo amb un llibre de text. Reconeix una resposta inversemblant.",
     "original": "Evaluates AI-generated content by comparing it with a textbook. Recognises an implausible answer.",
     "level": 2,
     "sublevel": "3r a 6è a Finlàndia",
@@ -16770,7 +16828,7 @@ const CATALOG = [
     "ref": "36.3.10",
     "p": 34,
     "codes": [],
-    "title": "Sap que els algoritmes seleccionen i classifiquen les recomanacions de cerca i de vídeo en funció, entre altres coses, de l’activitat anterior, i pot donar un exemple de com això afecta el contingut que veuen. Això és una IA predictiva.",
+    "title": "Comprèn que els algoritmes de recomanació seleccionen i ordenen continguts a partir de diversos factors, entre els quals hi pot haver l’activitat anterior. Explica com això afecta els continguts que rep.",
     "original": "Knows that algorithms select and rank search and video recommendations based on, among other things, previous activity, and can give an example of how this affects the content they see. This is predictive AI.",
     "level": 2,
     "sublevel": "3r a 6è a Finlàndia",
@@ -16821,7 +16879,7 @@ const CATALOG = [
     "ref": "36.4.2",
     "p": 35,
     "codes": [],
-    "title": "Valora la seva pròpia creativitat juntament amb els resultats de la IA i és honest sobre el que van fer ells mateixos i on van utilitzar la IA. Respecta el treball dels altres.",
+    "title": "Valora la seva creativitat, identifica quines parts de la producció ha elaborat i en quines ha utilitzat IA. Respecta el treball de les altres persones.",
     "original": "Values their own creativity alongside AI outputs and is honest about what they did themselves and where they used AI. Respects the work of others.",
     "level": 2,
     "sublevel": "3r a 6è a Finlàndia",
@@ -16838,7 +16896,7 @@ const CATALOG = [
     "ref": "36.4.3",
     "p": 35,
     "codes": [],
-    "title": "Valora la seva pròpia agència: \"Jo decideixo quan faig servir la IA\".",
+    "title": "Valora la seva capacitat de decidir quan i com fa servir la IA.",
     "original": "Values their own agency: “I decide when I use AI.”",
     "level": 2,
     "sublevel": "3r a 6è a Finlàndia",
@@ -16889,7 +16947,7 @@ const CATALOG = [
     "ref": "36.4.6",
     "p": 35,
     "codes": [],
-    "title": "Pot actuar de manera constructiva quan l’ús de la IA va malament: reconeix, corregeix i diu a un adult de confiança.",
+    "title": "Actua de manera constructiva davant d’un problema relacionat amb la IA: identifica l’error, intenta corregir-lo i demana ajuda a una persona adulta de confiança.",
     "original": "Can act constructively when AI use goes wrong: recognises, corrects and tells a trusted adult.",
     "level": 2,
     "sublevel": "3r a 6è a Finlàndia",
@@ -16940,7 +16998,7 @@ const CATALOG = [
     "ref": "79.1.3",
     "p": 37,
     "codes": [],
-    "title": "Comprèn que la gent decideix de quines dades aprèn la IA i què es filtra, i que aquestes opcions afecten el funcionament de la IA, tot i que gran part del treball el fan màquines.",
+    "title": "Comprèn que les decisions sobre la selecció i el filtratge de les dades d’entrenament influeixen en el funcionament dels sistemes d’IA, encara que moltes operacions siguin automatitzades.",
     "original": "Understands that people decide what data AI learns from and what is filtered out, and that these choices affect how AI works, even though much of the work is done by machines.",
     "level": 3,
     "sublevel": "",
@@ -16957,7 +17015,7 @@ const CATALOG = [
     "ref": "79.1.4",
     "p": 37,
     "codes": [],
-    "title": "Comprèn el principi de La IA ha de donar suport al pensament humà sense substituir-lo. Coneix els principis ètics clau de l’ús de la IA: equitat, transparència, privadesa i responsabilitat humana.",
+    "title": "Comprèn el principi de la IA al servei del pensament humà. Coneix els principis ètics d’equitat, transparència, privacitat i responsabilitat humana.",
     "original": "Understands the supporting intelligence principle: AI supports human thinking, it does not replace it. Knows the key ethical principles of AI use: fairness, transparency, privacy and human responsibility.",
     "level": 3,
     "sublevel": "",
@@ -17059,7 +17117,7 @@ const CATALOG = [
     "ref": "79.1.10",
     "p": 37,
     "codes": [],
-    "title": "Sap que la resposta generada per IA d’un motor de cerca es compila a partir de fonts en línia i pot ser incorrecta, i que les fonts originals s’obren i es comproven.",
+    "title": "Comprèn que un motor de cerca pot generar una resposta a partir de fonts en línia, que pot contenir errors. Consulta i comprova les fonts originals.",
     "original": "Knows that a search engine's AI-generated answer is compiled from online sources and can be wrong, and that the original sources are opened and checked.",
     "level": 3,
     "sublevel": "",
@@ -17076,7 +17134,7 @@ const CATALOG = [
     "ref": "79.1.11",
     "p": 37,
     "codes": [],
-    "title": "Sap que els serveis d’IA poden utilitzar les converses dels usuaris i altres activitats com a dades d’entrenament.",
+    "title": "Sap que, segons les condicions del servei i la configuració, les converses i altres activitats poden arribar a utilitzar-se per entrenar models.",
     "original": "Knows that AI services may use users' conversations and other activity as training data.",
     "level": 3,
     "sublevel": "",
@@ -17093,7 +17151,7 @@ const CATALOG = [
     "ref": "79.1.12",
     "p": 37,
     "codes": [],
-    "title": "Considera important que la IA funcioni de manera justa per a tots els usuaris i considera que poden influir en el desenvolupament de la IA com a ciutadà.",
+    "title": "Valora l’equitat dels sistemes d’IA i reconeix que pot contribuir al debat ciutadà sobre el seu desenvolupament.",
     "original": "Considers it important that AI works fairly for all users, and feels that they can influence the development of AI as a citizen.",
     "level": 3,
     "sublevel": "",
@@ -17161,7 +17219,7 @@ const CATALOG = [
     "ref": "79.2.4",
     "p": 38,
     "codes": [],
-    "title": "Parteix de la seva pròpia idea i utilitza la IA de manera independent per ampliar les idees, obtenir comentaris i explorar perspectives. Combina els resultats amb la seva pròpia competència.",
+    "title": "Parteix d’una idea pròpia i utilitza la IA per ampliar-la, obtenir retroacció i explorar perspectives. Integra els resultats amb els seus coneixements.",
     "original": "Starts from their own idea and uses AI independently to broaden ideation, get feedback and explore perspectives. Combines outputs with their own competence.",
     "level": 3,
     "sublevel": "",
@@ -17195,7 +17253,7 @@ const CATALOG = [
     "ref": "79.2.6",
     "p": 38,
     "codes": [],
-    "title": "Divideix una tasca en etapes i decideix, amb motius, en quina etapa ajuda la IA i què fan ells mateixos. S’atura durant el treball per considerar si la IA està ajudant o pensant per ells.",
+    "title": "Divideix una tasca en fases i justifica quines pot fer amb ajuda de la IA i quines ha de resoldre de manera autònoma. Reflexiona durant el procés sobre si l’eina afavoreix el seu aprenentatge.",
     "original": "Breaks a task into stages and decides, with reasons, at which stage AI helps and what they do themselves. Stops during the work to consider whether AI is helping or doing the thinking for them.",
     "level": 3,
     "sublevel": "",
@@ -17212,7 +17270,7 @@ const CATALOG = [
     "ref": "79.2.7",
     "p": 38,
     "codes": [],
-    "title": "Considera com se sent l’ús de la IA per a la persona a la qual es dirigeix, per exemple algú la imatge de la qual s’edita o la feina de la qual s’avalua amb IA. Articula l’ús oral i per escrit (\"Fe amb l’ajuda d’IA\").",
+    "title": "Considera com pot afectar l’ús de la IA les persones implicades, per exemple si se’n modifica una imatge o s’avalua el seu treball. Explica oralment i per escrit l’ús que ha fet de la IA.",
     "original": "Considers how AI use feels to the person it targets, for example someone whose picture is edited or whose work is assessed with AI. Articulates use orally and in writing (“Made with the help of AI”).",
     "level": 3,
     "sublevel": "",
@@ -17229,7 +17287,7 @@ const CATALOG = [
     "ref": "79.2.8",
     "p": 38,
     "codes": [],
-    "title": "Planifica i realitza un projecte grupal en el qual s’acorda conjuntament i es documenta el paper de la IA.",
+    "title": "Planifica i realitza un projecte en grup en el qual s’acorda conjuntament i es documenta el paper de la IA.",
     "original": "Plans and carries out a group project in which the role of AI is agreed together and documented.",
     "level": 3,
     "sublevel": "",
@@ -17314,7 +17372,7 @@ const CATALOG = [
     "ref": "79.3.2",
     "p": 39,
     "codes": [],
-    "title": "Comprèn el fenomen hipertrucatge i sap que un hipertrucatge fet d’una altra persona pot fer-li mal i pot ser un delicte. Sap que el contingut generat per IA es pot etiquetar.",
+    "title": "Comprèn què és un hipertrucatge i sap que crear-ne o difondre’n un que afecti una altra persona pot causar danys i tenir conseqüències jurídiques. Coneix les formes d’identificar contingut generat o manipulat.",
     "original": "Understands the deepfake phenomenon and knows that a deepfake made of another person can harm them and can be a crime. Knows that AI-generated content can be labelled.",
     "level": 3,
     "sublevel": "",
@@ -17331,7 +17389,7 @@ const CATALOG = [
     "ref": "79.3.3",
     "p": 39,
     "codes": [],
-    "title": "Entén que si les dades d’entrenament contenen pocs exemples d’un grup de persones, la IA funciona pitjor per a aquest grup (biaix).",
+    "title": "Comprèn que la manca de representativitat de les dades pot afectar el rendiment d’un sistema per a determinats grups de persones.",
     "original": "Understands that if training data contains few examples of a group of people, AI works worse for that group (bias).",
     "level": 3,
     "sublevel": "",
@@ -17348,7 +17406,7 @@ const CATALOG = [
     "ref": "79.3.4",
     "p": 39,
     "codes": [],
-    "title": "Analitza com els algoritmes de recomanació afecten el flux d’informació i poden reduir el que veuen. Coneix els impactes socials.",
+    "title": "Analitza com els algoritmes de recomanació influeixen en el flux d’informació i poden reduir la diversitat dels continguts que rep. Coneix les conseqüències socials.",
     "original": "Analyses how recommendation algorithms affect the flow of information and can narrow what they see. Knows the societal impacts.",
     "level": 3,
     "sublevel": "",
@@ -17399,7 +17457,7 @@ const CATALOG = [
     "ref": "79.3.7",
     "p": 39,
     "codes": [],
-    "title": "Pot avaluar quan el suport generatiu d’IA és útil i quan no substitueix l’ajuda professional. Reconeix els riscos dels companys de la IA: la IA no és un amic i no substitueix les relacions humanes. Pot establir límits i explicar les preocupacions a un adult de confiança.",
+    "title": "Valora quan la IA generativa pot ser útil i reconeix els casos en què cal ajuda professional. Identifica els riscos dels bots de conversa concebuts per fer companyia, estableix límits i demana ajuda a una persona adulta de confiança.",
     "original": "Can assess when generative AI support is useful and when it does not replace professional help. Recognises the risks of AI companions: AI is not a friend and does not replace human relationships. Can set boundaries and tells a trusted adult about concerns.",
     "level": 3,
     "sublevel": "",
@@ -17416,7 +17474,7 @@ const CATALOG = [
     "ref": "79.3.8",
     "p": 39,
     "codes": [],
-    "title": "Verifica la fiabilitat de diverses fonts, incloses les referències font de la cerca d’IA. Avalua si el resultat s’ha d’acceptar, revisar o rebutjar.",
+    "title": "Contrasta la fiabilitat de diverses fonts, incloses les citades per les eines de cerca amb IA. Decideix si cal acceptar, revisar o rebutjar els resultats.",
     "original": "Verifies reliability from several sources, including the source references of AI search. Evaluates whether the result should be accepted, revised or rejected.",
     "level": 3,
     "sublevel": "",
@@ -17467,7 +17525,7 @@ const CATALOG = [
     "ref": "79.3.12",
     "p": 39,
     "codes": [],
-    "title": "Sap que la Reglament europeu d’IA de la UE estableix normes per a la IA: prohibeix determinats usos i requereix la divulgació del contingut generat per IA.",
+    "title": "Coneix que el Reglament europeu d’IA prohibeix determinades pràctiques i estableix obligacions de transparència en supòsits concrets.",
     "original": "Knows that the EU AI Act sets rules for AI: it prohibits certain uses and requires disclosure of AI-generated content.",
     "level": 3,
     "sublevel": "",
@@ -17484,7 +17542,7 @@ const CATALOG = [
     "ref": "79.4.1",
     "p": 40,
     "codes": [],
-    "title": "Pot justificar la importància de la crítica de les fonts en l’era de la IA. Valora la seva pròpia experiència.",
+    "title": "Pot justificar la importància de la avaluació crítica de les fonts en l’era de la IA. Valora la seva pròpia experiència.",
     "original": "Can justify the importance of source criticism in the age of AI. Values their own expertise.",
     "level": 3,
     "sublevel": "",
@@ -17501,7 +17559,7 @@ const CATALOG = [
     "ref": "79.4.2",
     "p": 40,
     "codes": [],
-    "title": "Es veu com a propietari del procés creatiu i té curiositat per provar la IA en el treball creatiu. És honest sobre el seu ús de la IA i respecta el treball d’altres creadors.",
+    "title": "Assumeix la responsabilitat del procés creatiu i decideix com hi incorpora la IA. Declara l’ús que n’ha fet i respecta el treball de les altres persones.",
     "original": "Sees themselves as the owner of the creative process and is curious to try AI in creative work. Is honest about their AI use and respects the work of other creators.",
     "level": 3,
     "sublevel": "",
@@ -17518,7 +17576,7 @@ const CATALOG = [
     "ref": "79.4.3",
     "p": 40,
     "codes": [],
-    "title": "Es veu a si mateix com qui decideix l’ús de la IA i es fa responsable de les seves eleccions. Considera important que els humans supervisin la IA i prenguin les decisions finals.",
+    "title": "Decideix quan fa servir la IA i assumeix la responsabilitat d’aquestes decisions. Valora la supervisió humana dels sistemes.",
     "original": "Sees themselves as the one who decides on AI use and takes responsibility for their choices. Considers it important that humans oversee AI and make the final decisions.",
     "level": 3,
     "sublevel": "",
@@ -17569,7 +17627,7 @@ const CATALOG = [
     "ref": "79.4.6",
     "p": 40,
     "codes": [],
-    "title": "Pot recuperar-se d’una fallada en l’ús de la IA: reconeix, corregeix, explica als altres i ajusta el seu comportament.",
+    "title": "Identifica els errors en l’ús de la IA, els corregeix, els comunica quan cal i ajusta les seves pràctiques.",
     "original": "Can recover from a failure in AI use: recognises, corrects, tells others and adjusts their behaviour.",
     "level": 3,
     "sublevel": "",
@@ -17654,7 +17712,7 @@ const CATALOG = [
     "ref": "LU.1.5",
     "p": 42,
     "codes": [],
-    "title": "Comprèn els mecanismes psicològics pels quals la IA influeix en les persones: biaix de confirmació, vincle emocional unilateral a una màquina, característiques creades per a la persuasió. Comprèn els riscos dels companys d’IA i per al benestar mental.",
+    "title": "Comprèn els mecanismes psicològics que poden intervenir en la interacció amb la IA, com el biaix de confirmació, els vincles emocionals unilaterals i el disseny persuasiu. Reconeix els riscos per al benestar dels bots de conversa concebuts per fer companyia.",
     "original": "Understands the psychological mechanisms by which AI influences people: confirmation bias, one-sided emotional attachment to a machine, features built for persuasion. Understands the risks of AI companions and to mental well-being.",
     "level": 4,
     "sublevel": "",
@@ -17671,7 +17729,7 @@ const CATALOG = [
     "ref": "LU.1.6",
     "p": 42,
     "codes": [],
-    "title": "Té una visió analítica del desenvolupament de la intel·ligència artificial i no pren les converses de màrqueting ni els escenaris d’amenaça per valor nominal.",
+    "title": "Analitza críticament el desenvolupament de la IA i avalua els discursos comercials i els escenaris de risc a partir d’evidències.",
     "original": "Takes an analytical view of AI development and does not take marketing talk or threat scenarios at face value.",
     "level": 4,
     "sublevel": "",
@@ -17739,7 +17797,7 @@ const CATALOG = [
     "ref": "LU.1.10",
     "p": 42,
     "codes": [],
-    "title": "Comprèn com la cerca d’IA compila una resposta de fonts en línia i per què la resposta i les seves referències font es comproven per separat.",
+    "title": "Comprèn com les eines de cerca amb IA poden sintetitzar informació de fonts en línia i per què cal contrastar separadament la resposta i les fonts citades.",
     "original": "Understands how AI search compiles an answer from online sources and why the answer and its source references are checked separately.",
     "level": 4,
     "sublevel": "",
@@ -17756,7 +17814,7 @@ const CATALOG = [
     "ref": "LU.1.11",
     "p": 42,
     "codes": [],
-    "title": "Coneix la idea bàsica d’aprendre a partir dels comentaris: les respostes d’IA es perfeccionen amb els comentaris de la gent, per exemple, quan els usuaris valoren les respostes. Sap que la IA també s’entrena cada cop més amb dades i comentaris generats per la mateixa IA.",
+    "title": "Comprèn com la retroacció humana pot intervenir en l’entrenament i l’afinament d’alguns models. Sap que també es poden emprar dades sintètiques o retroacció generada per IA. Distingeix aquests processos de la interacció habitual amb un model ja entrenat.",
     "original": "Knows the basic idea of learning from feedback: AI answers are refined with feedback from people, for example when users rate answers. Knows that AI is increasingly also trained with data and feedback generated by AI itself.",
     "level": 4,
     "sublevel": "",
@@ -17875,7 +17933,7 @@ const CATALOG = [
     "ref": "LU.2.6",
     "p": 43,
     "codes": [],
-    "title": "Reparteix el treball multietapa entre l’humà i la IA i justifica la divisió segons la tasca i la situació. Supervisa durant el treball si la IA dona suport al seu propi pensament i aprenentatge, i canvia el seu ús si és necessari.",
+    "title": "Distribueix les fases de treball entre les persones i la IA amb criteris justificats. Supervisa si l’ús de la IA afavoreix el pensament propi i l’aprenentatge, i ajusta l’estratègia quan cal.",
     "original": "Divides multi-stage work between the human and AI and justifies the division according to the task and situation. Monitors during the work whether AI supports their own thinking and learning, and changes their use if needed.",
     "level": 4,
     "sublevel": "",
@@ -17892,7 +17950,7 @@ const CATALOG = [
     "ref": "LU.2.7",
     "p": 43,
     "codes": [],
-    "title": "Les etiquetes que la IA s’utilitza de manera sistemàtica i transparent (\"fetes amb l’ajuda d’IA\"). Pot documentar les indicacions utilitzades.",
+    "title": "Declara de manera sistemàtica i transparent l’ús que ha fet de la IA i documenta les indicacions quan correspon.",
     "original": "Labels AI use systematically and transparently (“made with the help of AI”). Can document the prompts used.",
     "level": 4,
     "sublevel": "",
@@ -17909,7 +17967,7 @@ const CATALOG = [
     "ref": "LU.2.8",
     "p": 43,
     "codes": [],
-    "title": "Lidera o coordina un projecte grupal en el qual s’acorden i documenten conjuntament el paper, les responsabilitats i els límits ètics de la IA.",
+    "title": "Lidera o coordina un projecte en grup en el qual s’acorden i documenten conjuntament el paper, les responsabilitats i els límits ètics de la IA.",
     "original": "Leads or coordinates a group project in which the role, responsibilities and ethical boundaries of AI are agreed and documented together.",
     "level": 4,
     "sublevel": "",
@@ -17994,7 +18052,7 @@ const CATALOG = [
     "ref": "LU.2.13",
     "p": 43,
     "codes": [],
-    "title": "Construeix i instrueix un assistent d’IA senzill, per exemple un bot de conversa que treballa amb les seves pròpies instruccions i material, el prova amb criteris acordats i el millora a partir dels comentaris.",
+    "title": "Configura un assistent d’IA senzill, per exemple un bot de conversa amb instruccions i materials propis. El prova d’acord amb criteris establerts i el millora a partir de la retroacció.",
     "original": "Builds and instructs a simple AI assistant, for example a chatbot working with their own instructions and material, tests it against agreed criteria and improves it based on feedback.",
     "level": 4,
     "sublevel": "",
@@ -18079,7 +18137,7 @@ const CATALOG = [
     "ref": "LU.3.7",
     "p": 44,
     "codes": [],
-    "title": "Coneix els principis principals de la Reglament europeu d’IA de la UE i la seva importància per a l’ús de la IA.",
+    "title": "Coneix els principis del Reglament europeu d’IA i les implicacions que té per a l’ús d’aquesta tecnologia.",
     "original": "Knows the main principles of the EU AI Act and their significance for the use of AI.",
     "level": 4,
     "sublevel": "",
@@ -18096,7 +18154,7 @@ const CATALOG = [
     "ref": "LU.3.8",
     "p": 44,
     "codes": [],
-    "title": "Avalua sistemàticament la fiabilitat de les resultats de la IA mitjançant diversos mètodes: comprova les referències de fonts, compara les respostes a preguntes redactades de manera diferent i compara les seves afirmacions clau amb fonts independents.",
+    "title": "Avalua la fiabilitat dels resultats de la IA amb diversos mètodes: comprova les fonts citades, compara respostes a indicacions diferents i contrasta les afirmacions amb fonts independents.",
     "original": "Systematically evaluates the reliability of AI outputs using several methods: checks source references, compares answers to differently worded questions and checks their key claims against independent sources.",
     "level": 4,
     "sublevel": "",
@@ -18147,7 +18205,7 @@ const CATALOG = [
     "ref": "LU.4.1",
     "p": 45,
     "codes": [],
-    "title": "Pot justificar la importància de la crítica de les fonts i la transparència en l’era de la IA.",
+    "title": "Pot justificar la importància de la avaluació crítica de les fonts i la transparència en l’era de la IA.",
     "original": "Can justify the importance of source criticism and transparency in the age of AI.",
     "level": 4,
     "sublevel": "",
@@ -18215,7 +18273,7 @@ const CATALOG = [
     "ref": "LU.4.5",
     "p": 45,
     "codes": [],
-    "title": "Considera important que les anàlisis i visualitzacions generades per IA es comprovi i es justifiquin abans d’utilitzar-les.",
+    "title": "Valora la importància de comprovar i justificar les anàlisis i visualitzacions generades per IA abans d’utilitzar-les.",
     "original": "Considers it important that AI-generated analyses and visualisations are checked and justified before they are used.",
     "level": 4,
     "sublevel": "",
@@ -18283,7 +18341,7 @@ const CATALOG = [
     "ref": "AM.1.3",
     "p": 47,
     "codes": [],
-    "title": "Comprèn que un sistema d’IA aprèn de les dades i que la qualitat i els biaixos de les dades afecten el resultat del treball de camp.",
+    "title": "Comprèn que la qualitat i els biaixos de les dades poden afectar els resultats dels sistemes d’IA en l’àmbit professional.",
     "original": "Understands that an AI system learns from data and that data quality and biases affect the outcome in the work of the field.",
     "level": 5,
     "sublevel": "",
@@ -18436,7 +18494,7 @@ const CATALOG = [
     "ref": "AM.2.3",
     "p": 48,
     "codes": [],
-    "title": "Utilitza la intel·ligència artificial de manera independent en tasques laborals com ara planificació, informes i comunicació amb els clients. Aplica el principi d’IA al servei del pensament humà: dirigeix, comprova i corregeix la sortida abans del seu ús.",
+    "title": "Utilitza la IA de manera autònoma en tasques professionals quan està autoritzada. Aplica el principi de la IA al servei del pensament humà: dirigeix el procés i verifica els resultats abans d’utilitzar-los.",
     "original": "Uses AI independently in work tasks such as planning, reporting and customer communication. Applies the supporting intelligence principle: steers, checks and corrects the output before use.",
     "level": 5,
     "sublevel": "",
@@ -18453,7 +18511,7 @@ const CATALOG = [
     "ref": "AM.2.4",
     "p": 48,
     "codes": [],
-    "title": "Utilitza la IA per idear i redactar contingut i solucions sobre el camp i millora la sortida amb comentaris. Combina els resultats amb les seves pròpies habilitats professionals.",
+    "title": "Utilitza la IA per idear i redactar continguts relacionats amb el sector professional. Revisa els resultats a partir de la retroacció i aplica els seus coneixements professionals.",
     "original": "Uses AI for ideating and drafting content and solutions in the field and improves the output with feedback. Combines outputs with their own professional skills.",
     "level": 5,
     "sublevel": "",
@@ -18504,7 +18562,7 @@ const CATALOG = [
     "ref": "AM.2.7",
     "p": 48,
     "codes": [],
-    "title": "Les etiquetes d’IA s’utilitzen de manera transparent i segueix les directrius del lloc de treball i del camp.",
+    "title": "Declara de manera transparent l’ús de la IA d’acord amb les directrius del lloc de treball i del sector professional.",
     "original": "Labels AI use transparently and follows workplace and field guidelines.",
     "level": 5,
     "sublevel": "",
@@ -18555,7 +18613,7 @@ const CATALOG = [
     "ref": "AM.2.10",
     "p": 48,
     "codes": [],
-    "title": "Utilitza la IA per organitzar, resumir i visualitzar dades sobre el terreny. Avalua si el resultat coincideix amb les dades d’origen.",
+    "title": "Utilitza la IA per organitzar, resumir i visualitzar dades professionals. Comprova que els resultats coincideixen amb les dades originals.",
     "original": "Uses AI to organise, summarise and visualise data in the field. Evaluates whether the result matches the source data.",
     "level": 5,
     "sublevel": "",
@@ -18589,7 +18647,7 @@ const CATALOG = [
     "ref": "AM.2.12",
     "p": 48,
     "codes": [],
-    "title": "Instrueix una eina o assistent d’IA per a les tasques del seu camp, el prova en situacions de treball reals i suggereix millores quan l’eina funciona malament.",
+    "title": "Configura un assistent o una eina d’IA per a tasques del sector, la prova en situacions representatives i proposa millores a partir dels errors detectats.",
     "original": "Instructs an AI tool or assistant for tasks in their field, tests it in real work situations and suggests improvements when the tool works poorly.",
     "level": 5,
     "sublevel": "",
@@ -18674,7 +18732,7 @@ const CATALOG = [
     "ref": "AM.3.6",
     "p": 49,
     "codes": [],
-    "title": "Reconeix situacions en què l’ús de la IA pot soscavar la qualitat o la seguretat del treball. Reconeix els riscos dels companys d’IA i per al benestar mental.",
+    "title": "Reconeix situacions en què l’ús de la IA pot soscavar la qualitat o la seguretat del treball. Reconeix els riscos dels bots de conversa concebuts per fer companyia i per al benestar mental.",
     "original": "Recognises situations where using AI can undermine the quality or safety of work. Recognises the risks of AI companions and to mental well-being.",
     "level": 5,
     "sublevel": "",
@@ -18725,7 +18783,7 @@ const CATALOG = [
     "ref": "AM.3.9",
     "p": 49,
     "codes": [],
-    "title": "Identifica, abans d’utilitzar una sortida, errors que poden posar en perill la qualitat o la seguretat del treball (per exemple, una mesura, dosificació, reglamentació o instruccions de seguretat incorrectes).",
+    "title": "Identifica errors que poden comprometre la qualitat o la seguretat del treball abans d’aplicar un resultat, com ara una mesura, una dosificació o una instrucció incorrectes.",
     "original": "Identifies, before using an output, errors that could endanger the quality or safety of work (e.g. a wrong measurement, dosage, regulation or safety instruction).",
     "level": 5,
     "sublevel": "",
@@ -18759,7 +18817,7 @@ const CATALOG = [
     "ref": "AM.3.12",
     "p": 49,
     "codes": [],
-    "title": "Sap què significa la Reglament europeu d’IA de la UE al lloc de treball, per exemple, l’obligació de l’empresari de donar suport al desenvolupament de l’alfabetització en IA del personal.",
+    "title": "Coneix les implicacions del Reglament europeu d’IA al lloc de treball, incloses les mesures d’alfabetització en IA previstes a la normativa vigent.",
     "original": "Knows what the EU AI Act means in the workplace, for example the employer's obligation to support the development of staff AI literacy.",
     "level": 5,
     "sublevel": "",
@@ -18827,7 +18885,7 @@ const CATALOG = [
     "ref": "AM.4.2",
     "p": 50,
     "codes": [],
-    "title": "Es veu com el propietari del seu treball professional que decideix el paper de la IA, i valora l’originalitat, l’honestedat i el treball d’altres creadors.",
+    "title": "Assumeix la responsabilitat del treball professional i decideix quin paper hi té la IA. Valora l’originalitat i respecta el treball de les altres persones.",
     "original": "Sees themselves as the owner of their professional work who decides the role of AI, and values originality, honesty and the work of other creators.",
     "level": 5,
     "sublevel": "",
@@ -18895,7 +18953,7 @@ const CATALOG = [
     "ref": "AM.4.6",
     "p": 50,
     "codes": [],
-    "title": "Actua de manera controlada davant les falles d’ús de la IA i les informa d’acord amb les pràctiques de la comunitat laboral i del camp.",
+    "title": "Gestiona les incidències relacionades amb la IA i les comunica segons els procediments del lloc de treball i del sector.",
     "original": "Acts in a controlled way in failures of AI use and reports them in line with the practices of the work community and the field.",
     "level": 5,
     "sublevel": "",
@@ -18980,7 +19038,7 @@ const CATALOG = [
     "ref": "KA.1.5",
     "p": 52,
     "codes": [],
-    "title": "Té una visió analítica i indagadora de la IA, actualitza la seva competència a mesura que el camp evoluciona i no permet que la IA es passi per alt els mètodes de la seva disciplina.",
+    "title": "Manté una actitud analítica envers la IA, actualitza la seva competència i preserva els mètodes propis de la disciplina.",
     "original": "Takes an analytical and inquiring view of AI, updates their competence as the field evolves and does not let AI bypass the methods of their discipline.",
     "level": 6,
     "sublevel": "",
@@ -19048,7 +19106,7 @@ const CATALOG = [
     "ref": "KA.1.9",
     "p": 52,
     "codes": [],
-    "title": "Comprèn com confiar en la IA pot debilitar el seu propi aprenentatge i experiència si el pensament es lliura a la màquina.",
+    "title": "Comprèn que delegar processos de pensament en la IA pot perjudicar l’aprenentatge i el desenvolupament de l’expertesa.",
     "original": "Understands how relying on AI can weaken their own learning and expertise if the thinking is handed over to the machine.",
     "level": 6,
     "sublevel": "",
@@ -19150,7 +19208,7 @@ const CATALOG = [
     "ref": "KA.2.6",
     "p": 53,
     "codes": [],
-    "title": "Divideix les etapes del treball expert i la investigació entre l’ésser humà i la IA i justifica la divisió. Planifica amb antelació en quines etapes comprovar els resultats de la IA i supervisa si la IA admet el seu propi pensament i aprenentatge.",
+    "title": "Distribueix les fases de la recerca i del treball especialitzat entre les persones i la IA. Justifica aquesta distribució, planifica la verificació dels resultats i supervisa l’impacte sobre l’aprenentatge.",
     "original": "Divides the stages of expert work and research between the human and AI and justifies the division. Plans in advance at which stages to check AI outputs, and monitors whether AI supports their own thinking and learning.",
     "level": 6,
     "sublevel": "",
@@ -19354,7 +19412,7 @@ const CATALOG = [
     "ref": "KA.3.6",
     "p": 54,
     "codes": [],
-    "title": "Avalua sistemàticament la fiabilitat de les resultats d’IA mitjançant diversos mètodes.",
+    "title": "Avalua sistemàticament la fiabilitat dels resultats de la IA mitjançant diversos mètodes.",
     "original": "Systematically evaluates the reliability of AI outputs using several methods.",
     "level": 6,
     "sublevel": "",
@@ -19405,7 +19463,7 @@ const CATALOG = [
     "ref": "KA.3.10",
     "p": 54,
     "codes": [],
-    "title": "Coneix els requisits de la Reglament europeu d’IA de la UE i el reglament de protecció de dades per al seu propi camp i per a les dades de recerca.",
+    "title": "Coneix els requisits del Reglament europeu d’IA i del Reglament general de protecció de dades que afecten el seu àmbit professional i les dades de recerca.",
     "original": "Knows the requirements of the EU AI Act and data protection regulation for their own field and for research data.",
     "level": 6,
     "sublevel": "",
@@ -19439,7 +19497,7 @@ const CATALOG = [
     "ref": "KA.4.1",
     "p": 55,
     "codes": [],
-    "title": "Pot justificar la importància de la crítica de la font i la transparència metodològica en el treball d’experts.",
+    "title": "Pot justificar la importància de la avaluació avaluació crítica de les fonts i la transparència metodològica en el treball d’experts.",
     "original": "Can justify the importance of source criticism and methodological transparency in expert work.",
     "level": 6,
     "sublevel": "",
@@ -19524,7 +19582,7 @@ const CATALOG = [
     "ref": "KA.4.6",
     "p": 55,
     "codes": [],
-    "title": "Identifica i corregeix falles en l’ús de la IA i les informa d’acord amb les pràctiques del camp i de la ciència.",
+    "title": "Identifica i corregeix incidències en l’ús de la IA i les comunica d’acord amb les pràctiques professionals i científiques.",
     "original": "Identifies and corrects failures in AI use and reports them in line with the practices of the field and of science.",
     "level": 6,
     "sublevel": "",

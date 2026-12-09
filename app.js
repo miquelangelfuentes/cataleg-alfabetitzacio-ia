@@ -88,13 +88,14 @@ const resources = {
   "Generation AI": "https://www.gen-ai.fi/en",
   "gen-ai.fi": "https://www.gen-ai.fi/en",
   "duck.ai": "https://duck.ai/",
+  "Duck.ai": "https://duck.ai/",
   "tm.gen-ai.fi": "https://tm.gen-ai.fi/",
   "lm.gen-ai.fi": "https://lm.gen-ai.fi/",
   "spoof.gen-ai.fi": "https://spoof.gen-ai.fi/",
   "somekone.gen-ai.fi": "https://somekone.gen-ai.fi/"
 };
 const resourceNames = {"www.gen-ai.fi":"Portal de Generation AI","lm.gen-ai.fi":"Little Language Machine","tm.gen-ai.fi":"GenAI Teachable Machine","spoof.gen-ai.fi":"Breakable Machine","somekone.gen-ai.fi":"Somekone","classroom.gen-ai.fi":"Profiling Game","duckduckgo.com":"Condicions i privadesa de Duck.ai","eur-lex.europa.eu":"Reglament europeu d’IA (EUR-Lex)","www.apdcat.cat":"APDCAT","www.icgc.cat":"ICGC","triaeducativa.gencat.cat":"Tria educativa","www.boe.es":"Legislació de propietat intel·lectual (BOE)"};
-const resourcePattern = /https?:\/\/[^\s<>"»]+|(?<![\p{L}\p{N}.-])(?:tm\.gen-ai\.fi|lm\.gen-ai\.fi|spoof\.gen-ai\.fi|somekone\.gen-ai\.fi|gen-ai\.fi|duck\.ai|Little Language Machine|GenAI Teachable Machine|Breakable Machine|Somekone|Profiling Game|Generation AI)(?![\p{L}\p{N}.-])|(?<![\p{L}\p{N}.])(?:[\w-]+\.)+(?:fi|org|com|net|edu|ai)(?:\/[^\s<>"»]*)?(?![\p{L}\p{N}])/gu;
+const resourcePattern = /https?:\/\/[^\s<>"»]+|(?<![\p{L}\p{N}.-])(?:tm\.gen-ai\.fi|lm\.gen-ai\.fi|spoof\.gen-ai\.fi|somekone\.gen-ai\.fi|gen-ai\.fi|duck\.ai|Little Language Machine|GenAI Teachable Machine|Breakable Machine|Somekone|Profiling Game|Generation AI)(?![\p{L}\p{N}.-])|(?<![\p{L}\p{N}.])(?:[\w-]+\.)+(?:fi|org|com|net|edu|ai|cat|es|build|eu)(?:\/[^\s<>"»]*)?(?![\p{L}\p{N}])/gu;
 function appendText(node, value) {
   let pos = 0;
   for (const match of value.matchAll(resourcePattern)) {

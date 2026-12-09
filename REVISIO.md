@@ -1,0 +1,46 @@
+# Registre de revisió lingüística i de recursos externs
+
+Data de consulta: 9 de desembre de 2026.
+
+Aquest registre diferencia l’accés al recurs, la consulta de la documentació del proveïdor i la validació efectiva del seu ús al centre. Que un web respongui no significa que sigui apte per a menors ni que el seu tractament de dades hagi estat auditat.
+
+## Revisió del text
+
+S’han aplicat regles de correcció a les 767 entrades i s’han reformulat individualment 79 descriptors en aquesta passada. S’han conservat els identificadors, els codis, les pàgines originals i les relacions. La correcció automatitzada no equival a una lectura humana frase per frase de totes les activitats i materials. No s’ha fet un contrast íntegre amb els PDF originals en aquesta passada.
+
+## Serveis i materials educatius
+
+| Recurs | Accés o documentació comprovada | Condicions i decisions |
+| --- | --- | --- |
+| [Duck.ai](https://duck.ai/) | [Condicions i privacitat](https://duckduckgo.com/duckai/privacy-terms) | Destinat a persones adultes; els menors de 18 anys només l’utilitzen sota la supervisió dels pares o tutors legals. No es pot assimilar aquesta excepció a la supervisió docent. Eviteu dades personals. |
+| [Generation AI](https://www.gen-ai.fi/en) | Portal oficial consultat | El projecte declara processament local al navegador, amb excepció de l’aparellament de dispositius. Cal valorar el cas concret i les funcions multiusuari. |
+| [GenAI Teachable Machine](https://tm.gen-ai.fi/) | Respon; requereix JavaScript. [Informació](https://www.gen-ai.fi/en/tools/tm), [privacitat](https://tm.gen-ai.fi/about). | Feu servir objectes o exemples no identificables. No s’ha fet una prova funcional. |
+| [Little Language Machine](https://lm.gen-ai.fi/) | Eina i [documentació](https://www.gen-ai.fi/en/tools/lm) localitzades | Textos ficticis o amb llicència adequada. Avís individual de privacitat pendent de lectura íntegra. |
+| [Breakable Machine](https://spoof.gen-ai.fi/) | Respon; requereix JavaScript. [Informació](https://www.gen-ai.fi/en/tools/bm) | Ús amb objectes; no s’ha fet una prova funcional ni una lectura íntegra de l’avís individual. |
+| [Somekone](https://somekone.gen-ai.fi/) | [Informació](https://www.gen-ai.fi/en/tools/somekone) i [avís de privacitat](https://somekone.gen-ai.fi/about) localitzats | Dades i perfils ficticis. La càrrega de l’aplicació no s’ha pogut comprovar en un navegador interactiu. |
+| [Profiling Game](https://classroom.gen-ai.fi/) | [Informació](https://www.gen-ai.fi/en/tools/profiling-game) i enllaç oficial | Dades fictícies. Pendent de prova interactiva i lectura íntegra de l’avís individual. |
+| [AI Unplugged](https://www.aiunplugged.org/) | Portal verificat amb www | Materials per consultar o descarregar; no es dedueix una autorització de reutilització més enllà de la llicència de cada material. |
+| [Experience AI](https://experience-ai.org/en/) | Versió anglesa global consultada; recursos d’11 a 14 anys | Distingiu els materials descarregables de les eines externes que proposen. Condicions particulars d’aquestes eines pendents. |
+| [Code.org](https://code.org/en-US/artificial-intelligence) | [Condicions](https://code.org/en-US/terms-of-service), [privacitat](https://code.org/privacy) | Es preveuen comptes de menors amb garanties i autoritzacions. No equival a autorització del centre per fer servir qualsevol funcionalitat. |
+| [Common Sense Education](https://www.commonsense.org/education/collections/ai-literacy-lessons-for-grades-k-12) | [Privacitat](https://www.commonsense.org/education/privacy-policy) | No ofereix comptes a menors de 13 anys; prioritzar la consulta de materials pel docent. |
+| [Day of AI](https://dayofai.org/) | [Condicions](https://dayofai.org/terms-of-use), registre per a docents | Materials amb condicions de reutilització; es poden treballar sense utilitzar eines d’IA. |
+| [Elements of AI](https://www.elementsofai.com/) | [Condicions](https://www.elementsofai.com/faq/terms-and-conditions), [privacitat](https://www.elementsofai.com/faq/privacy-policy) | El registre implica tractament de dades. Edat concreta del grup pendent de validació. |
+| [Google](https://policies.google.com/terms) | [Edat per gestionar comptes](https://support.google.com/accounts/answer/1350409) | 14 anys a l’Estat espanyol per a comptes personals. Els comptes de Workspace for Education poden tenir condicions diferents. No pengeu imatges identificables en serveis no autoritzats. |
+| [Gemini](https://support.google.com/gemini/answer/14620100) | Documentació per a comptes de centre | Cal distingir comptes personals i educatius; les funcions i edats aplicables depenen de la modalitat i configuració. |
+| [Copilot](https://www.microsoft.com/en-us/copilot/termsofuse) | Condicions de consum localitzades | Mínim general de 13 anys, subjecte a requisits regionals. Microsoft 365 Copilot Chat té condicions pròpies. |
+| Perplexity | [Condicions](https://www.perplexity.ai/hub/legal/terms-of-service) no accessibles amb l’eina de consulta | Pendent de comprovació; no recomaneu l’ús directe de menors sense verificar-les. |
+| Scratch | [Condicions](https://scratch.mit.edu/terms_of_use) i [privacitat](https://scratch.mit.edu/privacy_policy) no accessibles amb l’eina de consulta | Pendent de comprovació. Si és viable, valoreu una activitat local sense comptes. |
+| [CoCo](https://coco.build/) | Respon; requereix JavaScript | Edat, registre i privacitat pendents de verificació. |
+| [AI-to de Faktabaari](https://peli.faktabaari.fi/) | La [pàgina oficial](https://www.faktabaari.fi/edu/) confirma el joc; l’accés directe no s’ha pogut verificar | Alternativa: comparar imatges amb procedència documentada. |
+| [Innokas](https://www.innokas.fi/) | Portal consultat | Materials en finès. Condicions particulars dels recursos que es descarreguin pendents. |
+| [Yle Oppiminen](https://yle.fi/oppiminen) | Portal consultat; també l’article de Sámi Grand Prix | Material de referència, no recomanació de crear comptes. |
+| [ISTE](https://iste.org/) | Portal consultat | Alguns recursos o formacions poden requerir registre. |
+| [Faktabaari EDU](https://faktabaari.fi/edu/oppaat/) | La ruta antiga /dil redirigeix a les guies | Font didàctica; comprovar l’idioma i llicència de cada material. |
+
+## Fonts institucionals i de consulta
+
+S’han pogut consultar les pàgines de Tria educativa, APDCAT, ICGC, Idescat, Meteocat, SOC, ESCO, SGAE, BOE, DIEC, Creative Commons, Copernicus, Job Market Finland, Teosto, l’autoritat finesa de protecció de dades, Faktabaari, DOI, Google Images, AILit, DigComp, XTEC i les pàgines curriculars d’infantil, primària, ESO, batxillerat i FP. S’han localitzat el PDF d’orientacions CD i la publicació original de Faktabaari. La ruta d’EUR-Lex presenta una verificació JavaScript; Opintopolku requereix una comprovació interactiva. El portal del TERMCAT, eduCAC, IPCC i Google Lens no han estat accessibles directament amb l’eina de consulta; això no prova que siguin enllaços trencats. Per al TERMCAT també s’ha consultat la [nota oficial de terminologia](https://tic.termcat.cat/ca/actualitat/noticies/catala-incorpora-nous-termes-la-ia).
+
+## Límits de la comprovació
+
+No s’han verificat totes les rutes possibles que es desprenen de referències textuals genèriques, els enllaços interiors dels PDF, ni les condicions dels serveis que només s’esmenten com a exemple de notícia o cas judicial (p. ex., Suno, Udio, Claude). Les eines genèriques sense marca especificada no tenen unes condicions d’ús úniques. El centre ha de verificar la modalitat concreta, la versió de les condicions, l’edat del grup i l’autorització institucional abans d’introduir dades o crear comptes. La verificació funcional en un navegador i la revisió frase per frase de les activitats i els materials continuen pendents.

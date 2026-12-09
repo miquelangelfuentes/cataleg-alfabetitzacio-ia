@@ -27,7 +27,7 @@ Font dels PDF i del contingut adaptat: [Faktabaari EDU](https://faktabaari.fi/ed
 
 Adaptació web preparada per a Miquel Àngel Fuentes. Codi sota [MIT](LICENSE.txt). Tipografia [Inter](https://rsms.me/inter/), de Rasmus Andersson, sota [SIL OFL 1.1](fonts/OFL.txt). El web fa servir formes CSS i caràcters de la mateixa font per als indicadors visuals.
 
-S’han emprat eines d’IA per extreure i traduir el text, ajustar-ne el registre, redactar les notes curriculars i construir el web. S’han verificat els recomptes, les referències internes i una mostra de fitxes contra els originals. S’ha aplicat una primera revisió sistemàtica de terminologia i referències externes a les 767 entrades, amb correccions individuals de contingut i contextualització. S’han preservat els identificadors, els codis, les pàgines i les relacions. La validació humana individual de totes les entrades, la comprovació de tots els enllaços externs i la revisió de la maquetació original dels materials continuen pendents.
+S’han emprat eines d’IA per extreure i traduir el text, ajustar-ne el registre, redactar les notes curriculars i construir el web. S’han verificat els recomptes, les referències internes i una mostra de fitxes contra els originals. S’ha aplicat una primera revisió sistemàtica de terminologia i referències externes a les 767 entrades, amb correccions individuals de contingut i contextualització. S’han preservat els identificadors, els codis, les pàgines i les relacions. La validació humana individual de totes les entrades, la comprovació funcional dels recursos que requereixen JavaScript i la revisió de la maquetació original dels materials continuen pendents.
 
 ## Fonts de contextualització de la revisió
 
@@ -36,3 +36,7 @@ S’han emprat eines d’IA per extreure i traduir el text, ajustar-ne el regist
 - [AILit](https://ailiteracyframework.org/frameworks/): àmbits i competències. Els filtres d’activitats i materials deriven dels descriptors vinculats, no d’una nova assignació oficial.
 - [Orientacions del Departament](https://web.gencat.cat/ca/inici/actualitat/aquest-curs-al-dia/digitalitzacio-responsable/us-intel-ligencia-artificial) i [condicions de Duck.ai](https://duckduckgo.com/duckai/privacy-terms).
 - [Reglament europeu d’IA](https://eur-lex.europa.eu/eli/reg/2024/1689), [APDCAT](https://www.apdcat.cat/) i [XTEC](https://projectes.xtec.cat/ia/).
+
+## Registre de revisió i condicions d’ús
+
+Consulteu [el registre de verificació del 9 de desembre de 2026](REVISIO.md), amb les fonts consultades, les condicions localitzades i els recursos que encara necessiten comprovació específica.
