@@ -1,0 +1,98 @@
+<!doctype html>
+<html lang="ca">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Activitats d’aula i descriptors d’alfabetització en IA de Faktabaari, amb orientacions per al sistema educatiu català.">
+  <title>Alfabetització en IA · Catàleg docent</title>
+  <link rel="stylesheet" href="style.css">
+  <script defer src="assets/catalog.js"></script>
+  <script defer src="app.js"></script>
+</head>
+<body>
+  <a class="skip" href="#contingut">Ves al contingut</a>
+  <header class="masthead">
+    <div class="wrap bar">
+      <a class="brand" href="./index.html"><span aria-hidden="true" class="mark"></span> Catàleg docent</a>
+      <nav aria-label="Navegació principal">
+        <a href="#cataleg">Catàleg</a>
+        <a href="#context">Context català</a>
+        <a href="#credits">Fonts i crèdits</a>
+      </nav>
+    </div>
+  </header>
+  <main id="contingut" tabindex="-1" class="wrap">
+    <section class="intro" aria-labelledby="titular">
+      <h1 id="titular">Alfabetització en IA</h1>
+      <p>Activitats d’aula i descriptors de competència de Faktabaari, amb orientacions per a docents de Catalunya.</p>
+    </section>
+    <section id="cataleg" aria-labelledby="catalog-title">
+      <h2 id="catalog-title" class="sr-only">Catàleg de recursos</h2>
+      <fieldset id="views" class="views">
+        <legend class="sr-only">Tipus de recurs</legend>
+        <label><input type="radio" name="view" value="tasca" checked><span>Activitats <small id="count-tasca"></small></span></label>
+        <label><input type="radio" name="view" value="competencia"><span>Descriptors <small id="count-competencia"></small></span></label>
+        <label><input type="radio" name="view" value="material"><span>Materials <small id="count-material"></small></span></label>
+      </fieldset>
+      <div class="library">
+        <aside aria-labelledby="filter-title">
+          <h3 id="filter-title">Filtres</h3>
+          <form id="filters" role="search" aria-label="Cerca al catàleg">
+            <div class="filter-field" id="field-query">
+              <label for="query">Cerca per tema, títol o codi</label>
+              <input id="query" type="search" placeholder="p. ex., biaixos, MA 12" autocomplete="off">
+            </div>
+            <div class="filter-field" id="field-level">
+              <label for="level">Etapa orientativa</label>
+              <select id="level"></select>
+            </div>
+            <div class="filter-field" id="field-category">
+              <label id="category-label" for="category">Àmbit</label>
+              <select id="category"></select>
+            </div>
+            <div class="filter-field" id="field-mode">
+              <label id="mode-label" for="mode">Ús d’IA</label>
+              <select id="mode"></select>
+            </div>
+            <button type="reset">Esborra els filtres</button>
+          </form>
+        </aside>
+        <div class="results">
+          <p id="status" role="status"></p>
+          <div id="entries"></div>
+          <div class="paging" aria-label="Paginació">
+            <button id="prev" type="button">Pàgina anterior</button>
+            <span id="page"></span>
+            <button id="next" type="button">Pàgina següent</button>
+          </div>
+        </div>
+      </div>
+      <noscript><p>Activa el JavaScript per consultar el catàleg. També pots obrir els PDF originals a l’apartat de fonts.</p></noscript>
+    </section>
+    <section class="reading" id="context" aria-labelledby="context-title">
+      <h2 id="context-title">Del currículum finlandès a l’aula catalana</h2>
+      <p>Les etapes indiquen on pot encaixar el recurs a Catalunya. Per programar una situació d’aprenentatge, tria la competència específica i el criteri d’avaluació de la teva àrea o matèria. Si la tasca es treballa en equip docent, podeu acordar quina evidència recollireu per valorar la competència digital.</p>
+      <div id="context-rows"></div>
+      <h3>Abans de portar una activitat a l’aula</h3>
+      <p>Comprova si el centre autoritza l’eina i si les seves condicions permeten que l’alumnat la faci servir. Si cal, prepara’n exemples amb dades fictícies i feu l’activitat en grup, en paper o amb una demostració docent. Quan una resposta d’IA contingui afirmacions verificables, contrasta-les amb una font que puguis consultar.</p>
+      <h3>Com s’organitzen els descriptors</h3>
+      <p>Faktabaari els classifica en coneixements, habilitats i actituds. El primer número del codi indica la pregunta de treball: 1, què és la IA; 2, com es fa servir; 3, quins riscos i límits té; 4, per què importen el pensament crític i l’autonomia. Els codis E, C, M i S remeten al marc AILit.</p>
+    </section>
+    <section class="reading" id="credits" aria-labelledby="credits-title">
+      <h2 id="credits-title">Fonts i crèdits</h2>
+      <p>Faktabaari EDU, projecte <i lang="en">From AI to Supporting Intelligence</i>, desembre de 2026. Adaptació web en català preparada per a Miquel Àngel Fuentes. Les fitxes i els descriptors s’han extret dels PDF anglesos, s’han traduït amb eines automàtiques i s’hi han afegit notes curriculars. Els documents originals conserven la maquetació i tots els elements gràfics.</p>
+      <ul>
+        <li><a href="assets/ai_literacy_task_bank_en_2026-12.pdf" hreflang="en">Banc d’activitats original (PDF en anglès)</a></li>
+        <li><a href="assets/ai_literacy_competence_descriptions_3.0_en.pdf" hreflang="en">Descriptors de competència 3.0 (PDF en anglès)</a></li>
+        <li><a href="https://faktabaari.fi/edu/ai-competence-descriptions-3-0-and-351-task-cards-ai-literacy-from-early-childhood-to-higher-education/">Publicació original de Faktabaari</a></li>
+        <li><a href="https://creativecommons.org/licenses/by/4.0/deed.ca">Contingut i adaptació sota CC BY 4.0</a></li>
+        <li><a href="LICENSE.txt">Codi sota llicència MIT</a>. <a href="fonts/OFL.txt">Inter, de Rasmus Andersson, sota SIL OFL 1.1</a>.</li>
+      </ul>
+      <h3>Traducció i verificació</h3>
+      <p>La IA s’ha fet servir per traduir, revisar la terminologia, redactar les orientacions i construir el web. S’han comprovat els recomptes, els enllaços entre les fitxes i els descriptors, i el funcionament del catàleg. La traducció està pendent d’una revisió humana completa. Si una formulació és decisiva per a l’activitat, consulta la pàgina del PDF que indica la fitxa.</p>
+      <p>El catàleg filtra les fitxes al navegador. No hi ha comptes, analítica ni emmagatzematge de cerques. Els enllaços curriculars i de referència només obren serveis externs si els segueixes.</p>
+    </section>
+  </main>
+  <footer><div class="wrap footer">Alfabetització en IA <a href="#contingut">Torna a dalt ↑</a></div></footer>
+</body>
+</html>
