@@ -11,12 +11,23 @@ const size = 20;
 const get = id => document.getElementById(id);
 const form = get("filters");
 const results = get("entries");
-const controls = ["query", "level", "category", "mode"].map(get);
+const controls = ["query", "level", "category", "mode", "domain", "ailit"].map(get);
 const collator = new Intl.Collator("ca");
+const ailitDomains = {E:"Interactuar amb la IA", C:"Crear amb la IA", M:"Gestionar la IA", S:"Donar forma a la IA"};
+const ailitCodes = Object.entries({E:7,C:4,M:4,S:4}).flatMap(([prefix,count]) => Array.from({length:count}, (_,i) => prefix+(i+1)));
+function codesFor(entry) {
+  const values = [entry.ailit, ...entry.codes.map(id => byId.get(id)?.ailit)];
+  if (entry.type === "material") for (const id of entry.related || []) {
+    const activity = byId.get(id);
+    if (activity) values.push(...activity.codes.map(code => byId.get(code)?.ailit));
+  }
+  return [...new Set(values.flatMap(value => (value || "").match(/[ECMS][1-7]/g) || []).filter(code => ailitCodes.includes(code)))];
+}
 const indexed = CATALEG_CAT.map(entry => ({
+  ailitCodes: codesFor(entry),
   ...entry,
   searchText: normalitza([entry.title, entry.original, entry.ref, entry.code, etapes[entry.level][1], entry.category, entry.ailit, entry.domain,
-    entry.format, ...entry.codes, ...Object.values(entry.fields)].join(" ")),
+    entry.format, ...codesFor(entry), ...entry.codes, ...Object.values(entry.fields)].join(" ")),
 }));
 let view = "tasca";
 let pageNumber = 1;
@@ -55,7 +66,9 @@ function setOptions(values = {}) {
     .sort(collator.compare).map(value => [value, value]);
   options("level", "Totes les etapes", etapes.map(([, name], index) => [String(index), name]), values.level);
   options("category", "Tots els àmbits", items("category"), values.category);
-  options("mode", "Qualsevol", items("mode"), values.mode);
+  options("mode", "Qualsevol", items("mode").map(([v,n]) => [v, n === "Exercici digital" ? "Activitat digital" : n]), values.mode);
+  options("domain", "Tots els àmbits AILit", Object.entries(ailitDomains), values.domain);
+  options("ailit", "Totes les competències", ailitCodes.map(code => [code, code + " - " + ailitDomains[code[0]]]), values.ailit);
   get("field-mode").hidden = view === "material";
   get("mode-label").textContent = view === "competencia" ? "Tipus de descriptor" : "Ús d’IA";
   get("category-label").textContent = {material: "Tipus de material", tasca: "Àrea, matèria o àmbit", competencia: "Àmbit d’alfabetització en IA"}[view];
@@ -66,6 +79,42 @@ function entryLink(entry) {
   return link(title, `#fitxa=${encodeURIComponent(entry.code)}`);
 }
 
+const resources = {
+  "Little Language Machine": "https://lm.gen-ai.fi/",
+  "GenAI Teachable Machine": "https://tm.gen-ai.fi/",
+  "Breakable Machine": "https://spoof.gen-ai.fi/",
+  "Somekone": "https://somekone.gen-ai.fi/",
+  "Profiling Game": "https://classroom.gen-ai.fi/",
+  "Generation AI": "https://www.gen-ai.fi/en",
+  "gen-ai.fi": "https://www.gen-ai.fi/en",
+  "duck.ai": "https://duck.ai/",
+  "tm.gen-ai.fi": "https://tm.gen-ai.fi/",
+  "lm.gen-ai.fi": "https://lm.gen-ai.fi/",
+  "spoof.gen-ai.fi": "https://spoof.gen-ai.fi/",
+  "somekone.gen-ai.fi": "https://somekone.gen-ai.fi/"
+};
+const resourceNames = {"www.gen-ai.fi":"Portal de Generation AI","lm.gen-ai.fi":"Little Language Machine","tm.gen-ai.fi":"GenAI Teachable Machine","spoof.gen-ai.fi":"Breakable Machine","somekone.gen-ai.fi":"Somekone","classroom.gen-ai.fi":"Profiling Game","duckduckgo.com":"Condicions i privadesa de Duck.ai","eur-lex.europa.eu":"Reglament europeu d’IA (EUR-Lex)","www.apdcat.cat":"APDCAT","www.icgc.cat":"ICGC","triaeducativa.gencat.cat":"Tria educativa","www.boe.es":"Legislació de propietat intel·lectual (BOE)"};
+const resourcePattern = /https?:\/\/[^\s<>"»]+|(?<![\p{L}\p{N}.-])(?:tm\.gen-ai\.fi|lm\.gen-ai\.fi|spoof\.gen-ai\.fi|somekone\.gen-ai\.fi|gen-ai\.fi|duck\.ai|Little Language Machine|GenAI Teachable Machine|Breakable Machine|Somekone|Profiling Game|Generation AI)(?![\p{L}\p{N}.-])|(?<![\p{L}\p{N}.])(?:[\w-]+\.)+(?:fi|org|com|net|edu|ai)(?:\/[^\s<>"»]*)?(?![\p{L}\p{N}])/gu;
+function appendText(node, value) {
+  let pos = 0;
+  for (const match of value.matchAll(resourcePattern)) {
+    const token = match[0].replace(/[.,;:!?)]*$/, "");
+    if (!token) continue;
+    const url = resources[token] || (/^https?:\/\//.test(token) ? token : "https://" + token);
+    let parsed;
+    try { parsed = new URL(url); } catch { continue; }
+    if (!["https:", "http:"].includes(parsed.protocol)) continue;
+    const label = resources[token] && !token.includes(".") ? token : (resourceNames[parsed.hostname] || token);
+    node.append(document.createTextNode(value.slice(pos, match.index)), link(label, url));
+    pos = match.index + token.length;
+  }
+  node.append(document.createTextNode(value.slice(pos)));
+}
+function richText(tag, value) {
+  const node = element(tag);
+  appendText(node, value);
+  return node;
+}
 function addField(list, title, value) {
   if (!value) return;
   const dd = element("dd");
@@ -73,20 +122,34 @@ function addField(list, title, value) {
     dd.append(value);
   } else if (value.includes("●")) {
     const [intro, ...items] = value.split("●");
-    if (intro.trim()) dd.append(element("p", intro.trim()));
+    if (intro.trim()) dd.append(richText("p", intro.trim()));
     const bullets = element("ul");
-    items.filter(item => item.trim()).forEach(item => bullets.append(element("li", item.trim())));
+    items.filter(item => item.trim()).forEach(item => bullets.append(richText("li", item.trim())));
     dd.append(bullets);
   } else {
-    dd.textContent = value;
+    appendText(dd, value);
   }
   list.append(element("dt", title), dd);
 }
 
+function addMaterialField(list, label, value, level) {
+  const text = codisCatalans(value, level);
+  // Preserve all extracted text; split only on explicit section markers.
+  const markers = /(?:^|\s)(Fitxes relacionades:|Preparació:|Material necessari:|Demostració conjunta:|Temps:|Indicacions preparades:|Posada en comú:|Pla alternatiu:|Missatge clau|Preguntes de reflexió:|Obriu o descarregueu:|Eines:|Nota:)/gu;
+  const matches = [...text.matchAll(markers)];
+  if (!matches.length) { addField(list, label, text); return; }
+  const first = text.slice(0, matches[0].index).trim();
+  if (first) addField(list, label, first);
+  matches.forEach((match,i) => {
+    const section = text.slice(match.index+match[0].length, matches[i+1]?.index ?? text.length).trim();
+    if (section) addField(list, match[1].replace(/:$/,""), section);
+  });
+}
 function relatedList(ids) {
   const list = element("ul");
   for (const id of ids) {
     const item = element("li");
+    if (!byId.has(id)) continue;
     item.append(entryLink(byId.get(id)));
     list.append(item);
   }
@@ -111,19 +174,22 @@ function makeEntry(entry) {
       addField(list, "Tipus", entry.mode);
       addField(list, "Pregunta de treball", questions[entry.question]);
     } else {
-      addField(list, "Modalitat", entry.mode);
+      addField(list, "Modalitat", entry.mode === "Exercici digital" ? "Activitat digital" : entry.mode);
       addField(list, "Durada", entry.fields.Durada);
       addField(list, "Objectiu d’aprenentatge", entry.fields["Objectiu d’aprenentatge"]);
       addField(list, "Activitat", entry.fields.Activitat);
       for (const [label, value] of Object.entries(entry.fields)) {
         if (["Durada", "Objectiu d’aprenentatge", "Activitat"].includes(label) || originalField(label)) continue;
-        addField(list, label, codisCatalans(value, entry.level));
+        if (entry.type === "material" && /^Part \d+$/.test(label)) addMaterialField(list, label.replace("Part", "Secció"), value, entry.level);
+        else addField(list, label, codisCatalans(value, entry.level));
       }
       addField(list, "Àmbit AILit", entry.domain);
       addField(list, "Pregunta de treball", questions[entry.question]);
       if (entry.codes.length) addField(list, "Descriptors relacionats", relatedList(entry.codes));
       if (entry.related?.length) addField(list, entry.type === "material" ? "Activitats relacionades" : "Materials vinculats", relatedList(entry.related));
     }
+    const codes = codesFor(entry);
+    if (codes.length) addField(list, "Competències AILit vinculades", link(codes.join(", ") + " - consulteu el marc", "https://ailiteracyframework.org/frameworks/"));
     addField(list, "Aplicació al currículum català", enfocamentCatala(entry));
     addField(list, "Correspondències", link("Consulteu l’encaix de l’etapa", `correspondencies.html#etapa-${entry.level}`));
     const provenance = element("details", "", "context-entry");
@@ -147,11 +213,12 @@ function makeEntry(entry) {
 }
 
 function matches() {
-  const [query, level, category, mode] = controls.map(control => control.value);
+  const [query, level, category, mode, domain, ailit] = controls.map(control => control.value);
   const terms = normalitza(query).trim().split(/\s+/).filter(Boolean);
   return indexed.filter(entry => entry.type === view
     && (!level || entry.level === Number(level)) && (!category || entry.category === category)
-    && (!mode || entry.mode === mode) && terms.every(term => entry.searchText.includes(term)));
+    && (!mode || entry.mode === mode) && (!domain || entry.ailitCodes.some(code => code[0] === domain))
+    && (!ailit || entry.ailitCodes.includes(ailit)) && terms.every(term => entry.searchText.includes(term)));
 }
 
 function render(focusFirst = false) {

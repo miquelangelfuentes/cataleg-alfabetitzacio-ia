@@ -26,7 +26,8 @@
   <main id="contingut" tabindex="-1" class="wrap">
     <section class="intro" aria-labelledby="titular">
       <h1 id="titular">Alfabetització en IA</h1>
-      <p>Activitats d’aula i descriptors de competència de Faktabaari, amb orientacions per a docents de Catalunya.</p>
+      <p>Activitats, descriptors i materials de Faktabaari EDU per desenvolupar l’alfabetització en intel·ligència artificial, amb orientacions per al context educatiu català.</p>
+      <p>L’alfabetització en IA implica comprendre com funcionen aquests sistemes, valorar-ne les respostes i prendre decisions informades sobre el seu ús. El projecte defensa la IA al servei del pensament humà. Moltes activitats es poden fer sense utilitzar cap eina d’IA.</p>
     </section>
     <section id="cataleg" aria-labelledby="catalog-title">
       <h2 id="catalog-title" class="sr-only">Catàleg de recursos</h2>
@@ -56,6 +57,14 @@
               <label id="mode-label" for="mode">Ús d’IA</label>
               <select id="mode"></select>
             </div>
+            <div class="filter-field" id="field-domain">
+              <label for="domain">Àmbit AILit</label>
+              <select id="domain"></select>
+            </div>
+            <div class="filter-field" id="field-ailit">
+              <label for="ailit">Competència AILit</label>
+              <select id="ailit"></select>
+            </div>
             <button type="reset">Esborreu els filtres</button>
           </form>
         </aside>
@@ -73,7 +82,20 @@
     </section>
     <section class="reading" id="context" aria-labelledby="context-title">
       <h2 id="context-title">Abans de portar una activitat a l’aula</h2>
-      <p>Comproveu si el centre autoritza l’eina i si les seves condicions permeten que l’alumnat la faci servir. Si cal, prepareu-ne exemples amb dades fictícies i feu l’activitat en grup, en paper o amb una demostració docent. Quan una resposta d’IA contingui afirmacions verificables, contrasteu-les amb una font que pugueu consultar.</p>
+      <p>Comproveu si el centre autoritza l’eina i si les condicions d’edat i de tractament de dades permeten que l’alumnat la faci servir. D’acord amb les <a href="https://web.gencat.cat/ca/inici/actualitat/aquest-curs-al-dia/digitalitzacio-responsable/us-intel-ligencia-artificial">orientacions del Departament d’Educació i Formació Professional</a>, l’alumnat menor de 14 anys no ha de fer servir de manera autònoma eines d’IA generativa de propòsit general. Els simuladors educatius també requereixen una valoració prèvia del centre.</p>
+      <p>Prepareu exemples amb dades fictícies i, si cal, feu l’activitat en paper o mitjançant una demostració docent. No introduïu dades personals en serveis no autoritzats. Les afirmacions verificables d’una resposta generada s’han de contrastar amb fonts independents.</p>
+      <p>Les modalitats són orientatives: «Sense ús directe d’IA», «Demostració docent», «Simulador educatiu», «Activitat digital» i «Ús directe per l’alumnat». L’última modalitat no implica que qualsevol servei estigui autoritzat per a l’edat del grup.</p>
+      <h3>Marc AILit</h3>
+      <p>El <a href="https://ailiteracyframework.org/frameworks/" hreflang="en">marc d’alfabetització en IA (AILit) de l’OCDE i la Comissió Europea</a> organitza 19 competències en quatre àmbits: interactuar amb la IA (E1–E7), crear amb la IA (C1–C4), gestionar la IA (M1–M4) i donar forma a la IA (S1–S4). Els codis són els del marc; els descriptors són de Faktabaari. En activitats i materials, els filtres recuperen les competències vinculades als descriptors relacionats, sense crear equivalències curriculars oficials.</p>
+      <h3>Eines educatives de Generation AI</h3>
+      <p>Els noms i els enllaços següents corresponen a la <a href="https://www.gen-ai.fi/en" hreflang="en">versió anglesa del portal oficial</a>. Segons el projecte, les eines són gratuïtes i funcionen al navegador; les activitats multiusuari requereixen aparellament de dispositius. Verifiqueu les condicions i el funcionament abans d’utilitzar-les.</p>
+      <ul>
+        <li><a href="https://lm.gen-ai.fi/" hreflang="en">Little Language Machine</a>: entrenament i experimentació amb un petit model de llenguatge.</li>
+        <li><a href="https://tm.gen-ai.fi/" hreflang="en">GenAI Teachable Machine</a>: entrenament de models a partir d’exemples.</li>
+        <li><a href="https://spoof.gen-ai.fi/" hreflang="en">Breakable Machine</a>: experimentació amb errors de classificació d’imatges.</li>
+        <li><a href="https://somekone.gen-ai.fi/" hreflang="en">Somekone</a>: simulador de xarxa social i sistemes de recomanació.</li>
+        <li><a href="https://classroom.gen-ai.fi/" hreflang="en">Profiling Game</a>: elaboració de perfils a partir de rastres de dades.</li>
+      </ul>
       <p><a href="correspondencies.html">Consulteu les correspondències curriculars i els codis del catàleg</a>.</p>
     </section>
     <section class="reading" id="credits" aria-labelledby="credits-title">
@@ -86,8 +108,17 @@
         <li><a href="https://creativecommons.org/licenses/by/4.0/deed.ca">Contingut i adaptació sota CC BY 4.0</a></li>
         <li><a href="LICENSE.txt">Codi sota llicència MIT</a>. <a href="fonts/OFL.txt">Inter, de Rasmus Andersson, sota SIL OFL 1.1</a>.</li>
       </ul>
+      <h3>Fonts de contextualització</h3>
+      <ul>
+        <li><a href="https://www.termcat.cat/ca/diccionaris-en-linia/347">TERMCAT: Terminologia de la intel·ligència artificial</a>.</li>
+        <li><a href="https://ailiteracyframework.org/frameworks/">Marc AILit de l’OCDE i la Comissió Europea</a>.</li>
+        <li><a href="https://joint-research-centre.ec.europa.eu/digcomp_en">DigComp, marc europeu de competència digital</a>.</li>
+        <li><a href="https://projectes.xtec.cat/ia/">Intel·ligència artificial en educació (XTEC)</a>.</li>
+        <li><a href="https://www.apdcat.cat/">Autoritat Catalana de Protecció de Dades</a>.</li>
+        <li><a href="https://eur-lex.europa.eu/eli/reg/2024/1689">Reglament (UE) 2024/1689, text consolidat</a>.</li>
+      </ul>
       <h3>Traducció i verificació</h3>
-      <p>La IA s’ha fet servir per traduir, revisar la terminologia, redactar les orientacions i construir el web. S’han comprovat els recomptes, els enllaços entre les fitxes i els descriptors, i el funcionament del catàleg. La traducció està pendent d’una revisió humana completa. Si una formulació és decisiva per a l’activitat, consulta la pàgina del PDF que indica la fitxa.</p>
+      <p>La IA s’ha fet servir per traduir, revisar la terminologia, redactar les orientacions i construir el web. S’han comprovat els recomptes, els enllaços entre les fitxes i els descriptors, i el funcionament del catàleg. S’ha fet una primera revisió sistemàtica de la terminologia, les referències externes i una selecció de continguts didàctics i jurídics. La validació humana frase per frase i la revisió de totes les composicions gràfiques dels PDF encara estan pendents. Si una formulació és decisiva per a l’activitat, consulteu la pàgina del PDF que indica la fitxa.</p>
       <p>El catàleg filtra les fitxes al navegador. No hi ha comptes, analítica ni emmagatzematge de cerques. Els serveis externs només s’obren quan se segueix un enllaç.</p>
     </section>
   </main>
