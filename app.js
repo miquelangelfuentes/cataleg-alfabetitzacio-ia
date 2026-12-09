@@ -125,7 +125,7 @@ function makeEntry(entry) {
       if (entry.related?.length) addField(list, entry.type === "material" ? "Activitats relacionades" : "Materials vinculats", relatedList(entry.related));
     }
     addField(list, "Aplicació al currículum català", enfocamentCatala(entry));
-    addField(list, "Correspondències", link("Consulta l’encaix de l’etapa", `correspondencies.html#etapa-${entry.level}`));
+    addField(list, "Correspondències", link("Consulteu l’encaix de l’etapa", `correspondencies.html#etapa-${entry.level}`));
     const provenance = element("details", "", "context-entry");
     provenance.append(element("summary", "Referència original de Faktabaari"));
     const original = element("dl");
@@ -139,7 +139,7 @@ function makeEntry(entry) {
     provenance.append(original);
     const direct = new URL(location.href);
     direct.hash = `fitxa=${encodeURIComponent(entry.code)}`;
-    addField(list, "Enllaç permanent", link("Obre la fitxa amb un enllaç directe", direct.href));
+    addField(list, "Enllaç permanent", link("Obriu la fitxa amb un enllaç directe", direct.href));
     body.append(list, provenance);
     detail.append(body);
   });
@@ -163,7 +163,7 @@ function render(focusFirst = false) {
   const label = rows.length === 1 ? {tasca: "activitat", competencia: "descriptor", material: "material"}[view] : views[view];
   get("status").textContent = rows.length
     ? `${rows.length} ${label} · ${start + 1}–${Math.min(start + size, rows.length)}`
-    : "Cap resultat. Prova una altra cerca o esborra els filtres.";
+    : "Cap resultat. Proveu una altra cerca o esborreu els filtres.";
   get("page").textContent = `${pageNumber} de ${max}`;
   get("prev").disabled = pageNumber === 1;
   get("next").disabled = pageNumber === max;

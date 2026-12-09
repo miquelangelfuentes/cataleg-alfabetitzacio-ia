@@ -1,13 +1,13 @@
 "use strict";
 
 const etapes = [
-  ["INF", "Educació infantil", "Educació infantil, 1–5 anys", "Propostes per als dos cicles. Ajusta el joc, el llenguatge i l’acompanyament a l’edat del grup.", "https://xtec.gencat.cat/ca/curriculum/infantil/decret-21-2023/"],
-  ["I5-P1", "Transició d’I5 a 1r de primària", "Educació preprimària, 6 anys", "Franja de transició. A I5, vincula l’activitat a un eix d’infantil. A 1r, situa-la a l’àrea que es treballi.", "https://xtec.gencat.cat/ca/curriculum/primaria/curriculum-175-2022/"],
-  ["PRI", "Educació primària", "Educació bàsica, cursos 1–6", "Tria el cicle segons la lectura, el grau d’autonomia i els coneixements que demana la tasca.", "https://xtec.gencat.cat/ca/curriculum/primaria/curriculum-175-2022/"],
+  ["INF", "Educació infantil", "Educació infantil, 1–5 anys", "Propostes per als dos cicles. Ajusteu el joc, el llenguatge i l’acompanyament a l’edat del grup.", "https://xtec.gencat.cat/ca/curriculum/infantil/decret-21-2023/"],
+  ["I5-P1", "Transició d’I5 a 1r de primària", "Educació preprimària, 6 anys", "Franja de transició. A I5, vinculeu l’activitat a un eix d’infantil. A 1r, situeu-la a l’àrea que es treballi.", "https://xtec.gencat.cat/ca/curriculum/primaria/curriculum-175-2022/"],
+  ["PRI", "Educació primària", "Educació bàsica, cursos 1–6", "Trieu el cicle segons la lectura, el grau d’autonomia i els coneixements que demana la tasca.", "https://xtec.gencat.cat/ca/curriculum/primaria/curriculum-175-2022/"],
   ["ESO", "Educació secundària obligatòria (ESO)", "Educació bàsica, cursos 7–9", "Per edat, el tram d’origen s’acosta a 1r–3r d’ESO. Les fitxes també es poden adaptar a 4t en funció de la matèria i de l’objectiu.", "https://xtec.gencat.cat/ca/curriculum/eso/curriculum-175-2022/"],
-  ["BAT", "Batxillerat", "Secundària superior general", "Vincula la proposta a una matèria de batxillerat o al procés de documentació del Treball de Recerca.", "https://xtec.gencat.cat/ca/curriculum/batxillerat/curriculum-171-2022/"],
-  ["FP", "Formació professional", "Formació professional", "Tria el mòdul del cicle i el resultat d’aprenentatge que s’ajusti a la tasca. Adapta-ne els casos al sector professional.", "https://xtec.gencat.cat/ca/curriculum/professionals/"],
-  ["SUP", "Educació superior", "Universitats i institucions de ciències aplicades", "Ajusta les activitats als resultats d’aprenentatge de l’assignatura i a la política d’IA de la institució.", ""],
+  ["BAT", "Batxillerat", "Secundària superior general", "Vinculeu la proposta a una matèria de batxillerat o al procés de documentació del Treball de Recerca.", "https://xtec.gencat.cat/ca/curriculum/batxillerat/curriculum-171-2022/"],
+  ["FP", "Formació professional", "Formació professional", "Trieu el mòdul del cicle i el resultat d’aprenentatge que s’ajusti a la tasca. Adapteu-ne els casos al sector professional.", "https://xtec.gencat.cat/ca/curriculum/professionals/"],
+  ["SUP", "Educació superior", "Universitats i institucions de ciències aplicades", "Ajusteu les activitats als resultats d’aprenentatge de l’assignatura i a la política d’IA de la institució.", ""],
 ];
 
 function ambitCatala(entry) {
@@ -50,13 +50,13 @@ function ambitCatala(entry) {
 
 function enfocamentCatala(entry) {
   const {level, type, category} = entry;
-  if (level < 2) return "Observa com els infants expliquen què fa el dispositiu i què hi fa l’adult. A infantil es pot treballar a l’eix Un infant que descobreix l’entorn amb curiositat.";
-  if (level === 5) return "Relaciona la proposta amb un resultat d’aprenentatge del mòdul. Demana una justificació de les decisions que requereixen supervisió professional.";
-  if (level === 6) return "Vincula la proposta a un resultat d’aprenentatge de l’assignatura i demana que es documenti el procés de verificació.";
+  if (level < 2) return "Observeu com els infants expliquen què fa el dispositiu i què hi fa l’adult. A infantil es pot treballar a l’eix Un infant que descobreix l’entorn amb curiositat.";
+  if (level === 5) return "Relacioneu la proposta amb un resultat d’aprenentatge del mòdul. Demaneu una justificació de les decisions que requereixen supervisió professional.";
+  if (level === 6) return "Vinculeu la proposta a un resultat d’aprenentatge de l’assignatura i demaneu que es documenti el procés de verificació.";
   if (type !== "tasca") return etapes[level][3];
-  if (category === "Tutoria i orientació acadèmica i professional" || category === "Suport a l’aprenentatge") return "Treballa la proposta des de la tutoria o l’orientació. Fes que l’alumnat expliqui quina decisió ha pres i en quina informació es basa.";
-  if (level === 4) return "Tria una competència específica i un criteri de la matèria. Si la tasca s’aplica al Treball de Recerca, recull una traça de les fonts i de l’ús d’IA.";
-  return "Tria una competència específica i un criteri de l’àrea o matèria. Si també avalues la competència digital, consulta els criteris del cicle o curs a les orientacions de XTEC.";
+  if (category === "Tutoria i orientació acadèmica i professional" || category === "Suport a l’aprenentatge") return "Treballeu la proposta des de la tutoria o l’orientació. Feu que l’alumnat expliqui quina decisió ha pres i en quina informació es basa.";
+  if (level === 4) return "Trieu una competència específica i un criteri de la matèria. Si la tasca s’aplica al Treball de Recerca, recolliu una traça de les fonts i de l’ús d’IA.";
+  return "Trieu una competència específica i un criteri de l’àrea o matèria. Si també avalueu la competència digital, consulteu els criteris del cicle o curs a les orientacions de XTEC.";
 }
 
 const tipusRecurs = {tasca: ["A", "Activitat"], competencia: ["D", "Descriptor"], material: ["M", "Material"]};

@@ -4,11 +4,11 @@ Catàleg en català per a docents, a partir dels materials que Faktabaari EDU va
 
 ## Obrir i modificar el catàleg
 
-Descarrega el repositori i obre `index.html`. Tots els fitxers necessaris són locals. També pots executar `python3 -m http.server 8000` des de l’arrel i obrir <http://localhost:8000>. A GitHub Pages, selecciona **Deploy from a branch**, la branca principal i l’arrel del repositori com a font.
+Descarregueu el repositori i obriu `index.html`. Tots els fitxers necessaris són locals. També podeu executar `python3 -m http.server 8000` des de l’arrel i obrir <http://localhost:8000>. A GitHub Pages, seleccioneu **Deploy from a branch**, la branca principal i l’arrel del repositori com a font.
 
 - `index.html` conté l’estructura, el context general i els crèdits.
 - `app.js` defineix el context per etapa, els accents, els filtres i la navegació entre fitxes.
-- `adaptacio.js` defineix les etapes i els àmbits que es mostren a Catalunya i assigna els identificadors del catàleg. Afegeix les entrades noves al final del fitxer de dades per conservar els codis.
+- `adaptacio.js` defineix les etapes i els àmbits que es mostren a Catalunya i assigna els identificadors del catàleg. Afegiu les entrades noves al final del fitxer de dades per conservar els codis.
 - `correspondencies.html` i `correspondencies.js` expliquen les correlacions curriculars i resolen els codis originals.
 - `style.css` conté la tipografia i la disposició responsiva.
 - `assets/catalog.js` conté l’inventari. Cada entrada té un identificador estable, un tipus, una pàgina de l’original i una etapa. A les activitats, els codis de `codes` han de coincidir amb els identificadors dels descriptors. `related` conté identificadors de fitxes relacionades.

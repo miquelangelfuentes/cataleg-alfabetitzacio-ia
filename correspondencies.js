@@ -44,7 +44,7 @@ function actualitzaResultats() {
     return terms.every(term => text.includes(term));
   });
   const limit = 30;
-  estat.textContent = files.length > limit ? `${files.length} coincidències. Es mostren les primeres ${limit}. Afegeix un terme per afinar la cerca.` :
+  estat.textContent = files.length > limit ? `${files.length} coincidències. Es mostren les primeres ${limit}. Afegiu un terme per afinar la cerca.` :
     files.length ? `${files.length} ${files.length === 1 ? "coincidència" : "coincidències"}` : "Cap coincidència.";
   for (const entry of files.slice(0, limit)) {
     const item = node("li", "");
