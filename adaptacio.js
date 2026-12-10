@@ -61,7 +61,7 @@ function enfocamentCatala(entry) {
   else if (/dades personals|privadesa|seguretat|benestar/i.test(task)) evidence = " Possible evidència: identificació de riscos, dades que cal excloure i mesures de protecció (CD4 en educació bàsica).";
   else if (/classifica|entrenament|algoritme|programa|probabilitat/i.test(task)) evidence = " Possible evidència: documentació de les proves, errors i ajustos del sistema (CD5 en educació bàsica, si escau).";
   else if (/crea|autoria|indicaci|retroacció|text|imatge/i.test(task)) evidence = " Possible evidència: producció pròpia amb registre de les decisions, fonts i ús de la IA (CD2 en educació bàsica, si escau).";
-  if (level === 4) return "Trieu una competència específica i un criteri de la matèria. Si la tasca s’aplica al treball de recerca, documenteu les fonts i l’ús d’IA." + evidence.replace(/ \(CD[1245] en educació bàsica(?:, si escau)?\)/g, "");
+  if (level === 4) return "Trieu una competència específica i un criteri de la matèria. Si la tasca s’aplica al treball de recerca, formuleu primer una proposta pròpia, contrasteu les fonts originals i documenteu l’ús de la IA al quadern o annex de recerca (eina i versió, finalitat, indicacions rellevants, verificacions i decisions). La tutoria i la defensa oral permeten comprovar la comprensió i la veu pròpia. Font: El Treball de Recerca en temps d’IA (Departament d’Educació i Formació Professional, octubre de 2026), p. 6–21." + evidence.replace(/ \(CD[1245] en educació bàsica(?:, si escau)?\)/g, "");
   return "Trieu una competència específica i un criteri de l’àrea o matèria. Si també avalueu la competència digital, consulteu els criteris del cicle o curs a les orientacions de XTEC." + evidence;
 }
 
