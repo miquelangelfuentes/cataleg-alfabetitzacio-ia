@@ -443,3 +443,17 @@ Revisades 24/29 fitxes de l’inventari inicial BAT; resten 5. AT01 global: 56/8
 | t442 | Dades d’activitat física exclusivament fictícies | Pauta revisada; servei pendent |
 
 Punt de represa actual: t444. Resten 5 BAT, 16 FP i 12 superior. No es considera completada la validació funcional, jurídica o contractual.
+
+## AT01 — Seguiment, lot BAT 4 (V86)
+
+Revisades 29/29 fitxes de l’inventari inicial BAT. Finalitzada la passada editorial AT01 de batxillerat, no la verificació contractual o funcional. AT01 global: 61/89; resten 28 (FP 16, superior 12). Total actual etiquetat d’ús directe: 86 (ESO 31, BAT 27, FP 16, superior 12). Sense reclassificacions en aquest lot.
+
+| ID | Resultat de la revisió | Estat |
+| --- | --- | --- |
+| t444 | Fonts climàtiques, permisos i interpretació d’incertesa | Meteocat i Copernicus accessibles; IPCC no accessible a l’eina |
+| t445 | Dades agregades i geolocalització no necessària | Idescat i documentació VISSIR 4 accessibles; visor no provat |
+| t448 | Argumentació sense perfilatge ni conviccions identificables | Pauta revisada; servei pendent |
+| t452 | Registre institucional i límits causals | Pauta revisada; servei pendent |
+| t454 | Proves innòcues i documentació Breakable Machine | Fitxa oficial accessible; avís individual, càmera i prova pendents |
+
+Punt de represa actual: AT01 formació professional, t459. Resten 16 activitats FP i 12 superior. Es mantenen obertes les verificacions específiques no resoltes.
