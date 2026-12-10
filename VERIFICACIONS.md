@@ -45,7 +45,7 @@ Cada torn: actualitzeu les files afectades i afegiu identificadors estables per 
 
 ## Progrés del catàleg
 
-428/767 revisades individualment. Infantil 37/37 (15 activitats, 4 materials, 18 descriptors); transició 47/47 (17, 5, 25); primària 197/197 (84, 46, 67); ESO 147/188 (100/100 activitats, 47/47 materials, 0/41 descriptors); batxillerat 0/131; FP 0/90; superior 0/77. Resten 339. Punt de represa: primer descriptor ESO (`79.1.1`).
+451/767 revisades individualment. Infantil 37/37 (15 activitats, 4 materials, 18 descriptors); transició 47/47 (17, 5, 25); primària 197/197 (84, 46, 67); ESO 170/188 (100/100 activitats, 47/47 materials, 23/41 descriptors); batxillerat 0/131; FP 0/90; superior 0/77. Resten 316. Punt de represa: descriptor ESO `79.3.1`.
 
 
 ### V34 — Reparació d’errors, vinculació amb bots, suplantació i lectura lateral
@@ -75,3 +75,7 @@ T299, t301, t302, t306, t307, t309, t310 i t312. Contrast intern amb activitats;
 ### V40 — Activitat física, orientació i visualització estadística
 
 T318, t320, t328, t329, t331, t332 i t335. Contrast intern amb activitats; portals Canal Salut, Tria educativa, Preinscripció, Idescat i ESCO oberts. Incidència prioritària: recuperar del PDF la fila de divendres t318, parcialment il·legible a la traducció anterior; durada del son marcada absent provisionalment. Pendents: PDF, TERMCAT, publicació finesa, ocupacions i dades estadístiques concretes, condicions i llicències de serveis, proves funcionals. Fonts a REVISIO.md.
+
+### V41 — Descriptors ESO: fidelitat de traducció i coherència conceptual
+
+79.1.1–79.2.11: contrast amb el text anglès del catàleg, sense verificar el PDF original. Pendent contrast terminològic i jurídic detallat. Incidència documental: 79.3.10 té el camp original buit i apareix al final del bloc; conservar ordre i ID, recuperar el text anglès només després de contrast amb la font.
