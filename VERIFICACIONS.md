@@ -45,7 +45,7 @@ Cada torn: actualitzeu les files afectades i afegiu identificadors estables per 
 
 ## Progrés del catàleg
 
-495/767 revisades individualment. Infantil 37/37; transició 47/47; primària 197/197; ESO 188/188; batxillerat 26/131 (26/58 activitats, 0/33 materials, 0/40 descriptors); FP 0/90; superior 0/77. Resten 272. Punt de represa: BAT-A27 (`t401`).
+502/767 revisades individualment. Infantil 37/37; transició 47/47; primària 197/197; ESO 188/188; batxillerat 33/131 (33/58 activitats, 0/33 materials, 0/40 descriptors); FP 0/90; superior 0/77. Resten 265. Punt de represa: BAT-A34 (`t416`).
 
 
 ### V34 — Reparació d’errors, vinculació amb bots, suplantació i lectura lateral
@@ -103,3 +103,7 @@ T377–t379, t381 i t386. Obermeyer, GNoME i premi Nobel contrastats mitjançant
 ### V47 — Creació musical, representació cultural i memorització
 
 T387, t390, t393 i t397. Actualitzada la referència GEMA contra Suno amb nota judicial i OMPI indexades. TERMCAT inaccessible; AI Duet i fonts comunitàries pendents, així com PDF, materials vinculats i estat processal posterior. Fonts a REVISIO.md.
+
+### V48 — Transparència musical i tecnologia
+
+T401, t405, t409–t412 i t414. Reconciliació amb lot concurrent A23–A26; contrast intern i revisió conceptual. No reconsulta externa en aquest torn. Pendents PDF, TERMCAT, Teosto, avisos i llicències dels serveis, materials i proves funcionals. Fonts prèvies a REVISIO.md.
