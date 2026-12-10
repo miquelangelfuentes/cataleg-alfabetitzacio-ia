@@ -23,7 +23,7 @@ Descarregueu el repositori i obriu `index.html`. Tots els fitxers necessaris só
 
 ## Autoria, llicències i ús d’IA
 
-Font dels PDF i del contingut adaptat: [Faktabaari EDU](https://faktabaari.fi/edu/ai-competence-descriptions-3-0-and-351-task-cards-ai-literacy-from-early-childhood-to-higher-education/). Les dues fonts i l’adaptació textual s’ofereixen sota [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/deed.ca). Els PDF retenen els crèdits originals.
+Font dels PDF i del contingut adaptat: [Faktabaari EDU](https://faktabaari.fi/edu/ai-competence-descriptions-3-0-and-351-task-cards-ai-literacy-from-early-childhood-to-higher-education/). Les dues fonts i l’adaptació textual s’ofereixen sota [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/deed.ca). Els PDF retenen els crèdits originals. Els recursos externs enllaçats o citats mantenen les seves llicències i els drets de tercers; no queden relicenciats sota CC BY 4.0 pel fet d'aparèixer al catàleg. Qualsevol adaptació directa d'un material extern ha de respectar les seves condicions específiques i identificar-se separadament.
 
 Adaptació web preparada per a Miquel Àngel Fuentes. Codi sota [MIT](LICENSE.txt). Tipografia [Inter](https://rsms.me/inter/), de Rasmus Andersson, sota [SIL OFL 1.1](fonts/OFL.txt). El web fa servir formes CSS i caràcters de la mateixa font per als indicadors visuals.
 
