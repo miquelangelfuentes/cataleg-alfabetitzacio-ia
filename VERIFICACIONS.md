@@ -45,7 +45,7 @@ Cada torn: actualitzeu les files afectades i afegiu identificadors estables per 
 
 ## Progrés del catàleg
 
-421/767 revisades individualment. Infantil 37/37 (15 activitats, 4 materials, 18 descriptors); transició 47/47 (17, 5, 25); primària 197/197 (84, 46, 67); ESO 140/188 (100/100 activitats, 40/47 materials, 0/41 descriptors); batxillerat 0/131; FP 0/90; superior 0/77. Resten 346. Punt de represa: ESO-M41 (`t318`).
+428/767 revisades individualment. Infantil 37/37 (15 activitats, 4 materials, 18 descriptors); transició 47/47 (17, 5, 25); primària 197/197 (84, 46, 67); ESO 147/188 (100/100 activitats, 47/47 materials, 0/41 descriptors); batxillerat 0/131; FP 0/90; superior 0/77. Resten 339. Punt de represa: primer descriptor ESO (`79.1.1`).
 
 
 ### V34 — Reparació d’errors, vinculació amb bots, suplantació i lectura lateral
@@ -71,3 +71,7 @@ T277, t278, t280, t281, t283, t284, t294 i t295. Contrast intern amb activitats 
 ### V39 — Diversitat cultural, impacte ambiental i activitats lingüístiques
 
 T299, t301, t302, t306, t307, t309, t310 i t312. Contrast intern amb activitats; mediana Gemini i abast de centres de dades contextualitzats. DIEC consultat a la portada, no verificació individual. Exemples de traducció i reconeixement ficticis; taxa d’error comprovada aritmèticament. Pendents: PDF, fonts comunitàries específiques, contrast lexicogràfic, referència tècnica WER, avisos i llicències de serveis i mostres, proves funcionals. Fonts a REVISIO.md.
+
+### V40 — Activitat física, orientació i visualització estadística
+
+T318, t320, t328, t329, t331, t332 i t335. Contrast intern amb activitats; portals Canal Salut, Tria educativa, Preinscripció, Idescat i ESCO oberts. Incidència prioritària: recuperar del PDF la fila de divendres t318, parcialment il·legible a la traducció anterior; durada del son marcada absent provisionalment. Pendents: PDF, TERMCAT, publicació finesa, ocupacions i dades estadístiques concretes, condicions i llicències de serveis, proves funcionals. Fonts a REVISIO.md.
