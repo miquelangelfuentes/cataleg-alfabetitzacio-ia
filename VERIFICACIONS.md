@@ -45,7 +45,7 @@ Cada torn: actualitzeu les files afectades i afegiu identificadors estables per 
 
 ## Progrés del catàleg
 
-396/767 revisades individualment. Infantil 37/37 (15 activitats, 4 materials, 18 descriptors); transició 47/47 (17, 5, 25); primària 197/197 (84, 46, 67); ESO 115/188 (100/100 activitats, 15/47 materials, 0/41 descriptors); batxillerat 0/131; FP 0/90; superior 0/77. Resten 371. Punt de represa: ESO-M16 (`t265`).
+405/767 revisades individualment. Infantil 37/37 (15 activitats, 4 materials, 18 descriptors); transició 47/47 (17, 5, 25); primària 197/197 (84, 46, 67); ESO 124/188 (100/100 activitats, 24/47 materials, 0/41 descriptors); batxillerat 0/131; FP 0/90; superior 0/77. Resten 362. Punt de represa: ESO-M25 (`t277`).
 
 
 ### V34 — Reparació d’errors, vinculació amb bots, suplantació i lectura lateral
@@ -59,3 +59,7 @@ T192, t199, t204, t213, t215–t217. Recompte programàtic verificat: 12 ocurrè
 ### V36 — Classificadors, desinformació, regulació i autoria musical
 
 T219, t220, t229, t234, t241, t257, t262, t263. Correcció de percentatges, controls de prova i abast de l’auditoria NewsGuard; contrast amb investigació posterior. Fonts i limitacions a REVISIO.md. Pendents: PDF, edat Duck.ai revalidada, calendari consolidat, expedient judicial, fonts i llicències concretes, proves funcionals.
+
+### V37 — Sons sintètics, classificació de ritmes i arranjament
+
+T265–t275 (materials M16–M24). Documentació oficial GenAI i Google consultada; Speech documentat per a parla, ús amb ritmes pendent de prova. Contrast intern amb activitats vinculades, transposició i patró de quatre pulsacions coherents. Pendents: PDF, atribució i indicació de t272, terminologia musical especialitzada, drets de mostres, avisos, edats, llicències i proves funcionals. Fonts a REVISIO.md.
