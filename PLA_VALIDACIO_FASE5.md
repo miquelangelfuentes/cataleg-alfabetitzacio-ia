@@ -1,0 +1,86 @@
+# Fase 5 — Pla de validació final (V147)
+
+Base de dades i interfície: `1e5d7cc0f8260b66f0dc7468bc19e24294461ceb`. Data: 10/12/2026. Pla operatiu de 15 lots V148–V162, dins la previsió anterior de 12–18 torns. Es pot reagrupar o ampliar si les proves ho requereixen; les versions són objectius orientatius, no garanties. Cap lot de prova es considera complet per haver-lo programat. Es prioritza l'execució de comprovacions i correccions verificables sobre l'acumulació de registres.
+
+## Lots
+
+| Versió | Bloc | Incidències vinculades | Execució prevista | Criteri d'acceptació |
+| --- | --- | --- | --- | --- |
+| V148 | Inventari vigent i fonts prioritàries I | INC-038, INC-005, INC-020, INC-028, INC-029 | Regenerar inventari per URL i fitxa; comprovar primer fonts oficials de salut, normativa i seguretat. Guardar resultat i destinació final; revisar discrepàncies. | Cada URL del lot té estat i evidència; cap error de xarxa es classifica com a trencat sense prova. |
+| V149 | Enllaços II: serveis i recursos educatius | INC-038, INC-002, INC-003, INC-004, INC-007, INC-008, INC-009, INC-010, INC-011, INC-012, INC-013, INC-014, INC-015, INC-016, INC-017, INC-018, INC-019 | Comprovar rutes, avisos i redireccions d'eines, jocs i materials; separar pàgina informativa, aplicació i accés amb compte. | Cada URL del lot té estat; alternativa documentada quan manca accés; no confondre HTTP amb prova funcional. |
+| V150 | Enllaços III: estudis, dades i fonts sectorials | INC-038, INC-021, INC-024, INC-025, INC-026, INC-027, INC-030, INC-031, INC-036, INC-037 | Comprovar fonts primàries, DOI, publicacions i sèries; corregir rutes i afirmacions no sustentades quan sigui viable. | Font i versió exactes; registre de cobertura i discrepàncies; no donar per llegit un article bloquejat. |
+| V151 | Enllaços IV: resta i drets documentals | INC-038, INC-015, INC-016, INC-019, INC-020, INC-021, INC-022, INC-023, INC-035 | Completar les destinacions pendents, reintentar casos bloquejats quan sigui possible i resoldre rutes i drets documentals prioritaris. | 418 destinacions de base i totes les altes posteriors amb estat; cap destinació desapareguda sense decisió justificada. |
+| V152 | Proves educatives I: Generation AI i Google TM | INC-001, INC-006, INC-007, INC-008, INC-009, INC-010, INC-039 | Proves de recorreguts autoritzats, modalitats, exportació i aparellament; revisar condicions i alternatives. | Evidència per modalitat; sense dades personals, comptes d'alumnat ni connexions no autoritzades. Si no hi ha entorn, blocatge concret. |
+| V153 | Proves educatives II: jocs, programació i altres aplicacions | INC-011, INC-012, INC-013, INC-014, INC-017, INC-018, INC-019, INC-024, INC-039 | AI-to, Two Truths, CodeAI, Scratch, ML4Kids, CoCo, veu, AI Duet, C2PA i exemples de codi: proves viables i simulacions. | Distingir accés, funció, drets, rendiment i autorització; no executar codi desconegut ni fer accions externes. |
+| V154 | Modalitats institucionals i drets de recursos | INC-001, INC-002, INC-003, INC-004, INC-005, INC-006, INC-015, INC-016, INC-019, INC-022, INC-023, INC-028, INC-029 | Repassar restriccions d'edat, contractes, permisos i drets de mostres; separar allò que exigeix centre, DPD, titular o professional. | Cada ús condicionat té requisits i alternativa; dependència externa amb rol, condició de represa i restricció efectiva. |
+| V155 | Fidelitat I: descriptors i correspondències | INC-033, INC-035 | Contrastar descriptors pendents amb els originals; revisar codi, categoria, pregunta, AILit, etapa i fidelitat semàntica. | Cobertura per descriptor i pàgina amb evidència diferenciada; els dubtes finlandesos no es declaren resolts. |
+| V156 | Fidelitat II: banc d'activitats i materials | INC-027, INC-034, INC-035 | Repassar mapa de 557 pàgines, materials amb taules/gràfics i les 48 pàgines sense entrada pendents de classificació visual nova; comparar hash binari si hi ha accés. | Cobertura per pàgina i tipus de prova; SHA-256 de les dues còpies només si es disposa dels bytes; mantenir els 767 IDs. |
+| V157 | Fidelitat III: afirmacions, càlculs i context | INC-020, INC-021, INC-025, INC-026, INC-027, INC-028, INC-029, INC-030, INC-031, INC-034, INC-036, INC-037 | Reproduir càlculs prioritaris i contrastar estudis, versions documentals i matisos culturals pendents; retirar o matisar afirmacions no sustentades. | Fonts, denominadors i resultats reproduïbles; documentar què queda fora de cobertura o exigeix especialistes. |
+| V158 | Coherència lingüística i editorial | INC-001, INC-032, INC-033, INC-035 | Cerca de variants, lectura contextual de les fitxes modificades i mostreig estratificat de la resta; coherència entre avisos, modalitat i alternativa. | Informe amb cobertura i correccions; no presentar el mostreig com a lectura humana íntegra. |
+| V159 | Interfície I: navegació i funcionalitat | INC-038, INC-040 | Proves de càrrega, cerca, filtres, paginació, enllaços, fitxes, PDF i navegació directa; verificar desplegament si és accessible. | Casos reproduïbles i resultat real; distingir DOM simulat, navegador i GitHub Pages. |
+| V160 | Interfície II: accessibilitat i dispositius | INC-040 | Teclat, focus, etiquetes, lector de pantalla, contrast i disseny adaptable; revisar WCAG amb criteris explícits. | Evidència per criteri i entorn; no declarar conformitat integral si hi ha proves pendents. |
+| V161 | Regressions i porta de publicació | INC-001–040 | Verificar integritat, relacions, fonts noves, coherència de decisions, classificació i alternatives de cada incidència. | Cap error estructural; cada residu amb estat i evidència; P1 sense mitigació impedeix declarar la versió apta sense restriccions. |
+| V162 | Informe final, versió estable i manteniment | INC-001–040 | Consolidar informe, límits i llista de manteniment; publicar versió estable només si es compleix la porta de publicació. | Commit verificat i acta final; si persisteix un impediment crític, publicar estat honest i no declarar la versió validada. |
+
+## Seguiment per incidència
+
+Cada ID manté el criteri original d'INCIDENCIES.md. La primera versió indicada és el lot específic inicial, no una promesa de resolució en aquell torn. Els lots V161–162 són transversals.
+
+| ID | Lots específics de fase 5 | Estat inicial |
+| --- | --- | --- |
+| INC-001 | V152, V154, V158 | Parcial |
+| INC-002 | V149, V154 | Parcial |
+| INC-003 | V149, V154 | Parcial |
+| INC-004 | V149, V154 | Parcial |
+| INC-005 | V148, V154 | Parcial |
+| INC-006 | V152, V154 | Parcial |
+| INC-007 | V149, V152 | Parcial |
+| INC-008 | V149, V152 | Parcial |
+| INC-009 | V149, V152 | Parcial |
+| INC-010 | V149, V152 | Parcial |
+| INC-011 | V149, V153 | Parcial |
+| INC-012 | V149, V153 | Parcial |
+| INC-013 | V149, V153 | Parcial |
+| INC-014 | V149, V153 | Parcial |
+| INC-015 | V149, V151, V154 | Parcial |
+| INC-016 | V149, V151, V154 | Parcial |
+| INC-017 | V149, V153 | Parcial |
+| INC-018 | V149, V153 | Parcial |
+| INC-019 | V149, V151, V153, V154 | Parcial |
+| INC-020 | V148, V151, V157 | Parcial |
+| INC-021 | V150, V151, V157 | Parcial |
+| INC-022 | V151, V154 | Parcial |
+| INC-023 | V151, V154 | Parcial |
+| INC-024 | V150, V153 | Parcial |
+| INC-025 | V150, V157 | Parcial |
+| INC-026 | V150, V157 | Parcial |
+| INC-027 | V150, V156, V157 | Parcial |
+| INC-028 | V148, V154, V157 | Parcial |
+| INC-029 | V148, V154, V157 | Parcial |
+| INC-030 | V150, V157 | Parcial |
+| INC-031 | V150, V157 | Parcial |
+| INC-032 | V158 | Parcial |
+| INC-033 | V155, V158 | Parcial |
+| INC-034 | V156, V157 | Parcial |
+| INC-035 | V151, V155, V156, V158 | Parcial |
+| INC-036 | V150, V157 | Parcial |
+| INC-037 | V150, V157 | Parcial |
+| INC-038 | V148, V149, V150, V151, V159 | Parcial |
+| INC-039 | V152, V153 | Parcial |
+| INC-040 | V159, V160 | Parcial |
+
+## Registre mínim de proves
+
+Per cada prova: ID, fitxa/URL o component, data, versió i entorn, operació realment efectuada, resultat observat, evidència, decisió i alternativa si escau. Estats de prova: superada, fallida, parcial, bloquejada, no aplicable (justificada), no executada. En HTTP separar resposta observada, redirecció final, autenticació, limitació, error temporal i verificació manual. No derivar un codi HTTP d'una pàgina indexada. Per a proves amb eines, no fer servir dades personals, comptes d'alumnat, credencials compartides ni accions amb conseqüències reals. No donar per autoritzada una modalitat pel fet de poder-hi accedir. En proves de PDF separar extracció textual, inspecció visual de pàgina i equivalència binària.
+
+## Porta de publicació
+
+- 767 IDs i codis catalans únics; ordre i relacions preservats, llevat de canvis expressament justificats i revisats. JSON i sintaxi vàlids; cap referència interna trencada.
+- Inventari d'enllaços amb resultat i evidència o bloqueig individual documentat, incloses altes i canvis de fase 5. Fonts primàries i dates quan afectin una afirmació.
+- Els 40 paquets tenen decisió de tancament o continuïtat explícita. Una dependència externa no és una prova superada. Un ús de risc P1 sense evidència suficient s'ha de restringir, substituir o deixar fora de les recomanacions; un risc crític no mitigat impedeix declarar la versió apta sense restriccions.
+- Proves tècniques i d'accessibilitat amb cobertura real i límits publicats; no equiparar simulació de DOM a navegador ni auditoria parcial a conformitat WCAG.
+- Informe final de cobertura lingüística, curricular, documental i tècnica amb pendents, responsables proposats i condicions de represa. Versió estable i registre de manteniment si se satisfan els criteris.
+
+## Punt de partida
+
+418 destinacions candidates (411 del catàleg, 24 de la interfície, deduplicades literalment; solapament de 17), comparades amb les 417 de V144. Alta única: https://educacio.gencat.cat/ca/departament/publicacions/monografies/violencies/guia-conducta-suicida-autolesions/ (V146, t314/t315/t419/t488). Cap baixa. Aquest recompte no implica cap prova HTTP. La regeneració completa de l'inventari amb estat per URL s'inicia a V148.
