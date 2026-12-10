@@ -187,3 +187,7 @@ T497–t502. RGPD, Reglament d’IA article 50.1 i Llei 31/1995 contrastats en r
 ### V67 — FP: competència pròpia, qualitat, incidències i agents
 
 T503–t508. Duck.ai: edat i supervisió familiar contrastades en extracte indexat; no s’ha comprovat l’accés interactiu ni la lectura íntegra de les condicions. Reglament d’IA, versió consolidada i supervisió humana contrastades en resultats indexats; diferenciades les mesures generals i les obligacions específiques de sistemes d’alt risc. TERMCAT: ampliació del diccionari amb terminologia d’agents. Pendents contrast visual PDF, validació jurídica i curricular, comprovació de la nomenclatura transversal finlandesa i harmonització del material t509. Fonts a REVISIO.md.
+
+### V68 — FP: proves d’eines, al·lèrgens, normativa, funcions de la IA i autoria
+
+T510, t512, t514, t516. ACSA i Reglament 1169/2011 contrastats en extractes indexats; cas d’al·lèrgens limitat a simulació. Article 4 modificat consultat íntegrament al portal oficial de la Comissió (versió consolidada 27/07/2026); EUR-Lex directe bloquejat per verificació JavaScript, document modificatiu localitzat en índex; art. 50 contrastat en extracte. LPI art. 5 localitzat en índex BOE. Cerca TERMCAT sense resultat útil per a termes predictiva i reconeixement de la parla; pendent. Pendents materials de suport, contrast visual PDF, validació jurídica i curricular i comprovació funcional. Fonts a REVISIO.md.
