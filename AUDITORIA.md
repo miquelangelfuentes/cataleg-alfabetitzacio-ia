@@ -457,3 +457,20 @@ Revisades 29/29 fitxes de l’inventari inicial BAT. Finalitzada la passada edit
 | t454 | Proves innòcues i documentació Breakable Machine | Fitxa oficial accessible; avís individual, càmera i prova pendents |
 
 Punt de represa actual: AT01 formació professional, t459. Resten 16 activitats FP i 12 superior. Es mantenen obertes les verificacions específiques no resoltes.
+
+## AT01 — Seguiment, lot FP 1 (V87)
+
+Revisades 8/16 fitxes de l’inventari inicial FP; resten 8. AT01 global: 69/89; resten 20 (FP 8, superior 12). Total actual etiquetat d’ús directe: 86. Cap reclassificació en aquest lot. Pauta d’edat diferenciada i confidencialitat del context laboral.
+
+| ID | Resultat de la revisió | Estat |
+| --- | --- | --- |
+| t459 | Comunicacions i candidatures simulades | Pauta revisada; servei pendent |
+| t460 | Fonts tècniques i normativa, sense incidents identificables | Pauta revisada; servei pendent |
+| t463 | Càlculs ficticis i comprovació independent | Pauta revisada; seguretat sectorial pendent |
+| t464 | Dades sintètiques i codi revisat | Pauta revisada; servei pendent |
+| t468 | Fitxes de dades de seguretat i documentació INSST | Font consultada; producte i procediment particulars pendents |
+| t469 | Mesures fictícies, sense registres professionals | Pauta revisada; servei pendent |
+| t472 | Dades agregades i no perfilatge laboral | Portals oficials accessibles; servei pendent |
+| t475 | Mesures fictícies i decisions de qualitat simulades | Pauta revisada; servei pendent |
+
+Punt de represa actual: t479. No es considera completada la validació funcional, jurídica, contractual o sectorial.
