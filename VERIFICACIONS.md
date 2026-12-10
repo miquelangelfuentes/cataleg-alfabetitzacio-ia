@@ -208,3 +208,7 @@ Contrast individual amb el camp anglès original de cada descriptor; recuperades
 ### V71 — Estudis superiors: tecnologia, recerca, dades i argumentació
 
 T519–t525. Elements of AI: autoria, gratuïtat, versió castellana i documents de condicions i privacitat confirmats en resultats indexats del 10/12/2026; edat, comunitat, lectura íntegra i prova funcional pendents. TERMCAT: indicació i aprenentatge automàtic confirmats. ALLEA: pàgina sobre integritat i ètica de la recerca localitzada en índex; no lectura íntegra del codi. Distingits qualitat de dades i validesa del mètode, cerca i verificació de fonts, documentació i reproductibilitat, responsabilitat professional i autoria de l’argumentació. Pendent contrast visual del PDF, validació curricular, jurídica i proves funcionals. Fonts a REVISIO.md.
+
+### V72 — Estudis superiors: recerca, judici, dades, biaixos i propietat intel·lectual
+
+T526–t532. ERA: actualització del 16/10/2026 confirmada en notícia oficial i portal indexats; document complet pendent. Obermeyer et al. (2019): DOI i variable indirecta despesa sanitària contrastats en extractes indexats; no lectura íntegra. TERMCAT: al·lucinació en extracte. LPI art. 5: contrast parcial en extractes; pendent verificació jurídica exhaustiva. Referències internes LL L2 (t377), TA 4 (t256) i ÄI 18 (t202) localitzades al catàleg. Pendents TENK, contrast visual PDF, lectura íntegra de fonts, validació curricular/jurídica, proves funcionals i verificació de renderització. Fonts a REVISIO.md.
