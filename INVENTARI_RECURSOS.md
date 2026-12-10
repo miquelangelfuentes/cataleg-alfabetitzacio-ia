@@ -15,9 +15,9 @@ Base: `1ad0d213c07084653120320769647a92dcca7be3`; data 10/12/2026. Inventari ext
 | 019-B | Google Imatges / Lens | 2 | t185, t186 | Cerca inversa; INC-003/006/038: condicions d’imatges carregades, retenció, prova sense dades personals. |
 | 019-C | Hugging Face / corpus de veu | 2 | t311, t312 | INC-017/022/023: llicència de cada corpus i mostra, termes d’accés i drets de veu. |
 | 019-D | MIT AI + Ethics Curriculum | 1 | t345 | INC-023/035: recursos exactes, atribució i compatibilitat NC; referència documental, no servei per a l’alumnat. |
-| 019-E | Verificat | 11 | t79, t187, t199, t237, t292, t325, t345, t370, t371, t386, t511 | INC-024/038: material de consulta i metodologia, distingir llicència i reutilització de verificacions. |
+| 019-E | Verificat | 2 | t370, t386 | INC-024/038: material de consulta i metodologia, distingir llicència i reutilització de verificacions. |
 | 019-F | Claude | 1 | t272 | t272: atribució de resultat històric; INC-034/023: contrast amb PDF i drets, no recomanació d’ús. |
-| 019-G | Plataformes musicals | 25 | t66, t67, t114, t115, t124, t125, t156, t157, t218, t219, t267, t268, t276, t277, t381, t383, t384, t397, t398, t399, t401, t402, t403, t405, t406 | INC-021/022/024: exemples de polítiques o litigis; comprovar context; no extrapolar termes d’ús. |
+| 019-G | Plataformes musicals | 10 | t277, t381, t383, t384, t397, t398, t399, t401, t402, t403 | INC-021/022/024: exemples de polítiques o litigis; comprovar context; no extrapolar termes d’ús. |
 | 019-H | Eines genèriques sense marca | 171 | t5, t6, t8, t10, t16, t18, t22, t23, t26, t27, t31, t32, t33, t34, t38, t39, t42, t49, t56, t66, t67, t70, t81, t86, t89, t96, t99, t114, t124, t125, t139, t140, t145, t146, t151, t152, t156, t157, t161, t162, t167, t174, t190, t193, t194, t196, t197, t198, t199, t200, t201, t205, t207, t209, t210, t211, t214, t215, t218, t219, t223, t225, t227, t230, t231, t232, t235, t239, t242, t246, t250, t251, t252, t256, t259, t267, t268, t270, t272, t279, t280, t283, t287, t288, t289, t290, t292, t298, t301, t304, t308, t317, t322, t324, t327, t330, t334, t336, t337, t338, t339, t340, t343, t346, t349, t354, t362, t373, t374, t377, t382, t388, t393, t413, t416, t419, t439, t442, t444, t445, t452, t459, t460, t463, t464, t465, t467, t468, t469, t472, t476, t483, t485, t488, t489, t491, t493, t494, t500, t501, t502, t510, t523, t529, t537, t542, t545, t546, t547, t549, t550, t553, t556, 12.1.6, 12.2.1, 12.3.7, 12.3.9, 12.4.1, 12.4.5, 36.1.7, 36.2.2, 36.2.8, 36.4.5, 79.2.5, 79.2.11, LU.2.5, LU.2.13, AM.1.4, AM.2.12, AM.3.3, AM.3.5 | Candidats heurístics, no tots usos directes. INC-001/006: identificar modalitat concreta abans d’ús; no assignar una marca arbitràriament. |
 | 019-I | Gemini / Copilot / Perplexity / Duck.ai | 68 | t6, t7, t8, t10, t15, t16, t18, t26, t27, t31, t32, t33, t39, t41, t42, t61, t62, t74, t75, t76, t77, t83, t90, t91, t92, t101, t144, t160, t161, t162, t163, t166, t169, t173, t179, t212, t224, t226, t229, t248, t249, t301, t356, t410, t416, t422, t430, t432, t439, t442, t444, t445, t448, t459, t460, t463, t464, t468, t469, t472, t475, t479, t483, t487, t494, t495, t496, t507 | INC-002/003/004; distingir mencions documentals i ús proposat. |
 | 019-J | Fonts audiovisuals i mediàtiques | 6 | t49, t70, t151, t152, t386, t395 | INC-016/022/038: accés, drets del material concret i disponibilitat. |
@@ -461,3 +461,34 @@ Cerca per proximitat textual, pendent de lectura contextual individual i d’ide
 | https://yle.fi/a/74-20062296 | t49 (Condicions i orientacions dels recursos); t70 (Condicions i orientacions dels recursos) |
 | https://yle.fi/a/74-20068379 | t386 (Contextualització a Catalunya) |
 | https://yle.fi/a/74-20069158 | t49 (Orientacions per al docent; Condicions i orientacions dels recursos); t70 (Orientacions per al docent; Condicions i orientacions dels recursos) |
+
+## Ampliació V124: URL literals de la interfície
+
+Extracció dels fitxers HTML i JavaScript de la interfície a partir del HEAD V123 (amb canvi de dues etiquetes en V124). 24 URL diferents en aquests fitxers, 12 no presents en la taula del catàleg. No s’han comprovat les respostes HTTP, les redireccions, els enllaços implícits ni l’interior dels PDF. S’han depurat 019-E (adjectiu verificat) i 019-G (àudio confós amb Udio per límit ASCII); el recompte inicial d’URL del catàleg no canvia.
+
+| URL | Fitxer i línia |
+| --- | --- |
+| https://ailiteracyframework.org/frameworks/ | app.js:193, index.html:89, index.html:114, correspondencies.html:77 |
+| https://classroom.gen-ai.fi/ | app.js:87, index.html:97 |
+| https://creativecommons.org/licenses/by/4.0/deed.ca | index.html:108 |
+| https://duck.ai/ | app.js:90, app.js:91 |
+| https://eur-lex.europa.eu/eli/reg/2024/1689 | index.html:118 |
+| https://faktabaari.fi/edu/ai-competence-descriptions-3-0-and-351-task-cards-ai-literacy-from-early-childhood-to-higher-education/ | index.html:107 |
+| https://github.com/miquelangelfuentes/cataleg-alfabetitzacio-ia/blob/main/REVISIO.md | index.html:121 |
+| https://joint-research-centre.ec.europa.eu/digcomp_en | index.html:115 |
+| https://lm.gen-ai.fi/ | app.js:83, app.js:93, index.html:93 |
+| https://projectes.xtec.cat/ia/ | index.html:116 |
+| https://somekone.gen-ai.fi/ | app.js:86, app.js:95, index.html:96 |
+| https://spoof.gen-ai.fi/ | app.js:85, app.js:94, index.html:95 |
+| https://tm.gen-ai.fi/ | app.js:84, app.js:92, index.html:94 |
+| https://web.gencat.cat/ca/inici/actualitat/aquest-curs-al-dia/digitalitzacio-responsable/us-intel-ligencia-artificial | index.html:85 |
+| https://www.apdcat.cat/ | index.html:117 |
+| https://www.gen-ai.fi/en | app.js:88, app.js:89, index.html:91 |
+| https://www.gen-ai.fi/en/privacy | index.html:91 |
+| https://www.termcat.cat/ca/diccionaris-en-linia/347 | index.html:113 |
+| https://xtec.gencat.cat/ca/curriculum/batxillerat/curriculum-171-2022/ | adaptacio.js:8 |
+| https://xtec.gencat.cat/ca/curriculum/eso/curriculum-175-2022/ | adaptacio.js:7 |
+| https://xtec.gencat.cat/ca/curriculum/infantil/decret-21-2023/ | adaptacio.js:4 |
+| https://xtec.gencat.cat/ca/curriculum/primaria/curriculum-175-2022/ | adaptacio.js:5, adaptacio.js:6 |
+| https://xtec.gencat.cat/ca/curriculum/professionals/ | adaptacio.js:9 |
+| https://xtec.gencat.cat/web/.content/curriculum/CD_orientacions.pdf | correspondencies.html:72 |
