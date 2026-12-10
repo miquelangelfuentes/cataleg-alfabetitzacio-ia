@@ -16,3 +16,16 @@ Data: 10/12/2026. Abast focal, no dictamen ni validació institucional.
 | M01 (exemple fictici) | Motiu didàctic preparat pel docent | Per verificar | Per verificar | Per verificar | Pendent | No compartir | Substituir per taula fictícia fins a documentar drets |
 
 Per a models: nom i versió, URL del codi i llicència, URL dels pesos i llicència, corpus i condicions, dependències, drets de tercers, operacions previstes i alternativa. No deduir la llicència d'un component de la d'un altre.
+
+## V134 — Registre de contrast específic
+
+| Objecte | Font primària o reproducció documental | Resultat i límit |
+| --- | --- | --- |
+| GEMA/OpenAI | [Bayern.Recht](https://www.gesetze-bayern.de/Content/Document/Y-300-Z-GRURRS-B-2025-N-30204) | Recurs 6 U 3662/25 e identificat, sense data de resolució mostrada. |
+| GEMA/Suno | [Bayern.Recht](https://www.gesetze-bayern.de/Content/Document/Y-300-Z-BECKRS-B-2026-N-17961) | Recurs 6 U 2314/26 e identificat, sense data de resolució mostrada. |
+| NYT | [Ordre 06/08](https://docs.justia.com/cases/federal/district-courts/new-york/nysdce/1%3A2023cv11195/612697/1449), [ordre 12/11](https://docs.justia.com/cases/federal/district-courts/new-york/nysdce/1%3A2023cv11195/612697/1848) | Delimitació de pretensions i terminis; no equival a sentència sobre totes les pretensions. Revalidar abans de classe. No accés al registre PACER íntegre. |
+| DAILy | [Avís del currículum](https://mitmedialab.github.io/aied/daily/index.html) | CC BY-NC 4.0; atribució als grups MIT. No exigir SA per aquesta llicència. |
+| Day of AI | [Condicions](https://dayofai.org/about-us/about-us-2) | CC BY-NC-SA 4.0; marques excloses; ús no comercial segons finalitat. |
+| Machine Learning for Kids | [LICENSE del codi](https://github.com/IBM/taxinomitis/blob/master/LICENSE), [LICENSE dels materials](https://github.com/IBM/taxinomitis-docs/blob/master/LICENSE) | Apache-2.0 als dos repositoris; conservar avisos i complir condicions de redistribució. No extrapolar a components aliens o servei allotjat. |
+
+Decisió: els subobjectius de localització de les llicències generals i de contrast d'aquestes resolucions queden documentats; els drets de cada fitxer, mostres, pesos, corpus i contractes continuen pendents. No s'atribueix llicència general nova al catàleg ni als recursos enllaçats. La reconsulta de l'estat processal és necessària abans de cada ús didàctic.
