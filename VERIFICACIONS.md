@@ -135,3 +135,7 @@ T383–t385, t388–t389 i t391. Contrast indexat GEMA, seguiment processal secu
 ### V55 — Tradicions musicals, memorització i recurs Suno
 
 T392, t394–t396 i t398–t400. Resolució parcial V54: la base oficial bavaresa identifica el recurs 6 U 2314/26 e; fonts secundàries indiquen que és pendent. Actualitzades t384, t393 i t397. Referències de mostres contrastades amb Yle, Temps i biblioteca de Reims; TERMCAT consultat en resultats indexats. Pendents llicències, fonts comunitàries samis, prova funcional AI Duet, PDF inaccessible via web i correspondència rítmica t399, lectura judicial íntegra. Fonts a REVISIO.md.
+
+### V56 — Transparència musical, classificació, segmentació i retroacció
+
+T402–t404, t406–t407, t413 i t415. Contrast article 50 i 111, Teosto, documentació Generation AI (oberta), TERMCAT, Ouyang i Shumailov (indexats). Actualitzades t401, t405, t362 i t412 sense doble recompte. Modalitat Speech confirmada, prova de riffs no feta; avís JavaScript no llegit íntegrament. Targetes t415 ampliades explícitament com a exemples ficticis. Pendents PDF, condicions individuals, edat, llicències, proves funcionals i lectura íntegra científica i jurídica. Fonts a REVISIO.md.
