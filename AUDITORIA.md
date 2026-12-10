@@ -341,3 +341,20 @@ Base inicial: 32 fitxes ESO. Revisades 8/32; resten 24. T201 passa a sense ús d
 | t218 | Classificador educatiu; Google i GenAI, modalitat local | Documentació parcial; edat i prova pendents |
 
 Punt de represa actual: t225, següent activitat ESO d’ús directe. No es considera completada la validació contractual o funcional de cap servei.
+
+## AT01 — Seguiment, lot ESO 2 (V80)
+
+Revisades 16/32 fitxes inicials d’ESO; resten 16. Total actual etiquetat d’ús directe: 88. Cap reclassificació en aquest lot. Les vuit activitats permeten l’ús directe condicionat amb alternatives equivalents.
+
+| ID | Resultat de la revisió | Estat |
+| --- | --- | --- |
+| t225 | Conceptes socials, sense opinions polítiques personals | Pauta revisada; servei concret pendent |
+| t227 | Economia, dades agregades o fictícies | Pauta revisada; servei concret pendent |
+| t230 | Recreacions històriques, sense cartes privades | Pauta revisada; servei concret pendent |
+| t231 | Fonts i permisos de reutilització | Pauta revisada; servei i drets concrets pendents |
+| t232 | Contrafactuals i alternatives entre iguals | Pauta revisada; servei concret pendent |
+| t235 | Perspectives documentades, sense perfilatge ni dades sensibles | Pauta revisada; servei concret pendent |
+| t239 | Permisos individuals, participació i avaluació equivalent | Pauta revisada; servei concret pendent |
+| t250 | Disseny experimental sense execució obligatòria | Pauta revisada; servei i validació de seguretat pendents |
+
+Punt de represa actual: t251. La guia XTEC nova segueix pendent de presentació en les pàgines consultades. Cap validació contractual o funcional de servei concret.

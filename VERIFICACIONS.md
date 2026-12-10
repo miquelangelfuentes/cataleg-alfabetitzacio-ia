@@ -240,3 +240,7 @@ Creat [AUDITORIA.md](AUDITORIA.md), 77 registres previs agrupats en set àmbits,
 ### V79 — AT01 ESO: primer lot d’ús directe
 
 T194, t196, t197, t200, t201, t209, t210, t218. XTEC pàgina principal i autoritzacions/revocació llegides; guia nova encara no accessible. Sis fitxes generatives harmonitzades, sense marca prescrita; t201 reclassificada sense ús directe. T218: documentació de Google i Generation AI contrastada; aplicació Google sense text llegible, avís GenAI bloquejat per requisit JavaScript, edats específiques i proves funcionals pendents. No es tanca V04–V07. 8/32 fitxes de la llista ESO inicial revisades en AT01, 24 pendents; set continuen etiquetades d’ús directe. Fonts a REVISIO.md.
+
+### V80 — AT01 ESO: segon lot d’ús directe
+
+T225, t227, t230, t231, t232, t235, t239 i t250. XTEC: tres pàgines oficials llegides el 10/12/2026; actualització de la guia pendent de presentació. Pautes harmonitzades i contextualitzades (dades econòmiques familiars, documents i reutilització, dades sensibles, permisos individuals i seguretat experimental). No es tanca V04 ni es validen contractes de serveis no especificats. 16/32 fitxes de la llista inicial ESO revisades en AT01; resten 16. Classificacions conservades perquè l’ús directe és una possibilitat condicionada, no un requisit. Proves funcionals, drets concrets i validació jurídica pendents. Fonts a REVISIO.md.
