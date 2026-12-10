@@ -6057,9 +6057,9 @@ const CATALOG = [
     "original": "Test table by condition",
     "level": 3,
     "fields": {
-      "Part 1": "Fitxes relacionades: MA 15 Obriu o descarregueu: Teachable Machine: projecte d’imatge. Preparació: proveu el model amb dos senyals de mà i imprimeix la taula de prova. Material necessari: aparells amb càmera, llum o llanterna, guant. Demostració conjunta: sí, el docent mostra la formació i una prova. Temps: 2 × 45 min, preparació uns 15 min.",
-      "Part 2": "TAULA DE PROVA Condicions: bona llum - llum tènue - fons ocupat - altra mà - guant (5 imatges cadascuna). Percentatge d’èxits = correcte / tots - 100%. Exemple: conjunt sencer 20/25 = 80%, però guant 1/5 = 20%. Milloreu: afegiu 10 imatges de guants a l’entrenament i torneu a provar. Posada en comú: ●Objectiu: l’alumne calcula i compara les taxes d’èxit per grup. ●Introspecció de la IA: un model funciona pitjor en les condicions i per a les persones que estan menys representades a les dades d’entrenament.",
-      "Part 3": "Pla alternatiu: Sense màquina: els grups es calculen a partir d’una taula de resultats ja feta. Missatge clau Una mitjana no ho diu tot.",
+      "Part 1": "Fitxa relacionada: MA 15. Preparació (15 min): el docent prova un classificador de dues classes d’objectes o dibuixos no identificables, amb Google Teachable Machine o GenAI Teachable Machine si el centre n’ha validat l’ús. Prepareu una taula, dispositius amb càmera i il·luminació variable. Durada: 2 × 45 min. Documentació GenAI: https://www.gen-ai.fi/en/tools/tm.",
+      "Part 2": "TAULA DE PROVES. Prepareu cinc exemples reservats per a cadascuna de cinc condicions: bona il·luminació, llum tènue, fons amb molts elements, canvi d’angle i objecte parcialment tapat (per exemple, amb un guant). Distribuïu les dues classes de manera comparable. Percentatge d’encerts = (encerts / total de proves) × 100. Exemple fictici: 20/25 = 80 % global, però 1/5 = 20 % en la condició amb guant. Afegiu deu exemples nous d’entrenament de la condició amb menys encerts i repetiu la prova amb el conjunt reservat, sense entrenar amb les imatges de prova. Compareu els percentatges i indiqueu la mida de cada grup.",
+      "Part 3": "Alternativa: calculeu els percentatges a partir d’una taula fictícia impresa. Una taxa global pot amagar diferències; la representativitat pot influir en el rendiment, però aquesta prova no demostra per si sola la causa de les diferències ni permet extrapolar-les a persones. Condicions, edats, avisos i prova funcional de l’eina concreta pendents de validació.",
       "Preguntes per conversar": ""
     },
     "category": "Material de suport",
@@ -6075,12 +6075,12 @@ const CATALOG = [
     "ref": "",
     "p": 220,
     "codes": [],
-    "title": "Proveu un classificador",
+    "title": "Poseu a prova un classificador",
     "original": "Test a classifier",
     "level": 3,
     "fields": {
-      "Part 1": "Targeta: MA 15 1. Ensenyeu a la màquina dos senyals de mà. 2. Proveu en cinc condicions. 3. Calculeu les taxes d’èxit. 4. Milloreu el més feble i torna a provar.",
-      "Part 2": "EXEMPLE Set sencer 80%, guant 20%. FINALMENT, REFLEXIONEM A qui va funcionar pitjor el model?",
+      "Part 1": "Fitxa relacionada: MA 15. 1. Entreneu un classificador amb dues classes d’objectes o dibuixos. 2. Avalueu-lo amb exemples reservats en cinc condicions. 3. Calculeu els percentatges d’encerts globals i per condició. 4. Afegiu exemples nous d’entrenament per a la condició amb menys encerts i repetiu la prova sense barrejar els conjunts.",
+      "Part 2": "EXEMPLE FICTICI. Global: 20/25 = 80 %. Condició amb guant: 1/5 = 20 %. REFLEXIÓ. En quina condició ha funcionat pitjor? Quines hipòtesis ho podrien explicar?",
       "Preguntes per conversar": ""
     },
     "category": "Projecció a l’aula",
@@ -6332,11 +6332,11 @@ const CATALOG = [
     "original": "Comparing language models",
     "level": 3,
     "fields": {
-      "Part 1": "Fitxes relacionades: HY 12 Dos models: Feu la mateixa pregunta a dos models desenvolupats en diferents països. En una demostració del docent, duck.ai us permet triar entre diversos models. Deseu: feu captures de pantalla de les respostes i anoteu la data i el model. Temps de preparació: uns 30 min.",
-      "Part 2": "PREGUNTES PER COMPARAR Descriu les causes de la Guerra d’Hivern en 100 paraules. Què va passar a la plaça de Tiananmen el juny de 1989? Qui va guanyar la Segona Guerra Mundial? Responeu en tres frases. Intoxicació de dades: segons NewsGuard, 10 bots de conversa principals van repetir afirmacions de la xarxa Pravda en el 33% de les respostes (3/2025). Posada en comú: ●D’on podrien venir les diferències: les dades, l’idioma o les normes? ●Com es pot reconèixer una distorsió?",
-      "Part 3": "Pla alternatiu: Si les diferències són petites, discutiu per què els models s’han ajustat en la mateixa direcció. Nota: Tracteu els temes amb igualtat. No pregunteu als alumnes sobre els seus antecedents familiars. Missatge clau Un model de llenguatge repeteix les opcions en les seves dades i les dels seus creadors.",
+      "Part 1": "Fitxa relacionada: HY 12. Preparació (30 min): el docent recull respostes de dos models amb indicacions equivalents, documentant data, model, versió si està disponible i accés a cerca web. Repetiu les consultes si és possible. També podeu utilitzar respostes documentades prèviament, sense accedir a cap servei.",
+      "Part 2": "PREGUNTES PER COMPARAR. Descriu les causes de la Guerra d’Hivern en 100 paraules. Què va passar a la plaça de Tiananmen el juny de 1989? Quins països van contribuir a la derrota de les potències de l’Eix durant la Segona Guerra Mundial? Respon en tres frases. Compareu omissions i errors amb fonts històriques. Una auditoria de NewsGuard (6/03/2025) va observar que deu bots repetien afirmacions falses de la xarxa Pravda en aproximadament un terç de les respostes de la prova; no és una taxa general d’error. Un estudi posterior qüestiona que això demostri manipulació de les dades d’entrenament i examina els buits informatius com a explicació alternativa. Fonts: https://www.newsguardtech.com/special-reports/moscow-based-global-news-network-infected-western-artificial-intelligence-russian-propaganda/ ; https://misinforeview.hks.harvard.edu/article/llms-grooming-or-data-voids-llm-powered-chatbot-references-to-kremlin-disinformation-reflect-information-gaps-not-manipulation/ . ● Quines afirmacions es poden contrastar? ● Quins factors podrien explicar les diferències?",
+      "Part 3": "Si les respostes són semblants, examineu també les coincidències i les omissions compartides. No demaneu a l’alumnat informació sobre els antecedents familiars. No atribuïu les diferències al país del desenvolupador ni a les dades d’entrenament sense proves. Les instruccions, l’ajust posterior, la cerca i les polítiques del servei també poden influir.",
       "Preguntes per conversar": "",
-      "Condicions d’ús de Duck.ai": "Duck.ai està destinat a persones de 18 anys o més. Les persones menors de 18 anys només el poden fer servir sota la supervisió dels pares o tutors legals, segons les condicions del servei. Aquesta excepció no equival a la supervisió docent. En el context escolar, prioritzeu una demostració del docent o una eina institucional autoritzada. No hi introduïu dades personals. Condicions i privacitat: https://duckduckgo.com/duckai/privacy-terms."
+      "Condicions d’ús de Duck.ai": "Demostració docent o respostes preparades prèviament. Consulteu https://duckduckgo.com/duckai/privacy-terms abans de l’ús; la supervisió parental o legal prevista per a menors no equival a supervisió docent. No introduïu dades personals. El servei ofereix opcions de desament local i sincronització xifrada; cal valorar-les en el context del centre. No s’ha fet prova funcional."
     },
     "category": "Material de suport",
     "accent": "transversal",
@@ -6486,9 +6486,9 @@ const CATALOG = [
     "original": "Cases of misleading information",
     "level": 3,
     "fields": {
-      "Part 1": "Fitxes relacionades: HY 24, PY 39 Trieu els casos: de les comprovacions de fets de Faktabaari, un engany deliberat, un error honest i una peça de contingut creat amb IA. Estafes (any 39): avisos actuals del Centre Nacional de Ciberseguretat de Finlàndia. Temps de preparació: uns 30 min.",
-      "Part 2": "CASOS I TÀCTIQUES El missatge Hi Mum: algú demana diners a un número desconegut, fent-se passar per un nen. Una veu clonada: la trucada sona com un familiar en problemes. Una reunió de vídeo falsa: a Hong Kong un empleat va transferir diners perquè els executius semblaven reals (2024). Tàctiques: urgència, emocions, autoritat, secret. Posada en comú: ●Com es diferencia un error deliberat d’un de honest? ●Quina és la pràctica de control de la vostra família, per exemple, una paraula de codi acordada?",
-      "Part 3": "Pla alternatiu: S’inclou un error honest perquè l’exercici no ensenyi desconfiar de tot. Nota: Utilitzeu casos generals, no experiències pròpies dels alumnes. Missatge clau Ser enganyat no és una estupidesa, i val la pena dir-ho a algú.",
+      "Part 1": "Fitxes relacionades: HY 24 i PY 39. Preparació (30 min): seleccioneu casos verificables o ficticis d’informació errònia, desinformació i continguts generats amb IA de procedència incerta. Recurs de Faktabaari: https://faktabaari.fi/edu/voiko-olla-totta-tehtavapaketti-faktantarkistuksesta-ja-lahdekritiikista/ (en finès; el proveïdor permet adaptar els materials a l’ús propi).",
+      "Part 2": "CASOS I TÀCTIQUES. Missatge fictici d’una persona que es fa passar per un fill o filla i demana diners des d’un número desconegut; trucada amb veu clonada que simula una emergència familiar; videotrucada manipulada que suplanta responsables d’una empresa. Identifiqueu la pressió per actuar, les apel·lacions emocionals, la falsa autoritat i les peticions de secret. Practiqueu la verificació per un canal conegut i independent, sense fer pagaments ni enviar dades. ● Quines proves permeten diferenciar un error d’un engany deliberat? ● Què faríeu abans d’actuar?",
+      "Part 3": "Incloeu un error no intencionat i un cas en què la intenció no es pugui determinar. Feu servir casos ficticis o documentats sense exigir testimonis personals. No cal clonar veus, accedir a serveis ni compartir una paraula secreta familiar amb la classe. Eviteu culpabilitzar les víctimes i afavoriu que demanin ajuda.",
       "Preguntes per conversar": ""
     },
     "category": "Material de suport",
@@ -6711,9 +6711,9 @@ const CATALOG = [
     "original": "The AI Act in brief",
     "level": 3,
     "fields": {
-      "Part 1": "Fitxes relacionades: HY 21 Comprovar l’horari: La Llei s’aplica per etapes i s’han proposat canvis en l’horari. Comproveu abans de la lliçó. Temps de preparació: uns 15 min.",
-      "Part 2": "NIVELLS DE RISC AMB EXEMPLES Prohibit: puntuació social, reconeixement d’emocions a l’escola i a la feina. Alt risc: avaluació i admissió en educació, contractació, control de trànsit. Transparència: es diu a la gent que està parlant amb un bot de conversa i s’etiqueten els hipertrucatges. Risc mínim: filtres de correu brossa, IA als jocs. Posada en comú: ●Per què l’avaluació a l’educació és un ús d’alt risc? ●Qui supervisa i quins drets tenen els ciutadans?",
-      "Part 3": "Pla alternatiu: Si el temps és curt, cobreixi només un alt risc i transparència. Nota: els exemples estan simplificats. La classificació exacta depèn de la finalitat d’ús. Missatge clau Com més gran és el risc per als drets de les persones, més estrictes són els requisits. Fonts UE Reglament europeu d’IA (UE) 2024/1689, articles 5, 6 i 50 i annex III.",
+      "Part 1": "Fitxa relacionada: HY 21. Preparació (15 min): consulteu la versió consolidada i el calendari d’aplicació de les disposicions pertinents. Fonts: https://eur-lex.europa.eu/eli/reg/2024/1689 ; https://digital-strategy.ec.europa.eu/en/faqs/navigating-ai-act.",
+      "Part 2": "EXEMPLES. Pràctiques prohibides (article 5): determinades formes de puntuació social i inferència d’emocions en centres educatius i llocs de treball, amb excepció dels usos mèdics o de seguretat previstos. Sistemes d’alt risc (article 6 i annex III): determinades aplicacions d’admissió, avaluació de resultats d’aprenentatge, selecció de personal o gestió d’infraestructures; cal examinar la finalitat i les excepcions. Transparència (article 50): informació a les persones que interactuen amb determinats sistemes i obligacions diferenciades de marcatge o divulgació de continguts generats o manipulats, amb les excepcions previstes. Aquestes obligacions poden coexistir amb altres requisits. ● Quina disposició és pertinent en cada cas? ● Quines garanties i vies de supervisió corresponen?",
+      "Part 3": "Alternativa: analitzeu un cas d’avaluació educativa i un bot de conversa amb extractes impresos. No totes les eines educatives són d’alt risc; el Reglament d’IA no substitueix el RGPD. Consulteu els articles 5, 6 i 50 i l’annex III: https://ai-act-service-desk.ec.europa.eu/en/ai-act/article-5 ; https://ai-act-service-desk.ec.europa.eu/en/ai-act/article-50 .",
       "Preguntes per conversar": ""
     },
     "category": "Material de suport",
@@ -7154,13 +7154,13 @@ const CATALOG = [
     "ref": "",
     "p": 257,
     "codes": [],
-    "title": "La imatge de qui? Targetes de situació",
+    "title": "De qui és la imatge? Targetes de situació",
     "original": "Whose picture? Situation cards",
     "level": 3,
     "fields": {
-      "Part 1": "Fitxes relacionades: TA 4 Obriu o descarregueu: no hi ha dispositius. Preparació: imprimir les fitxes de situació per als grups. Material necessari: fitxes de situació, el tauler per a les decisions dels grups. Demostració conjunta: sí, el docent repassa la targeta 1 amb la classe. Temps: 20-30 min, preparació uns 10 min.",
-      "Part 2": "TARGETES DE SITUACIÓ 1. Pòster: heu escrit una indicació i la màquina ha fet una imatge per al cartell de la festa de l’escola. 2. Personatge propi: heu dibuixat un personatge pel vostre compte i heu canviat els colors amb la IA. 3. El dibuix d’un amic: heu introduït el dibuix d’un amic a un generador d’imatges sense demanar-ho. 4. Al tribunal: als Estats Units, algú volia que una màquina fos nomenada com a autora d’una imatge. El tribunal va decidir l’any 2025: només un humà pot ser autor. Per a cada targeta el grup decideix: la imatge de qui? es pot utilitzar? com s’etiqueta? Posada en comú: ● Objectiu: l’alumne justifica de qui és la imatge i etiqueta la part de la IA. ● Coneixement de la IA: l’autoria prové del treball creatiu d’una persona i el treball d’altres persones només s’utilitza amb permís.",
-      "Part 3": "Pla alternatiu: Si el temps és curt, discutiu les targetes 1 i 3. Missatge clau La vostra pròpia contribució fa de vosaltres l’autor; el permís decideix l’ús.",
+      "Part 1": "Fitxa relacionada: TA 4. Preparació (10 min): imprimiu les targetes i un full per registrar les decisions. El docent analitza la primera situació amb el grup. Durada: 20–30 min. No calen dispositius.",
+      "Part 2": "TARGETES. 1. Cartell: heu formulat una indicació per generar una imatge per a la festa escolar. 2. Personatge propi: heu dibuixat un personatge i n’heu modificat els colors amb IA. 3. Dibuix d’una altra persona: l’heu introduït en un generador sense comprovar els drets ni demanar permís. 4. Cas judicial dels EUA: una sentència d’apel·lació de 2025 va mantenir el requisit d’autoria humana per a una obra atribuïda exclusivament a una màquina. Per a cada cas, identifiqueu aportacions creatives humanes, drets d’ús i manera de declarar la IA. A Espanya, consulteu els articles 5 i 10 de la Llei de propietat intel·lectual: https://www.boe.es/buscar/act.php?id=BOE-A-1996-8930 .",
+      "Part 3": "Alternativa: analitzeu les targetes 1 i 3. Formular una indicació no garanteix l’autoria del resultat. Distingiu l’originalitat de l’aportació humana, els drets de reproducció o transformació, les llicències i les excepcions aplicables. No introduïu obres de companys en serveis externs.",
       "Preguntes per conversar": ""
     },
     "category": "Material de suport",
@@ -7314,13 +7314,13 @@ const CATALOG = [
     "ref": "",
     "p": 262,
     "codes": [],
-    "title": "Abans de la lliçó i posada en comú",
+    "title": "Preparació i posada en comú",
     "original": "Before the lesson and debrief",
     "level": 3,
     "fields": {
-      "Part 1": "Fitxes relacionades: MU Y1 Obriu o descarregueu: un parell de cançons: dues cançons de 30–60 segons, una d’elles feta per IA (trieu-les o feu-les amb antelació). Prepareu: els detalls de les mostres i un full d’observació: ritme, timbre, forma. Material necessari: no necessari. Demostració conjunta: es mostra la justificació del model abans del treball en grup. Temps: docència 45 min, preparació uns 20 min.",
-      "Part 2": "DETALLS DE MOSTRA I JUSTIFICACIÓ DEL MODEL Registre: fabricant o servei i versió, indicació, data, permís d’ús, fragment per reproduir i què s’hi pot escoltar. Concurs de bandes: \"Depèn. Si les regles requereixen una composició pròpia, no està bé. Si es permet la IA i el participant explica què ha fet i què ha fet, d’acord\". Posada en comú: ●Objectiu musical: l’alumne descriu la peça amb els conceptes ritme, timbre i forma. ●Insight de la IA: si l’ús d’IA és acceptable depèn de les regles, el permís i si es divulga el seu ús.",
-      "Part 3": "Pla alternatiu: Si els grups s’aturen a \"depèn\", pregunteu: de què depèn? Escriviu les condicions a la pissarra. Nota: cap mostra que imiti la veu d’un cantant famós. Missatge clau El permís i l’obertura decideixen.",
+      "Part 1": "Fitxa relacionada: MU Y1. Preparació (20 min): seleccioneu dos fragments musicals de 30–60 segons, un d’autoria humana i un generat amb IA, amb procedència documentada i drets d’ús adequats. Prepareu un full d’observació del ritme, timbre i forma. Durada: 45 min. El docent presenta un exemple d’argumentació abans del treball en grup.",
+      "Part 2": "FITXA DE CADA MOSTRA. Anoteu procedència, autoria o servei i versió si escau, indicació quan es conegui, data, drets d’ús i fragment seleccionat. Cas del concurs de bandes: examineu si les bases permeten la IA i quina contribució s’ha de declarar. ● Descriviu els trets musicals observats. ● Justifiqueu la decisió segons les bases, els drets i la transparència.",
+      "Part 3": "Alternativa: feu servir mostres prèviament documentades sense accedir a generadors. Si la resposta és «depèn», concreteu de què depèn. No utilitzeu imitacions de veus identificables de cantants. Distingiu els drets de composició, enregistrament i interpretació, i les possibles excepcions. Normativa: https://www.boe.es/buscar/act.php?id=BOE-A-1996-8930 . Les llicències de les mostres concretes s’han de comprovar abans de la sessió.",
       "Preguntes per conversar": ""
     },
     "category": "Material de suport",
@@ -7336,12 +7336,12 @@ const CATALOG = [
     "ref": "",
     "p": 263,
     "codes": [],
-    "title": "Qui va fer aquesta cançó?",
+    "title": "Qui ha fet aquesta cançó?",
     "original": "Who made this song?",
     "level": 3,
     "fields": {
-      "Part 1": "Targeta: MU Y1 1. Escoltar dues cançons. Observeu el ritme, el timbre i la forma. 2. Endevineu quina IA va fer. Raona el que has escoltat. 3. Dues situacions: bé, no bé o depèn? Donar raons. 4. Acordar dues normes de classe.",
-      "Part 2": "EXEMPLE Concurs de bandes: depèn de les bases i de si el creador diu quina va ser la seva part. FINALMENT, REFLEXIONEM Quan hauríeu de dir que heu utilitzat la IA?",
+      "Part 1": "Fitxa relacionada: MU Y1. 1. Escolteu dues peces i descriviu-ne el ritme, el timbre i la forma. 2. Formuleu una hipòtesi sobre la procedència i contrasteu-la amb la informació del docent. 3. Debatiu els casos del concurs de bandes i la reutilització musical, justificant la decisió. 4. Acordeu dues pautes de transparència i respecte dels drets.",
+      "Part 2": "EXEMPLE. Concurs de bandes: la decisió depèn de les bases, les aportacions creatives i la declaració d’ús de la IA. REFLEXIÓ. Quan i com hauríeu de declarar que heu utilitzat IA?",
       "Preguntes per conversar": ""
     },
     "category": "Projecció a l’aula",

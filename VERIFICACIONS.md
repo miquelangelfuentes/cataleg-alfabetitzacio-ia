@@ -45,7 +45,7 @@ Cada torn: actualitzeu les files afectades i afegiu identificadors estables per 
 
 ## Progrés del catàleg
 
-388/767 revisades individualment. Infantil 37/37 (15 activitats, 4 materials, 18 descriptors); transició 47/47 (17, 5, 25); primària 197/197 (84, 46, 67); ESO 107/188 (100/100 activitats, 7/47 materials, 0/41 descriptors); batxillerat 0/131; FP 0/90; superior 0/77. Resten 379. Punt de represa: ESO-M08 (`t219`).
+396/767 revisades individualment. Infantil 37/37 (15 activitats, 4 materials, 18 descriptors); transició 47/47 (17, 5, 25); primària 197/197 (84, 46, 67); ESO 115/188 (100/100 activitats, 15/47 materials, 0/41 descriptors); batxillerat 0/131; FP 0/90; superior 0/77. Resten 371. Punt de represa: ESO-M16 (`t265`).
 
 
 ### V34 — Reparació d’errors, vinculació amb bots, suplantació i lectura lateral
@@ -55,3 +55,7 @@ ESO-A96–A100. Evidència: documentació Somekone (simulació sense IA), índex
 ### V35 — Coherència del corpus de probabilitat i materials de suport
 
 T192, t199, t204, t213, t215–t217. Recompte programàtic verificat: 12 ocurrències de jo (6/3/3) i 8 d’escola (4/2/2). Adaptació deliberada per preservar el sentit matemàtic. Fonts i limitacions a REVISIO.md; contrast jurídic, energètic, PDF i serveis pendents.
+
+### V36 — Classificadors, desinformació, regulació i autoria musical
+
+T219, t220, t229, t234, t241, t257, t262, t263. Correcció de percentatges, controls de prova i abast de l’auditoria NewsGuard; contrast amb investigació posterior. Fonts i limitacions a REVISIO.md. Pendents: PDF, edat Duck.ai revalidada, calendari consolidat, expedient judicial, fonts i llicències concretes, proves funcionals.
