@@ -179,3 +179,7 @@ T483–t485 i t487–t489. APDCAT, Departament d’Educació, Canal Salut i TERM
 ### V65 — FP: aplicacions sectorials, idoneïtat, indicacions i verificació
 
 T491–t496. Elements of AI: portal espanyol obert i autoria/gratuïtat confirmades; condicions i privacitat localitzades, cerca textual d’edat sense coincidències. No s’ha verificat edat mínima, registre, comunitat ni lectura íntegra dels avisos. TERMCAT: indicació i formulació contrastades en resultats indexats. Duck.ai alineat amb V61 sense nova consulta directa. Distingides aplicacions documentades, responsabilitats, adequació, qualitat aparent i fiabilitat, fonts i evidències. Pendents PDF banc de tasques, validació curricular i jurídica i proves funcionals. Fonts a REVISIO.md.
+
+### V66 — FP: protecció de dades, transparència, biaixos, equips i prevenció
+
+T497–t502. RGPD, Reglament d’IA article 50.1 i Llei 31/1995 contrastats en resultats indexats; diferenciades obligacions de l’organització i de les persones, transparència contractual/pedagògica/legal. Code.org ara CodeAI: portal d’IA obert, activitats AI for Oceans i How AI Works confirmades; condicions i privacitat contrastades en extractes, edat inferior a 13 amb garanties, no registre ni prova interactiva. TERMCAT confirma biaix algorísmic. Pendents revisió transversal de marca CodeAI, lectura íntegra avisos, proves funcionals, PDF banc de tasques, validació jurídica i curricular. Fonts a REVISIO.md.
