@@ -14,6 +14,8 @@ function node(tag, value) {
 function enllac(text, href) {
   const element = node("a", text);
   element.href = href;
+  element.target = "_blank";
+  element.rel = "noopener noreferrer";
   return element;
 }
 

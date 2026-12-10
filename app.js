@@ -15,6 +15,28 @@ const controls = ["query", "level", "category", "mode", "domain", "ailit"].map(g
 const collator = new Intl.Collator("ca");
 const ailitDomains = {E:"Interactuar amb la IA", C:"Crear amb la IA", M:"Gestionar la IA", S:"Donar forma a la IA"};
 const ailitCodes = Object.entries({E:7,C:4,M:4,S:4}).flatMap(([prefix,count]) => Array.from({length:count}, (_,i) => prefix+(i+1)));
+// Enunciats adaptats al català a partir del marc AILit de l’OCDE i la Comissió Europea.
+const ailitCompetences = {
+  "E1": "Reconèixer el paper i la influència de la IA en diferents contextos.",
+  "E2": "Explicar com funciona la IA en les tasques, amb un llenguatge que corregeixi idees errònies habituals.",
+  "E3": "Valorar si cal acceptar, revisar o rebutjar els resultats de la IA.",
+  "E4": "Examinar com les recomanacions predictives amplien o limiten les perspectives.",
+  "E5": "Comparar el consum energètic i de recursos naturals dels sistemes d’IA.",
+  "E6": "Explicar com la IA pot amplificar els biaixos socials.",
+  "E7": "Analitzar si l’ús de la IA respecta els principis ètics i els valors humans.",
+  "C1": "Explorar perspectives i enfocaments nous amb IA a partir d’idees pròpies.",
+  "C2": "Visualitzar, prototipar i combinar idees amb diferents tipus de sistemes d’IA.",
+  "C3": "Orientar la IA generativa per obtenir retroacció, perfeccionar resultats i facilitar la reflexió.",
+  "C4": "Analitzar com la IA pot protegir o vulnerar l’autenticitat dels continguts i la propietat intel·lectual.",
+  "M1": "Decidir si convé utilitzar IA segons la naturalesa de la tasca.",
+  "M2": "Triar l’enfocament d’IA adequat comparant el funcionament i la idoneïtat dels sistemes.",
+  "M3": "Descompondre problemes per determinar quan i com automatitzar o complementar tasques amb IA.",
+  "M4": "Supervisar i avaluar l’ús de la IA durant la resolució de problemes.",
+  "S1": "Investigar el funcionament previst, els destinataris i els límits d’un sistema d’IA.",
+  "S2": "Avaluar sistemes d’IA amb criteris, resultats esperats, casos de prova i retroacció dels usuaris.",
+  "S3": "Dissenyar sistemes d’IA considerant com l’origen i la selecció de dades i el flux d’informació afecten el comportament i els resultats.",
+  "S4": "Millorar els sistemes d’IA per afavorir el benestar humà i el benefici social."
+};
 function codesFor(entry) {
   const values = [entry.ailit, ...entry.codes.map(id => byId.get(id)?.ailit)];
   if (entry.type === "material") for (const id of entry.related || []) {
@@ -27,7 +49,7 @@ const indexed = CATALEG_CAT.map(entry => ({
   ailitCodes: codesFor(entry),
   ...entry,
   searchText: normalitza([entry.title, entry.original, entry.ref, entry.code, etapes[entry.level][1], entry.category, entry.ailit, entry.domain,
-    entry.format, ...codesFor(entry), ...entry.codes, ...Object.values(entry.fields)].join(" ")),
+    entry.format, ...codesFor(entry), ...codesFor(entry).map(code => ailitCompetences[code]), ...entry.codes, ...Object.values(entry.fields)].join(" ")),
 }));
 let view = "tasca";
 let pageNumber = 1;
@@ -42,6 +64,8 @@ function element(tag, value = "", className = "") {
 function link(label, href) {
   const node = element("a", label);
   node.href = href;
+  node.target = "_blank";
+  node.rel = "noopener noreferrer";
   return node;
 }
 
@@ -68,7 +92,7 @@ function setOptions(values = {}) {
   options("category", "Tots els àmbits", items("category"), values.category);
   options("mode", "Qualsevol", items("mode").map(([v,n]) => [v, n === "Exercici digital" ? "Activitat digital" : n]), values.mode);
   options("domain", "Tots els àmbits AILit", Object.entries(ailitDomains), values.domain);
-  options("ailit", "Totes les competències", ailitCodes.map(code => [code, code + " - " + ailitDomains[code[0]]]), values.ailit);
+  options("ailit", "Totes les competències", ailitCodes.map(code => [code, code + " - " + ailitCompetences[code]]), values.ailit);
   get("field-mode").hidden = view === "material";
   get("mode-label").textContent = view === "competencia" ? "Tipus de descriptor" : "Ús d’IA";
   get("category-label").textContent = {material: "Tipus de material", tasca: "Àrea, matèria o àmbit", competencia: "Àmbit d’alfabetització en IA"}[view];
@@ -164,6 +188,18 @@ function relatedList(ids) {
   return list;
 }
 
+function ailitList(codes) {
+  const content = element("div");
+  const list = element("ul");
+  for (const code of codes) {
+    const item = element("li");
+    item.append(element("strong", code + ": "), document.createTextNode(ailitCompetences[code]));
+    list.append(item);
+  }
+  content.append(list, link("Consulteu el marc AILit original (en anglès)", "https://ailiteracyframework.org/frameworks/"));
+  return content;
+}
+
 function makeEntry(entry) {
   const detail = element("details", "", "entry");
   detail.id = `entry-${entry.id}`;
@@ -197,7 +233,7 @@ function makeEntry(entry) {
       if (entry.related?.length) addField(list, entry.type === "material" ? "Activitats relacionades" : "Materials vinculats", relatedList(entry.related));
     }
     const codes = codesFor(entry);
-    if (codes.length) addField(list, "Competències AILit vinculades", link(codes.join(", ") + " - consulteu el marc", "https://ailiteracyframework.org/frameworks/"));
+    if (codes.length) addField(list, "Competències AILit vinculades", ailitList(codes));
     addField(list, "Aplicació al currículum català", enfocamentCatala(entry));
     addField(list, "Correspondències", link("Consulteu l’encaix de l’etapa", `correspondencies.html#etapa-${entry.level}`));
     const provenance = element("details", "", "context-entry");
