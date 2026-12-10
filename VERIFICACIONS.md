@@ -45,7 +45,7 @@ Cada torn: actualitzeu les files afectades i afegiu identificadors estables per 
 
 ## Progrés del catàleg
 
-474/767 revisades individualment. Infantil 37/37; transició 47/47; primària 197/197; ESO 188/188; batxillerat 5/131 (5/58 activitats, 0/33 materials, 0/40 descriptors); FP 0/90; superior 0/77. Resten 293. Punt de represa: BAT-A06 (`t360`).
+480/767 revisades individualment. Infantil 37/37; transició 47/47; primària 197/197; ESO 188/188; batxillerat 11/131 (11/58 activitats, 0/33 materials, 0/40 descriptors); FP 0/90; superior 0/77. Resten 287. Punt de represa: BAT-A12 (`t369`).
 
 
 ### V34 — Reparació d’errors, vinculació amb bots, suplantació i lectura lateral
@@ -87,3 +87,7 @@ T318, t320, t328, t329, t331, t332 i t335. Contrast intern amb activitats; porta
 ### V43 — Batxillerat: autoria, indicacions multilingües i revisió de textos
 
 T352, t354, t355, t357 i t358. Article 50 i orientacions de la Comissió localitzats, BOE, Generation AI, TERMCAT i XTEC consultats. Pendents: PDF, lectura íntegra de les orientacions europees, materials vinculats, avisos, edats, llicències i proves funcionals. Fonts a REVISIO.md.
+
+### V44 — Batxillerat: raonament matemàtic, calibratge i calendari del Reglament d’IA
+
+T360–t364 i t368. Càlculs didàctics comprovats; fonts oficials indexades sobre articles 6 i 113, annex III i calendari actualitzat. Pendents: PDF, codi curricular MAIG 1, taules de calibratge, correspondència MIT/CoCo, avisos, edats, llicències i proves funcionals. Fonts a REVISIO.md.
