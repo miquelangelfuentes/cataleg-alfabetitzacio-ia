@@ -107,3 +107,7 @@ T387, t390, t393 i t397. Actualitzada la referència GEMA contra Suno amb nota j
 ### V48 — Transparència musical i tecnologia
 
 T401, t405, t409–t412 i t414. Reconciliació amb lot concurrent A23–A26; contrast intern i revisió conceptual. No reconsulta externa en aquest torn. Pendents PDF, TERMCAT, Teosto, avisos i llicències dels serveis, materials i proves funcionals. Fonts prèvies a REVISIO.md.
+
+### V49 — Assistents d’estudi, benestar, orientació i gestió d’incidències
+
+T416, t419, t420, t422 i t425. Contrast indexat amb Google (Gems), Canal Salut, APDCAT i TERMCAT. Distingits criteris de prova i garantia de fiabilitat, suport d’IA i ajuda professional, estratègies i estils d’aprenentatge, citació i evidència, comunicació d’incidències i notificació legal pel responsable. Pendents PDF, condicions de Copilot i Perplexity, configuració institucional, portals concrets, materials vinculats, llicències i proves funcionals. Fonts a REVISIO.md.
