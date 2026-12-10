@@ -139,3 +139,7 @@ T392, t394–t396 i t398–t400. Resolució parcial V54: la base oficial bavares
 ### V56 — Transparència musical, classificació, segmentació i retroacció
 
 T402–t404, t406–t407, t413 i t415. Contrast article 50 i 111, Teosto, documentació Generation AI (oberta), TERMCAT, Ouyang i Shumailov (indexats). Actualitzades t401, t405, t362 i t412 sense doble recompte. Modalitat Speech confirmada, prova de riffs no feta; avís JavaScript no llegit íntegrament. Targetes t415 ampliades explícitament com a exemples ficticis. Pendents PDF, condicions individuals, edat, llicències, proves funcionals i lectura íntegra científica i jurídica. Fonts a REVISIO.md.
+
+### V57 — Assistents, orientació acadèmica, incidències i traducció
+
+T417, t423–t424, t426–t427, t435 i t437. Contrast indexat TERMCAT, OWASP, Study in Finland, Canal Universitats, APDCAT, Finland.fi, Cambridge English i ISOF. Resoltes incidències V50 de t435 i t437. Diferenciats criteris de prova i seguretat, vies d’accés, comunicació interna i notificació legal, pronoms sense distinció de gènere i autoria de sol·licituds. Pendents PDF, condicions dels serveis concrets, permisos i proves funcionals. Fonts a REVISIO.md.
