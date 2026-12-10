@@ -40,3 +40,7 @@ OIA-13–15: el marc és de centre, dins l’EDC aprovada pel consell escolar, a
 ### Mapa de cobertura temàtica V125–V128
 
 OIA-01–03: V125 (edat, autorització i dades). OIA-04–06: V128. OIA-07–08: V127. OIA-09: V128. OIA-10: V127. OIA-11: V128. OIA-12–19: V127, inclosa la gestió d’autoritzacions de V125. OIA-20: V127–V128. OIA-21: V127. OIA-22–23: V125–V127. OIA-24: suport auxiliar a les tasques docents, anonimització de dades identificatives, contrast amb fonts oficials i preservació del criteri professional; relacionat amb OIA-17 i V127, sense validar una eina concreta. OIA-25–30: V128. OIA-31: V127. OIA-32/34: V128. OIA-33/35–38: V126. OIA-39–45: V127. Cobertura temàtica no equival a validació de totes les fitxes, annexos, enllaços o serveis. Fonts: PDF departamental de setembre 2026 i les referències normatives de V128.
+
+## V129 — Aplicació als usos opcionals
+
+Vegeu [USOS_OPCIONALS.md](USOS_OPCIONALS.md): cribratge, modalitats, alternatives, dependències i condicions de represa. No s’ha certificat cap autorització institucional.
