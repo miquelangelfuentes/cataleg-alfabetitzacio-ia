@@ -183,3 +183,7 @@ T491–t496. Elements of AI: portal espanyol obert i autoria/gratuïtat confirma
 ### V66 — FP: protecció de dades, transparència, biaixos, equips i prevenció
 
 T497–t502. RGPD, Reglament d’IA article 50.1 i Llei 31/1995 contrastats en resultats indexats; diferenciades obligacions de l’organització i de les persones, transparència contractual/pedagògica/legal. Code.org ara CodeAI: portal d’IA obert, activitats AI for Oceans i How AI Works confirmades; condicions i privacitat contrastades en extractes, edat inferior a 13 amb garanties, no registre ni prova interactiva. TERMCAT confirma biaix algorísmic. Pendents revisió transversal de marca CodeAI, lectura íntegra avisos, proves funcionals, PDF banc de tasques, validació jurídica i curricular. Fonts a REVISIO.md.
+
+### V67 — FP: competència pròpia, qualitat, incidències i agents
+
+T503–t508. Duck.ai: edat i supervisió familiar contrastades en extracte indexat; no s’ha comprovat l’accés interactiu ni la lectura íntegra de les condicions. Reglament d’IA, versió consolidada i supervisió humana contrastades en resultats indexats; diferenciades les mesures generals i les obligacions específiques de sistemes d’alt risc. TERMCAT: ampliació del diccionari amb terminologia d’agents. Pendents contrast visual PDF, validació jurídica i curricular, comprovació de la nomenclatura transversal finlandesa i harmonització del material t509. Fonts a REVISIO.md.
