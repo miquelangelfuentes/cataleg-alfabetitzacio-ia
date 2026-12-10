@@ -159,3 +159,7 @@ Contrast visual de p. 42–45 del PDF oficial de Faktabaari 3.0 (CC BY 4.0). Coi
 ### V61 — FP: comunicació, verificació de fonts i càlcul professional
 
 T459–t461 i t463–t465. Duck.ai: política oberta i llegida, actualització 16/11/2026, restriccions d’edat i d’usos regulats confirmades. OPH, Tria educativa i TERMCAT contrastats en resultats indexats. Diferenciació de les unitats YTO finlandeses i de possibles adaptacions a Catalunya, sense equivalència oficial; casos de càlcul de risc simulats, visualització dependent de les funcions de l’eina, verificació de fonts i resultats. Pendents PDF del banc de tasques inaccessible via web, comprovació individual dels currículums de cicle, permisos institucionals, condicions de proveïdors subjacents i proves funcionals. Fonts a REVISIO.md.
+
+### V62 — FP: sostenibilitat, evidència científica, drets laborals i transformació professional
+
+T467–t469 i t471–t473. AIE i OIT: resultats indexats, distingits beneficis ambientals i recursos consumits, exposició potencial i efectes laborals observats. BOE i RGPD: contrast indexat dels drets d’informació col·lectiva i decisions automatitzades; accés directe a AI Act bloquejat per JavaScript, calendari consolidat pendent. Duck.ai: política oberta, restriccions d’edat i ús confirmades. Idescat i Observatori proposats, accés directe no provat. Pendents PDF del banc de tasques, lectura íntegra informes, verificació curricular individual, proves funcionals i validació jurídica. Fonts a REVISIO.md.
