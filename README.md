@@ -34,7 +34,7 @@ S’han emprat eines d’IA per extreure i traduir el text, ajustar-ne el regist
 - [TERMCAT](https://www.termcat.cat/ca/diccionaris-en-linia/347): terminologia catalana (indicació, model de llenguatge gran, segment textual, bot de conversa, afinament, entrenament).
 - [Generation AI](https://www.gen-ai.fi/en): denominacions i accés als simuladors educatius.
 - [AILit](https://ailiteracyframework.org/frameworks/): àmbits i competències. Els filtres d’activitats i materials deriven dels descriptors vinculats, no d’una nova assignació oficial.
-- [Orientacions del Departament](https://web.gencat.cat/ca/inici/actualitat/aquest-curs-al-dia/digitalitzacio-responsable/us-intel-ligencia-artificial) i [condicions de Duck.ai](https://duckduckgo.com/duckai/privacy-terms).
+- [Orientacions per a l’ús de la intel·ligència artificial als centres educatius (setembre de 2026)](https://repositori.educacio.gencat.cat/handle/20.500.12694/8043) i [condicions de Duck.ai](https://duckduckgo.com/duckai/privacy-terms).
 - [Reglament europeu d’IA](https://eur-lex.europa.eu/eli/reg/2024/1689), [APDCAT](https://www.apdcat.cat/) i [XTEC](https://projectes.xtec.cat/ia/).
 
 ## Registre de revisió i condicions d’ús

@@ -492,3 +492,7 @@ Extracció dels fitxers HTML i JavaScript de la interfície a partir del HEAD V1
 | https://xtec.gencat.cat/ca/curriculum/primaria/curriculum-175-2022/ | adaptacio.js:5, adaptacio.js:6 |
 | https://xtec.gencat.cat/ca/curriculum/professionals/ | adaptacio.js:9 |
 | https://xtec.gencat.cat/web/.content/curriculum/CD_orientacions.pdf | correspondencies.html:72 |
+
+## Actualització V125: orientacions oficials
+
+Nova referència a https://repositori.educacio.gencat.cat/handle/20.500.12694/8043 en 75 camps Edat i protecció de dades (IDs: t194, t196, t197, t200, t209, t210, t218, t225, t227, t230, t231, t232, t235, t239, t250, t251, t259, t279, t287, t288, t304, t308, t317, t322, t324, t330, t334, t336, t338, t339, t340, t354, t357, t358, t360, t361, t363, t368, t369, t371, t376, t378, t387, t410, t411, t416, t420, t422, t430, t432, t434, t436, t439, t442, t444, t445, t448, t452, t454, t459, t460, t463, t464, t468, t469, t472, t475, t479, t483, t487, t494, t495, t496, t510, t516) i a index.html/README.md. Els recomptes V123/V124 són instantànies històriques; cal regenerar el conjunt complet després del canvi de fonts abans de provar els URL.
