@@ -143,3 +143,7 @@ T402–t404, t406–t407, t413 i t415. Contrast article 50 i 111, Teosto, docume
 ### V57 — Assistents, orientació acadèmica, incidències i traducció
 
 T417, t423–t424, t426–t427, t435 i t437. Contrast indexat TERMCAT, OWASP, Study in Finland, Canal Universitats, APDCAT, Finland.fi, Cambridge English i ISOF. Resoltes incidències V50 de t435 i t437. Diferenciats criteris de prova i seguretat, vies d’accés, comunicació interna i notificació legal, pronoms sense distinció de gènere i autoria de sol·licituds. Pendents PDF, condicions dels serveis concrets, permisos i proves funcionals. Fonts a REVISIO.md.
+
+### V58 — Descriptors de batxillerat LU.1
+
+LU.1.1–LU.1.12. Contrast amb el camp original anglès i TERMCAT (resultats indexats). Preservats codis i metadades; existència de relacions amb activitats comprovada per als dotze descriptors. PDF original inaccessible en l’intent d’obertura; contrast visual i validació de les correspondències AILit pendents. No s’ha fet validació didàctica exhaustiva de cada relació ni consulta individual de totes les fitxes terminològiques. Fonts a REVISIO.md.
