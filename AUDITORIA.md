@@ -392,3 +392,20 @@ Revisades 32/32 fitxes de l’inventari inicial ESO. Finalitzada la passada edit
 | t340 | Permisos individuals, cap cessió de credencials, alternativa equivalent | Pauta revisada; servei pendent |
 
 Punt de represa actual: AT01 batxillerat, t354. Resten 29 activitats BAT, 16 FP i 12 superior. Les incidències V04–V07 i altres verificacions específiques continuen obertes segons el registre.
+
+## AT01 — Seguiment, lot BAT 1 (V83)
+
+Revisades 8/29 fitxes de l’inventari inicial BAT; resten 21. AT01 global: 40/89; resten 49. Total actual etiquetat d’ús directe: 88. Cap reclassificació en aquest lot. Pauta diferenciada per edat, inclòs alumnat major d’edat.
+
+| ID | Resultat de la revisió | Estat |
+| --- | --- | --- |
+| t354 | Corpus amb permisos, privacitat del portal i processament local diferenciats | Documentació general llegida; avís individual i prova pendents |
+| t357 | Assaig no identificable, autoria i retroacció equivalent | Pauta revisada; servei pendent |
+| t358 | Gèneres simulats sense publicació ni comptes socials | Pauta revisada; servei pendent |
+| t360 | Dades agregades i codi revisat en entorn aïllat | Pauta revisada; servei i prova pendents |
+| t361 | Resolució no identificable i avaluació humana | Pauta revisada; codi curricular MAIG 1 pendent |
+| t363 | Costos ficticis, sense dades financeres familiars | Pauta revisada; servei pendent |
+| t368 | Simulació jurídica, sense expedients ni desplegament | Calendari article 113 contrastat; validació jurídica pendent |
+| t369 | Documents públics, sense perfilatge ideològic | Portal europeu accessible; documents internacionals particulars pendents |
+
+Punt de represa actual: t371. No es considera completada la validació funcional o contractual de les eines.
