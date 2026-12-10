@@ -46,3 +46,8 @@ Cada torn: actualitzeu les files afectades i afegiu identificadors estables per 
 ## Progrés del catàleg
 
 376/767 revisades individualment. Infantil 37/37 (15 activitats, 4 materials, 18 descriptors); transició 47/47 (17, 5, 25); primària 197/197 (84, 46, 67); ESO 95/188 (95 activitats de 100; materials i descriptors encara pendents); batxillerat 0/131; FP 0/90; superior 0/77. Resten 391. Punt de represa: ESO-A96 (`t345`).
+
+
+### V34 — Reparació d’errors, vinculació amb bots, suplantació i lectura lateral
+
+ESO-A96–A100. Evidència: documentació Somekone (simulació sense IA), índex Faktabaari i resultat indexat del Banco de España, 10/12/2026; URLs a REVISIO.md. Pendents: PDF original, referència MIT, recursos específics de lectura lateral, avisos individuals, edats, llicències i proves funcionals. Revisar coherència amb materials vinculats i protocols del centre.
