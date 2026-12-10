@@ -123,3 +123,7 @@ T439, t440, t442, t444, t445 i t447. Fonts indexades Canal Salut, AEPD, RGPD, Me
 ### V52 — Argumentació, cognició, vinculació, detectors i agents
 
 T448 i t450–t456. Contrast indexat TERMCAT, Generation AI, Duck.ai, UNESCO MGIEP i OWASP. Distingits validesa i justificació, capacitat observable i experiència subjectiva, autonomia i delegació cognitiva, falsos positius i negatius (mostres mixtes separades), aprovacions específiques i permisos mínims. No es pressuposen errors en totes les proves ni intencions comercials no documentades. Pendents PDF, estudis empírics de vinculació, codis curriculars, serveis concrets, llicències i proves funcionals. Fonts a REVISIO.md.
+
+### V53 — Materials de batxillerat: normativa, calibratge i recuperació de dades
+
+T353, t356, t365, t366, t374 i t382: contrast visual PDF oficial p. 353, 356, 365–366, 374 i 382. Resolta incidència V40 de t318 amb p. 318; corregida també durada de dijous. T365–t366: 40 files restaurades; error del solucionari original 9/14 corregit a 8/14. T374: absència de taula a l’original; ampliació fictícia de 20 casos i cinc de prova, identificada com a adaptació. T353: excepcions article 5 i 50, responsabilitat editorial i calendari consolidat. T356: resolta simplificació causal detectada a V50. Actualitzacions puntuals en entrades ja comptades t318, t355, t364, t373 i t442. Pendents llicències de mostres, lectura jurídica completa, identitat binària del PDF i proves funcionals. Fonts a REVISIO.md.
