@@ -94,18 +94,25 @@ const resources = {
   "spoof.gen-ai.fi": "https://spoof.gen-ai.fi/",
   "somekone.gen-ai.fi": "https://somekone.gen-ai.fi/"
 };
-const resourceNames = {"www.gen-ai.fi":"Portal de Generation AI","lm.gen-ai.fi":"Little Language Machine","tm.gen-ai.fi":"GenAI Teachable Machine","spoof.gen-ai.fi":"Breakable Machine","somekone.gen-ai.fi":"Somekone","classroom.gen-ai.fi":"Profiling Game","duckduckgo.com":"Condicions i privadesa de Duck.ai","eur-lex.europa.eu":"Legislació de la Unió Europea (EUR-Lex)","www.apdcat.cat":"APDCAT","www.icgc.cat":"ICGC","triaeducativa.gencat.cat":"Tria educativa","www.boe.es":"Butlletí Oficial de l’Estat (BOE)"};
-const resourcePattern = /https?:\/\/[^\s<>"»]+|(?<![\p{L}\p{N}.-])(?:tm\.gen-ai\.fi|lm\.gen-ai\.fi|spoof\.gen-ai\.fi|somekone\.gen-ai\.fi|gen-ai\.fi|duck\.ai|Little Language Machine|GenAI Teachable Machine|Breakable Machine|Somekone|Profiling Game|Generation AI)(?![\p{L}\p{N}.-])|(?<![\p{L}\p{N}.])(?:[\w-]+\.)+(?:fi|org|com|net|edu|ai|cat|es|build|eu)(?:\/[^\s<>"»]*)?(?![\p{L}\p{N}])/gu;
+const resourcePattern = /https?:\/\/[^\s<>"«»“”]+|(?<![\p{L}\p{N}.@:-])(?:[\w-]+\.)+(?:fi|org|com|net|edu|ai|cat|es|build|eu)(?:\/[^\s<>"«»“”]*)?(?![\p{L}\p{N}-]|\.[\p{L}\p{N}])|(?<![\p{L}\p{N}.@-])(?:Little Language Machine|GenAI Teachable Machine|Breakable Machine|Somekone|Profiling Game|Generation AI)(?![\p{L}\p{N}.-])/gu;
+function trimResourceToken(value) {
+  let token = value.replace(/[.,;:!?]+$/, "");
+  // Retireu només els delimitadors de tancament que no formen part de l'URL.
+  for (const [open, close] of [["(", ")"], ["[", "]"]]) {
+    while (token.endsWith(close) && token.split(close).length > token.split(open).length) token = token.slice(0, -1);
+  }
+  return token.replace(/[.,;:!?]+$/, "");
+}
 function appendText(node, value) {
   let pos = 0;
   for (const match of value.matchAll(resourcePattern)) {
-    const token = match[0].replace(/[.,;:!?)]*$/, "");
+    const token = trimResourceToken(match[0]);
     if (!token) continue;
     const url = resources[token] || (/^https?:\/\//.test(token) ? token : "https://" + token);
     let parsed;
     try { parsed = new URL(url); } catch { continue; }
-    if (!["https:", "http:"].includes(parsed.protocol)) continue;
-    const label = resources[token] && !token.includes(".") ? token : (resourceNames[parsed.hostname] || token);
+    if (!["https:", "http:"].includes(parsed.protocol) || !parsed.hostname || parsed.username || parsed.password) continue;
+    const label = token;
     node.append(document.createTextNode(value.slice(pos, match.index)), link(label, url));
     pos = match.index + token.length;
   }
