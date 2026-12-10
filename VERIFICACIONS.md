@@ -212,3 +212,7 @@ T519–t525. Elements of AI: autoria, gratuïtat, versió castellana i documents
 ### V72 — Estudis superiors: recerca, judici, dades, biaixos i propietat intel·lectual
 
 T526–t532. ERA: actualització del 16/10/2026 confirmada en notícia oficial i portal indexats; document complet pendent. Obermeyer et al. (2019): DOI i variable indirecta despesa sanitària contrastats en extractes indexats; no lectura íntegra. TERMCAT: al·lucinació en extracte. LPI art. 5: contrast parcial en extractes; pendent verificació jurídica exhaustiva. Referències internes LL L2 (t377), TA 4 (t256) i ÄI 18 (t202) localitzades al catàleg. Pendents TENK, contrast visual PDF, lectura íntegra de fonts, validació curricular/jurídica, proves funcionals i verificació de renderització. Fonts a REVISIO.md.
+
+### V73 — Estudis superiors: sostenibilitat, dades, recerca i responsabilitat
+
+T533–t539. IEA: informes Energy and AI (2025), Key Questions on Energy and AI (2026) i Powering Artificial Intelligence (2026), pàgines indexades contrastades el 10/12/2026; OCDE: estudi de mesura de la petjada ambiental, pàgina indexada. No lectura íntegra ni auditoria de xifres; evitem extrapolacions per indicació. LL L1 (t376) localitzada al catàleg. TERMCAT: model d’aprenentatge automàtic i biaix algorísmic confirmats en llistat indexat. APDCAT: col·laboració amb CTTC en recerca localitzada; no equival a guia normativa específica. Pendents contrast visual PDF, lectura íntegra de fonts, validació curricular/jurídica, proves funcionals i renderització. Fonts a REVISIO.md.
