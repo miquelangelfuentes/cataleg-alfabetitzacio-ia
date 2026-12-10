@@ -167,3 +167,7 @@ T467–t469 i t471–t473. AIE i OIT: resultats indexats, distingits beneficis a
 ### FP A13–A16 — Mesurament, seguretat, sostenibilitat i creativitat
 
 T475–t477 i t479. Duck.ai i portada IEA obertes; TERMCAT inaccessible. Pendents PDF, contrast materials, validació jurídica i proves funcionals. Fonts a REVISIO.md.
+
+### V63 — FP: mesuraments, seguretat, sostenibilitat i creació visual
+
+Completa el registre precedent A13–A16 amb A17–A18. Verificades al catàleg les referències YO 11 (t81), LL 10 (t254) i TA 4 (t256), resolució parcial de la incidència de contrast de materials. AIE, BOE i EUR-Lex: contrast indexat el 10/12/2026; distingides autoria, permisos contractuals i transparència de l’article 50, inclòs el matís artístic. Pendents PDF banc de tasques, calendari consolidat i lectura jurídica exhaustiva, verificació curricular, TERMCAT, llicències particulars i proves funcionals. Integració sobre HEAD actual sense sobreescriure el lot concurrent. Fonts a REVISIO.md.
