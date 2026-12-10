@@ -1,4 +1,6 @@
-# Inventari operatiu d’enllaços — fase 5, V149
+# Inventari operatiu d’enllaços — fase 5, V150
+
+Base V150: `55f42c0d99d3896dcf193080ef72651af4e498b8`. Data de consulta: 10/12/2026. Lot d’estudis, dades i fonts sectorials. Consultes GET i lector web per a les adreces del lot, amb cerca de còpies editorials, repositoris i metadades quan ha calgut. El resultat per ruta distingeix HTTP observat, recuperació de contingut i evidència per una via alternativa. La consulta de registres judicials es limita als documents enllaçats. La distinció entre consulta d’una font i verificació de totes les afirmacions continua aplicant-se. Les files amb l’estat històric «No executada V148» continuen pendents després de V150.
 
 Base V149: `a97a87abd44a9bd1918140cdfbc6e37fc8151e84`. Data de consulta: 10/12/2026. Lot de serveis d’IA, eines i materials educatius. Per cada ruta del lot s’ha fet un GET amb redireccions (màxim de 13 segons i 5 MB per petició) i una consulta web. Quan el lector web no recuperava un fitxer fixat a un commit de GitHub, s’ha provat l’API del repositori. L’HTTP indicat és l’observat des d’aquest entorn. Una limitació HTTP, un temps d’espera o un error de l’eina no acrediten que un recurs hagi desaparegut. «Portada o HTML» indica que s’ha identificat la pàgina o l’aplicació, amb el recorregut interactiu o l’avís carregat amb JavaScript encara per comprovar. Els fragments URL es resolen al navegador. No s’han provat recorreguts interactius, comptes, contractes o fluxos de dades. Els resultats V148 es conserven: provenen de consulta web i no inclouen codis HTTP.
 
@@ -14,20 +16,26 @@ Base: `df8269136587f40e3c4478f3aa2f810f01040e6b`. Data de consulta: 10/12/2026. 
 - Inventari actiu V149: 414 destinacions. 181 amb resultat acumulat (43,7 %), 233 pendents. Resultats vigents de V149: text web recuperat en 92 rutes, portada o HTML en 16, PDF recuperat en 3 i fitxer confirmat per API en 15.
 - GET de les 129 rutes de base: 51 respostes finals 200 (dues transferències incompletes), 2 redireccions 302 amb temps d’espera a la destinació, 6 respostes 403, 4 respostes 429, 7 respostes 503 i 59 intents sense resposta HTTP del recurs. En diversos casos el lector web o GitHub han permès recuperar text o confirmar el fitxer.
 
+- V150: 101 adreces de la base consultades. 4 altes i 7 baixes editorials documentades.
+- Inventari actiu V150: 411 adreces, 279 amb resultat acumulat (67,9 %) i 132 pendents. V150 aporta 98 resultats a l’inventari vigent.
+- GET de la base V150: 27 respostes HTTP 200, 4 respostes 403, 5 respostes 503, 2 respostes 303 amb temps d’espera a la destinació i 63 consultes sense resposta HTTP del recurs. Es detalla la recuperació alternativa a cada fila.
+
 ## Inventari actiu
 
 | URL | Fitxes | Fitxers | Estat de consulta | Evidència / decisió |
 | --- | --- | --- | --- | --- |
+| https://arxiv.org/pdf/2203.02155 | t415 |  | PDF recuperat (V150) | GET: 200. Training language models to follow instructions with human feedback · Ouyang et al. (68 p.) |
+| https://arxiv.org/pdf/2304.03271 | t213, t376, t533 |  | PDF recuperat (V150) | GET: 200. Making AI Less Thirsty · Li et al. (10 p.) |
 | https://Code.org | t289, t499 |  | Text web recuperat (V149) | GET: sense resposta HTTP del recurs (temps d’espera esgotat). Consulta web: Free K–12 Curriculum for Digital Fluency &#124; CodeAI. Destinació final: https://code.org/en-US (consulta web) |
-| https://aclanthology.org/2023.emnlp-main.330/ | t555 |  | No executada V148 | Assignar als lots V149–151 |
+| https://aclanthology.org/2023.emnlp-main.330/ | t555 |  | Text web recuperat (V150) | GET: sense resposta HTTP del recurs (temps d’espera esgotat). Just Ask for Calibration: Strategies for Eliciting Calibrated Confidence Scores from Language Models Fine-Tuned with Human Feedback - ACL Anthology |
 | https://acsa.gencat.cat/ca/Publicacions/guies-i-documents-de-bones-practiques/guies-practiques-correctes-higiene/gestio-dels-allergens-i-el-gluten/ | t510 |  | Indexat; obertura bloquejada | Índex oficial de dues guies, indústria i restauració; obertura directa no accessible. Conservar amb la ruta d'informació alimentària operativa; no s'ha llegit el PDF |
 | https://acsa.gencat.cat/ca/detall/article/Que-es-la-contaminacio-encreuada-i-com-evitar-la | t324 |  | Text recuperat | Què és la contaminació creuada i com evitar-la?; còpia indexada antiga. Conservar; també hi ha ruta actual |
 | https://acsa.gencat.cat/ca/seguretat-alimentaria/consells/generals/contaminacio-encreuada | t324, t511 |  | Text recuperat | Què és la contaminació creuada i com evitar-la?; text actual, inclou microorganismes i al·lèrgens. Conservar |
 | https://acsa.gencat.cat/ca/seguretat-alimentaria/consells/generals/quatre-normes | t324 |  | Text recuperat | Quatre normes per garantir la seguretat dels aliments que preparem. Conservar |
 | https://acsa.gencat.cat/ca/seguretat-alimentaria/temes/etiquetatge/aliments-no-envasats | t510, t511 |  | Text recuperat | ACSA: informació obligatòria en aliments no envasats o envasats al lloc de venda; text recuperat. Nova destinació substitutiva a t510 i t511 |
 | https://aesia.digital.gob.es/es/actualidad/recursos/ria-sistemas-de-alto-riesgo | t236, t240, t241, t471, t551 |  | Text recuperat | AESIA, sistemes d'alt risc Conservar |
-| https://afersreligiosos.gencat.cat/ca/diversitat-religiosa/calendari-i-festes/calendari-de-festes-religioses/ | t298, t299 |  | No executada V148 | Assignar als lots V149–151 |
-| https://afersreligiosos.gencat.cat/ca/diversitat-religiosa/calendari-i-festes/calendari-de-festes-religioses/Nadal | t299 |  | No executada V148 | Assignar als lots V149–151 |
+| https://afersreligiosos.gencat.cat/ca/diversitat-religiosa/calendari-i-festes/calendari-de-festes-religioses/ | t298, t299 |  | Text web recuperat (V150) | GET: 200. Calendari de festes religioses. Afers Religiosos |
+| https://afersreligiosos.gencat.cat/ca/diversitat-religiosa/calendari-i-festes/calendari-de-festes-religioses/Nadal | t299 |  | Text web recuperat (V150) | GET: 200. Nadal. Afers Religiosos |
 | https://ai-act-service-desk.ec.europa.eu/en/ai-act/annex-3 | t240, t241, t330, t353, t368, t373, t549, t550, t552 |  | Text recuperat | Annex III; AI Act Service Desk. Conservar |
 | https://ai-act-service-desk.ec.europa.eu/en/ai-act/article-111 | t202, t240, t241, t352, t353, t368, t381, t384, t402, t499, t512, t513, t532 |  | Text recuperat | Article 111: sistemes i models ja comercialitzats; AI Act Service Desk. Conservar |
 | https://ai-act-service-desk.ec.europa.eu/en/ai-act/article-113 | t240, t241, t353, t368, t512, t513, t549 |  | Text recuperat | Article 113: aplicació; AI Act Service Desk. Conservar |
@@ -46,11 +54,9 @@ Base: `df8269136587f40e3c4478f3aa2f810f01040e6b`. Data de consulta: 10/12/2026. 
 | https://ailiteracyframework.org/frameworks/ |  | index.html, correspondencies.html, app.js | No executada V148 | Assignar als lots V149–151 |
 | https://allea.org/wp-content/uploads/2023/06/European-Code-of-Conduct-Revised-Edition-2023.pdf | t520, t528, t544, t546, t547, t548 |  | No executada V148 | Assignar als lots V149–151 |
 | https://artsandculture.google.com/experiment/blob-opera/AAHWrq360NcGbw | t121, t122 |  | Text web recuperat (V149) | GET: 200. Consulta web: Blob Opera — Google Arts & Culture |
-| https://arxiv.org/abs/2203.02155 | t415 |  | No executada V148 | Assignar als lots V149–151 |
-| https://arxiv.org/abs/2304.03271 | t213, t376, t533 |  | No executada V148 | Assignar als lots V149–151 |
-| https://arxiv.org/abs/2311.16863 | t213, t376, t533 |  | No executada V148 | Assignar als lots V149–151 |
-| https://arxiv.org/abs/2508.15734 | t301 |  | No executada V148 | Assignar als lots V149–151 |
-| https://arxiv.org/html/2508.15734 | t212, t301 |  | No executada V148 | Assignar als lots V149–151 |
+| https://arxiv.org/abs/2311.16863 | t213, t376, t533 |  | Text web recuperat (V150) | GET: sense resposta HTTP del recurs (temps d’espera esgotat). [2311.16863] Power Hungry Processing: Watts Driving the Cost of AI Deployment? |
+| https://arxiv.org/abs/2508.15734 | t301 |  | Text web recuperat (V150) | GET: sense resposta HTTP del recurs (temps d’espera esgotat). [2508.15734] Measuring the environmental impact of delivering AI at Google Scale |
+| https://arxiv.org/html/2508.15734 | t212, t301 |  | Text web recuperat (V150) | GET: sense resposta HTTP del recurs (temps d’espera esgotat). Measuring the environmental impact of delivering AI at Google Scale |
 | https://blog.google/company-news/outreach-and-initiatives/arts-culture/create-festive-song-blob-opera/ | t121, t122 |  | Text web recuperat (V149) | GET: sense resposta HTTP del recurs (temps d’espera esgotat). Consulta web: Create a festive song with Blob Opera |
 | https://blog.google/innovation-and-ai/products/teachable-machine/ | t66, t67, t114, t124, t125, t156, t157, t218, t219, t267, t268, t406 |  | Text web recuperat (V149) | GET: sense resposta HTTP del recurs (temps d’espera esgotat). Consulta web: Teachable Machine 2.0 makes AI easier for everyone |
 | https://c2pa.org/faqs/ | t386 |  | Text web recuperat (V149) | GET: sense resposta HTTP del recurs (temps d’espera esgotat). Consulta web: C2PA FAQ |
@@ -61,15 +67,15 @@ Base: `df8269136587f40e3c4478f3aa2f810f01040e6b`. Data de consulta: 10/12/2026. 
 | https://canalsalut.gencat.cat/ca/vida-saludable/etapes-de-la-vida/infants-adolescencia/ | t439 |  | Text recuperat | Infància i adolescència; Canal Salut. Conservar |
 | https://canalsalut.gencat.cat/ca/vida-saludable/salut-mental/quan-com-demanar-ajuda | t314, t315, t419 |  | Text recuperat | Quan i com demanar ajuda; Canal Salut. Conservar |
 | https://canalsalut.gencat.cat/ca/vida-saludable/salut-mental/quan-com-demanar-ajuda/ | t419, t488 |  | Text recuperat | Quan i com demanar ajuda; Canal Salut. Conservar |
-| https://caselaw.nationalarchives.gov.uk/ewca/civ/2026/1599 | t202, t385 |  | No executada V148 | Assignar als lots V149–151 |
-| https://catnet-ip.icgc.cat/cadi/coordenades.html | t322 |  | No executada V148 | Assignar als lots V149–151 |
+| https://caselaw.nationalarchives.gov.uk/ewca/civ/2026/1599 | t202, t385 |  | Resposta HTTP 200 (V150) | GET: 200. Títol HTML: Getty Images (US) Inc & Ors v Stability AI Limited - Find Case Law - The National Archives |
+| https://catnet-ip.icgc.cat/cadi/coordenades.html | t322 |  | Text web recuperat (V150) | GET: sense resposta HTTP del recurs (temps d’espera esgotat). Inici ICGC &#124; icgc |
 | https://cheatsheetseries.owasp.org/cheatsheets/AI_Agent_Security_Cheat_Sheet.html | t456 |  | No executada V148 | Assignar als lots V149–151 |
 | https://cheatsheetseries.owasp.org/cheatsheets/LLM_Prompt_Injection_Prevention_Cheat_Sheet.html | t417 |  | No executada V148 | Assignar als lots V149–151 |
 | https://classroom.gen-ai.fi/ | t199, t237, t292, t325, t371 | index.html, app.js | Portada o HTML (V149) | GET: sense resposta HTTP del recurs (temps d’espera esgotat). GenAI Research. Fitxa del projecte: https://www.gen-ai.fi/en/tools/profiling-game |
-| https://clientebancario.bde.es/pcb/es/blog/te-pueden-enganar-con-una-voz-conocida-asi-funcionan-las-estafas-con-clonacion-de-voz.html | t348 |  | No executada V148 | Assignar als lots V149–151 |
-| https://climate.copernicus.eu/ | t444 |  | No executada V148 | Assignar als lots V149–151 |
-| https://climate.copernicus.eu/global-climate-highlights-2024 | t444 |  | No executada V148 | Assignar als lots V149–151 |
-| https://cloud.google.com/blog/products/infrastructure/measuring-the-environmental-impact-of-ai-inference?hl=en | t212 |  | No executada V148 | Assignar als lots V149–151 |
+| https://clientebancario.bde.es/pcb/es/blog/te-pueden-enganar-con-una-voz-conocida-asi-funcionan-las-estafas-con-clonacion-de-voz.html | t348 |  | Text web recuperat (V150) | GET: sense resposta HTTP del recurs (temps d’espera esgotat). ¿Te pueden engañar con una voz conocida? Así funcionan las estafas con clonación de voz - Cliente Bancario, Banco de España |
+| https://climate.copernicus.eu/ | t444 |  | Text web recuperat (V150) | GET: sense resposta HTTP del recurs (temps d’espera esgotat). Copernicus |
+| https://climate.copernicus.eu/global-climate-highlights-2024 | t444 |  | Text web recuperat (V150) | GET: sense resposta HTTP del recurs (temps d’espera esgotat). Global Climate Highlights 2024 &#124; Copernicus |
+| https://cloud.google.com/blog/products/infrastructure/measuring-the-environmental-impact-of-ai-inference?hl=en | t212 |  | Text web recuperat (V150) | GET: sense resposta HTTP del recurs (temps d’espera esgotat). Measuring the environmental impact of AI inference &#124; Google Cloud Blog |
 | https://coco.build/ | t362 |  | No executada V148 | Assignar als lots V149–151 |
 | https://coco.build/llm | t362 |  | No executada V148 | Assignar als lots V149–151 |
 | https://coco.build/privacy-terms | t362 |  | No executada V148 | Assignar als lots V149–151 |
@@ -77,7 +83,7 @@ Base: `df8269136587f40e3c4478f3aa2f810f01040e6b`. Data de consulta: 10/12/2026. 
 | https://code.org/en-US/artificial-intelligence | t289, t499 |  | Text web recuperat (V149) | GET: sense resposta HTTP del recurs (temps d’espera esgotat). Consulta web: Teach and Learn AI with CodeAI &#124; Explore AI Education &#124; CodeAI |
 | https://code.org/en-US/privacy | t289, t499 |  | Text web recuperat (V149) | GET: sense resposta HTTP del recurs (temps d’espera esgotat). Consulta web: Privacy Policy &#124; CodeAI |
 | https://code.org/en-US/terms-of-service | t289, t499 |  | Text web recuperat (V149) | GET: sense resposta HTTP del recurs (temps d’espera esgotat). Consulta web: Terms of Service &#124; CodeAI |
-| https://collaborate.princeton.edu/en/publications/a-survey-on-uncertainty-quantification-of-large-language-models-t/ | t555 |  | No executada V148 | Assignar als lots V149–151 |
+| https://collaborate.princeton.edu/en/publications/a-survey-on-uncertainty-quantification-of-large-language-models-t/ | t555 |  | Text web recuperat (V150) | GET: sense resposta HTTP del recurs (temps d’espera esgotat). A Survey on Uncertainty Quantification of Large Language Models: Taxonomy, Open Research Challenges, and Future Directions - Princeton University |
 | https://commission.europa.eu/law/law-topic/data-protection/information-business-and-organisations/application-gdpr_en | t523, t524, t525, t526, t529, t535, t537, t538, t542, t545, t553, t555 |  | No executada V148 | Assignar als lots V149–151 |
 | https://computingeducation.de/aiunplugged-en.pdf | t59, t136 |  | PDF recuperat (V149) | GET: 200 (límit de descàrrega). 24 pàg. accessibles al lector web (dossier en anglès d’AI Unplugged). Sense contrast íntegre |
 | https://computingeducation.de/proj-ai-unplugged/ | t59, t136 |  | Text web recuperat (V149) | GET: 200. Consulta web: AI Unplugged |
@@ -91,39 +97,37 @@ Base: `df8269136587f40e3c4478f3aa2f810f01040e6b`. Data de consulta: 10/12/2026. 
 | https://dayofai.org/about-us/about-us-2 | t409 |  | No executada V148 | Assignar als lots V149–151 |
 | https://dayofai.org/about-us/faq | t409 |  | No executada V148 | Assignar als lots V149–151 |
 | https://dev.coco.build/terms-of-use | t362 |  | No executada V148 | Assignar als lots V149–151 |
-| https://developers.google.com/machine-learning/crash-course/classification/accuracy-precision-recall | t364 |  | No executada V148 | Assignar als lots V149–151 |
+| https://developers.google.com/machine-learning/crash-course/classification/accuracy-precision-recall | t364 |  | Text web recuperat (V150) | GET: 200. Classification: Accuracy, recall, precision, and related metrics &#124; Machine Learning &#124; Google for Developers |
 | https://digital-strategy.ec.europa.eu/en/faqs/navigating-ai-act | t241 |  | No executada V148 | Assignar als lots V149–151 |
 | https://digital-strategy.ec.europa.eu/en/faqs/transparency-obligations-under-article-50-ai-act | t384 |  | No executada V148 | Assignar als lots V149–151 |
-| https://digital-strategy.ec.europa.eu/en/library/ai-continent-action-plan | t369 |  | No executada V148 | Assignar als lots V149–151 |
+| https://digital-strategy.ec.europa.eu/en/library/ai-continent-action-plan | t369 |  | Text web recuperat (V150) | GET: sense resposta HTTP del recurs (temps d’espera esgotat). The AI Continent Action Plan &#124; Shaping Europe’s digital future |
 | https://digital-strategy.ec.europa.eu/en/library/explanatory-notice-and-template-public-summary-training-content-general-purpose-ai-models | t499 |  | No executada V148 | Assignar als lots V149–151 |
-| https://digital-strategy.ec.europa.eu/en/news/commission-marks-one-year-ai-continent-action-plan-two-new-reports-ai-adoption-and-policymaking | t369 |  | No executada V148 | Assignar als lots V149–151 |
+| https://digital-strategy.ec.europa.eu/en/news/commission-marks-one-year-ai-continent-action-plan-two-new-reports-ai-adoption-and-policymaking | t369 |  | Text web recuperat (V150) | GET: sense resposta HTTP del recurs (temps d’espera esgotat). Commission marks one year of the AI Continent Action Plan with two new reports on AI adoption and policymaking &#124; Shaping Europe’s digital future |
 | https://digital-strategy.ec.europa.eu/en/policies/code-practice-ai-generated-content | t241, t384, t401, t402 |  | No executada V148 | Assignar als lots V149–151 |
 | https://digital-strategy.ec.europa.eu/en/policies/eu-icons-labelling-ai-generated-content | t258 |  | No executada V148 | Assignar als lots V149–151 |
 | https://digital-strategy.ec.europa.eu/en/policies/guidelines-ai-transparency-obligations | t240, t241, t352, t353, t368, t384 |  | No executada V148 | Assignar als lots V149–151 |
 | https://dlc.iec.cat/ | t205, t305, t306, t307 |  | No executada V148 | Assignar als lots V149–151 |
 | https://docs.google.com/document/u/0/d/1e9wx9oBg7CR0s5O7YnYHVmX7H7pnITfoDxNdrSGkp60/mobilebasic | t345 |  | No executada V148 | Assignar als lots V149–151 |
-| https://docs.justia.com/cases/federal/district-courts/new-york/nysdce/1%3A2023cv11195/612697/1449 | t192, t202 |  | No executada V148 | Assignar als lots V149–151 |
-| https://docs.justia.com/cases/federal/district-courts/new-york/nysdce/1%3A2023cv11195/612697/1848 | t192, t202 |  | No executada V148 | Assignar als lots V149–151 |
+| https://docs.justia.com/cases/federal/district-courts/new-york/nysdce/1%3A2023cv11195/612697/1449 | t192, t202 |  | Text web recuperat (V150) | GET: 200. MEMORANDUM ORDER: Accordingly, the Court finds that the New York Times and Daily News have not demonstrated good cause justifying their requests for leave to amend their complaints to add new theories of contributory copyright infringement liability against Microsoft for The New York Times Company v. Microsoft Corporation et al :: Justia Dockets & Filings. Destinació del lector web: https://docs.justia.com/cases/federal/district-courts/new-york/nysdce/1:2023cv11195/612697/1449. Còpia d’una resolució processal allotjada a Justia |
+| https://docs.justia.com/cases/federal/district-courts/new-york/nysdce/1%3A2023cv11195/612697/1848 | t192, t202 |  | Text web recuperat (V150) | GET: 200. ORDER: If News Plaintiffs intend to pursue their grounding and output summary judgment claims against OpenAI, they must do so by November 25, 2026 for The New York Times Company v. Microsoft Corporation et al :: Justia Dockets & Filings. Destinació del lector web: https://docs.justia.com/cases/federal/district-courts/new-york/nysdce/1:2023cv11195/612697/1848. Còpia d’una resolució processal allotjada a Justia |
 | https://doi.org/ | t547, t548 |  | No executada V148 | Assignar als lots V149–151 |
-| https://doi.org/10.1007/s40979-023-00146-z | t547, t548 |  | No executada V148 | Assignar als lots V149–151 |
-| https://doi.org/10.1016/S2589-7500(21)00252-1 | t252, t253 |  | No executada V148 | Assignar als lots V149–151 |
-| https://doi.org/10.1016/j.patter.2023.100779 | t548 |  | No executada V148 | Assignar als lots V149–151 |
-| https://doi.org/10.1038/s41586-023-06735-9 | t379 |  | No executada V148 | Assignar als lots V149–151 |
-| https://doi.org/10.1073/pnas.2422633122 | t546 |  | No executada V148 | Assignar als lots V149–151 |
-| https://doi.org/10.1073/pnas.2518204122 | t545, t546 |  | No executada V148 | Assignar als lots V149–151 |
-| https://doi.org/10.1126/science.aax2342 | t531 |  | No executada V148 | Assignar als lots V149–151 |
-| https://doi.org/10.1145/3744238 | t555 |  | No executada V148 | Assignar als lots V149–151 |
-| https://doi.org/10.3390/soc15010006 | t546 |  | No executada V148 | Assignar als lots V149–151 |
-| https://doi.org/10.3390/soc15090252 | t546 |  | No executada V148 | Assignar als lots V149–151 |
+| https://doi.org/10.1007/s40979-023-00146-z | t547, t548 |  | Text web recuperat (V150) | GET: sense resposta HTTP del recurs (temps d’espera esgotat). Testing of detection tools for AI-generated text &#124; International Journal for Educational Integrity &#124; Springer Nature Link. Destinació del lector web: https://link.springer.com/article/10.1007/s40979-023-00146-z |
+| https://doi.org/10.1016/S2589-7500(21)00252-1 | t252, t253 |  | Accés limitat; evidència alternativa (V150) | GET: sense resposta HTTP del recurs (temps d’espera esgotat). Títol i DOI confirmats a la fitxa indexada de PubMed (https://pubmed.ncbi.nlm.nih.gov/34772649/) i a ScienceDirect; l’obertura directa de PubMed també demana verificació de navegador |
+| https://doi.org/10.1038/s41586-023-06735-9 | t379 |  | Accés limitat; evidència alternativa (V150) | GET: sense resposta HTTP del recurs (temps d’espera esgotat). Referència bibliogràfica i DOI concordants a PubMed: https://pubmed.ncbi.nlm.nih.gov/38030720/ |
+| https://doi.org/10.1073/pnas.2422633122 | t546 |  | Accés limitat; evidència alternativa (V150) | GET: sense resposta HTTP del recurs (temps d’espera esgotat). Fitxa PubMed i article a PubMed Central recuperats. Taula 1: https://pmc.ncbi.nlm.nih.gov/articles/PMC12232635/#tab01 |
+| https://doi.org/10.1126/science.aax2342 | t531 |  | Text web recuperat (V150) | GET: sense resposta HTTP del recurs (temps d’espera esgotat). Dissecting racial bias in an algorithm used to manage the health of populations &#124; Science. Destinació del lector web: https://www.science.org/doi/10.1126/science.aax2342?cookieSet=1 |
+| https://doi.org/10.1145/3744238 | t555 |  | Accés limitat; evidència alternativa (V150) | GET: sense resposta HTTP del recurs (temps d’espera esgotat). Fitxa institucional i resum de Princeton disponibles a la mateixa fitxa del catàleg |
+| https://doi.org/10.3390/soc15010006 | t546 |  | Text web recuperat (V150) | GET: sense resposta HTTP del recurs (temps d’espera esgotat). AI Tools in Society: Impacts on Cognitive Offloading and the Future of Critical Thinking. Destinació del lector web: https://www.mdpi.com/2075-4698/15/1/6 |
+| https://doi.org/10.3390/soc15090252 | t546 |  | Text web recuperat (V150) | GET: sense resposta HTTP del recurs (temps d’espera esgotat). Correction: Gerlich, M. AI Tools in Society: Impacts on Cognitive Offloading and the Future of Critical Thinking. Societies 2025, 15, 6. Destinació del lector web: https://www.mdpi.com/2075-4698/15/9/252. La correcció substitueix la taula 4 perquè duplicava la taula 3. La continuïtat de les conclusions és una declaració de l’autor |
 | https://dsff.uab.cat/ | t305, t306, t307 |  | No executada V148 | Assignar als lots V149–151 |
 | https://dsff.uab.cat/?frase=tenir+el+cap+a+tres+quarts+de+quinze&mode=Cont%C3%A9 | t305, t306, t307 |  | No executada V148 | Assignar als lots V149–151 |
 | https://duck.ai/ | t6, t7, t8, t10, t15, t16, t18, t26, t27, t31, t32, t33, t39, t41, t42, t61, t62, t74, t75, t76, t77, t83, t90, t91, t92, t101, t144, t160, t161, t162, t163, t166, t169, t173, t179, t224, t226, t229, t248, t249, t356, t410, t430, t432, t439, t442, t444, t445, t448, t459, t460, t463, t464, t468, t469, t472, t475, t479, t483, t487, t494, t495, t496, t507 | app.js | Portada o HTML (V149) | GET: sense resposta HTTP del recurs (temps d’espera esgotat). Duck.ai by DuckDuckGo. Private AI chat. Free.. Condicions del servei: https://duckduckgo.com/duckai/privacy-terms |
 | https://duckduckgo.com/duckai/privacy-terms | t6, t7, t8, t10, t15, t16, t18, t26, t27, t31, t32, t33, t39, t41, t42, t61, t62, t74, t75, t76, t77, t83, t90, t91, t92, t101, t144, t160, t161, t162, t163, t166, t169, t173, t179, t224, t226, t229, t248, t249, t356, t410, t430, t432, t439, t442, t444, t445, t448, t459, t460, t463, t464, t468, t469, t472, t475, t479, t483, t487, t494, t495, t496, t507 |  | Text web recuperat (V149) | GET: sense resposta HTTP del recurs (temps d’espera esgotat). Consulta web: Duck.ai Privacy Policy and Terms of Use |
 | https://educacio.gencat.cat/ca/departament/publicacions/monografies/violencies/guia-conducta-suicida-autolesions/ | t314, t315, t419, t488 |  | Text recuperat | Pàgina oficial de la guia de conducta suïcida i autolesions; no lectura del PDF. Conservar |
 | https://en.tono.no/faq-items/Are-there-any-special-copyright-rules-for-traditional-yoik/ | t394, t395 |  | No executada V148 | Assignar als lots V149–151 |
-| https://english.www.gov.cn/policies/latestreleases/202508/27/content_WS68ae7976c6d0868f4e8f51a0.html | t369 |  | No executada V148 | Assignar als lots V149–151 |
-| https://esco.ec.europa.eu/ | t208, t327, t328 |  | No executada V148 | Assignar als lots V149–151 |
-| https://esco.ec.europa.eu/en/classification/occupation_main | t327, t328 |  | No executada V148 | Assignar als lots V149–151 |
+| https://english.www.gov.cn/policies/latestreleases/202508/27/content_WS68ae7976c6d0868f4e8f51a0.html | t369 |  | Text web recuperat (V150) | GET: 200. China issues guideline to accelerate 'AI Plus' integration across key sectors |
+| https://esco.ec.europa.eu/ | t208, t327, t328 |  | Text web recuperat (V150) | GET: sense resposta HTTP del recurs (temps d’espera esgotat). Language selection &#124; European Skills, Competences, Qualifications and Occupations. Destinació del lector web: https://esco.ec.europa.eu/select-language?destination=/node/1 |
+| https://esco.ec.europa.eu/en/classification/occupation_main | t327, t328 |  | Text web recuperat (V150) | GET: sense resposta HTTP del recurs (temps d’espera esgotat). Occupations &#124; European Skills, Competences, Qualifications and Occupations |
 | https://esglesia.barcelona/actualitat/la-nit-de-nadal/ | t299 |  | No executada V148 | Assignar als lots V149–151 |
 | https://eur-lex.europa.eu/eli/dir/2019/790/oj | t202, t381, t532 |  | Bloquejat (JavaScript) | Pàgina de verificació de robot; text legal no recuperat. Conservar identificador legal; prova manual posterior. |
 | https://eur-lex.europa.eu/eli/reg/2011/1169/oj | t510 |  | Bloquejat (JavaScript) | Pàgina de verificació de robot; text legal no recuperat. Conservar identificador legal; prova manual posterior. |
@@ -134,7 +138,7 @@ Base: `df8269136587f40e3c4478f3aa2f810f01040e6b`. Data de consulta: 10/12/2026. 
 | https://eur-lex.europa.eu/eli/reg_impl/2014/828/oj | t324 |  | Bloquejat (JavaScript) | Pàgina de verificació de robot; text legal no recuperat. Conservar identificador legal; prova manual posterior. |
 | https://eur-lex.europa.eu/legal-content/ES/TXT/?uri=CELEX%3A62021CJ0634 | t236, t471, t551, t552 |  | Bloquejat (JavaScript) | Pàgina de verificació de robot; text legal no recuperat; l'eina informa de normalització del paràmetre CELEX. Conservar identificador legal; prova manual posterior. |
 | https://eur-lex.europa.eu/legal-content/ES/TXT/?uri=CELEX:62017CJ0683 | t191, t202, t256, t352, t480 |  | Bloquejat (JavaScript) | Pàgina de verificació de robot; text legal no recuperat; l'eina informa de normalització del paràmetre CELEX. Conservar identificador legal; prova manual posterior. |
-| https://european-research-area.ec.europa.eu/news/living-guidelines-responsible-use-generative-ai-research-published | t523, t524, t525, t526, t529, t535, t537, t538, t542, t545, t553, t555 |  | No executada V148 | Assignar als lots V149–151 |
+| https://european-research-area.ec.europa.eu/news/living-guidelines-responsible-use-generative-ai-research-published | t523, t524, t525, t526, t529, t535, t537, t538, t542, t545, t553, t555 |  | Text web recuperat (V150) | GET: sense resposta HTTP del recurs (temps d’espera esgotat). LIVING GUIDELINES ON THE RESPONSIBLE USE OF GENERATIVE AI IN RESEARCH PUBLISHED &#124; European Research Area Platform |
 | https://experience-ai.org/en/drive_resources/136.pdf | t249 |  | PDF recuperat (V149) | GET: sense resposta HTTP del recurs (temps d’espera esgotat). 21 pàg. accessibles al lector web (L0-EG_en_Experience AI - Educator Guide). Sense contrast íntegre |
 | https://experience-ai.org/en/drive_resources/42.pdf | t249 |  | PDF recuperat (V149) | GET: sense resposta HTTP del recurs (temps d’espera esgotat). 8 pàg. accessibles al lector web (L0-INTRO_en_Overview - Experience AI foundations unit). Sense contrast íntegre |
 | https://experience-ai.org/en/units/ai-safety-11-14/lessons/10 | t249 |  | Text web recuperat (V149) | GET: sense resposta HTTP del recurs (temps d’espera esgotat). Consulta web: Experience AI. Lliçó pública; els materials de la lliçó es descarreguen amb compte Raspberry Pi Foundation |
@@ -176,7 +180,7 @@ Base: `df8269136587f40e3c4478f3aa2f810f01040e6b`. Data de consulta: 10/12/2026. 
 | https://github.com/knicos/genai-tm/blob/4ff2ce70cdc8c2313965765a50fb7a7b833fef3d/public/locales/en-GB/translation.json | t25, t28, t29, t40, t59, t78, t79, t114, t115, t124, t125, t136, t137, t199, t218, t219, t267, t268, t289, t290, t405, t406 |  | Fitxer confirmat per API (V149) | GET: sense resposta HTTP del recurs (temps d’espera esgotat). Fitxer del commit fixat recuperat parcialment via GitHub API (blob `872a21499fc9`). La consulta web directa ha fallat |
 | https://github.com/knicos/genai-tm/blob/4ff2ce70cdc8c2313965765a50fb7a7b833fef3d/src/components/PeerDeployer/ShareProtocol.tsx | t25, t28, t29, t40, t59, t78, t79, t114, t115, t124, t125, t136, t137, t199, t218, t219, t267, t268, t289, t290, t405, t406 |  | Fitxer confirmat per API (V149) | GET: sense resposta HTTP del recurs (temps d’espera esgotat). Fitxer del commit fixat recuperat parcialment via GitHub API (blob `368450f1ea5d`). La consulta web directa ha fallat |
 | https://github.com/miquelangelfuentes/cataleg-alfabetitzacio-ia/blob/main/REVISIO.md |  | index.html | No executada V148 | Assignar als lots V149–151 |
-| https://huggingface.co/learn/audio-course/chapter5/evaluation | t311, t312 |  | No executada V148 | Assignar als lots V149–151 |
+| https://huggingface.co/learn/audio-course/chapter5/evaluation | t311, t312 |  | Text web recuperat (V150) | GET: sense resposta HTTP del recurs (temps d’espera esgotat). Evaluation metrics for ASR · Hugging Face |
 | https://humanists.uk/ceremonies/humanist-namings/faqs/ | t299 |  | No executada V148 | Assignar als lots V149–151 |
 | https://ib3.org/ | t152 |  | No executada V148 | Assignar als lots V149–151 |
 | https://images.google.com/ | t186 |  | No executada V148 | Assignar als lots V149–151 |
@@ -195,7 +199,7 @@ Base: `df8269136587f40e3c4478f3aa2f810f01040e6b`. Data de consulta: 10/12/2026. 
 | https://lm.gen-ai.fi/about | t56, t198, t199, t205, t211, t214, t215, t242, t337, t343, t354, t362, t413 |  | Portada o HTML (V149) | GET: 200. Little Language Machine. Fitxa del projecte: https://www.gen-ai.fi/en/tools/lm; l’avís també consta al codi font fixat a l’inventari |
 | https://machinelearningforkids.co.uk/ | t411 |  | Portada o HTML (V149) | GET: 200. Machine Learning for Kids. Codi i documentació: https://github.com/IBM/taxinomitis; la ruta amb fragment de privacitat necessita una comprovació al navegador |
 | https://machinelearningforkids.co.uk/#!/privacy | t411 |  | Portada o HTML (V149) | GET: 200. Machine Learning for Kids. Codi i documentació: https://github.com/IBM/taxinomitis; la ruta amb fragment de privacitat necessita una comprovació al navegador |
-| https://misinforeview.hks.harvard.edu/article/llms-grooming-or-data-voids-llm-powered-chatbot-references-to-kremlin-disinformation-reflect-information-gaps-not-manipulation/ | t229 |  | No executada V148 | Assignar als lots V149–151 |
+| https://misinforeview.hks.harvard.edu/article/llms-grooming-or-data-voids-llm-powered-chatbot-references-to-kremlin-disinformation-reflect-information-gaps-not-manipulation/ | t229 |  | Text web recuperat (V150) | GET: sense resposta HTTP del recurs (temps d’espera esgotat). LLMs grooming or data voids? LLM-powered chatbot references to Kremlin disinformation reflect information gaps, not manipulation &#124; HKS Misinformation Review |
 | https://mitmedialab.github.io/aied/daily/index.html | t409 |  | No executada V148 | Assignar als lots V149–151 |
 | https://mitscratch.freshdesk.com/en/support/solutions/articles/4000219182-scratch-terms-of-service | t288, t289, t411 |  | Text web recuperat (V149) | GET: 200. Consulta web: Scratch Terms of Service : Scratch Help Center |
 | https://mitscratch.freshdesk.com/en/support/solutions/articles/4000219339-privacy-policy | t288, t289, t411 |  | Text web recuperat (V149) | GET: 200. Consulta web: Scratch Privacy Policy : Scratch Help Center |
@@ -205,23 +209,24 @@ Base: `df8269136587f40e3c4478f3aa2f810f01040e6b`. Data de consulta: 10/12/2026. 
 | https://new.gen-ai.fi/en/privacy | t25, t28, t29, t40, t56, t59, t78, t79, t114, t115, t124, t125, t136, t137, t180, t187, t198, t199, t205, t211, t214, t215, t218, t219, t237, t242, t267, t268, t289, t290, t292, t325, t337, t342, t343, t345, t354, t362, t371, t405, t406, t413, t454 |  | Text web recuperat (V149) | GET: 200. Consulta web: Generation AI |
 | https://new.gen-ai.fi/en/tools/lm | t56, t198, t199, t205, t211, t214, t215, t242, t337, t343, t354, t362, t413 |  | Text web recuperat (V149) | GET: 200. Consulta web: Generation AI |
 | https://new.gen-ai.fi/en/tools/profiling-game | t199, t237, t292, t325, t371 |  | Text web recuperat (V149) | GET: 200. Consulta web: Generation AI |
-| https://newsroom-deezer.com/2025/06/deezer-launches-worlds-first-ai-tagging-system-for-music-streaming/ | t384 |  | No executada V148 | Assignar als lots V149–151 |
-| https://newsroom-deezer.com/2026/01/deezer-confirms-demonetization-of-ai-music/ | t277, t384 |  | No executada V148 | Assignar als lots V149–151 |
-| https://newsroom-deezer.com/2026/04/ai-generated-tracks-represent-44-of-new-uploaded-music/ | t277, t383, t384, t401, t402, t403 |  | No executada V148 | Assignar als lots V149–151 |
-| https://newsroom-deezer.com/2026/06/check-ai-generated-music-in-playlists-with-deezer-detector/ | t384 |  | No executada V148 | Assignar als lots V149–151 |
-| https://newsroom-deezer.com/2026/07/ai-music-exceeds-50-percent-daily-uploads-deezer/ | t277, t383, t384 |  | No executada V148 | Assignar als lots V149–151 |
-| https://newsroom-deezer.com/2026/10/deezer-ai-music-toggle/ | t383, t384 |  | No executada V148 | Assignar als lots V149–151 |
-| https://newsroom-deezer.com/2026/11/ai-music-labeling-deezer-ipsos-survey/ | t383, t384 |  | No executada V148 | Assignar als lots V149–151 |
-| https://observatoritreball.gencat.cat/ | t472 |  | No executada V148 | Assignar als lots V149–151 |
-| https://observatoritreball.gencat.cat/ca/ambits_tematics/treball/Treball-per-ocupacions/ | t327, t329 |  | No executada V148 | Assignar als lots V149–151 |
-| https://old.capricemusic.se/svensktvisarkiv/artikel/samisk-jojkning/?lang=en | t395 |  | No executada V148 | Assignar als lots V149–151 |
+| https://newsroom-deezer.com/2025/06/deezer-launches-worlds-first-ai-tagging-system-for-music-streaming/ | t384 |  | Text web recuperat (V150) | GET: sense resposta HTTP del recurs (temps d’espera esgotat). Deezer launches world’s first AI tagging system for music streaming |
+| https://newsroom-deezer.com/2026/01/deezer-confirms-demonetization-of-ai-music/ | t277, t384 |  | Text web recuperat (V150) | GET: sense resposta HTTP del recurs (temps d’espera esgotat). Deezer confirms 85% of AI streams are fraud, now demonetized |
+| https://newsroom-deezer.com/2026/04/ai-generated-tracks-represent-44-of-new-uploaded-music/ | t277, t383, t384, t401, t402, t403 |  | Text web recuperat (V150) | GET: sense resposta HTTP del recurs (temps d’espera esgotat). AI-generated tracks reach 44% of uploads on Deezer |
+| https://newsroom-deezer.com/2026/06/check-ai-generated-music-in-playlists-with-deezer-detector/ | t384 |  | Text web recuperat (V150) | GET: sense resposta HTTP del recurs (temps d’espera esgotat). Deezer Launches Free AI Music Detector for Playlists |
+| https://newsroom-deezer.com/2026/07/ai-music-exceeds-50-percent-daily-uploads-deezer/ | t277, t383, t384 |  | Text web recuperat (V150) | GET: sense resposta HTTP del recurs (temps d’espera esgotat). AI Music Tops 50% of Daily Uploads on Deezer |
+| https://newsroom-deezer.com/2026/10/deezer-ai-music-toggle/ | t383, t384 |  | Text web recuperat (V150) | GET: 200. AI music toggle lets users filter content Deezer |
+| https://newsroom-deezer.com/2026/11/ai-music-labeling-deezer-ipsos-survey/ | t383, t384 |  | Text web recuperat (V150) | GET: 200. Deezer-Ipsos Survey: 80% of people Want AI Music Labeled |
+| https://observatoritreball.gencat.cat/ | t472 |  | Text web recuperat (V150) | GET: sense resposta HTTP del recurs (temps d’espera esgotat). Inici. Observatori del Treball i Model Productiu. Destinació del lector web: https://observatoritreball.gencat.cat/ca/inici |
+| https://observatoritreball.gencat.cat/ca/ambits_tematics/treball/Treball-per-ocupacions/ | t327, t329 |  | Text web recuperat (V150) | GET: sense resposta HTTP del recurs (temps d’espera esgotat). Treball per ocupacions. Observatori del Treball i Model Productiu |
+| https://old.capricemusic.se/svensktvisarkiv/artikel/samisk-jojkning/?lang=en | t395 |  | Text web recuperat (V150) | GET: 200. Sami joik - Svenskt visarkiv |
 | https://openai.com/enterprise-privacy/ | t291 |  | No executada V148 | Assignar als lots V149–151 |
 | https://openai.com/policies/eu-terms-of-use/ | t291 |  | Text web recuperat (V149) | GET: sense resposta HTTP del recurs (temps d’espera esgotat). Consulta web: Europe Terms of Use &#124; OpenAI |
 | https://opintopolku.fi/ | t422 |  | No executada V148 | Assignar als lots V149–151 |
 | https://peli.faktabaari.fi/en | t185, t186, t260, t386 |  | Portada o HTML (V149) | GET: 200. Faktabaari - AI-to. Portada amb botó d’inici; la fitxa oficial del joc i l’alternativa amb imatges documentades es mantenen |
-| https://pmc.ncbi.nlm.nih.gov/articles/PMC10382961/ | t548 |  | No executada V148 | Assignar als lots V149–151 |
-| https://pmc.ncbi.nlm.nih.gov/articles/PMC12232635/#tab01 | t546 |  | No executada V148 | Assignar als lots V149–151 |
-| https://pmc.ncbi.nlm.nih.gov/articles/PMC13214042/ | t344 |  | No executada V148 | Assignar als lots V149–151 |
+| https://pmc.ncbi.nlm.nih.gov/articles/PMC10382961/ | t548 |  | Text web recuperat (V150) | GET: sense resposta HTTP del recurs (temps d’espera esgotat). GPT detectors are biased against non-native English writers - PMC. Article de Liang et al., Patterns 4(7), 100779. Text recuperat en una consulta i verificació de navegador en una altra; metadades contrastades també a PubMed (37521038) |
+| https://pmc.ncbi.nlm.nih.gov/articles/PMC12232635/#tab01 | t546 |  | Text web recuperat (V150) | GET: sense resposta HTTP del recurs (temps d’espera esgotat). Generative AI without guardrails can harm learning: Evidence from high school mathematics - PMC. Taula 1 recuperada al text. Els coeficients 0,137 i 0,361 sobre 0,284 equivalen aproximadament al 48 % i al 127 %. −0,054 sobre 0,321 equival aproximadament al −17 %. L’àncora no s’ha provat al navegador |
+| https://pmc.ncbi.nlm.nih.gov/articles/PMC12403119/ | t545, t546 |  | Text web recuperat (V150) | GET: 203. Correcció editorial de Bastani et al. · PNAS. El lector web ha recuperat el text; la nota rectifica l’afiliació d’Osbert Bastani. DOI 10.1073/pnas.2518204122 |
+| https://pmc.ncbi.nlm.nih.gov/articles/PMC13214042/ | t344 |  | Accés limitat (V150) | GET: sense resposta HTTP del recurs (temps d’espera esgotat). Verificació de navegador a PubMed Central; queda pendent recuperar l’article |
 | https://policies.google.com/privacy | t121, t122, t145, t146, t185, t186, t304, t305, t306, t307 |  | No executada V148 | Assignar als lots V149–151 |
 | https://policies.google.com/terms | t121, t122, t145, t146, t185, t186, t304, t305, t306, t307, t416 |  | No executada V148 | Assignar als lots V149–151 |
 | https://preinscripcio.gencat.cat/ca/estudis/fp-grau-mitja/informat/criteris-assignacio/ | t330, t331 |  | No executada V148 | Assignar als lots V149–151 |
@@ -229,21 +234,20 @@ Base: `df8269136587f40e3c4478f3aa2f810f01040e6b`. Data de consulta: 10/12/2026. 
 | https://preinscripcio.gencat.cat/ca/inici/ | t330, t331 |  | No executada V148 | Assignar als lots V149–151 |
 | https://projectes.xtec.cat/ia/ | t212, t280, t291, t390 | index.html | No executada V148 | Assignar als lots V149–151 |
 | https://projectes.xtec.cat/ia/orientacions-per-lus-de-la-ia-en-educacio/ | t254 |  | No executada V148 | Assignar als lots V149–151 |
-| https://pubmed.ncbi.nlm.nih.gov/31649194/ | t377 |  | No executada V148 | Assignar als lots V149–151 |
-| https://pubmed.ncbi.nlm.nih.gov/40560616/ | t545 |  | No executada V148 | Assignar als lots V149–151 |
-| https://pubmed.ncbi.nlm.nih.gov/40833419/ | t546 |  | No executada V148 | Assignar als lots V149–151 |
+| https://pubmed.ncbi.nlm.nih.gov/31649194/ | t377 |  | Text web recuperat (V150) | GET: sense resposta HTTP del recurs (temps d’espera esgotat). Dissecting racial bias in an algorithm used to manage the health of populations - PubMed |
+| https://pubmed.ncbi.nlm.nih.gov/40560616/ | t545 |  | Text web recuperat (V150) | GET: sense resposta HTTP del recurs (temps d’espera esgotat). Generative AI without guardrails can harm learning: Evidence from high school mathematics - PubMed |
 | https://recordjacketcorp.com/artists/mamady-keita/ | t395 |  | No executada V148 | Assignar als lots V149–151 |
 | https://repositori.educacio.gencat.cat/handle/20.500.12694/8043 | t6, t8, t10, t15, t16, t18, t22, t25, t26, t28, t31, t32, t33, t35, t38, t39, t40, t41, t42, t50, t51, t53, t54, t55, t56, t59, t61, t62, t66, t74, t75, t76, t77, t78, t83, t84, t90, t91, t92, t95, t98, t101, t102, t105, t108, t114, t121, t124, t136, t137, t144, t145, t148, t151, t156, t160, t162, t163, t166, t167, t169, t171, t173, t174, t175, t177, t178, t179, t180, t185, t187, t191, t193, t194, t195, t196, t197, t198, t200, t201, t205, t209, t210, t211, t214, t218, t223, t224, t225, t226, t227, t230, t231, t232, t235, t237, t239, t242, t248, t249, t250, t251, t254, t256, t259, t260, t261, t264, t267, t270, t279, t282, t287, t288, t289, t290, t291, t292, t293, t294, t295, t298, t300, t304, t308, t311, t315, t317, t319, t322, t324, t325, t330, t334, t336, t337, t338, t339, t340, t342, t343, t345, t354, t357, t358, t360, t361, t362, t363, t368, t369, t371, t376, t378, t381, t387, t390, t393, t405, t410, t411, t416, t419, t420, t422, t425, t430, t432, t434, t436, t439, t440, t442, t444, t445, t448, t451, t452, t454, t455, t456, t459, t460, t463, t464, t468, t469, t472, t475, t477, t479, t480, t483, t484, t487, t494, t495, t496, t497, t498, t500, t507, t508, t510, t512, t516, t547 | index.html | Bloquejat | Obertura directa no accessible amb l'eina. Conservar font oficial indicada per l'usuari i documents prèviament contrastats; tornar a provar amb navegador. |
-| https://research-and-innovation.ec.europa.eu/document/download/2b6cf7e5-36ac-41cb-aab5-0d32050143dc_en?filename=ec_rtd_ai-guidelines.pdf | t528 |  | No executada V148 | Assignar als lots V149–151 |
-| https://research-and-innovation.ec.europa.eu/news/all-research-and-innovation-news/era-living-guidelines-responsible-use-generative-ai-research-updated-2026-10-16_en | t528, t532, t542 |  | No executada V148 | Assignar als lots V149–151 |
+| https://research-and-innovation.ec.europa.eu/document/download/2b6cf7e5-36ac-41cb-aab5-0d32050143dc_en?filename=ec_rtd_ai-guidelines.pdf | t528 |  | PDF recuperat (V150) | GET: sense resposta HTTP del recurs (temps d’espera esgotat). (https://research-and-innovation.ec.europa.eu/document/download/2b6cf7e5-36ac-41cb-aab5-0d32050143dc_en?filename=ec_rtd_ai-guidelines.pdf) (24 p.) |
+| https://research-and-innovation.ec.europa.eu/news/all-research-and-innovation-news/era-living-guidelines-responsible-use-generative-ai-research-updated-2026-10-16_en | t528, t532, t542 |  | Text web recuperat (V150) | GET: sense resposta HTTP del recurs (temps d’espera esgotat). ERA Living Guidelines on the responsible use of Generative AI in research updated - Research and innovation |
 | https://research.aalto.fi/en/clippings/ai-pictures-game/ | t185, t186, t260, t386 |  | Text web recuperat (V149) | GET: sense resposta HTTP del recurs (temps d’espera esgotat). Consulta web: AI pictures game |
-| https://samediggi.fi/en/areas-of-expertise/culture/procedure-for-seeking-consent-for-research-projects-dealing-with-sami-cultural-heritage-and-traditional-knowledge/?lang=en | t393, t394 |  | No executada V148 | Assignar als lots V149–151 |
-| https://samediggi.fi/en/areas-of-expertise/livelihoods-justice-and-environment/ethical-guidelines-for-sami-tourism/ | t393, t394, t395 |  | No executada V148 | Assignar als lots V149–151 |
-| https://samediggi.fi/en/areas-of-expertise/projects/arbb-a-shared-strategy-for-cultural-heritage-and-traditional-knowledge/ | t393 |  | No executada V148 | Assignar als lots V149–151 |
-| https://scikit-learn.org/stable/modules/calibration.html | t365 |  | No executada V148 | Assignar als lots V149–151 |
+| https://samediggi.fi/en/areas-of-expertise/culture/procedure-for-seeking-consent-for-research-projects-dealing-with-sami-cultural-heritage-and-traditional-knowledge/?lang=en | t393, t394 |  | Text web recuperat (V150) | GET: 200. Procedure for seeking consent for research projects dealing with Sámi cultural heritage and traditional knowledge &#124; The Sámi Parliament of Finland |
+| https://samediggi.fi/en/areas-of-expertise/livelihoods-justice-and-environment/ethical-guidelines-for-sami-tourism/ | t393, t394, t395 |  | Text web recuperat (V150) | GET: 200. Ethical Guidelines for Sámi Tourism &#124; The Sámi Parliament of Finland |
+| https://samediggi.fi/en/areas-of-expertise/projects/arbb-a-shared-strategy-for-cultural-heritage-and-traditional-knowledge/ | t393 |  | Text web recuperat (V150) | GET: 200. Äʹrbb – A Shared Strategy for Cultural Heritage and Traditional Knowledge &#124; The Sámi Parliament of Finland |
+| https://scikit-learn.org/stable/modules/calibration.html | t365 |  | Text web recuperat (V150) | GET: sense resposta HTTP del recurs (temps d’espera esgotat). 1.16. Probability calibration — scikit-learn 1.10.0 documentation |
 | https://scratchfoundation.org/learn/learning-library/face-sensing | t288, t289, t411 |  | Text web recuperat (V149) | GET: 200. Consulta web: Face Sensing Extension &#124; Scratch Foundation |
 | https://search.google/ways-to-search/lens/ | t185, t186 |  | No executada V148 | Assignar als lots V149–151 |
-| https://serveiocupacio.gencat.cat/ | t208, t327, t328 |  | No executada V148 | Assignar als lots V149–151 |
+| https://serveiocupacio.gencat.cat/ | t208, t327, t328 |  | Text web recuperat (V150) | GET: sense resposta HTTP del recurs (temps d’espera esgotat). Inici. Servei Públic d'Ocupació de Catalunya. Destinació del lector web: https://serveiocupacio.gencat.cat/ca/inici |
 | https://somekone.gen-ai.fi/ | t79, t187, t199, t237, t292, t325, t345, t371 | index.html, app.js | Portada o HTML (V149) | GET: 200. Somekone. Seqüència docent: https://gen-ai.fi/en/materials/somekone-unit |
 | https://spec.c2pa.org/specifications/specifications/2.4/explainer/Explainer.html | t260, t481 |  | Text web recuperat (V149) | GET: 200. Consulta web: C2PA and Content Credentials Explainer :: C2PA Specifications |
 | https://spoof.gen-ai.fi/ | t79, t180, t199, t342, t454 | index.html, app.js | Portada o HTML (V149) | GET: 503. Breakable Machine. Fitxa del projecte: https://www.gen-ai.fi/en/tools/bm; l’avís també consta al codi font fixat a l’inventari |
@@ -289,7 +293,7 @@ Base: `df8269136587f40e3c4478f3aa2f810f01040e6b`. Data de consulta: 10/12/2026. 
 | https://www.apdcat.cat/ca/recursos/guies-de-proteccio-de-dades/guies-de-l-apdcat | t484 |  | No executada V148 | Assignar als lots V149–151 |
 | https://www.apuntmedia.es/ | t152 |  | No executada V148 | Assignar als lots V149–151 |
 | https://www.ascd.org/blogs/3-unplugged-activities-for-teaching-about-ai | t344 |  | No executada V148 | Assignar als lots V149–151 |
-| https://www.bde.es/ | t225 |  | No executada V148 | Assignar als lots V149–151 |
+| https://www.bde.es/ | t225 |  | Text web recuperat (V150) | GET: sense resposta HTTP del recurs (temps d’espera esgotat). Banco de España. Destinació del lector web: https://www.bde.es/wbe/es/ |
 | https://www.bm-reims.fr/Default/doc/SYRACUSE/697769/wassolon-percussions-malinke-mamady-keita-sewa-kan | t395 |  | No executada V148 | Assignar als lots V149–151 |
 | https://www.boe.es/ | t472 |  | No executada V148 | Assignar als lots V149–151 |
 | https://www.boe.es/buscar/act.php?id=BOE-A-1995-24292 | t502 |  | Text recuperat | Llei 31/1995, prevenció de riscos laborals Conservar |
@@ -325,7 +329,7 @@ Base: `df8269136587f40e3c4478f3aa2f810f01040e6b`. Data de consulta: 10/12/2026. 
 | https://www.copyright.gov/ai/ | t192 |  | No executada V148 | Assignar als lots V149–151 |
 | https://www.cultura.gob.es/cultura/propiedadintelectual/la-propiedad-intelectual/preguntas-mas-frecuentes/gestion-colectiva.html | t129, t131, t261 |  | No executada V148 | Assignar als lots V149–151 |
 | https://www.doi.org/ | t547 |  | No executada V148 | Assignar als lots V149–151 |
-| https://www.ebi.ac.uk/about/news//alphafold-wins-nobel-prize-chemistry-2024/ | t379 |  | No executada V148 | Assignar als lots V149–151 |
+| https://www.ebi.ac.uk/about/news/alphafold-wins-nobel-prize-chemistry-2024/ | t379 |  | Text web recuperat (V150) | GET: 503. Computational protein design and protein structure prediction win Nobel Prize in Chemistry · EMBL-EBI |
 | https://www.elementsofai.com/ | t491, t519 |  | Text web recuperat (V149) | GET: sense resposta HTTP del recurs (temps d’espera esgotat). Consulta web: A free online introduction to artificial intelligence for non-experts |
 | https://www.elementsofai.com/es | t491 |  | Text web recuperat (V149) | GET: sense resposta HTTP del recurs (temps d’espera esgotat). Consulta web: Una introducción a la inteligencia artificial, en línea y gratis, para no expertos |
 | https://www.elementsofai.com/es/ | t519 |  | Text web recuperat (V149) | GET: sense resposta HTTP del recurs (temps d’espera esgotat). Consulta web: Una introducción a la inteligencia artificial, en línea y gratis, para no expertos |
@@ -337,8 +341,8 @@ Base: `df8269136587f40e3c4478f3aa2f810f01040e6b`. Data de consulta: 10/12/2026. 
 | https://www.faktabaari.fi/edu/faktabaarin-tarpit-peliviikolle-2-8-11-2026/ | t185, t186, t260, t386 |  | Text web recuperat (V149) | GET: sense resposta HTTP del recurs (temps d’espera esgotat). Consulta web: Faktabaarin tärpit Peliviikolle 2.-8.11.2026 - Faktabaari |
 | https://www.faktabaari.fi/edu/oppimateriaalit/ | t185, t186, t260, t386 |  | Text web recuperat (V149) | GET: sense resposta HTTP del recurs (temps d’espera esgotat). Consulta web: Faktabaari |
 | https://www.faktabaari.fi/tietosuoja/ | t185, t186, t260, t386 |  | Text web recuperat (V149) | GET: sense resposta HTTP del recurs (temps d’espera esgotat). Consulta web: Faktabaarista - Faktabaari |
-| https://www.finna.fi/Record/gmc.16198?checkRoute=1 | t395 |  | No executada V148 | Assignar als lots V149–151 |
-| https://www.gema.de/de/w/grundsatzurteil-gema-gegen-openai | t383 |  | No executada V148 | Assignar als lots V149–151 |
+| https://www.finna.fi/Record/gmc.16198?checkRoute=1 | t395 |  | Text web recuperat (V150) | GET: 403. Teppana Jänis &#124; Maailman musiikin keskus &#124; Finna.fi |
+| https://www.gema.de/de/w/grundsatzurteil-gema-gegen-openai | t383 |  | Text web recuperat (V150) | GET: 200. Erstes KI-Grundsatzurteil in Europa: GEMA setzt sich gegen OpenAI durch |
 | https://www.gen-ai.fi/en | t25, t28, t29, t40, t56, t59, t66, t67, t78, t79, t114, t115, t124, t125, t136, t137, t156, t157, t180, t187, t198, t199, t205, t211, t214, t215, t218, t219, t237, t242, t267, t268, t289, t290, t292, t325, t337, t342, t343, t345, t354, t362, t371, t405, t406, t413, t454 | index.html, app.js | Text web recuperat (V149) | GET: sense resposta HTTP del recurs (temps d’espera esgotat). Consulta web: Generation AI. Portal amb enllaços separats de fitxes informatives i d’aplicacions |
 | https://www.gen-ai.fi/en/privacy | t25, t28, t29, t40, t56, t59, t78, t79, t114, t115, t124, t125, t136, t137, t180, t187, t198, t199, t205, t211, t214, t215, t218, t219, t237, t242, t267, t268, t289, t290, t292, t325, t337, t342, t343, t345, t354, t362, t371, t405, t406, t413, t454 | index.html | Text web recuperat (V149) | GET: sense resposta HTTP del recurs (temps d’espera esgotat). Consulta web: Generation AI |
 | https://www.gen-ai.fi/en/tools/bm | t79, t180, t199, t342, t454 |  | Text web recuperat (V149) | GET: sense resposta HTTP del recurs (temps d’espera esgotat). Consulta web: Generation AI |
@@ -346,60 +350,59 @@ Base: `df8269136587f40e3c4478f3aa2f810f01040e6b`. Data de consulta: 10/12/2026. 
 | https://www.gen-ai.fi/en/tools/profiling-game | t199, t237, t292, t325, t371 |  | Text web recuperat (V149) | GET: 200. Consulta web: Generation AI |
 | https://www.gen-ai.fi/en/tools/somekone | t79, t187, t199, t237, t292, t325, t345, t371 |  | Text web recuperat (V149) | GET: 200. Consulta web: Generation AI |
 | https://www.gen-ai.fi/en/tools/tm | t25, t28, t29, t40, t59, t78, t79, t114, t115, t124, t125, t136, t137, t199, t218, t219, t267, t268, t289, t290, t405, t406 |  | Text web recuperat (V149) | GET: 200. Consulta web: Generation AI |
-| https://www.gesetze-bayern.de/Content/Document/Y-300-Z-BECKRS-B-2026-N-17961 | t381, t383, t384, t397, t398, t399 |  | No executada V148 | Assignar als lots V149–151 |
-| https://www.gesetze-bayern.de/Content/Document/Y-300-Z-GRURRS-B-2025-N-30204 | t381, t383, t384 |  | No executada V148 | Assignar als lots V149–151 |
+| https://www.gesetze-bayern.de/Content/Document/Y-300-Z-BECKRS-B-2026-N-17961 | t381, t383, t384, t397, t398, t399 |  | Text web recuperat (V150) | GET: 503. LG München I, Endurteil v. 31.07.2026 – 42 O 763/25 - Bürgerservice |
+| https://www.gesetze-bayern.de/Content/Document/Y-300-Z-GRURRS-B-2025-N-30204 | t381, t383, t384 |  | Text web recuperat (V150) | GET: 503. LG München I, Endurteil v. 11.11.2025 – 42 O 14139/24 - Bürgerservice |
 | https://www.hinduamerican.org/policy-center/diwali/ | t299 |  | No executada V148 | Assignar als lots V149–151 |
-| https://www.icgc.cat/ | t167, t322 |  | No executada V148 | Assignar als lots V149–151 |
-| https://www.icgc.cat/ca/Eines-i-visors/Visors/VISSIR | t445 |  | No executada V148 | Assignar als lots V149–151 |
-| https://www.idescat.cat/ | t225, t227, t322, t334, t335, t472 |  | No executada V148 | Assignar als lots V149–151 |
-| https://www.idescat.cat/dev/api/taules/ | t335 |  | No executada V148 | Assignar als lots V149–151 |
-| https://www.idescat.cat/emex/ | t445 |  | No executada V148 | Assignar als lots V149–151 |
-| https://www.idescat.cat/indicadors/?id=aec&n=15903&t=202400 | t322, t445 |  | No executada V148 | Assignar als lots V149–151 |
-| https://www.idescat.cat/pmhestrangera/?b=0&geo=mun%3A081136&nac=a | t335 |  | No executada V148 | Assignar als lots V149–151 |
-| https://www.iea.org/reports/energy-and-ai | t81, t85, t212, t254, t300, t376, t467, t477, t533 |  | No executada V148 | Assignar als lots V149–151 |
-| https://www.iea.org/reports/energy-and-ai/executive-summary | t213, t301 |  | No executada V148 | Assignar als lots V149–151 |
-| https://www.iea.org/reports/key-questions-on-energy-and-ai | t212, t213, t254, t376, t533 |  | No executada V148 | Assignar als lots V149–151 |
-| https://www.iea.org/reports/key-questions-on-energy-and-ai/executive-summary | t213, t254, t376, t477, t533 |  | No executada V148 | Assignar als lots V149–151 |
-| https://www.iea.org/reports/powering-artificial-intelligence | t376, t467 |  | No executada V148 | Assignar als lots V149–151 |
-| https://www.iea.org/reports/powering-artificial-intelligence/ | t254, t477, t533 |  | No executada V148 | Assignar als lots V149–151 |
+| https://www.icgc.cat/ | t167, t322 |  | Text web recuperat (V150) | GET: sense resposta HTTP del recurs (temps d’espera esgotat). www.icgc.cat. Destinació del lector web: https://www.icgc.cat/ca |
+| https://www.icgc.cat/ca/Eines-i-visors/Visors/VISSIR | t445 |  | Text web recuperat (V150) | GET: sense resposta HTTP del recurs (temps d’espera esgotat). www.icgc.cat |
+| https://www.idescat.cat/ | t225, t227, t322, t334, t335, t472 |  | Text web recuperat (V150) | GET: sense resposta HTTP del recurs (temps d’espera esgotat). Idescat. Institut d'Estadística de Catalunya |
+| https://www.idescat.cat/dev/api/taules/ | t335 |  | Text web recuperat (V150) | GET: sense resposta HTTP del recurs (temps d’espera esgotat). Idescat. Àrea de desenvolupadors. API. Taules |
+| https://www.idescat.cat/emex/ | t445 |  | Text web recuperat (V150) | GET: sense resposta HTTP del recurs (temps d’espera esgotat). Idescat. El municipi en xifres |
+| https://www.idescat.cat/indicadors/?id=aec&n=15903&t=202400 | t322, t445 |  | Text web recuperat (V150) | GET: sense resposta HTTP del recurs (temps d’espera esgotat). Idescat. Anuari estadístic de Catalunya. Altitud, superfície i població. Municipis. . 2024 |
+| https://www.idescat.cat/pmhestrangera/?b=0&geo=mun%3A081136&nac=a | t335 |  | Text web recuperat (V150) | GET: sense resposta HTTP del recurs (temps d’espera esgotat). Idescat. Població a 1 de gener. Total i estrangera. Manresa. Destinació del lector web: https://www.idescat.cat/pmhestrangera/?b=0&geo=mun:081136&nac=a |
+| https://www.iea.org/reports/energy-and-ai | t81, t85, t212, t254, t300, t376, t467, t477, t533 |  | Text web recuperat (V150) | GET: sense resposta HTTP del recurs (temps d’espera esgotat). Energy and AI: Data Centres and Electricity Demand - IEA - IEA |
+| https://www.iea.org/reports/energy-and-ai/executive-summary | t213, t301 |  | Text web recuperat (V150) | GET: sense resposta HTTP del recurs (temps d’espera esgotat). Executive summary - Energy and AI - IEA |
+| https://www.iea.org/reports/key-questions-on-energy-and-ai | t212, t213, t254, t376, t533 |  | Text web recuperat (V150) | GET: sense resposta HTTP del recurs (temps d’espera esgotat). Key Questions on Energy and AI - IEA |
+| https://www.iea.org/reports/key-questions-on-energy-and-ai/executive-summary | t213, t254, t376, t477, t533 |  | Text web recuperat (V150) | GET: 200. Executive summary - Key Questions on Energy and AI - IEA |
+| https://www.iea.org/reports/powering-artificial-intelligence | t254, t376, t467, t477, t533 |  | Text web recuperat (V150) | GET: 200. Powering Artificial Intelligence - IEA. Versió declarada canònica als HTML de les dues adreces. Per a comparacions, es manté la separació respecte del report Energy and AI |
 | https://www.iea.org/terms/creative-commons-cc-licenses | t477 |  | No executada V148 | Assignar als lots V149–151 |
-| https://www.ilo.org/publications/generative-ai-and-jobs-refined-global-index-occupational-exposure | t473 |  | No executada V148 | Assignar als lots V149–151 |
-| https://www.ilo.org/publications/impact-genai-jobs-productivity-and-work-organization-review-empirical | t473 |  | No executada V148 | Assignar als lots V149–151 |
-| https://www.ilo.org/publications/workers%E2%80%99-exposure-ai-what-indicators-tell-us-%E2%80%93-and-what-they-don%E2%80%99t | t473 |  | No executada V148 | Assignar als lots V149–151 |
-| https://www.ine.es/ | t227 |  | No executada V148 | Assignar als lots V149–151 |
+| https://www.ilo.org/publications/generative-ai-and-jobs-refined-global-index-occupational-exposure | t473 |  | Text web recuperat (V150) | GET: sense resposta HTTP del recurs (temps d’espera esgotat). Generative AI and Jobs: A Refined Global Index of Occupational Exposure &#124; International Labour Organization |
+| https://www.ilo.org/publications/impact-genai-jobs-productivity-and-work-organization-review-empirical | t473 |  | Text web recuperat (V150) | GET: sense resposta HTTP del recurs (temps d’espera esgotat). The impact of GenAI on jobs, productivity and work organization: a review of the empirical evidence &#124; International Labour Organization |
+| https://www.ilo.org/publications/workers%E2%80%99-exposure-ai-what-indicators-tell-us-%E2%80%93-and-what-they-don%E2%80%99t | t473 |  | Text web recuperat (V150) | GET: sense resposta HTTP del recurs (temps d’espera esgotat). Workers’ exposure to AI: What indicators tell us – and what they don’t &#124; International Labour Organization |
+| https://www.ine.es/ | t227 |  | Accés limitat (V150) | GET: 503. Portada institucional amb accés limitat en aquesta sessió; es manté com a referència institucional |
 | https://www.innokas.fi/en/materials/ai-in-education-10-questions-about-ai/ | t5, t25 |  | Text web recuperat (V149) | GET: 200. Consulta web: Artificial Intelligence in Education – 10 Questions About AI – Innokas |
 | https://www.innokas.fi/materiaalit/tekoalya-vakaan-hyvat-kaytanteet/ | t5, t25 |  | Text web recuperat (V149) | GET: 200 (temps d’espera esgotat). Consulta web: Än, yy, tee nyt! Tekoälyä varhaiskasvatukseen, esi- ja alkuopetukseen – Innokas |
 | https://www.insst.es/materias/riesgos/riesgos-quimicos | t468 |  | Text recuperat | Riscos laborals químics, INSST Conservar |
 | https://www.investing.com/news/stock-market-news/universal-music-settles-copyright-dispute-with-ai-firm-udio-4317802 | t383 |  | No executada V148 | Assignar als lots V149–151 |
-| https://www.ipcc.ch/report/ar6/wg1/chapter/chapter-4/ | t444 |  | No executada V148 | Assignar als lots V149–151 |
-| https://www.ipcc.ch/report/ar6/wg1/chapter/summary-for-policymakers/ | t444 |  | No executada V148 | Assignar als lots V149–151 |
+| https://www.ipcc.ch/report/ar6/wg1/chapter/chapter-4/ | t444 |  | Accés limitat; evidència alternativa (V150) | GET: 403. Pàgina oficial restringida en aquesta sessió. S’ha localitzat una versió del capítol en el cercador; no s’ha verificat una còpia final equivalent amb accés directe |
+| https://www.ipcc.ch/report/ar6/wg1/chapter/summary-for-policymakers/ | t444 |  | Accés limitat; evidència alternativa (V150) | GET: 403. Resum del grup I indexat al domini de l’IPCC, però inaccessible en obertura directa. No s’ha revalidat la taula SPM.1 en aquesta passada |
 | https://www.isof.se/utforska/kunskapsbanker/lar-dig-mer-om-arets-namn-och-handelser/handelser/internationella-kvinnodagen | t435 |  | No executada V148 | Assignar als lots V149–151 |
-| https://www.itu.int/itu-d/reports/statistics/2026/10/13/ff26-internet-use/ | t238 |  | No executada V148 | Assignar als lots V149–151 |
-| https://www.judiciary.uk/judgments/getty-images-v-stability-ai/ | t202 |  | No executada V148 | Assignar als lots V149–151 |
+| https://www.itu.int/itu-d/reports/statistics/2026/10/13/ff26-internet-use/ | t238 |  | Text web recuperat (V150) | GET: 200. Statistics |
+| https://www.judiciary.uk/judgments/getty-images-v-stability-ai/ | t202 |  | Text web recuperat (V150) | GET: 200. Getty Images -v- Stability AI - Courts and Tribunals Judiciary |
 | https://www.media.mit.edu/projects/ai-ethics-for-middle-school/overview/ | t345 |  | Text web recuperat (V149) | GET: sense resposta HTTP del recurs (temps d’espera esgotat). Consulta web: Overview ‹ AI + Ethics Curriculum for Middle School — MIT Media Lab |
 | https://www.media.mit.edu/projects/little-language-models-coco/overview/ | t362 |  | Text web recuperat (V149) | GET: sense resposta HTTP del recurs (temps d’espera esgotat). Consulta web: Overview ‹ 🎲 Little Language Models: Empowering Children to be Future AI Modelers — MIT Media Lab |
-| https://www.meteo.cat/ | t322 |  | No executada V148 | Assignar als lots V149–151 |
-| https://www.meteo.cat/wpweb/climatologia/canvi-climatic-i-evolucio-futura-del-clima/la-temperatura-a-catalunya-lany-2050/ | t444 |  | No executada V148 | Assignar als lots V149–151 |
-| https://www.meteo.cat/wpweb/climatologia/canvi-climatic-i-evolucio-futura-del-clima/les-projeccions-de-canvi-climatic/ | t444 |  | No executada V148 | Assignar als lots V149–151 |
-| https://www.mgiep.unesco.org/en/articles/can-artificial-intelligence-augment-learning | t201 |  | No executada V148 | Assignar als lots V149–151 |
+| https://www.meteo.cat/ | t322 |  | Text web recuperat (V150) | GET: 200. El temps a Catalunya &#124; Servei Meteorològic de Catalunya |
+| https://www.meteo.cat/wpweb/climatologia/canvi-climatic-i-evolucio-futura-del-clima/la-temperatura-a-catalunya-lany-2050/ | t444 |  | Text web recuperat (V150) | GET: 200. La temperatura a Catalunya l’any 2050 &#124; Meteocat |
+| https://www.meteo.cat/wpweb/climatologia/canvi-climatic-i-evolucio-futura-del-clima/les-projeccions-de-canvi-climatic/ | t444 |  | Text web recuperat (V150) | GET: 200. Les projeccions de canvi climàtic &#124; Meteocat |
+| https://www.mgiep.unesco.org/en/articles/can-artificial-intelligence-augment-learning | t201 |  | Text web recuperat (V150) | GET: 503. Can Artificial Intelligence Augment Learning? &#124; UNESCO Mahatma Gandhi Institute of Education for Peace and Sustainable Development |
 | https://www.microsoft.com/en-us/copilot/termsofuse | t416, t422 |  | Text web recuperat (V149) | GET: 200. Consulta web: Copilot &#124; Terms of Use |
 | https://www.microsoft.com/en/copilot/termsofuse | t291, t416, t422 |  | Text web recuperat (V149) | GET: 200. Consulta web: Copilot &#124; Terms of Use |
-| https://www.nature.com/articles/s41586-023-06735-9 | t379 |  | No executada V148 | Assignar als lots V149–151 |
-| https://www.nature.com/articles/s41586-024-07566-y | t415 |  | No executada V148 | Assignar als lots V149–151 |
-| https://www.newsguardtech.com/special-reports/moscow-based-global-news-network-infected-western-artificial-intelligence-russian-propaganda/ | t229 |  | No executada V148 | Assignar als lots V149–151 |
-| https://www.nist.gov/publications/reducing-risks-posed-synthetic-content-overview-technical-approaches-digital-content | t260, t261 |  | No executada V148 | Assignar als lots V149–151 |
-| https://www.oecd.org/en/publications/measuring-the-environmental-impacts-of-artificial-intelligence-compute-and-applications_7babf571-en.html | t533 |  | No executada V148 | Assignar als lots V149–151 |
+| https://www.nature.com/articles/s41586-023-06735-9 | t379 |  | Accés limitat; evidència alternativa (V150) | GET: 303 (temps d’espera esgotat). El resultat indexat de Nature coincideix amb l’article de Merchant et al.; PubMed permet contrastar les metadades |
+| https://www.nature.com/articles/s41586-024-07566-y | t415 |  | Accés limitat; evidència alternativa (V150) | GET: 303 (temps d’espera esgotat). Text del mateix article de Shumailov et al. recuperat a Nature en una variant amb paràmetre per a galetes; la ruta base s’ha conservat |
+| https://www.newsguardtech.com/special-reports/moscow-based-global-news-network-infected-western-artificial-intelligence-russian-propaganda/ | t229 |  | Text web recuperat (V150) | GET: 200. A Well-funded Moscow-based Global ‘News’ Network has Infected Western Artificial Intelligence Tools Worldwide with Russian Propaganda - NewsGuard |
+| https://www.nist.gov/publications/reducing-risks-posed-synthetic-content-overview-technical-approaches-digital-content | t260, t261 |  | Text web recuperat (V150) | GET: 200. Reducing Risks Posed by Synthetic Content An Overview of Technical Approaches to Digital Content Transparency &#124; NIST |
+| https://www.oecd.org/en/publications/measuring-the-environmental-impacts-of-artificial-intelligence-compute-and-applications_7babf571-en.html | t533 |  | Text web recuperat (V150) | GET: 403. Measuring the environmental impacts of artificial intelligence compute and applications &#124; OECD |
 | https://www.perplexity.ai/en-GB/hub/legal/dpa | t422 |  | Text web recuperat (V149) | GET: 403. Consulta web: Perplexity Data Processing Addendum |
 | https://www.perplexity.ai/es/hub/legal/enterprise-terms-of-service | t422 |  | Text web recuperat (V149) | GET: 403. Consulta web: Términos y condiciones de Perplexity Enterprise |
 | https://www.perplexity.ai/es/hub/legal/terms-of-service | t291, t422 |  | Text web recuperat (V149) | GET: 403. Consulta web: Condiciones del servicio de Perplexity |
 | https://www.perplexity.ai/es/hub/legal/terms-of-service-prior-2026-01-23 | t422 |  | Text web recuperat (V149) | GET: 403. Consulta web: Términos del servicio de Perplexity |
 | https://www.raspberrypi.org/privacy/ | t249 |  | Text web recuperat (V149) | GET: 200. Consulta web: Our privacy policy - Raspberry Pi Foundation |
-| https://www.rte.ie/news/business/2018/1010/1002144-amazon-ai-bias/ | t236 |  | No executada V148 | Assignar als lots V149–151 |
+| https://www.rte.ie/news/business/2018/1010/1002144-amazon-ai-bias/ | t236 |  | Resposta HTTP 200 (V150) | GET: 200. Títol HTML: Amazon's AI recruiting tool showed bias against women |
 | https://www.scratchfoundation.org/ai | t288, t289, t411 |  | Text web recuperat (V149) | GET: 200. Consulta web: Scratch, AI, and Your Personal Data &#124; Scratch Foundation |
 | https://www.sgae.es/ | t131 |  | No executada V148 | Assignar als lots V149–151 |
 | https://www.sgae.es/noticia/uso-del-repertorio-de-sgae-en-la-ia/ | t397, t398, t401, t403, t405, t407 |  | No executada V148 | Assignar als lots V149–151 |
 | https://www.studyinfinland.fi/admissions | t423 |  | No executada V148 | Assignar als lots V149–151 |
-| https://www.supremecourt.gov/docket/docketfiles/html/public/25-449.html | t192, t257 |  | No executada V148 | Assignar als lots V149–151 |
+| https://www.supremecourt.gov/docket/docketfiles/html/public/25-449.html | t192, t257 |  | Text web recuperat (V150) | GET: 200. Docket for 25-449 |
 | https://www.temps.fi/en/2021/02/18/teppana-janis-album-release-feb-28-2021/ | t395 |  | No executada V148 | Assignar als lots V149–151 |
 | https://www.temps.fi/en/arja-kastinen-2/ | t395 |  | No executada V148 | Assignar als lots V149–151 |
 | https://www.teosto.fi/en/ai-category-of-rights/ | t384, t403, t405, t406, t407 |  | No executada V148 | Assignar als lots V149–151 |
@@ -408,18 +411,18 @@ Base: `df8269136587f40e3c4478f3aa2f810f01040e6b`. Data de consulta: 10/12/2026. 
 | https://www.termcat.cat/ca/diccionaris-en-linia/347 | t413, t494 | index.html | No executada V148 | Assignar als lots V149–151 |
 | https://www.thinglink.com/scene/1923349915056997029 | t5, t25 |  | No executada V148 | Assignar als lots V149–151 |
 | https://www.unesco.org/en/legal-affairs/recommendation-ethics-artificial-intelligence | t297 |  | No executada V148 | Assignar als lots V149–151 |
-| https://www.unesco.org/en/memory-world/karl-tiren-collection-sami-joik | t395 |  | No executada V148 | Assignar als lots V149–151 |
-| https://www.unimelb.edu.au/accessibility/automatic-speech-recognition/accuracy | t311, t312 |  | No executada V148 | Assignar als lots V149–151 |
+| https://www.unesco.org/en/memory-world/karl-tiren-collection-sami-joik | t395 |  | Text web recuperat (V150) | GET: 503. The Karl Tirén Collection of Sami Joik - Memory of the World |
+| https://www.unimelb.edu.au/accessibility/automatic-speech-recognition/accuracy | t311, t312 |  | Text web recuperat (V150) | GET: 200. Accuracy |
 | https://www.universalmusic.com/news/universal-music-group-and-udio-announce-udios-first-strategic-agreements-for-new-licensed-ai-music-creation-platform | t383, t384 |  | No executada V148 | Assignar als lots V149–151 |
 | https://www.vatican.va/roman_curia/congregations/cfaith/documents/rc_ddf_doc_20250128_antiqua-et-nova_en.html | t297 |  | No executada V148 | Assignar als lots V149–151 |
 | https://www.verificat.cat/com-fer-una-cerca-inversa-dimatges/ | t386 |  | No executada V148 | Assignar als lots V149–151 |
 | https://www.verificat.cat/nosaltres/que-es-el-fact-checking/metodologia/ | t370 |  | No executada V148 | Assignar als lots V149–151 |
-| https://www.whitehouse.gov/releases/2025/07/white-house-unveils-americas-ai-action-plan/ | t369 |  | No executada V148 | Assignar als lots V149–151 |
+| https://www.whitehouse.gov/releases/2025/07/white-house-unveils-americas-ai-action-plan/ | t369 |  | Text web recuperat (V150) | GET: sense resposta HTTP del recurs (temps d’espera esgotat). White House Unveils America's AI Action Plan – The White House |
 | https://www.who.int/news/item/18-01-2024-who-releases-ai-ethics-and-governance-guidance-for-large-multi-modal-models | t439 |  | Text recuperat | OMS, comunicat de 18/01/2024 Conservar |
 | https://www.wipo.int/wipolex/en/text/600716 | t384, t397, t399 |  | No executada V148 | Assignar als lots V149–151 |
 | https://www.wmg.com/news/warner-music-group-and-suno-forge-groundbreaking-partnership | t383, t384 |  | Text web recuperat (V149) | GET: sense resposta HTTP del recurs (temps d’espera esgotat). Consulta web: WARNER MUSIC GROUP AND SUNO FORGE GROUNDBREAKING PARTNERSHIP - Warner Music Group |
 | https://www.wmg.com/news/warner-music-group-and-udio-collaborate-to-build-a-new-licensed-music-creation-service | t383, t384 |  | No executada V148 | Assignar als lots V149–151 |
-| https://www.yvtltk.fi/en/decisions/multiple-discrimination-in-the-assessment-of-creditworthiness/ | t373, t374 |  | No executada V148 | Assignar als lots V149–151 |
+| https://www.yvtltk.fi/en/decisions/multiple-discrimination-in-the-assessment-of-creditworthiness/ | t373, t374 |  | Text web recuperat (V150) | GET: sense resposta HTTP del recurs (temps d’espera esgotat). Multiple discrimination in the assessment of creditworthiness - National Non-Discrimination and Equality Tribunal of Finland |
 | https://xtec.gencat.cat/ca/curriculum/batxillerat/curriculum-171-2022/ | t352 | adaptacio.js | No executada V148 | Assignar als lots V149–151 |
 | https://xtec.gencat.cat/ca/curriculum/eso/curriculum-175-2022/ | t190 | adaptacio.js | No executada V148 | Assignar als lots V149–151 |
 | https://xtec.gencat.cat/ca/curriculum/infantil/decret-21-2023/ | t5, t25 | adaptacio.js | No executada V148 | Assignar als lots V149–151 |
@@ -444,6 +447,13 @@ Base: `df8269136587f40e3c4478f3aa2f810f01040e6b`. Data de consulta: 10/12/2026. 
 | https://aiexperiments.withgoogle.com/ai-duet/view/ | Retirada (V149) | Redirecció observada 302 a https://labs.google/; connexió final esgotada. Retirada de t390; activitat amb mostra documentada o simulació |
 | https://learn.microsoft.com/copilot/edpfaq | Retirada (V149) | Redirecció amb HTTP 200 final a la visió general de Microsoft Copilot. Substituïda a t416 i t422 per https://learn.microsoft.com/en-us/copilot/plan/copilot-overview; els requisits d’accés continuen a la guia educativa |
 | https://www.commonsense.org/education/two-truths/privacy | Retirada (V149) | Redirecció amb HTTP 200 final a https://www.commonsense.org/education/interactives/privacy. Retirada de t260 perquè ja hi consta l’avís de destí |
+| https://arxiv.org/abs/2203.02155 | Retirada (V150) | PDF d’Ouyang et al. recuperat al mateix repositori i amb el mateix identificador. L’obertura directa de la fitxa de resum ha fallat. Destinació vigent: https://arxiv.org/pdf/2203.02155 |
+| https://arxiv.org/abs/2304.03271 | Retirada (V150) | PDF de Li et al. recuperat al mateix repositori i amb el mateix identificador. L’obertura directa de la fitxa de resum ha fallat. Destinació vigent: https://arxiv.org/pdf/2304.03271 |
+| https://www.ebi.ac.uk/about/news//alphafold-wins-nobel-prize-chemistry-2024/ | Retirada (V150) | Rutes amb barra doble i simple: mateix article oficial recuperat. S’ha unificat la ruta. Destinació vigent: https://www.ebi.ac.uk/about/news/alphafold-wins-nobel-prize-chemistry-2024/ |
+| https://doi.org/10.1016/j.patter.2023.100779 | Retirada (V150) | Accés pel DOI limitat; còpia del mateix article a PubMed Central recuperada. La referència bibliogràfica manté revista, volum, número i identificador d’article. Destinació vigent: https://pmc.ncbi.nlm.nih.gov/articles/PMC10382961/ |
+| https://doi.org/10.1073/pnas.2518204122 | Retirada (V150) | Accés pel DOI limitat; nota editorial del mateix DOI recuperada a PubMed Central. Publicada en línia el 20/08/2025 i incorporada al número del 26/08/2025. Destinació vigent: https://pmc.ncbi.nlm.nih.gov/articles/PMC12403119/ |
+| https://pubmed.ncbi.nlm.nih.gov/40833419/ | Retirada (V150) | Fitxa de PubMed indexada, amb verificació de navegador durant l’obertura. S’ha tret la referència duplicada a t546 i es manté el text de la correcció a PubMed Central. Destinació vigent: https://pmc.ncbi.nlm.nih.gov/articles/PMC12403119/ |
+| https://www.iea.org/reports/powering-artificial-intelligence/ | Retirada (V150) | Les dues variants han retornat HTTP 200. La pàgina declara com a canònica la versió sense barra final. Destinació vigent: https://www.iea.org/reports/powering-artificial-intelligence |
 
 ## Integritat i continuació
 
@@ -452,3 +462,7 @@ Base: `df8269136587f40e3c4478f3aa2f810f01040e6b`. Data de consulta: 10/12/2026. 
 ## Integritat i continuació de V149
 
 4 fitxes modificades (t260, t390, t416 i t422), 763 intactes. 767 identificadors i codis catalans únics, ordre i metadades preservats, sintaxi i JSON vàlids, 898 referències a descriptors i 360 relacions recíproques. Les comprovacions d’enllaços pendents es reprenen en els lots V150–V151. Les proves interactives de les eines educatives continuen previstes a V152–V153.
+
+## Integritat i continuació de V150
+
+10 fitxes modificades (t213, t254, t376, t379, t415, t477, t533, t545, t546, t548), 757 intactes. 767 identificadors i codis conservats, 898 referències a descriptors i 360 relacions recíproques. Les rutes restants i els reintents viables passen a V151, juntament amb la comprovació de drets documentals i les àncores pendents del BOE.
