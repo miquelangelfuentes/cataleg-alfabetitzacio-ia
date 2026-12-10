@@ -533,3 +533,37 @@ Revisades 12/12 fitxes de l’inventari inicial d’estudis superiors. AT01 glob
 Contrast automatitzat entre inventari inicial, taules de seguiment i catàleg: 89 IDs inventariats, 89 revisats una vegada, cap omissió ni duplicat; les 86 activitats actuals d’ús directe tenen camp «Edat i protecció de dades». Reclassificacions durant AT01: t201, t371 i t410. Les reclassificacions prèvies de t212, t254 i t291 romanen registrades. La cobertura només certifica la passada editorial de l’inventari, no la verificació exhaustiva de tot el catàleg, la licitud del tractament ni l’autorització d’ús de cap servei. Les incidències V04, V10, V11, V12, V27, V34, V49, V61, V64, V65, V66 i V71 no es tanquen automàticament: cal contrast individual de les proves pendents. Es manté pendent comprovar les condicions de totes les modalitats i eines, els avisos individuals de les aplicacions, les llicències, l’edat i els permisos institucionals, la funcionalitat i les garanties específiques. Revisar a AT02 la coherència de modalitat i format de t535 (examen de model documentat sense entrenament obligatori) i altres activitats amb ús opcional. Conservar les taules històriques com a traçabilitat.
 
 Punt de represa actual: AT02, eines i recursos educatius, començant per l'inventari de serveis i les incidències V05, V06, V07, V08, V09, V13, V21, V23, V26, V33 i V57. AT01 passada editorial completada; verificacions documentals, funcionals i jurídiques específiques encara obertes.
+
+## AT02 — Inventari inicial per recurs i primer lot (V91)
+
+Base 4e2853f36111616077761f32ded9abaad26d92e3. Inventari orientatiu de 23 grups de cerca, 71 fitxes diferents i 101 coincidències fitxa/grup (amb solapaments). Extracció per expressions regulars de noms, variants i dominis de tots els camps i metadades de les 767 entrades, no només dels camps de condicions. No és un inventari exhaustiu d’eines ni de totes les URL: poden existir referències implícites, falsos positius o noms eliminats en revisions anteriors. No s’han comprovat totes les coincidències. Es mantenen les assignacions històriques V05, V06, V07, V08, V09, V13, V21, V23, V26, V33 i V57. Revisió per família: noms i rutes, documentació, edat/compte, privacitat, llicència, prova funcional i alternativa didàctica; incidències creuades V11/V12 quan pertoqui.
+
+| Recurs o família | Registres | Coincidències | IDs |
+| --- | --- | ---: | --- |
+| GenAI Teachable Machine | V05 | 22 | t25, t28, t29, t40, t59, t78, t79, t114, t115, t124, t125, t136, t137, t199, t218, t219, t267, t268, t289, t290, t405, t406 |
+| Google Teachable Machine | V06 | 12 | t66, t67, t114, t124, t125, t156, t157, t218, t219, t267, t268, t406 |
+| Somekone | V07/V21 | 8 | t79, t187, t199, t237, t292, t325, t345, t371 |
+| Profiling Game | V07/V21 | 5 | t199, t237, t292, t325, t371 |
+| Little Language Machine | V07/V33 | 13 | t56, t198, t199, t205, t211, t214, t215, t242, t337, t343, t354, t362, t413 |
+| Breakable Machine | V07/V33 | 5 | t79, t180, t199, t342, t454 |
+| AI-to | V08 | 4 | t185, t186, t260, t386 |
+| Two Truths & AI | V08 | 1 | t260 |
+| Experience AI | V09 | 1 | t249 |
+| CodeAI / Code.org | V13/V23 | 2 | t289, t499 |
+| AI Unplugged | V13 | 2 | t59, t136 |
+| Day of AI | V13 | 1 | t409 |
+| Elements of AI | V13 | 2 | t491, t519 |
+| Innokas | V13 | 2 | t5, t25 |
+| Yle | V13 | 4 | t49, t70, t386, t395 |
+| ISTE | V13/V33 | 0 | Cap coincidència; revisar registre històric |
+| eduCAC | V13 | 1 | t386 |
+| Common Sense | V13/V08 | 1 | t260 |
+| Traducció / parla | V26/V57 | 8 | t25, t145, t146, t304, t307, t312, t515, EO.3.1 |
+| CoCo | V07/V12 | 1 | t362 |
+| Scratch | V12/V13 | 3 | t288, t289, t411 |
+| Machine Learning for Kids | V13 | 1 | t411 |
+| Gems / Copilot / Perplexity | V57/V11/V12 | 2 | t416, t422 |
+
+### Primer lot: Somekone i Profiling Game (V21/V07)
+
+Contrast de les 8 fitxes de Somekone (incloses 5 amb Profiling Game). T79 i t187 expliciten ara que Somekone no utilitza algoritmes d’IA; t237 ho explicita a les orientacions. Harmonitzades les notes de documentació, privacitat, estat d’accés i alternatives a les vuit fitxes. T237: retirada de l’afirmació anterior que no s’havia pogut obrir la fitxa oficial de Profiling Game: documentació recuperada en aquest torn. T79/t199: es conserven les notes de la resta d’eines. El recurs Profiling Game encara figura com a beta oberta des de 2023 i amb llançament públic estimat tardor 2026; estat real no verificat. La pàgina d’avís individual de Somekone i l’aplicació Profiling Game no retornen text llegible. V21: passada editorial de les 8 coincidències completada, mantenint obertes les proves funcionals i de permisos a V07; no es declara verificació exhaustiva. Es conserva mode i format, inclòs el format històric de t187; revisar la taxonomia de simuladors i formats a AT07. Següent: V05 GenAI Teachable Machine i V06 Google Teachable Machine, comprovació diferenciada de les 22 i 12 coincidències i dels materials vinculats.
