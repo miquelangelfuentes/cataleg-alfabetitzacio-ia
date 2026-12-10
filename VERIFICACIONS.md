@@ -45,7 +45,7 @@ Cada torn: actualitzeu les files afectades i afegiu identificadors estables per 
 
 ## Progrés del catàleg
 
-480/767 revisades individualment. Infantil 37/37; transició 47/47; primària 197/197; ESO 188/188; batxillerat 11/131 (11/58 activitats, 0/33 materials, 0/40 descriptors); FP 0/90; superior 0/77. Resten 287. Punt de represa: BAT-A12 (`t369`).
+486/767 revisades individualment. Infantil 37/37; transició 47/47; primària 197/197; ESO 188/188; batxillerat 17/131 (17/58 activitats, 0/33 materials, 0/40 descriptors); FP 0/90; superior 0/77. Resten 281. Punt de represa: BAT-A18 (`t377`).
 
 
 ### V34 — Reparació d’errors, vinculació amb bots, suplantació i lectura lateral
@@ -91,3 +91,7 @@ T352, t354, t355, t357 i t358. Article 50 i orientacions de la Comissió localit
 ### V44 — Batxillerat: raonament matemàtic, calibratge i calendari del Reglament d’IA
 
 T360–t364 i t368. Càlculs didàctics comprovats; fonts oficials indexades sobre articles 6 i 113, annex III i calendari actualitzat. Pendents: PDF, codi curricular MAIG 1, taules de calibratge, correspondència MIT/CoCo, avisos, edats, llicències i proves funcionals. Fonts a REVISIO.md.
+
+### V45 — Geopolítica, democràcia, solvència i cicle de vida
+
+T369–t373 i t376. Fonts indexades UE, tribunal finlandès, Generation AI, IEA i TERMCAT. Distinció d’ús creditici d’alt risc i excepció de frau financer; eliminació de variables sensibles no garanteix equitat. Pendents: PDF, documents estratègics EUA/Xina, contrast jurídic complet, taula t374, estudis Luccioni/Li, avisos i proves. Fonts a REVISIO.md.
