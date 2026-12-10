@@ -45,7 +45,7 @@ Cada torn: actualitzeu les files afectades i afegiu identificadors estables per 
 
 ## Progrés del catàleg
 
-491/767 revisades individualment. Infantil 37/37; transició 47/47; primària 197/197; ESO 188/188; batxillerat 22/131 (22/58 activitats, 0/33 materials, 0/40 descriptors); FP 0/90; superior 0/77. Resten 276. Punt de represa: BAT-A23 (`t387`).
+495/767 revisades individualment. Infantil 37/37; transició 47/47; primària 197/197; ESO 188/188; batxillerat 26/131 (26/58 activitats, 0/33 materials, 0/40 descriptors); FP 0/90; superior 0/77. Resten 272. Punt de represa: BAT-A27 (`t401`).
 
 
 ### V34 — Reparació d’errors, vinculació amb bots, suplantació i lectura lateral
@@ -99,3 +99,7 @@ T369–t373 i t376. Fonts indexades UE, tribunal finlandès, Generation AI, IEA 
 ### V46 — Biaix sanitari, validació científica, arts i procedència
 
 T377–t379, t381 i t386. Obermeyer, GNoME i premi Nobel contrastats mitjançant resultats indexats; BOE, eduCAC i portada AI-to oberts. eduCAC anuncia registre per als materials docents. Pendents: PDF, articles íntegres, TERMCAT, drets i casos artístics, condicions individuals i partida AI-to. Fonts a REVISIO.md.
+
+### V47 — Creació musical, representació cultural i memorització
+
+T387, t390, t393 i t397. Actualitzada la referència GEMA contra Suno amb nota judicial i OMPI indexades. TERMCAT inaccessible; AI Duet i fonts comunitàries pendents, així com PDF, materials vinculats i estat processal posterior. Fonts a REVISIO.md.
