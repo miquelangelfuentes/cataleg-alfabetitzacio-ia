@@ -358,3 +358,20 @@ Revisades 16/32 fitxes inicials d’ESO; resten 16. Total actual etiquetat d’�
 | t250 | Disseny experimental sense execució obligatòria | Pauta revisada; servei i validació de seguretat pendents |
 
 Punt de represa actual: t251. La guia XTEC nova segueix pendent de presentació en les pàgines consultades. Cap validació contractual o funcional de servei concret.
+
+## AT01 — Seguiment, lot ESO 3 (V81)
+
+Revisades 24/32 fitxes inicials d’ESO; resten 8. Total actual etiquetat d’ús directe: 88. Cap reclassificació en aquest lot. Les vuit activitats permeten l’ús directe condicionat amb alternatives equivalents.
+
+| ID | Resultat de la revisió | Estat |
+| --- | --- | --- |
+| t251 | Enunciats no identificables i pistes equivalents | Pauta revisada; servei concret pendent |
+| t259 | Permisos sobre obres, descripcions textuals, sense càrrega d’imatges necessària | Pauta revisada; drets i servei pendents |
+| t279 | Materials genèrics, seguretat de fabricació | Pauta revisada; validació docent pendent |
+| t287 | Codi didàctic, secrets exclosos, proves aïllades | Pauta revisada; entorn i servei pendents |
+| t288 | Separació assistent/entorn, Scratch local i condicions pròpies | Documents oficials contrastats; prova pendent |
+| t304 | Traducció de textos ficticis, permisos i matisos | Pauta revisada; servei concret pendent |
+| t308 | Missatges ficticis i retroacció equivalent | Pauta revisada; servei concret pendent |
+| t317 | Exclusivament dades inventades, sense registres de dispositius personals | Pauta revisada; servei concret pendent |
+
+Punt de represa actual: t322. Nova guia XTEC encara anunciada com a disponible pròximament. No s’ha fet prova funcional ni autorització jurídica.

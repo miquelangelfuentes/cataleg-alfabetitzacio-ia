@@ -244,3 +244,7 @@ T194, t196, t197, t200, t201, t209, t210, t218. XTEC pàgina principal i autorit
 ### V80 — AT01 ESO: segon lot d’ús directe
 
 T225, t227, t230, t231, t232, t235, t239 i t250. XTEC: tres pàgines oficials llegides el 10/12/2026; actualització de la guia pendent de presentació. Pautes harmonitzades i contextualitzades (dades econòmiques familiars, documents i reutilització, dades sensibles, permisos individuals i seguretat experimental). No es tanca V04 ni es validen contractes de serveis no especificats. 16/32 fitxes de la llista inicial ESO revisades en AT01; resten 16. Classificacions conservades perquè l’ús directe és una possibilitat condicionada, no un requisit. Proves funcionals, drets concrets i validació jurídica pendents. Fonts a REVISIO.md.
+
+### V81 — AT01 ESO: tercer lot d’ús directe
+
+T251, t259, t279, t287, t288, t304, t308 i t317. XTEC: pàgina principal i autoritzacions/revocació consultades directament el 10/12/2026; guia nova pendent de presentació. Scratch: apartats inicials de condicions i privacitat consultats directament; es confirma l’acceptació familiar prèvia per a menors de 18 anys també per a aplicacions descarregables i l’opció local sense enviar dades personals segons el proveïdor, amb telemetria anonimitzada opcional. Eliminada duplicació a t288. No es tanca V04 ni es valida el servei concret, els drets particulars, la seguretat dels entorns o la lectura íntegra dels avisos. 24/32 fitxes inicials ESO revisades en AT01; resten 8. Fonts a REVISIO.md.
