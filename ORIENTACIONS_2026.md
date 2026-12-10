@@ -26,3 +26,17 @@ Passada temàtica, no comprovació de totes les OIA ni revisió jurídica del re
 | OIA-17–18 (21–22), OIA-39–43 (41–44) | Suport supervisat, dades fictícies en activitats; anàlisi institucional agregada, sense inferència emocional ni puntuació individual. Cautela amb informes i dades de PAS/PAE: t317, t425, t440, t484, t497. |
 
 OIA-13–15: el marc és de centre, dins l’EDC aprovada pel consell escolar, amb participació de la comunitat educativa; els acords d’aula o d’equip no el substitueixen. OIA-14/20/26/40/42: diagnosi, pla formatiu, actualització periòdica i suport territorial, també per al PAS quan faci servir IA. OIA-39 i 41: els informes i suports educatius no deleguen el criteri professional; la pseudonimització no equival a anonimització i requereix garanties. Aquestes orientacions no s’extrapolen automàticament a la universitat o l’entorn empresarial. No s’ha certificat cap autorització ni configuració de centre.
+
+## V128 — Pràctiques prohibides, sostenibilitat, drets i criteris pedagògics
+
+| Orientacions (pàgines) | Aplicació |
+| --- | --- |
+| OIA-04–05 (13–14) | t156, t218, t330, t368, t422: no confondre la simulació amb el desplegament; distingir finalitats, prohibicions i requisits d’alt risc. |
+| OIA-06/20/25–26 (14–15, 23, 28–29) | Formació inicial i continuada, progressió i diagnosi: t512 i marc de centre de V127. |
+| OIA-09 (16) | t84, t254, t300, t376, t477: necessitat, eficiència i incertesa de les comparacions. |
+| OIA-11 (16–17) | t95, t191, t256, t259, t267, t405, t480: drets sobre els materials introduïts i diferenciació dels límits docents. |
+| OIA-27–30/32/34 (30–36) | t101, t167, t179, t195, t209, t251, t288, t340, t411, t495: pensament propi, contrast docent i autonomia. El docent defineix objectius, criteris d’avaluació i mesures universals abans de la generació de recursos (OIA-30). |
+
+### Mapa de cobertura temàtica V125–V128
+
+OIA-01–03: V125 (edat, autorització i dades). OIA-04–06: V128. OIA-07–08: V127. OIA-09: V128. OIA-10: V127. OIA-11: V128. OIA-12–19: V127, inclosa la gestió d’autoritzacions de V125. OIA-20: V127–V128. OIA-21: V127. OIA-22–23: V125–V127. OIA-24: suport auxiliar a les tasques docents, anonimització de dades identificatives, contrast amb fonts oficials i preservació del criteri professional; relacionat amb OIA-17 i V127, sense validar una eina concreta. OIA-25–30: V128. OIA-31: V127. OIA-32/34: V128. OIA-33/35–38: V126. OIA-39–45: V127. Cobertura temàtica no equival a validació de totes les fitxes, annexos, enllaços o serveis. Fonts: PDF departamental de setembre 2026 i les referències normatives de V128.
