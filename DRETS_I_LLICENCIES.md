@@ -24,7 +24,7 @@ Per a models: nom i versió, URL del codi i llicència, URL dels pesos i llicèn
 | GEMA/OpenAI | [Bayern.Recht](https://www.gesetze-bayern.de/Content/Document/Y-300-Z-GRURRS-B-2025-N-30204) | Recurs 6 U 3662/25 e identificat, sense data de resolució mostrada. |
 | GEMA/Suno | [Bayern.Recht](https://www.gesetze-bayern.de/Content/Document/Y-300-Z-BECKRS-B-2026-N-17961) | Recurs 6 U 2314/26 e identificat, sense data de resolució mostrada. |
 | NYT | [Ordre 06/08](https://docs.justia.com/cases/federal/district-courts/new-york/nysdce/1%3A2023cv11195/612697/1449), [ordre 12/11](https://docs.justia.com/cases/federal/district-courts/new-york/nysdce/1%3A2023cv11195/612697/1848) | Delimitació de pretensions i terminis; no equival a sentència sobre totes les pretensions. Revalidar abans de classe. No accés al registre PACER íntegre. |
-| DAILy | [Avís del currículum](https://mitmedialab.github.io/aied/daily/index.html) | CC BY-NC 4.0; atribució als grups MIT. No exigir SA per aquesta llicència. |
+| DAILy | [Avís del currículum](https://mitmedialab.github.io/aied/daily/index.html) | CC BY-NC; l’avís consultat indica l’atribució als grups MIT i no especifica versió. Es permeten adaptacions no comercials amb atribució sense exigència de compartir amb la mateixa llicència. |
 | Day of AI | [Condicions](https://dayofai.org/about-us/about-us-2) | CC BY-NC-SA 4.0; marques excloses; ús no comercial segons finalitat. |
 | Machine Learning for Kids | [LICENSE del codi](https://github.com/IBM/taxinomitis/blob/master/LICENSE), [LICENSE dels materials](https://github.com/IBM/taxinomitis-docs/blob/master/LICENSE) | Apache-2.0 als dos repositoris; conservar avisos i complir condicions de redistribució. No extrapolar a components aliens o servei allotjat. |
 

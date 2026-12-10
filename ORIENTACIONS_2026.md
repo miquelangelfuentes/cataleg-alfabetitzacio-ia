@@ -1,6 +1,6 @@
 # Contextualització de les orientacions de 2026 — V126
 
-Fonts: Departament d’Educació i Formació Professional, *Orientacions per a l’ús de la intel·ligència artificial als centres educatius* (setembre 2026, 70 p., CC BY 4.0, https://repositori.educacio.gencat.cat/handle/20.500.12694/8043); *El Treball de Recerca en temps d’IA. Orientacions per elaborar-lo* (octubre 2026, 22 p., CC BY 4.0). Contrast amb els PDF facilitats per l’usuari. No s’ha recuperat un enllaç institucional específic i diferenciat del segon PDF; no es pressuposa que el primer URL correspongui als dos documents.
+Fonts del Departament d’Educació i Formació Professional: [Orientacions per a l’ús de la intel·ligència artificial als centres educatius](https://repositori.educacio.gencat.cat/handle/20.500.12694/8382) (setembre de 2026, 70 p., CC BY 4.0) i [El treball de recerca en temps d’IA: orientacions per elaborar-lo](https://repositori.educacio.gencat.cat/handle/20.500.12694/8043) (octubre de 2026, CC BY 4.0). La contextualització es va contrastar amb els PDF facilitats per l’usuari. V151 confirma les dues fitxes oficials del repositori.
 
 | Fase TR (p. 8) | Orientació del document | Aplicació al catàleg |
 | --- | --- | --- |
