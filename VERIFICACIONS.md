@@ -195,3 +195,12 @@ T510, t512, t514, t516. ACSA i Reglament 1169/2011 contrastats en extractes inde
 ### V69 — FP: harmonització dels cinc materials de suport
 
 T509, t511, t513, t515, t517. ACSA: informació d’al·lèrgens en restauració i contacte encreuat contrastats en extractes; cas exclusivament fictici. Reglament d’IA: articles 4, 50 i 113 consultats al portal oficial consolidat; article 26.7 contrastat en extracte. Distingides dates per annexos III i I, excepcions i rols. TERMCAT: indicació, hipertrucatge i reconeixement de la parla confirmats en llistat indexat (resol pendent de V68 de reconeixement de la parla); IA predictiva encara pendent. Plantilles ampliades amb criteris operatius; relacions bidireccionals comprovades. Pendents contrast visual PDF, renderització, validació jurídica i curricular, proves funcionals i revisió de l’enllaç ACSA antic inclòs a t510 (nova ruta localitzada a V69). Fonts a REVISIO.md.
+
+### V70 — Descriptors FP
+
+
+### Formació professional: descriptors D01–D39
+
+Revisats AM.1.1, AM.1.2, AM.1.3, AM.1.4, AM.1.5, AM.1.6, AM.1.7, AM.1.8, AM.1.9, AM.2.1, AM.2.2, AM.2.3, AM.2.4, AM.2.5, AM.2.6, AM.2.7, AM.2.8, AM.2.9, AM.2.10, AM.2.11, AM.2.12, AM.3.1, AM.3.2, AM.3.3, AM.3.5, AM.3.6, AM.3.7, AM.3.8, AM.3.9, AM.3.10, AM.3.12, AM.3.13, AM.3.14, AM.4.1, AM.4.2, AM.4.3, AM.4.4, AM.4.5, AM.4.6. 690/767 revisades individualment. Infantil 37/37; transició 47/47; primària 197/197; ESO 188/188; batxillerat 131/131; FP 90/90 (46/46 activitats, 5/5 materials, 39/39 descriptors); superior 0/77. Resten 77. Punt de represa: superior, primera activitat (t519).
+
+Contrast individual amb el camp anglès original de cada descriptor; recuperades omissions (aprenentatge a partir de dades, exemples professionals, correcció de resultats, referència normativa i honestedat). Terminologia i precisió harmonitzades amb activitats i materials FP ja revisats: funcions predictives i generatives, agents, retroacció, responsabilitat jurídica, procedència i declaració d’ús. No s’han modificat correspondències AILit, categories ni codis; els salts de numeració originals es mantenen. No s’han consultat fonts externes noves en aquest torn; es manté el contrast normatiu i terminològic registrat en els lots anteriors, pendent de revalidació final. No s’ha contrastat visualment el PDF ni fet proves funcionals. JSON vàlid, 767 IDs únics; totes les metadades i entrades alienes intactes.
