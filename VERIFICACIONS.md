@@ -131,3 +131,7 @@ T353, t356, t365, t366, t374 i t382: contrast visual PDF oficial p. 353, 356, 36
 ### V54 — Casos musicals, cronologia i procés creatiu
 
 T383–t385, t388–t389 i t391. Contrast indexat GEMA, seguiment processal secundari, Reuters, Warner, Deezer, Teosto, Comissió Europea i Magenta. Retirades notes obsoletes a t381 i t387. No confirmada interposició de recurs Suno; distinció entre marcatge dels proveïdors i divulgació dels responsables del desplegament. Condicions i prova funcional AI Duet pendents, també PDF, TERMCAT, lectura judicial íntegra, verificació íntegra de comunicats, drets de mostres i MIDI. Fonts a REVISIO.md.
+
+### V55 — Tradicions musicals, memorització i recurs Suno
+
+T392, t394–t396 i t398–t400. Resolució parcial V54: la base oficial bavaresa identifica el recurs 6 U 2314/26 e; fonts secundàries indiquen que és pendent. Actualitzades t384, t393 i t397. Referències de mostres contrastades amb Yle, Temps i biblioteca de Reims; TERMCAT consultat en resultats indexats. Pendents llicències, fonts comunitàries samis, prova funcional AI Duet, PDF inaccessible via web i correspondència rítmica t399, lectura judicial íntegra. Fonts a REVISIO.md.
