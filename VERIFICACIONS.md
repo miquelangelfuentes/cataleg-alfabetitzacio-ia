@@ -151,3 +151,7 @@ LU.1.1–LU.1.12. Contrast amb el camp original anglès i TERMCAT (resultats ind
 ### V59 — Descriptors de batxillerat LU.2
 
 LU.2.1–LU.2.13. Contrast amb el camp anglès emmagatzemat i resultats indexats de TERMCAT i APDCAT. Recuperats matisos de drafting, documentació d’indicacions i creació/configuració d’assistents. Preservats codis i metadades; recompte estructural de relacions. Pendents contrast visual del PDF, correspondències AILit, validació pedagògica de les relacions i consulta individual de totes les fitxes terminològiques. Fonts a REVISIO.md.
+
+### V60 — Descriptors de batxillerat LU.3 i LU.4 i contrast visual de LU.1–LU.4
+
+Contrast visual de p. 42–45 del PDF oficial de Faktabaari 3.0 (CC BY 4.0). Coincideixen els 40 codis, dominis, tipus i etiquetes AILit. Resolució parcial de V58–V59. Confirmats els salts de numeració a LU.3; restaurat el text anglès que faltava a LU.3.12 i la distinció entre probabilitat i certesa individual. TERMCAT (hipertrucatge) i referència EUR-Lex del Reglament 2024/1689 consultats en resultats indexats. Pendents contrast visual del banc de tasques, validació pedagògica de les relacions i correspondències, identitat binària dels PDF, lectura jurídica exhaustiva i consulta individual de totes les fitxes terminològiques. Fonts a REVISIO.md.
