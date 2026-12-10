@@ -45,7 +45,7 @@ Cada torn: actualitzeu les files afectades i afegiu identificadors estables per 
 
 ## Progrés del catàleg
 
-405/767 revisades individualment. Infantil 37/37 (15 activitats, 4 materials, 18 descriptors); transició 47/47 (17, 5, 25); primària 197/197 (84, 46, 67); ESO 124/188 (100/100 activitats, 24/47 materials, 0/41 descriptors); batxillerat 0/131; FP 0/90; superior 0/77. Resten 362. Punt de represa: ESO-M25 (`t277`).
+413/767 revisades individualment. Infantil 37/37 (15 activitats, 4 materials, 18 descriptors); transició 47/47 (17, 5, 25); primària 197/197 (84, 46, 67); ESO 132/188 (100/100 activitats, 32/47 materials, 0/41 descriptors); batxillerat 0/131; FP 0/90; superior 0/77. Resten 354. Punt de represa: ESO-M33 (`t299`).
 
 
 ### V34 — Reparació d’errors, vinculació amb bots, suplantació i lectura lateral
@@ -63,3 +63,7 @@ T219, t220, t229, t234, t241, t257, t262, t263. Correcció de percentatges, cont
 ### V37 — Sons sintètics, classificació de ritmes i arranjament
 
 T265–t275 (materials M16–M24). Documentació oficial GenAI i Google consultada; Speech documentat per a parla, ús amb ritmes pendent de prova. Contrast intern amb activitats vinculades, transposició i patró de quatre pulsacions coherents. Pendents: PDF, atribució i indicació de t272, terminologia musical especialitzada, drets de mostres, avisos, edats, llicències i proves funcionals. Fonts a REVISIO.md.
+
+### V38 — Crèdits musicals, fabricació segura i supervisió d’agents
+
+T277, t278, t280, t281, t283, t284, t294 i t295. Contrast intern amb activitats vinculades; comunicat Deezer indexat, XTEC i taula TERMCAT consultats. Pendents: PDF, metodologia Deezer, patró i proves de fabricació, drets de mostres i condicions de serveis. No s’executen instruccions insegures ni accions reals d’agents. Fonts a REVISIO.md.
