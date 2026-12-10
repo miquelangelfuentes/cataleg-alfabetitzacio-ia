@@ -491,3 +491,18 @@ Revisades 16/16 fitxes de l’inventari inicial FP. Finalitzada la passada edito
 | t516 | Autoria, transparència i retroacció equivalent | LPI i article 50 contrastats; validació jurídica pendent |
 
 Punt de represa actual: AT01 estudis superiors, t523. Resten 12 activitats. Les verificacions específiques continuen obertes segons el registre.
+
+## AT01 — Seguiment, lot superior 1 (V89)
+
+Revisades 6/12 fitxes de l’inventari inicial d’estudis superiors; resten 6. AT01 global: 83/89; resten 6. Total actual etiquetat d’ús directe: 86. Sense reclassificacions. Pauta específica d’estudis superiors, sense extrapolar el règim d’autoritzacions XTEC; edat, normes institucionals i garanties de recerca.
+
+| ID | Resultat de la revisió | Estat |
+| --- | --- | --- |
+| t523 | Cerca científica sense dades identificables, límits metodològics | Pauta revisada; servei pendent |
+| t524 | Context no confidencial, documentació de proves | Pauta revisada; servei pendent |
+| t525 | Argumentació pròpia, protecció de manuscrits i revisió entre iguals | Pauta revisada; servei pendent |
+| t526 | Orientacions ERA quarta edició, octubre 2026; permisos i agents | Recomanacions contrastades parcialment; validació institucional pendent |
+| t529 | Dades anonimitzades/sintètiques, codi i originals | Distinció anonimització/pseudonimització contrastada; conjunt concret pendent |
+| t535 | Entrenament, validació i prova; procedència i llicències | Pauta revisada; model i conjunt concrets pendents |
+
+Punt de represa actual: t537. No es considera completada la validació funcional, jurídica, contractual ni ètica de projectes particulars.
