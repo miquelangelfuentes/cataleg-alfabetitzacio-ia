@@ -1,0 +1,326 @@
+# Auditoria transversal del catàleg
+
+Base: e428a75af91ff9486f5387cd90d48d3be1ae49cf. Data: 10/12/2026. La revisió individual de les 767 entrades està completada, però no totes les verificacions. Es preserven els registres històrics de [VERIFICACIONS.md](VERIFICACIONS.md).
+
+## Grups de treball
+
+P1: riscos per a persones, dades, seguretat, permisos o compliment; P2: qualitat i verificació documental i tècnica. Cada registre V01–V77 té una assignació principal, sense excloure revisions creuades. Les prioritats són editorials, no jurídiques. Cap grup es considera tancat només per inventariar-lo.
+
+| Grup | Prioritat | Àmbit | Registres principals |
+| --- | --- | --- | --- |
+| AT01 | P1 | Edats, privacitat, benestar i autorització | V04, V10, V11, V12, V27, V34, V49, V61, V64, V65, V66, V71 |
+| AT02 | P1 | Eines i recursos educatius | V05, V06, V07, V08, V09, V13, V21, V23, V26, V33, V57 |
+| AT03 | P1 | Normativa, autoria, música i transparència | V14, V15, V36, V37, V38, V43, V47, V48, V54, V55, V56, V63, V68, V69, V72, V74, V75, V76 |
+| AT04 | P2 / P1 si risc físic | Evidències, càlculs i seguretat sectorial | V16, V17, V28, V29, V30, V31, V35, V39, V40, V44, V45, V46, V50, V51, V52, V53, V62, V73 |
+| AT05 | P2 | Terminologia i fidelitat dels descriptors | V03, V32, V41, V42, V58, V59, V60, V70, V77 |
+| AT06 | P2 | PDF, currículum i context cultural | V01, V02, V19, V22, V25 |
+| AT07 | P1/P2 | Integritat tècnica, enllaços, agents i accessibilitat | V18, V20, V24, V67 |
+
+## Primera passada
+
+77 registres assignats una vegada. 198 URL HTTP(S) explícits diferents en camps de 268 fitxes: extracció per cadena, no prova d’accés ni resolució de redireccions. Exclou dominis sense protocol, HTML/JS d’interfície, registres i PDF; puntuació final retirada heurísticament. De 92 activitats d’ús directe inicials, t212, t254 i t291 reclassificades com a «Sense ús directe d’IA» perquè no requereixen una eina d’IA. Resten 89: ESO 32, BAT 29, FP 16, superior 12. La classificació no implica autorització.
+
+XTEC consultat 10/12/2026: la nova guia encara figura com a disponible pròximament; recomanació d’autorització familiar entre 14 i 18 anys i exclusió d’ús directe autònom d’IA general per a menors de 14, amb el límit d’edat més restrictiu aplicable. Fonts: https://projectes.xtec.cat/ia/ i https://projectes.xtec.cat/digital/serveis-digitals/intelligencia-artificial/autoritzacio-us-ia/. Distingiu orientacions educatives, condicions contractuals i base jurídica. No s’ha revisat una guia nova encara no accessible.
+
+## Activitats d’ús directe pendents de revalidació
+
+| ID | Etapa | Títol | Format |
+| --- | --- | --- | --- |
+| t194 | ESO | Retroacció sobre l’estructura del text | L’alumne utilitza IA generativa |
+| t196 | ESO | Transformació de gèneres textuals | L’alumne utilitza IA generativa |
+| t197 | ESO | Simulació d’un debat amb IA | L’alumne utilitza IA generativa |
+| t200 | ESO | Simulació de diàlegs en una llengua estrangera | L’alumne utilitza IA generativa |
+| t201 | ESO | Expliqueu com heu fet servir la IA | L’alumne utilitza IA generativa |
+| t209 | ESO | Comprendre el procés de resolució | L’alumne utilitza IA generativa |
+| t210 | ESO | Detecció d’errors matemàtics | L’alumne utilitza IA generativa |
+| t218 | ESO | Avaluem un classificador en diferents condicions | L’alumne utilitza serveis que ensenyen com funciona la IA |
+| t225 | ESO | Explicacions de conceptes socials amb IA | L’alumne utilitza IA generativa |
+| t227 | ESO | Els conceptes bàsics d’economia amb l’ajuda de la IA | L’alumne utilitza IA generativa |
+| t230 | ESO | Una carta a través del temps | L’alumne utilitza IA generativa |
+| t231 | ESO | Anàlisi d’una font històrica | L’alumne utilitza IA generativa |
+| t232 | ESO | Un escenari històric contrafactual | L’alumne utilitza IA generativa |
+| t235 | ESO | Un mateix esdeveniment des de diferents perspectives | L’alumne utilitza IA generativa |
+| t239 | ESO | Projecte en grup: acord sobre el paper de la IA | L’alumne utilitza IA generativa |
+| t250 | ESO | Idees per dissenyar un experiment | L’alumne utilitza IA generativa |
+| t251 | ESO | Estratègies de resolució de problemes | L’alumne utilitza IA generativa |
+| t259 | ESO | Anàlisi i aplicació d’estils artístics | L’alumne utilitza IA generativa |
+| t279 | ESO | La IA com a suport a la ideació d’un producte artesanal | L’alumne utilitza IA generativa |
+| t287 | ESO | Explicació i refactorització del codi | L’alumne utilitza IA generativa |
+| t288 | ESO | Detecció i depuració d’errors de programació | L’alumne utilitza IA generativa |
+| t304 | ESO | Traducció, consciència lingüística i veu pròpia | L’alumne utilitza IA generativa |
+| t308 | ESO | El meu missatge i la retroacció de la IA | L’alumne utilitza IA generativa |
+| t317 | ESO | Interpretació de dades d’activitat física | L’alumne utilitza IA generativa |
+| t322 | ESO | Informació geoespacial i mapes amb l’ajuda de la IA | L’alumne utilitza IA generativa |
+| t324 | ESO | Una recepta generada amb IA: com la podem comprovar? | L’alumne utilitza IA generativa |
+| t330 | ESO | Resposta d’IA o informació oficial? Verificació dels requisits d’accés als estudis | L’alumne utilitza la resposta d’IA d’un motor de cerca |
+| t334 | ESO | Dades, visualització i lectura crítica d’estadístiques | L’alumne utilitza IA generativa |
+| t336 | ESO | Producció de continguts i paper de qui els avalua | L’alumne utilitza IA generativa |
+| t338 | ESO | Indicacions, context i refinament iteratiu | L’alumne utilitza IA generativa |
+| t339 | ESO | Dades, dades d’entrenament i estadístiques | L’alumne utilitza IA generativa |
+| t340 | ESO | Projecte en grup i debat constructiu | L’alumne utilitza IA generativa |
+| t354 | Batxillerat | Formulació multilingüe d’indicacions | L’estudiant utilitza IA generativa |
+| t357 | Batxillerat | Posar a prova l’argumentació | L’estudiant utilitza IA generativa |
+| t358 | Batxillerat | Anàlisi crítica dels gèneres textuals amb IA | L’estudiant utilitza IA generativa |
+| t360 | Batxillerat | Visualització i interpretació de dades | L’estudiant utilitza IA generativa |
+| t361 | Batxillerat | Anàlisi d’una resolució matemàtica generada amb IA | L’estudiant utilitza IA generativa |
+| t363 | Batxillerat | Modelització matemàtica amb suport de la IA | L’estudiant utilitza IA generativa |
+| t368 | Batxillerat | El Reglament europeu d’IA a la pràctica | L’estudiant utilitza IA generativa |
+| t369 | Batxillerat | Geopolítica i competència internacional en IA | L’estudiant utilitza IA generativa |
+| t371 | Batxillerat | Influència informativa i models de llenguatge | L’estudiant utilitza IA generativa |
+| t376 | Batxillerat | Impactes ambientals dels centres de dades al llarg del cicle de vida | L’estudiant utilitza IA generativa |
+| t378 | Batxillerat | Disseny experimental amb suport de la IA | L’estudiant utilitza IA generativa |
+| t387 | Batxillerat | El procés creatiu i el paper de la IA | L’estudiant utilitza IA generativa |
+| t390 | Batxillerat | Improvisació musical amb una persona i amb IA | L’estudiant utilitza IA generativa |
+| t410 | Batxillerat | Introducció a les API dels models d’IA | L’estudiant utilitza IA generativa |
+| t411 | Batxillerat | Programació assistida per IA | L’estudiant utilitza IA generativa |
+| t416 | Batxillerat | Disseny i avaluació d’un assistent d’estudi | L’estudiant utilitza IA generativa |
+| t420 | Batxillerat | Estratègies personals d’aprenentatge amb el suport de la IA | L’estudiant utilitza IA generativa |
+| t422 | Batxillerat | Orientació acadèmica amb cercadors d’IA i verificació de fonts | L’estudiant utilitza IA generativa |
+| t430 | Batxillerat | Visions del món i decisions de valor en els sistemes d’IA | L’estudiant utilitza IA generativa |
+| t432 | Batxillerat | Traducció assistida per IA i desenvolupament de la competència lingüística | L’estudiant utilitza IA generativa |
+| t434 | Batxillerat | Hän on lääkäri: el biaix de gènere en la traducció automàtica | L’estudiant utilitza IA generativa |
+| t436 | Batxillerat | Una sol·licitud amb veu pròpia | L’estudiant utilitza IA generativa |
+| t439 | Batxillerat | Avaluació crítica de les fonts d’informació sanitària | L’estudiant utilitza IA generativa |
+| t442 | Batxillerat | Mesurament i interpretació de dades d’activitat física | L’estudiant utilitza IA generativa |
+| t444 | Batxillerat | Dades climàtiques, models i incertesa | L’estudiant utilitza IA generativa |
+| t445 | Batxillerat | Anàlisi de dades geoespacials amb suport d’IA | L’estudiant utilitza IA generativa |
+| t448 | Batxillerat | Ètica de la IA i avaluació de l’argumentació | L’estudiant utilitza IA generativa |
+| t452 | Batxillerat | Quan delego tasques cognitives a la IA? | L’estudiant utilitza IA generativa |
+| t454 | Batxillerat | Posar a prova la fiabilitat d’un model generatiu de text | L’estudiant utilitza IA generativa |
+| t459 | FP | La IA en les situacions comunicatives del sector professional | L’estudiant utilitza IA generativa |
+| t460 | FP | Verificació de les fonts i de la informació generada per IA | L’estudiant utilitza IA generativa |
+| t463 | FP | La IA en els càlculs del sector professional | L’estudiant utilitza IA generativa |
+| t464 | FP | Tractament i presentació de dades en l’àmbit professional | L’estudiant utilitza IA generativa |
+| t468 | FP | Cerca i verificació d’informació científica i tècnica amb IA | L’estudiant utilitza IA generativa |
+| t469 | FP | Observació i mesurament amb el suport de la IA | L’estudiant utilitza IA generativa |
+| t472 | FP | Avaluació de la informació i les fonts sobre qüestions socials | L’estudiant utilitza IA generativa |
+| t475 | FP | IA en el mesurament i la investigació aplicada al sector professional | L’estudiant utilitza IA generativa |
+| t479 | FP | IA en el treball creatiu i visual del sector professional | L’estudiant utilitza IA generativa |
+| t483 | FP | Selecció d’eines d’IA en el flux de treball professional | L’estudiant utilitza IA generativa |
+| t487 | FP | La IA com a suport a l’estudi i a l’aprenentatge professional | L’estudiant utilitza IA generativa |
+| t494 | FP | L’eina i la indicació adequades per a cada tasca | L’estudiant utilitza IA generativa |
+| t495 | FP | Verificar la informació abans d’utilitzar-la | L’estudiant utilitza IA generativa |
+| t496 | FP | La IA com a suport a la ideació professional | L’estudiant utilitza IA generativa |
+| t510 | FP | Disseny d’indicacions, proves i millora d’una eina d’IA del sector | L’estudiant utilitza IA generativa |
+| t516 | FP | Primer un esborrany propi: la IA com a suport a la revisió | L’estudiant utilitza IA generativa |
+| t523 | Superior | Cerca d’informació amb IA i límits del mètode | L’estudiant utilitza IA generativa |
+| t524 | Superior | Formulació d’indicacions, context i elecció del mètode | L’estudiant utilitza IA generativa |
+| t525 | Superior | La IA com a suport a l’argumentació crítica | L’estudiant utilitza IA generativa |
+| t526 | Superior | La IA en un projecte de recerca | L’estudiant utilitza IA generativa |
+| t529 | Superior | Anàlisi de dades i documentació del mètode | L’estudiant utilitza IA generativa |
+| t535 | Superior | Aprenentatge automàtic i cicle de vida de les dades a la pràctica | L’estudiant utilitza IA generativa |
+| t537 | Superior | Cerca d’informació i selecció d’eines en la recerca | L’estudiant utilitza IA generativa |
+| t538 | Superior | La IA en un flux de treball o projecte | L’estudiant utilitza IA generativa |
+| t542 | Superior | Anàlisi de dades, impacte ambiental i drets d’autor | L’estudiant utilitza IA generativa |
+| t545 | Superior | De qui és el pensament? La IA i el desenvolupament de l’expertesa pròpia | L’estudiant utilitza IA generativa |
+| t553 | Superior | Poseu a prova la vostra pregunta de recerca | L’estudiant utilitza IA generativa |
+| t555 | Superior | Per què el model respon amb tanta seguretat? | L’estudiant utilitza IA generativa |
+
+## Inventari inicial d’URL dels camps
+
+Estat inicial: pendent de revalidació en aquesta fase. L’evidència prèvia es conserva als registres. Cal diferenciar accés, redirecció, lectura, prova funcional i condicions; bloqueig no equival a enllaç trencat.
+
+| URL | Fitxes |
+| --- | --- |
+| https://aclanthology.org/2023.emnlp-main.330/ | t555 |
+| https://acsa.gencat.cat/ca/a-z/c/Contaminacio-encreuada | t511 |
+| https://acsa.gencat.cat/ca/detall/article/Contaminacio-creuada | t324 |
+| https://acsa.gencat.cat/ca/Publicacions/allergies-i-intoleracies/informacio-dallergens-en-els-establiments-de-restauracio/ | t511 |
+| https://acsa.gencat.cat/ca/Publicacions/guies-i-documents-de-bones-practiques/guies-practiques-correctes-higiene/gestio-dels-allergens-i-el-gluten/ | t510 |
+| https://acsa.gencat.cat/ca/seguretat-alimentaria/consells/generals/quatre-normes | t324 |
+| https://afersreligiosos.gencat.cat/ca/diversitat-religiosa/calendari-i-festes/calendari-de-festes-religioses/ | t298, t299 |
+| https://ai-act-service-desk.ec.europa.eu/en/ai-act/annex-3 | t353, t368, t373, t550, t552 |
+| https://ai-act-service-desk.ec.europa.eu/en/ai-act/article-111 | t402 |
+| https://ai-act-service-desk.ec.europa.eu/en/ai-act/article-113 | t353, t513, t549 |
+| https://ai-act-service-desk.ec.europa.eu/en/ai-act/article-113?full=1 | t368, t550 |
+| https://ai-act-service-desk.ec.europa.eu/en/ai-act/article-26 | t513 |
+| https://ai-act-service-desk.ec.europa.eu/en/ai-act/article-4 | t512, t513 |
+| https://ai-act-service-desk.ec.europa.eu/en/ai-act/article-5 | t241, t353, t513 |
+| https://ai-act-service-desk.ec.europa.eu/en/ai-act/article-50 | t241, t401, t512, t513, t550 |
+| https://ai-act-service-desk.ec.europa.eu/en/ai-act/article-50?full=1 | t352, t353, t384, t402 |
+| https://ai-act-service-desk.ec.europa.eu/en/ai-act/article-6 | t353, t368, t549, t550, t551 |
+| https://artsandculture.google.com/experiment/blob-opera/AAHWrq360NcGbw | t121, t122 |
+| https://arxiv.org/abs/2203.02155 | t415 |
+| https://arxiv.org/abs/2508.15734 | t301 |
+| https://blog.google/innovation-and-ai/products/teachable-machine/ | t66, t67, t156, t157, t218, t267, t268 |
+| https://canalsalut.gencat.cat/ca/salut-a-z/s/son/consells-recomanacions/ | t439 |
+| https://canalsalut.gencat.cat/ca/salut-a-z/s/son/index.html | t439 |
+| https://canalsalut.gencat.cat/ca/vida-saludable/activitat-fisica/quanta-per-gaudir/index.html | t319, t320 |
+| https://canalsalut.gencat.cat/ca/vida-saludable/salut-mental/quan-com-demanar-ajuda | t314, t315 |
+| https://canalsalut.gencat.cat/ca/vida-saludable/salut-mental/quan-com-demanar-ajuda/ | t419, t488 |
+| https://cheatsheetseries.owasp.org/cheatsheets/AI_Agent_Security_Cheat_Sheet.html | t456 |
+| https://cheatsheetseries.owasp.org/cheatsheets/LLM_Prompt_Injection_Prevention_Cheat_Sheet.html | t417 |
+| https://classroom.gen-ai.fi/ | t199, t237, t292, t325, t371 |
+| https://clientebancario.bde.es/pcb/es/blog/te-pueden-enganar-con-una-voz-conocida-asi-funcionan-las-estafas-con-clonacion-de-voz.html | t348 |
+| https://climate.copernicus.eu/ | t444 |
+| https://cloud.google.com/blog/products/infrastructure/measuring-the-environmental-impact-of-ai-inference?hl=en | t212 |
+| https://coco.build/ | t362 |
+| https://coco.build/privacy-terms | t362 |
+| https://coco.build/terms-of-use | t362 |
+| https://code.org/en-US/artificial-intelligence | t289, t499 |
+| https://code.org/en-US/privacy | t289, t499 |
+| https://code.org/en-US/terms-of-service | t289, t499 |
+| https://creativecommons.org/share-your-work/cclicenses/ | t405 |
+| https://dayofai.org/terms-of-use | t409 |
+| https://digital-strategy.ec.europa.eu/en/faqs/navigating-ai-act | t241 |
+| https://digital-strategy.ec.europa.eu/en/faqs/transparency-obligations-under-article-50-ai-act | t384 |
+| https://digital-strategy.ec.europa.eu/en/library/ai-continent-action-plan | t369 |
+| https://digital-strategy.ec.europa.eu/en/policies/code-practice-ai-generated-content | t384, t401, t402 |
+| https://digital-strategy.ec.europa.eu/en/policies/guidelines-ai-transparency-obligations | t352 |
+| https://dlc.iec.cat/ | t205, t305, t306 |
+| https://doi.org/ | t547, t548 |
+| https://doi.org/10.1007/s40979-023-00146-z | t547, t548 |
+| https://doi.org/10.1016/j.patter.2023.100779 | t548 |
+| https://doi.org/10.1016/S2589-7500(21)00252-1 | t252, t253 |
+| https://doi.org/10.1038/s41586-023-06735-9 | t379 |
+| https://doi.org/10.1073/pnas.2422633122 | t546 |
+| https://doi.org/10.1126/science.aax2342 | t531 |
+| https://doi.org/10.1145/3744238 | t555 |
+| https://doi.org/10.3390/soc15010006 | t546 |
+| https://doi.org/10.3390/soc15090252 | t546 |
+| https://duck.ai/ | t161 |
+| https://duckduckgo.com/duckai/privacy-terms | t6, t7, t8, t10, t15, t16, t18, t26, t27, t31, t32, t33, t39, t41, t42, t61, t62, t74, t75, t76, t77, t83, t90, t91, t92, t101, t144, t160, t161, t162, t163, t166, t169, t173, t179, t224, t226, t229, t248, t249, t356, t410, t430, t432, t439, t442, t444, t445, t448, t459, t460, t463, t464, t468, t469, t472, t475, t479, t483, t487, t494, t495, t496, t507 |
+| https://esco.ec.europa.eu/ | t208, t327, t328 |
+| https://eur-lex.europa.eu/eli/reg/2011/1169/oj | t510 |
+| https://eur-lex.europa.eu/eli/reg/2016/679/ | t440 |
+| https://eur-lex.europa.eu/eli/reg/2016/679/oj | t373, t471, t497, t549, t550, t551, t552 |
+| https://eur-lex.europa.eu/eli/reg/2024/1689 | t191, t202, t240, t241, t256, t261, t352, t381, t471, t479, t480, t498, t501, t508, t512, t513, t532, t542, t549, t551 |
+| https://eur-lex.europa.eu/eli/reg/2026/1744/oj | t512, t513 |
+| https://european-research-area.ec.europa.eu/node/19027 | t526, t528 |
+| https://experience-ai.org/en/units/ai-safety-11-14/lessons/10 | t249 |
+| https://faktabaari.fi/edu/oppaat/ | t349 |
+| https://faktabaari.fi/edu/voiko-olla-totta-tehtavapaketti-faktantarkistuksesta-ja-lahdekritiikista/ | t193, t195, t224, t233, t234 |
+| https://faktabaari.fi/images/ai_literacy_task_bank_en_2026-12.pdf | t366 |
+| https://finland.fi/han/article/ | t435 |
+| https://gen-ai.fi/en/materials/somekone-unit | t237, t292, t325, t345, t371 |
+| https://gen-ai.fi/en/tools/bm | t342 |
+| https://genai.owasp.org/llmrisk/llm01-prompt-injection/ | t456 |
+| https://generation-ai-stn.fi/en/current-affairs/first-application-developed-in-the-project-genai-teachable-machine/ | t406 |
+| https://ib3.org/ | t152 |
+| https://images.google.com/ | t186 |
+| https://lm.gen-ai.fi/ | t56, t198, t199, t205, t211, t214, t242, t337, t362, t413 |
+| https://magenta.withgoogle.com/demos/web/ | t391 |
+| https://misinforeview.hks.harvard.edu/article/llms-grooming-or-data-voids-llm-powered-chatbot-references-to-kremlin-disinformation-reflect-information-gaps-not-manipulation/ | t229 |
+| https://mitscratch.freshdesk.com/en/support/solutions/articles/4000219182-scratch-terms-of-service | t288, t289, t411 |
+| https://mitscratch.freshdesk.com/en/support/solutions/articles/4000219339-privacy-policy | t288, t289, t411 |
+| https://new.gen-ai.fi/en/materials/classifier-lesson-3-4 | t115, t125, t267, t268 |
+| https://new.gen-ai.fi/en/tools/lm | t242, t362 |
+| https://new.gen-ai.fi/en/tools/somekone | t237 |
+| https://new.gen-ai.fi/en/tools/tm | t289, t290 |
+| https://newsroom-deezer.com/2026/04/ai-generated-tracks-represent-44-of-new-uploaded-music/ | t277, t383 |
+| https://newsroom-deezer.com/2026/07/ai-music-exceeds-50-percent-daily-uploads-deezer/ | t383 |
+| https://observatoritreball.gencat.cat/ | t472 |
+| https://opintopolku.fi/ | t422 |
+| https://peli.faktabaari.fi/en | t185, t186, t260, t386 |
+| https://pmc.ncbi.nlm.nih.gov/articles/PMC13214042/ | t344 |
+| https://policies.google.com/privacy | t121, t122, t145, t146, t185, t186 |
+| https://policies.google.com/terms | t121, t122, t145, t146, t185, t186 |
+| https://preinscripcio.gencat.cat/ca/inici/ | t330, t331 |
+| https://projectes.xtec.cat/ia/ | t194, t196, t197, t200, t201, t205, t209, t210, t211, t212, t225, t227, t230, t231, t232, t235, t239, t279, t280, t287, t288, t291, t304, t308, t317, t340 |
+| https://projectes.xtec.cat/ia/orientacions-per-lus-de-la-ia-en-educacio/ | t250, t251, t254 |
+| https://pubmed.ncbi.nlm.nih.gov/31649194/ | t377 |
+| https://pubmed.ncbi.nlm.nih.gov/40560616/ | t545 |
+| https://pubmed.ncbi.nlm.nih.gov/40833419/ | t546 |
+| https://search.google/ways-to-search/lens/ | t185, t186 |
+| https://serveiocupacio.gencat.cat/ | t208, t327, t328 |
+| https://somekone.gen-ai.fi/ | t79, t187, t199, t237, t292, t325, t371 |
+| https://somekone.gen-ai.fi/about | t79, t187, t199, t237, t292, t325, t345 |
+| https://spoof.gen-ai.fi/ | t79, t180, t199 |
+| https://studio.code.org/courses/oceans/units/1 | t289 |
+| https://studio.code.org/s/oceans/lessons/1/ | t499 |
+| https://studyinfo.fi/ | t423 |
+| https://support.google.com/accounts/answer/1350409 | t145, t146, t185, t186 |
+| https://support.google.com/gemini/answer/15146780 | t416 |
+| https://support.google.com/translate/answer/6142468 | t146 |
+| https://teachablemachine.withgoogle.com/ | t66, t67, t114, t124, t125, t156, t157, t218, t267 |
+| https://tenk.fi/en/research-integrity-ri | t548 |
+| https://tic.termcat.cat/ca/actualitat/noticies/catala-incorpora-nous-termes-la-ia | t413 |
+| https://tm.gen-ai.fi/ | t25, t28, t29, t40, t59, t78, t79, t114, t115, t124, t125, t136, t137, t199, t218, t267, t268, t289, t290, t406 |
+| https://tm.gen-ai.fi/about | t25, t28, t29, t40, t59, t78, t79, t114, t115, t124, t125, t136, t137, t199, t267, t268, t289, t290, t405, t406 |
+| https://translate.google.com/ | t145, t146 |
+| https://triaeducativa.gencat.cat/ca/ | t5, t25, t49, t70, t151, t330, t331, t422 |
+| https://universitats.gencat.cat/ca/preinscripcions/ | t423 |
+| https://universitats.gencat.cat/ca/preinscripcions/ponderacions/ | t423 |
+| https://www.3cat.cat/ | t152 |
+| https://www.aepd.es/areas-de-actuacion/salud/tus-derechos-en-relacion-con-tus-datos-de-salud | t440 |
+| https://www.aiunplugged.org/ | t59, t136 |
+| https://www.apdcat.cat/ | t5, t25, t49, t70, t151, t191, t202, t240, t256, t261, t291, t330, t352, t381, t471, t479, t480, t512, t532, t537, t542, t550, t551 |
+| https://www.apdcat.cat/ca/actualitat/noticies/2026/DecalegEdu | t484 |
+| https://www.apdcat.cat/ca/organitzacions/obligacions-quan-es-tracten-dades/elaborar-una-avaluacio-d-impacte-de-proteccio-de-dades | t549 |
+| https://www.apdcat.cat/ca/organitzacions/obligacions-quan-es-tracten-dades/notificar-les-violacions-de-seguretat-de-les-dades-personals | t425, t426 |
+| https://www.apdcat.cat/ca/recursos/guies-de-proteccio-de-dades/guies-de-l-apdcat | t484 |
+| https://www.apuntmedia.es/ | t152 |
+| https://www.bde.es/ | t225 |
+| https://www.bm-reims.fr/Default/doc/SYRACUSE/697769/wassolon-percussions-malinke-mamady-keita-sewa-kan | t395 |
+| https://www.boe.es/ | t472 |
+| https://www.boe.es/buscar/act.php?id=BOE-A-1995-24292 | t502 |
+| https://www.boe.es/buscar/act.php?id=BOE-A-1996-8930 | t191, t192, t202, t240, t256, t257, t261, t262, t352, t381, t479, t480, t512, t516, t532, t542 |
+| https://www.boe.es/buscar/act.php?id=BOE-A-1996-8930#a5 | t191, t202 |
+| https://www.boe.es/buscar/act.php?id=BOE-A-2015-11430#a64 | t471 |
+| https://www.cac.cat/educac | t386 |
+| https://www.cambridge.org/elt/blog/2020/11/16/singular-they-teaching-a-changing-language/ | t435 |
+| https://www.commonsense.org/education/interactives/privacy | t260 |
+| https://www.commonsense.org/games/two-truths-and-ai | t260 |
+| https://www.copyright.gov/ai/ | t192 |
+| https://www.doi.org/ | t547 |
+| https://www.ebi.ac.uk/about/news//alphafold-wins-nobel-prize-chemistry-2024/ | t379 |
+| https://www.elementsofai.com/ | t491 |
+| https://www.elementsofai.com/es | t491 |
+| https://www.elementsofai.com/es/ | t519 |
+| https://www.elementsofai.com/faq/privacy-policy | t491, t519 |
+| https://www.elementsofai.com/faq/terms-and-conditions | t491, t519 |
+| https://www.faktabaari.fi/edu/ | t186 |
+| https://www.faktabaari.fi/edu/oppimateriaalit/ | t185, t260 |
+| https://www.gema.de/de/w/grundsatzurteil-gema-gegen-openai | t383 |
+| https://www.gen-ai.fi/en | t25, t28, t40, t56, t59, t78, t114, t124, t136, t137, t180, t187, t198, t199, t205, t211, t214, t237, t242, t267, t289, t290, t292, t325, t337, t342, t343, t345, t354, t362, t371, t405, t454 |
+| https://www.gen-ai.fi/en/privacy | t79, t198, t199, t205, t211, t214, t289, t290 |
+| https://www.gen-ai.fi/en/tools/bm | t79, t180, t199, t454 |
+| https://www.gen-ai.fi/en/tools/lm | t56, t198, t199, t205, t211, t214, t215, t337, t343, t354, t413 |
+| https://www.gen-ai.fi/en/tools/profiling-game | t199 |
+| https://www.gen-ai.fi/en/tools/somekone | t79, t187, t199 |
+| https://www.gen-ai.fi/en/tools/tm | t25, t28, t29, t40, t59, t78, t79, t114, t115, t124, t125, t136, t137, t199, t219, t267, t268, t405, t406 |
+| https://www.gesetze-bayern.de/Content/Document/Y-300-Z-BECKRS-B-2026-N-17961 | t384, t397, t398, t399 |
+| https://www.icgc.cat/ | t167, t322 |
+| https://www.icgc.cat/ca/Eines-i-visors/Visors/VISSIR | t445 |
+| https://www.idescat.cat/ | t225, t227, t322, t334, t335, t472 |
+| https://www.idescat.cat/emex/ | t445 |
+| https://www.iea.org/reports/energy-and-ai | t81, t85, t212, t254, t300, t376, t467, t477, t533 |
+| https://www.iea.org/reports/energy-and-ai/executive-summary | t213, t301 |
+| https://www.iea.org/reports/key-questions-on-energy-and-ai | t212, t213, t254, t376, t533 |
+| https://www.iea.org/reports/powering-artificial-intelligence | t376, t467 |
+| https://www.iea.org/reports/powering-artificial-intelligence/ | t254, t477, t533 |
+| https://www.ilo.org/publications/impact-genai-jobs-productivity-and-work-organization-review-empirical | t473 |
+| https://www.ilo.org/publications/workers%E2%80%99-exposure-ai-what-indicators-tell-us-%E2%80%93-and-what-they-don%E2%80%99t | t473 |
+| https://www.ine.es/ | t227 |
+| https://www.innokas.fi/ | t5, t25 |
+| https://www.investing.com/news/stock-market-news/universal-music-settles-copyright-dispute-with-ai-firm-udio-4317802 | t383 |
+| https://www.ipcc.ch/report/ar6/wg1/chapter/chapter-4/ | t444 |
+| https://www.isof.se/utforska/kunskapsbanker/lar-dig-mer-om-arets-namn-och-handelser/handelser/internationella-kvinnodagen | t435 |
+| https://www.itu.int/itu-d/reports/statistics/2026/10/13/ff26-internet-use/ | t238 |
+| https://www.meteo.cat/ | t322 |
+| https://www.meteo.cat/wpweb/climatologia/canvi-climatic-i-evolucio-futura-del-clima/les-projeccions-de-canvi-climatic/ | t444 |
+| https://www.microsoft.com/en-us/copilot/termsofuse | t416, t422 |
+| https://www.nature.com/articles/s41586-024-07566-y | t415 |
+| https://www.newsguardtech.com/special-reports/moscow-based-global-news-network-infected-western-artificial-intelligence-russian-propaganda/ | t229 |
+| https://www.oecd.org/en/publications/measuring-the-environmental-impacts-of-artificial-intelligence-compute-and-applications_7babf571-en.html | t533 |
+| https://www.perplexity.ai/en-GB/hub/legal/terms-of-service | t422 |
+| https://www.perplexity.ai/es/hub/legal/terms-of-service-prior-2026-01-23 | t422 |
+| https://www.rte.ie/news/business/2018/1010/1002144-amazon-ai-bias/ | t236 |
+| https://www.sgae.es/ | t131 |
+| https://www.studyinfinland.fi/admissions | t423 |
+| https://www.temps.fi/en/2021/02/18/teppana-janis-album-release-feb-28-2021/ | t395 |
+| https://www.teosto.fi/en/ai-category-of-rights/ | t384, t403, t405, t406 |
+| https://www.teosto.fi/en/licences/use-of-music-in-artificial-intelligence-and-reservation-of-text-and-data-mining-for-commercial-purposes/ | t403 |
+| https://www.termcat.cat/ca/diccionaris-en-linia/347 | t413, t494 |
+| https://www.termcat.cat/Thor/files/diccionaris/intelligenciaartificial.html | t195, t499, t515 |
+| https://www.unesco.org/en/legal-affairs/recommendation-ethics-artificial-intelligence | t297 |
+| https://www.vatican.va/roman_curia/congregations/cfaith/documents/rc_ddf_doc_20250128_antiqua-et-nova_en.html | t297 |
+| https://www.wipo.int/wipolex/en/text/600716 | t384, t397, t399 |
+| https://www.wmg.com/news/warner-music-group-and-suno-forge-groundbreaking-partnership | t383 |
+| https://www.yvtltk.fi/en/decisions/multiple-discrimination-in-the-assessment-of-creditworthiness/ | t373, t374 |
+| https://yle.fi/a/20-10008405 | t395 |
+| https://yle.fi/oppiminen | t49, t70 |
+
+## Punt de represa
+
+AT01: 32 activitats ESO d’ús directe; revisar modalitat, edat, requisits d’accés, dades, supervisió, autorització i alternativa. Reobrir V04 quan la nova guia sigui accessible. Actualitzar els registres amb les evidències i els límits de cada verificació.

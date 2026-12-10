@@ -5874,8 +5874,8 @@ const CATALOG = [
     },
     "category": "Matemàtiques",
     "accent": "stem",
-    "mode": "Ús directe per l’alumnat",
-    "format": "L’alumne utilitza IA generativa",
+    "mode": "Sense ús directe d’IA",
+    "format": "No digital / basat en la consulta",
     "question": 3,
     "domain": "Gestionar l’ús de la IA",
     "related": [
@@ -7104,8 +7104,8 @@ const CATALOG = [
     },
     "category": "Biologia, física i química",
     "accent": "stem",
-    "mode": "Ús directe per l’alumnat",
-    "format": "L’alumne utilitza IA generativa",
+    "mode": "Sense ús directe d’IA",
+    "format": "No digital / basat en la consulta",
     "question": 3,
     "domain": "Gestionar l’ús de la IA",
     "related": [
@@ -8089,8 +8089,8 @@ const CATALOG = [
     },
     "category": "Tecnologia i programació",
     "accent": "stem",
-    "mode": "Ús directe per l’alumnat",
-    "format": "L’alumne utilitza IA generativa",
+    "mode": "Sense ús directe d’IA",
+    "format": "No digital / basat en la consulta",
     "question": 3,
     "domain": "Gestionar l’ús de la IA",
     "related": []
