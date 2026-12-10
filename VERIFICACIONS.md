@@ -45,7 +45,7 @@ Cada torn: actualitzeu les files afectades i afegiu identificadors estables per 
 
 ## Progrés del catàleg
 
-486/767 revisades individualment. Infantil 37/37; transició 47/47; primària 197/197; ESO 188/188; batxillerat 17/131 (17/58 activitats, 0/33 materials, 0/40 descriptors); FP 0/90; superior 0/77. Resten 281. Punt de represa: BAT-A18 (`t377`).
+491/767 revisades individualment. Infantil 37/37; transició 47/47; primària 197/197; ESO 188/188; batxillerat 22/131 (22/58 activitats, 0/33 materials, 0/40 descriptors); FP 0/90; superior 0/77. Resten 276. Punt de represa: BAT-A23 (`t387`).
 
 
 ### V34 — Reparació d’errors, vinculació amb bots, suplantació i lectura lateral
@@ -95,3 +95,7 @@ T360–t364 i t368. Càlculs didàctics comprovats; fonts oficials indexades sob
 ### V45 — Geopolítica, democràcia, solvència i cicle de vida
 
 T369–t373 i t376. Fonts indexades UE, tribunal finlandès, Generation AI, IEA i TERMCAT. Distinció d’ús creditici d’alt risc i excepció de frau financer; eliminació de variables sensibles no garanteix equitat. Pendents: PDF, documents estratègics EUA/Xina, contrast jurídic complet, taula t374, estudis Luccioni/Li, avisos i proves. Fonts a REVISIO.md.
+
+### V46 — Biaix sanitari, validació científica, arts i procedència
+
+T377–t379, t381 i t386. Obermeyer, GNoME i premi Nobel contrastats mitjançant resultats indexats; BOE, eduCAC i portada AI-to oberts. eduCAC anuncia registre per als materials docents. Pendents: PDF, articles íntegres, TERMCAT, drets i casos artístics, condicions individuals i partida AI-to. Fonts a REVISIO.md.
