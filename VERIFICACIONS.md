@@ -155,3 +155,7 @@ LU.2.1–LU.2.13. Contrast amb el camp anglès emmagatzemat i resultats indexats
 ### V60 — Descriptors de batxillerat LU.3 i LU.4 i contrast visual de LU.1–LU.4
 
 Contrast visual de p. 42–45 del PDF oficial de Faktabaari 3.0 (CC BY 4.0). Coincideixen els 40 codis, dominis, tipus i etiquetes AILit. Resolució parcial de V58–V59. Confirmats els salts de numeració a LU.3; restaurat el text anglès que faltava a LU.3.12 i la distinció entre probabilitat i certesa individual. TERMCAT (hipertrucatge) i referència EUR-Lex del Reglament 2024/1689 consultats en resultats indexats. Pendents contrast visual del banc de tasques, validació pedagògica de les relacions i correspondències, identitat binària dels PDF, lectura jurídica exhaustiva i consulta individual de totes les fitxes terminològiques. Fonts a REVISIO.md.
+
+### V61 — FP: comunicació, verificació de fonts i càlcul professional
+
+T459–t461 i t463–t465. Duck.ai: política oberta i llegida, actualització 16/11/2026, restriccions d’edat i d’usos regulats confirmades. OPH, Tria educativa i TERMCAT contrastats en resultats indexats. Diferenciació de les unitats YTO finlandeses i de possibles adaptacions a Catalunya, sense equivalència oficial; casos de càlcul de risc simulats, visualització dependent de les funcions de l’eina, verificació de fonts i resultats. Pendents PDF del banc de tasques inaccessible via web, comprovació individual dels currículums de cicle, permisos institucionals, condicions de proveïdors subjacents i proves funcionals. Fonts a REVISIO.md.
