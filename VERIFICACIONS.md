@@ -115,3 +115,7 @@ T416, t419, t420, t422 i t425. Contrast indexat amb Google (Gems), Canal Salut, 
 ### V50 — Consciència, decisions de valor i biaixos lingüístics
 
 T429, t430, t432–t434 i t436. Contrast indexat Duck.ai, ISOF i TERMCAT. Supervisió parental confirmada; no s’equipara a supervisió docent. Distinció entre comportament observable i consciència, associacions estadístiques i explicació causal, retroacció i autoria. Incidències pendents t435 («ells/gallina») i t437 («aplicació»); PDF, fonts lingüístiques finesa i anglesa, serveis de traducció, llicències i proves funcionals pendents. Fonts a REVISIO.md.
+
+### V51 — Salut, activitat física, clima, geoinformació i epistemologia
+
+T439, t440, t442, t444, t445 i t447. Fonts indexades Canal Salut, AEPD, RGPD, Meteocat, IPCC, Idescat, ICGC, Duck.ai i TERMCAT. Distingides dades observades i inferides, informació sanitària i valoració clínica, projecció climàtica i generació textual, escala geogràfica i interpretació individual, veracitat i justificació. Pendents PDF, fonts fineses, avisos i validacions concretes, sèries climàtiques i llicències, proves funcionals i incidència t318. Fonts a REVISIO.md.
