@@ -409,3 +409,20 @@ Revisades 8/29 fitxes de l’inventari inicial BAT; resten 21. AT01 global: 40/8
 | t369 | Documents públics, sense perfilatge ideològic | Portal europeu accessible; documents internacionals particulars pendents |
 
 Punt de represa actual: t371. No es considera completada la validació funcional o contractual de les eines.
+
+## AT01 — Seguiment, lot BAT 2 (V84)
+
+Revisades 16/29 fitxes de l’inventari inicial BAT; resten 13. AT01 global: 48/89; resten 41. T371 i t410 reclassificades com a sense ús directe d’IA perquè l’activitat principal ja es resol amb textos o peticions simulades. Total actual etiquetat d’ús directe: 86 (ESO 31, BAT 27, FP 16, superior 12). Inventari inicial conservat com a denominador.
+
+| ID | Resultat de la revisió | Estat |
+| --- | --- | --- |
+| t371 | Simulacions, perfils ficticis; sense ús directe d’IA | Reclassificada; avisos individuals i prova pendents |
+| t376 | Fonts i dades agregades, organització opcional | Pauta revisada; metodologia i bibliografia pendents |
+| t378 | Disseny experimental sense execució obligatòria | Pauta revisada; validació de seguretat pendent |
+| t387 | Autoria musical i protecció de veu i enregistraments | Pauta revisada; permisos i servei pendents |
+| t390 | AI Duet, entrada per notes i alternativa equivalent | Documentació oficial accessible; aplicació no comprovada |
+| t410 | API simulada, sense claus ni crides necessàries | Reclassificada; Duck.ai contrastat |
+| t411 | Codi aïllat, condicions separades de Scratch i ML for Kids | Scratch contrastat parcialment; avís ML for Kids pendent |
+| t416 | Assistents privats, calendari Gems/skills i modalitats Copilot | Documentació oficial contrastada; permisos institucionals i prova pendents |
+
+Punt de represa actual: t420. No es considera completada la validació funcional, jurídica o contractual.
