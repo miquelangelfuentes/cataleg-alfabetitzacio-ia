@@ -272,3 +272,7 @@ T444, t445, t448, t452 i t454. Consultes 10/12/2026: XTEC guia i plantilla pende
 ### V87 — AT01 FP: primer lot d’ús directe
 
 T459, t460, t463, t464, t468, t469, t472 i t475. Consultes 10/12/2026: XTEC guia i plantilla pendents; Duck.ai versió 16/11/2026 confirmada, es manté contrast anterior; INSST apartat de fitxes de dades de seguretat llegit, ECHA localitzada en índex però accés directe no disponible; Observatori del Treball, Idescat i BOE oberts. Confidencialitat del context laboral, dades fictícies, verificació independent i alternatives equivalents. Pendents validació jurídica, contractual, funcional i sectorial, llicències i fitxes de producte particulars. FP 8/16, AT01 global 69/89; resten 20. Fonts a REVISIO.md.
+
+### V88 — AT01 FP: segon lot i final de la passada editorial
+
+T479, t483, t487, t494, t495, t496, t510 i t516. Consultes 10/12/2026: XTEC guia i plantilla pendents; Duck.ai versió 16/11/2026 i restriccions d’edat/usos, clàusula de drets contrastades; notícia APDCAT del decàleg de plataformes educatives llegida parcialment; BOE articles 5 i 10 i article 50 Reglament d’IA text consolidat contrastats. T510: ruta ACSA antiga no accessible; actualitzada amb dues referències oficials indexades, també no accessibles directament a l’eina. No es tanca la incidència de comprovació d’accés ni la lectura íntegra de guies. No es tanquen incidències jurídiques, funcionals, contractuals ni sectorials. FP 16/16, AT01 global 77/89; resten 12. Fonts a REVISIO.md.

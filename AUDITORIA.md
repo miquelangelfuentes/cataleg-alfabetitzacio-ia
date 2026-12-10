@@ -474,3 +474,20 @@ Revisades 8/16 fitxes de l’inventari inicial FP; resten 8. AT01 global: 69/89;
 | t475 | Mesures fictícies i decisions de qualitat simulades | Pauta revisada; servei pendent |
 
 Punt de represa actual: t479. No es considera completada la validació funcional, jurídica, contractual o sectorial.
+
+## AT01 — Seguiment, lot FP 2 (V88)
+
+Revisades 16/16 fitxes de l’inventari inicial FP. Finalitzada la passada editorial AT01 de FP, no la verificació contractual o funcional. AT01 global: 77/89; resten 12 (superior). Total actual etiquetat d’ús directe: 86. Cap reclassificació en aquest lot.
+
+| ID | Resultat de la revisió | Estat |
+| --- | --- | --- |
+| t479 | Drets contractuals i autoria, encàrrecs ficticis | Duck.ai i LPI contrastats; drets particulars pendents |
+| t483 | Modalitat i permisos institucionals, sense connexions externes | Notícia del decàleg APDCAT consultada; contractes pendents |
+| t487 | Registres d’aprenentatge protegits, límits causals | Pauta revisada; servei pendent |
+| t494 | Selecció d’eines i condicions de la modalitat | Pauta revisada; servei pendent |
+| t495 | Verificació independent de documentació i dades | Pauta revisada; servei pendent |
+| t496 | Ideació sense secrets empresarials | Pauta revisada; servei pendent |
+| t510 | Al·lèrgens, proves fictícies i ruta ACSA actualitzada | Fonts indexades; accés directe no verificat |
+| t516 | Autoria, transparència i retroacció equivalent | LPI i article 50 contrastats; validació jurídica pendent |
+
+Punt de represa actual: AT01 estudis superiors, t523. Resten 12 activitats. Les verificacions específiques continuen obertes segons el registre.
