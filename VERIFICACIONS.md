@@ -163,3 +163,7 @@ T459–t461 i t463–t465. Duck.ai: política oberta i llegida, actualització 1
 ### V62 — FP: sostenibilitat, evidència científica, drets laborals i transformació professional
 
 T467–t469 i t471–t473. AIE i OIT: resultats indexats, distingits beneficis ambientals i recursos consumits, exposició potencial i efectes laborals observats. BOE i RGPD: contrast indexat dels drets d’informació col·lectiva i decisions automatitzades; accés directe a AI Act bloquejat per JavaScript, calendari consolidat pendent. Duck.ai: política oberta, restriccions d’edat i ús confirmades. Idescat i Observatori proposats, accés directe no provat. Pendents PDF del banc de tasques, lectura íntegra informes, verificació curricular individual, proves funcionals i validació jurídica. Fonts a REVISIO.md.
+
+### FP A13–A16 — Mesurament, seguretat, sostenibilitat i creativitat
+
+T475–t477 i t479. Duck.ai i portada IEA obertes; TERMCAT inaccessible. Pendents PDF, contrast materials, validació jurídica i proves funcionals. Fonts a REVISIO.md.
