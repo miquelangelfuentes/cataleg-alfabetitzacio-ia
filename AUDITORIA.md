@@ -375,3 +375,20 @@ Revisades 24/32 fitxes inicials d’ESO; resten 8. Total actual etiquetat d’ú
 | t317 | Exclusivament dades inventades, sense registres de dispositius personals | Pauta revisada; servei concret pendent |
 
 Punt de represa actual: t322. Nova guia XTEC encara anunciada com a disponible pròximament. No s’ha fet prova funcional ni autorització jurídica.
+
+## AT01 — Seguiment, lot ESO 4 (V82)
+
+Revisades 32/32 fitxes de l’inventari inicial ESO. Finalitzada la passada editorial AT01 d’ESO, no la verificació contractual o funcional. Es manté el total de 88 activitats etiquetades d’ús directe (31 ESO, 29 BAT, 16 FP, 12 superior). Cobertura global de l’inventari inicial: 32/89; resten 57.
+
+| ID | Resultat de la revisió | Estat |
+| --- | --- | --- |
+| t322 | Dades territorials agregades, sense geolocalització personal | Portals oficials accessibles; servei pendent |
+| t324 | Revisió documental, al·lèrgens i contacte encreuat; ruta ACSA alternativa | Fonts contrastades; seguretat de preparació no validada |
+| t330 | Perfil fictici, cercador sense compte no equival a accés autoritzat | Portals oficials accessibles; cercador pendent |
+| t334 | Dades agregades i risc d’identificació per combinació | Pauta revisada; servei pendent |
+| t336 | Contingut fictici, reflexió a l’aula i publicació no necessària | Pauta revisada; servei pendent |
+| t338 | Context inventat i comparació de respostes preparades | Pauta revisada; servei pendent |
+| t339 | Distinció consulta/entrenament; dades no identificables | Pauta revisada; servei pendent |
+| t340 | Permisos individuals, cap cessió de credencials, alternativa equivalent | Pauta revisada; servei pendent |
+
+Punt de represa actual: AT01 batxillerat, t354. Resten 29 activitats BAT, 16 FP i 12 superior. Les incidències V04–V07 i altres verificacions específiques continuen obertes segons el registre.
