@@ -175,3 +175,7 @@ Completa el registre precedent A13–A16 amb A17–A18. Verificades al catàleg 
 ### V64 — FP: flux de treball, protecció de dades, aprenentatge i suport humà
 
 T483–t485 i t487–t489. APDCAT, Departament d’Educació, Canal Salut i TERMCAT contrastats en resultats indexats el 10/12/2026. Distingits permisos institucionals i llicències, dades personals i confidencials, comunicació interna d’incidències, funcions d’IA documentades i automatització, aprenentatge autònom, acompanyament humà i equitat. Confirmats 061 i 112 com a recursos de salut/emergències; orientació educativa condicionada a la disponibilitat de cada centre. Duck.ai alineat amb V61, sense nova consulta. Pendents PDF banc de tasques, enllaços finlandesos, lectura íntegra guies, validació jurídica i curricular, proves funcionals i d’accessibilitat. Fonts a REVISIO.md.
+
+### V65 — FP: aplicacions sectorials, idoneïtat, indicacions i verificació
+
+T491–t496. Elements of AI: portal espanyol obert i autoria/gratuïtat confirmades; condicions i privacitat localitzades, cerca textual d’edat sense coincidències. No s’ha verificat edat mínima, registre, comunitat ni lectura íntegra dels avisos. TERMCAT: indicació i formulació contrastades en resultats indexats. Duck.ai alineat amb V61 sense nova consulta directa. Distingides aplicacions documentades, responsabilitats, adequació, qualitat aparent i fiabilitat, fonts i evidències. Pendents PDF banc de tasques, validació curricular i jurídica i proves funcionals. Fonts a REVISIO.md.
