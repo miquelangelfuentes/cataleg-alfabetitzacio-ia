@@ -119,3 +119,7 @@ T429, t430, t432–t434 i t436. Contrast indexat Duck.ai, ISOF i TERMCAT. Superv
 ### V51 — Salut, activitat física, clima, geoinformació i epistemologia
 
 T439, t440, t442, t444, t445 i t447. Fonts indexades Canal Salut, AEPD, RGPD, Meteocat, IPCC, Idescat, ICGC, Duck.ai i TERMCAT. Distingides dades observades i inferides, informació sanitària i valoració clínica, projecció climàtica i generació textual, escala geogràfica i interpretació individual, veracitat i justificació. Pendents PDF, fonts fineses, avisos i validacions concretes, sèries climàtiques i llicències, proves funcionals i incidència t318. Fonts a REVISIO.md.
+
+### V52 — Argumentació, cognició, vinculació, detectors i agents
+
+T448 i t450–t456. Contrast indexat TERMCAT, Generation AI, Duck.ai, UNESCO MGIEP i OWASP. Distingits validesa i justificació, capacitat observable i experiència subjectiva, autonomia i delegació cognitiva, falsos positius i negatius (mostres mixtes separades), aprovacions específiques i permisos mínims. No es pressuposen errors en totes les proves ni intencions comercials no documentades. Pendents PDF, estudis empírics de vinculació, codis curriculars, serveis concrets, llicències i proves funcionals. Fonts a REVISIO.md.
