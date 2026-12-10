@@ -236,3 +236,7 @@ T544, t546, t548, t550, t552, t554 i t556. Bastani 2025: resum PubMed llegit i c
 ### V78 — Auditoria transversal: inventari inicial i modalitats
 
 Creat [AUDITORIA.md](AUDITORIA.md), 77 registres previs agrupats en set àmbits, sense tancar incidències. 198 URL explícits en 268 fitxes; inventari, no prova d’accés. T212, t254, t291 corregides: sense ús directe d’IA. Resten 89 activitats classificades d’ús directe. V04 reoberta el 10/12/2026: XTEC manté la guia nova com a disponible pròximament; pàgina d’autoritzacions consultada. Pendents revisió per modalitat i edat, proves, enllaços, contrast jurídic i humà. Punt de represa AT01, ESO. Fonts a REVISIO.md.
+
+### V79 — AT01 ESO: primer lot d’ús directe
+
+T194, t196, t197, t200, t201, t209, t210, t218. XTEC pàgina principal i autoritzacions/revocació llegides; guia nova encara no accessible. Sis fitxes generatives harmonitzades, sense marca prescrita; t201 reclassificada sense ús directe. T218: documentació de Google i Generation AI contrastada; aplicació Google sense text llegible, avís GenAI bloquejat per requisit JavaScript, edats específiques i proves funcionals pendents. No es tanca V04–V07. 8/32 fitxes de la llista ESO inicial revisades en AT01, 24 pendents; set continuen etiquetades d’ús directe. Fonts a REVISIO.md.

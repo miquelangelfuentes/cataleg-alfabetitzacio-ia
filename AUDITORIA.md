@@ -324,3 +324,20 @@ Estat inicial: pendent de revalidació en aquesta fase. L’evidència prèvia e
 ## Punt de represa
 
 AT01: 32 activitats ESO d’ús directe; revisar modalitat, edat, requisits d’accés, dades, supervisió, autorització i alternativa. Reobrir V04 quan la nova guia sigui accessible. Actualitzar els registres amb les evidències i els límits de cada verificació.
+
+## AT01 — Seguiment, lot ESO 1 (V79)
+
+Base inicial: 32 fitxes ESO. Revisades 8/32; resten 24. T201 passa a sense ús directe; el total actual etiquetat és 88 (ESO 31, BAT 29, FP 16, SUP 12). La taula anterior és l’inventari inicial, no una llista actualitzada dinàmicament. Els URL nous d’autoritzacions XTEC i de documentació GenAI s’incorporaran al recompte en la passada de regeneració d’inventari.
+
+| ID | Resultat de la revisió | Estat |
+| --- | --- | --- |
+| t194 | Retroacció textual; textos no identificables i alternativa fictícia | Pauta revisada; servei concret pendent |
+| t196 | Transformació de gèneres; textos ficticis o amb permisos | Pauta revisada; servei concret pendent |
+| t197 | Debat; tema escolar i cap informació sensible | Pauta revisada; servei concret pendent |
+| t200 | Diàleg; no cal veu ni enregistraments | Pauta revisada; servei concret pendent |
+| t201 | Declaració d’ús; no requereix accés a IA | Reclassificada |
+| t209 | Pistes matemàtiques; alternativa impresa | Pauta revisada; servei concret pendent |
+| t210 | Errors matemàtics; docent opera l’eina al primer cicle | Pauta revisada; servei concret pendent |
+| t218 | Classificador educatiu; Google i GenAI, modalitat local | Documentació parcial; edat i prova pendents |
+
+Punt de represa actual: t225, següent activitat ESO d’ús directe. No es considera completada la validació contractual o funcional de cap servei.
