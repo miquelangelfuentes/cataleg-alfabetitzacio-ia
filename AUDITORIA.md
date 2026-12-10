@@ -426,3 +426,20 @@ Revisades 16/29 fitxes de l’inventari inicial BAT; resten 13. AT01 global: 48/
 | t416 | Assistents privats, calendari Gems/skills i modalitats Copilot | Documentació oficial contrastada; permisos institucionals i prova pendents |
 
 Punt de represa actual: t420. No es considera completada la validació funcional, jurídica o contractual.
+
+## AT01 — Seguiment, lot BAT 3 (V85)
+
+Revisades 24/29 fitxes de l’inventari inicial BAT; resten 5. AT01 global: 56/89; resten 33. Total actual etiquetat d’ús directe: 86. Sense reclassificacions en aquest lot.
+
+| ID | Resultat de la revisió | Estat |
+| --- | --- | --- |
+| t420 | Metacognició sense perfils ni diagnòstics; comparació no causal | Pauta revisada; servei pendent |
+| t422 | Perplexity i Copilot, ponderacions oficials, sense tràmits automatitzats | Documentació contrastada; contractes institucionals pendents |
+| t430 | Conviccions personals protegides i perspectives documentades | Duck.ai contrastat; servei concret pendent |
+| t432 | Traducció de textos ficticis, autoria i transferència | Pauta revisada; servei pendent |
+| t434 | Biaix de gènere amb frases inventades, no perfilatge | Pauta revisada; traductors i models pendents |
+| t436 | Candidatures simulades, no càrrega ni enviament de currículums | Pauta revisada; servei pendent |
+| t439 | Alfabetització sanitària sense dades de salut ni assessorament clínic | Duck.ai i Canal Salut contrastats parcialment; no es prescriu Duck.ai |
+| t442 | Dades d’activitat física exclusivament fictícies | Pauta revisada; servei pendent |
+
+Punt de represa actual: t444. Resten 5 BAT, 16 FP i 12 superior. No es considera completada la validació funcional, jurídica o contractual.
