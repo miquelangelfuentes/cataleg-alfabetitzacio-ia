@@ -147,3 +147,7 @@ T417, t423–t424, t426–t427, t435 i t437. Contrast indexat TERMCAT, OWASP, St
 ### V58 — Descriptors de batxillerat LU.1
 
 LU.1.1–LU.1.12. Contrast amb el camp original anglès i TERMCAT (resultats indexats). Preservats codis i metadades; existència de relacions amb activitats comprovada per als dotze descriptors. PDF original inaccessible en l’intent d’obertura; contrast visual i validació de les correspondències AILit pendents. No s’ha fet validació didàctica exhaustiva de cada relació ni consulta individual de totes les fitxes terminològiques. Fonts a REVISIO.md.
+
+### V59 — Descriptors de batxillerat LU.2
+
+LU.2.1–LU.2.13. Contrast amb el camp anglès emmagatzemat i resultats indexats de TERMCAT i APDCAT. Recuperats matisos de drafting, documentació d’indicacions i creació/configuració d’assistents. Preservats codis i metadades; recompte estructural de relacions. Pendents contrast visual del PDF, correspondències AILit, validació pedagògica de les relacions i consulta individual de totes les fitxes terminològiques. Fonts a REVISIO.md.
