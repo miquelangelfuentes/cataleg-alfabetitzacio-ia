@@ -111,3 +111,7 @@ T401, t405, t409–t412 i t414. Reconciliació amb lot concurrent A23–A26; con
 ### V49 — Assistents d’estudi, benestar, orientació i gestió d’incidències
 
 T416, t419, t420, t422 i t425. Contrast indexat amb Google (Gems), Canal Salut, APDCAT i TERMCAT. Distingits criteris de prova i garantia de fiabilitat, suport d’IA i ajuda professional, estratègies i estils d’aprenentatge, citació i evidència, comunicació d’incidències i notificació legal pel responsable. Pendents PDF, condicions de Copilot i Perplexity, configuració institucional, portals concrets, materials vinculats, llicències i proves funcionals. Fonts a REVISIO.md.
+
+### V50 — Consciència, decisions de valor i biaixos lingüístics
+
+T429, t430, t432–t434 i t436. Contrast indexat Duck.ai, ISOF i TERMCAT. Supervisió parental confirmada; no s’equipara a supervisió docent. Distinció entre comportament observable i consciència, associacions estadístiques i explicació causal, retroacció i autoria. Incidències pendents t435 («ells/gallina») i t437 («aplicació»); PDF, fonts lingüístiques finesa i anglesa, serveis de traducció, llicències i proves funcionals pendents. Fonts a REVISIO.md.
