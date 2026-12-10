@@ -45,7 +45,7 @@ Cada torn: actualitzeu les files afectades i afegiu identificadors estables per 
 
 ## Progrés del catàleg
 
-413/767 revisades individualment. Infantil 37/37 (15 activitats, 4 materials, 18 descriptors); transició 47/47 (17, 5, 25); primària 197/197 (84, 46, 67); ESO 132/188 (100/100 activitats, 32/47 materials, 0/41 descriptors); batxillerat 0/131; FP 0/90; superior 0/77. Resten 354. Punt de represa: ESO-M33 (`t299`).
+421/767 revisades individualment. Infantil 37/37 (15 activitats, 4 materials, 18 descriptors); transició 47/47 (17, 5, 25); primària 197/197 (84, 46, 67); ESO 140/188 (100/100 activitats, 40/47 materials, 0/41 descriptors); batxillerat 0/131; FP 0/90; superior 0/77. Resten 346. Punt de represa: ESO-M41 (`t318`).
 
 
 ### V34 — Reparació d’errors, vinculació amb bots, suplantació i lectura lateral
@@ -67,3 +67,7 @@ T265–t275 (materials M16–M24). Documentació oficial GenAI i Google consulta
 ### V38 — Crèdits musicals, fabricació segura i supervisió d’agents
 
 T277, t278, t280, t281, t283, t284, t294 i t295. Contrast intern amb activitats vinculades; comunicat Deezer indexat, XTEC i taula TERMCAT consultats. Pendents: PDF, metodologia Deezer, patró i proves de fabricació, drets de mostres i condicions de serveis. No s’executen instruccions insegures ni accions reals d’agents. Fonts a REVISIO.md.
+
+### V39 — Diversitat cultural, impacte ambiental i activitats lingüístiques
+
+T299, t301, t302, t306, t307, t309, t310 i t312. Contrast intern amb activitats; mediana Gemini i abast de centres de dades contextualitzats. DIEC consultat a la portada, no verificació individual. Exemples de traducció i reconeixement ficticis; taxa d’error comprovada aritmèticament. Pendents: PDF, fonts comunitàries específiques, contrast lexicogràfic, referència tècnica WER, avisos i llicències de serveis i mostres, proves funcionals. Fonts a REVISIO.md.
