@@ -45,7 +45,7 @@ Cada torn: actualitzeu les files afectades i afegiu identificadors estables per 
 
 ## Progrés del catàleg
 
-469/767 revisades individualment. Infantil 37/37 (15 activitats, 4 materials, 18 descriptors); transició 47/47 (17, 5, 25); primària 197/197 (84, 46, 67); ESO 188/188 (100/100 activitats, 47/47 materials, 41/41 descriptors); batxillerat 0/131; FP 0/90; superior 0/77. Resten 298. Punt de represa: BAT-A01 (`t352`).
+474/767 revisades individualment. Infantil 37/37; transició 47/47; primària 197/197; ESO 188/188; batxillerat 5/131 (5/58 activitats, 0/33 materials, 0/40 descriptors); FP 0/90; superior 0/77. Resten 293. Punt de represa: BAT-A06 (`t360`).
 
 
 ### V34 — Reparació d’errors, vinculació amb bots, suplantació i lectura lateral
@@ -83,3 +83,7 @@ T318, t320, t328, t329, t331, t332 i t335. Contrast intern amb activitats; porta
 ### V42 — Final de descriptors ESO i recuperació del text original
 
 79.3.1–79.3.12 i 79.4.1–79.4.6. Contrast visual PDF oficial p. 39–40 i TERMCAT, 10/12/2026. Resolució de la incidència documental V41 relativa al camp original de 79.3.10, recuperat literalment de p. 39; ordre i ID conservats. Pendents: identitat binària del PDF, validació jurídica detallada i altres incidències acumulades. Fonts a REVISIO.md.
+
+### V43 — Batxillerat: autoria, indicacions multilingües i revisió de textos
+
+T352, t354, t355, t357 i t358. Article 50 i orientacions de la Comissió localitzats, BOE, Generation AI, TERMCAT i XTEC consultats. Pendents: PDF, lectura íntegra de les orientacions europees, materials vinculats, avisos, edats, llicències i proves funcionals. Fonts a REVISIO.md.
