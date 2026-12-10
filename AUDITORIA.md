@@ -506,3 +506,30 @@ Revisades 6/12 fitxes de l’inventari inicial d’estudis superiors; resten 6. 
 | t535 | Entrenament, validació i prova; procedència i llicències | Pauta revisada; model i conjunt concrets pendents |
 
 Punt de represa actual: t537. No es considera completada la validació funcional, jurídica, contractual ni ètica de projectes particulars.
+
+## AT01 — Seguiment, lot superior 2 (V90)
+
+Revisades 12/12 fitxes de l’inventari inicial d’estudis superiors. AT01 global: 89/89 (100 % de la passada editorial). Total actual etiquetat d’ús directe: 86. Sense reclassificacions en aquest lot. Pauta específica d’estudis superiors incorporada.
+
+| ID | Resultat de la revisió | Estat |
+| --- | --- | --- |
+| t537 | Condicions de la modalitat i seguretat de la informació | Pauta revisada; servei pendent |
+| t538 | Permisos per fase, agents i integracions | Orientacions ERA contrastades; flux concret pendent |
+| t542 | Permisos de dades, difusió no necessària, verificació local | Fonts generals accessibles; llicències particulars pendents |
+| t545 | Registres d’aprenentatge i límits causals; correcció Bastani | Resum i metadades verificats; text de l’errata pendent |
+| t553 | Confidencialitat de propostes i revisió per parells | Pauta revisada; servei pendent |
+| t555 | Confiança expressada, exactitud i calibratge | Resums i metadades contrastats; textos íntegres pendents |
+
+## AT01 — Balanç de la passada editorial (V90)
+
+| Etapa | Inventari inicial revisat | Ús directe actual |
+| --- | ---: | ---: |
+| ESO | 32/32 | 31 |
+| Batxillerat | 29/29 | 27 |
+| FP | 16/16 | 16 |
+| Estudis superiors | 12/12 | 12 |
+| Total | 89/89 | 86 |
+
+Contrast automatitzat entre inventari inicial, taules de seguiment i catàleg: 89 IDs inventariats, 89 revisats una vegada, cap omissió ni duplicat; les 86 activitats actuals d’ús directe tenen camp «Edat i protecció de dades». Reclassificacions durant AT01: t201, t371 i t410. Les reclassificacions prèvies de t212, t254 i t291 romanen registrades. La cobertura només certifica la passada editorial de l’inventari, no la verificació exhaustiva de tot el catàleg, la licitud del tractament ni l’autorització d’ús de cap servei. Les incidències V04, V10, V11, V12, V27, V34, V49, V61, V64, V65, V66 i V71 no es tanquen automàticament: cal contrast individual de les proves pendents. Es manté pendent comprovar les condicions de totes les modalitats i eines, els avisos individuals de les aplicacions, les llicències, l’edat i els permisos institucionals, la funcionalitat i les garanties específiques. Revisar a AT02 la coherència de modalitat i format de t535 (examen de model documentat sense entrenament obligatori) i altres activitats amb ús opcional. Conservar les taules històriques com a traçabilitat.
+
+Punt de represa actual: AT02, eines i recursos educatius, començant per l'inventari de serveis i les incidències V05, V06, V07, V08, V09, V13, V21, V23, V26, V33 i V57. AT01 passada editorial completada; verificacions documentals, funcionals i jurídiques específiques encara obertes.
