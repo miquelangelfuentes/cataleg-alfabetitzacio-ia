@@ -488,3 +488,12 @@ Una alta i una baixa a Machine Learning for Kids. L’inventari manté les 411 d
 ## Actualització V154
 
 0 altes i 1 baixa (`https://projectes.xtec.cat/ia/orientacions-per-lus-de-la-ia-en-educacio/`, substituïda a t254 per l’identificador oficial `8382`). L’inventari actiu passa de 411 a 410 destinacions vigents, totes 410 amb resultat registrat, i s’han revalidat per HTTP 13 fonts de condicions, llicències i drets de V154 (12 HTTP 200 i 1 HTTP 403 a Perplexity; detall a [MODALITATS_I_DRETS_V154.md](MODALITATS_I_DRETS_V154.md)).
+
+## Complement V154 — Aprenentatge guiat (11/12/2026)
+
+| Destinació | Fitxes | Resultat de consulta |
+| --- | --- | --- |
+| https://support.google.com/edu/classroom/answer/16534159?hl=es | t416 | Contingut recuperat amb lector web; calendari de retirada i migració de Gems. |
+| https://support.google.com/edu/classroom/answer/18866217?hl=es | t416, t417 | Contingut recuperat amb lector web; creació de tasques, permisos, fonts, estadístiques i transcripcions. |
+
+Dues altes respecte de les 410 destinacions vigents de V154 (412 amb resultat registrat); no s’ha mesurat el codi HTTP ni executat l’eina amb un compte de centre.
