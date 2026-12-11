@@ -127,8 +127,76 @@ function trimResourceToken(value) {
   }
   return token.replace(/[.,;:!?]+$/, "");
 }
+// Enllaceu l'expressió que identifica el recurs, en comptes de repetir-ne l'URL.
+const contextLabel = /(?<![\p{L}\p{N}.@-])((?:Avís individual(?: recuperat del codi font)?|(?:L[’'])?avís (?:general del portal(?: Generation AI)?|institucional de Faktabaari|específic|legal del CAC)|(?:El repositori del |El |el )?codi font(?: en anglès)?|(?:El |el )?repositori(?: original d[’']AI Duet| de biblioteques i exemples)?|Font(?: tècnica| metodològica| departamental| de context| de la dada de 2025| de mètriques| del cas| de prevenció)?|Referència(?: complementària sobre plataformes educatives)?|Informació (?:del proveïdor|oficial)|Portal oficial en anglès|[Dd]ocumentació(?: oficial| del codi)?|[Pp]reguntes freqüents|[Ll]licència (?:MIT del codi|CC BY 4\.0)|[Cc]ondicions generals(?: de Google)?|[Cc]ondicions d[’']ús|[Cc]ondicions|[Pp]olítica de (?:privacitat|privadesa)|[Pp]rivacitat|[Pp]rivadesa|[Tt]erminologia|[Aa]plicació|[Pp]lataforma|[Cc]urrículum de primària|Decret (?:21\/2023|171\/2022)|Innokas, 10 Questions About AI|«Än, yy, tee nyt!»|Älyä tekoälyä d[’']Yle|(?:Little Language Machine|GenAI Teachable Machine|Breakable Machine|Somekone|Profiling Game)(?: \(Generation AI\))?|Generation AI|Google Teachable Machine|Google Translate|Google Imatges|Google Lens|Duck\.ai|AI-to(?: de Faktabaari)?|AI Unplugged|Blob Opera|Two Truths & AI|ThingLink|3Cat|À Punt|IB3|SGAE|DIEC|ESCO|SOC|Idescat|INE|Banc d[’']Espanya|Institut Cartogràfic i Geològic de Catalunya|Servei Meteorològic de Catalunya|Canal Salut|eduCAC|Day of AI|DAILy original|Machine Learning for Kids|Face Sensing|AI for Oceans|How AI Works|Studyinfo|Elements of AI|ChatGPT personal|Gemini personal|Microsoft Copilot(?: consum)?|Perplexity Enterprise|Perplexity|Copernicus|IPCC AR6|APDCAT|BOE|Observatori del Treball(?: i Model Productiu)?|Preinscripció universitària|Reglament europeu d[’']IA|Reglament \(UE\) 2024\/1689|IA Act|Trusted Sources|en castellà|d[’']organització|institucional|Education|d[’']historial|introducció en castellà|versió global))(\s*(?:\(\s*|:\s*|,\s*|\s+))$/iu;
+
+const hostNames = {
+  "github.com":"GitHub", "duckduckgo.com":"DuckDuckGo", "duck.ai":"Duck.ai",
+  "lm.gen-ai.fi":"Little Language Machine", "tm.gen-ai.fi":"GenAI Teachable Machine",
+  "spoof.gen-ai.fi":"Breakable Machine", "somekone.gen-ai.fi":"Somekone",
+  "classroom.gen-ai.fi":"Profiling Game", "gen-ai.fi":"Generation AI",
+  "new.gen-ai.fi":"Generation AI", "faktabaari.fi":"Faktabaari", "peli.faktabaari.fi":"AI-to",
+  "xtec.gencat.cat":"XTEC", "repositori.educacio.gencat.cat":"Repositori d’Educació",
+  "educacio.gencat.cat":"Departament d’Educació", "projectes.xtec.cat":"XTEC",
+  "apdcat.cat":"APDCAT", "aepd.es":"AEPD", "boe.es":"BOE",
+  "eur-lex.europa.eu":"EUR-Lex", "ai-act-service-desk.ec.europa.eu":"Reglament d’IA",
+  "digital-strategy.ec.europa.eu":"Comissió Europea", "commission.europa.eu":"Comissió Europea",
+  "support.google.com":"Ajuda de Google", "knowledge.workspace.google.com":"Google Workspace",
+  "policies.google.com":"Google", "blog.google":"Blog de Google", "translate.google.com":"Google Translate",
+  "teachablemachine.withgoogle.com":"Google Teachable Machine", "artsandculture.google.com":"Google Arts & Culture",
+  "commonsense.org":"Common Sense Education", "commonsensemedia.org":"Common Sense Media",
+  "interactives.commonsense.org":"Common Sense Education", "iea.org":"AIE",
+  "oecd.org":"OCDE", "unesco.org":"UNESCO", "who.int":"OMS", "ilo.org":"OIT",
+  "doi.org":"DOI", "arxiv.org":"arXiv", "pubmed.ncbi.nlm.nih.gov":"PubMed",
+  "pmc.ncbi.nlm.nih.gov":"PubMed Central", "creativecommons.org":"Creative Commons",
+  "termcat.cat":"TERMCAT", "tic.termcat.cat":"TERMCAT", "dlc.iec.cat":"DIEC",
+  "dsff.uab.cat":"Diccionari de frases fetes", "verificat.cat":"Verificat",
+  "canalsalut.gencat.cat":"Canal Salut", "acsa.gencat.cat":"ACSA", "idescat.cat":"Idescat",
+  "icgc.cat":"ICGC", "meteo.cat":"Meteocat", "triaeducativa.gencat.cat":"Tria educativa",
+  "preinscripcio.gencat.cat":"Preinscripció", "universitats.gencat.cat":"Canal Universitats",
+  "openai.com":"OpenAI", "learn.microsoft.com":"Microsoft Learn", "support.microsoft.com":"Ajuda de Microsoft",
+  "microsoft.com":"Microsoft", "perplexity.ai":"Perplexity", "newsroom-deezer.com":"Deezer",
+  "yle.fi":"Yle", "innokas.fi":"Innokas", "experience-ai.org":"Experience AI",
+  "elementsofai.com":"Elements of AI", "machinelearningforkids.co.uk":"Machine Learning for Kids"
+};
+
+function resourceLabel(parsed) {
+  const host = parsed.hostname.replace(/^www\./, "");
+  const name = hostNames[host] || host;
+  const path = parsed.pathname.replace(/\/+$/, "");
+  const last = path.split("/").pop() || "";
+  const identifier = parsed.searchParams.get("id") || parsed.searchParams.get("uri");
+  if (host === "repositori.educacio.gencat.cat") {
+    if (last === "8382") return "Orientacions per a l’ús de la IA";
+    if (last === "8043") return "El Treball de Recerca en temps d’IA";
+  }
+  if (host === "github.com") {
+    const parts = path.split("/").filter(Boolean);
+    return parts.length > 2 ? "GitHub: " + last : "Repositori " + (parts[1] || "GitHub");
+  }
+  if (host === "boe.es" && identifier) return name + ": " + identifier + (parsed.hash ? ", " + parsed.hash.replace(/^#a/, "art. ") : "");
+  if (host === "eur-lex.europa.eu" && identifier) return name + ": " + identifier;
+  if (host === "ai-act-service-desk.ec.europa.eu") {
+    const article = last.match(/^(article|annex)-(\d+)$/);
+    if (article) return name + ", " + (article[1] === "article" ? "article " : "annex ") + article[2];
+  }
+  if (/\/(?:privacy|privacy-policy|privacy-terms|privacitat|politica-privacitat|tietosuoja)\/?$/i.test(path)) return "Privacitat de " + name;
+  if (/\/(?:terms|terms-of-use|terms-of-service|termsofuse|terms-and-conditions)\/?$/i.test(path)) return "Condicions d’ús: " + name;
+  if (/\/faq$/i.test(path)) return "Preguntes freqüents: " + name;
+  if (/\/about$/i.test(path) && host.endsWith(".gen-ai.fi")) return "Avís individual: " + name;
+  if (host === "doi.org" || host === "arxiv.org") return name + (path ? ": " + last : "");
+  if (!path || /^\/(?:ca|en|es|en-US)$/.test(path)) return name;
+  // Manteniu una referència breu i diferenciable quan no hi ha cap títol explícit.
+  let short = last;
+  try { short = decodeURIComponent(short); } catch {}
+  short = short.replace(/\.html?$/i, "").replace(/^\d{8,}-/, "").replace(/[-_]+/g, " ").trim();
+  if (short.length > 64) short = short.slice(0, 61).replace(/\s+\S*$/, "") + "…";
+  return short ? name + ": " + short : name;
+}
+
 function appendText(node, value) {
-  let pos = 0;
+  const spans = [];
+  let boundary = 0;
   for (const match of value.matchAll(resourcePattern)) {
     const token = trimResourceToken(match[0]);
     if (!token) continue;
@@ -136,9 +204,34 @@ function appendText(node, value) {
     let parsed;
     try { parsed = new URL(url); } catch { continue; }
     if (!["https:", "http:"].includes(parsed.protocol) || !parsed.hostname || parsed.username || parsed.password) continue;
-    const label = token;
-    node.append(document.createTextNode(value.slice(pos, match.index)), link(label, url));
-    pos = match.index + token.length;
+    const explicit = /^https?:\/\//.test(token) || (!resources[token] && token.includes("/"));
+    let start = match.index;
+    let end = start + token.length;
+    let label = explicit ? resourceLabel(parsed) : token;
+    if (explicit) {
+      const prefix = value.slice(boundary, start);
+      const context = prefix.match(contextLabel);
+      if (context) {
+        const parenthesis = context[2].includes("(");
+        // No elimineu parèntesis que també contenen una explicació o una altra font.
+        const closing = parenthesis ? value.slice(end).match(/^\s*\)/) : null;
+        if (!parenthesis || closing) {
+          start = boundary + context.index;
+          label = context[1];
+          if (closing) end += closing[0].length;
+        }
+      }
+      // El nom d'una eina pot haver estat detectat abans que la seva URL.
+      while (spans.length && spans[spans.length - 1].start >= start) spans.pop();
+      boundary = end;
+    }
+    spans.push({start, end, label, url});
+  }
+  let pos = 0;
+  for (const span of spans) {
+    if (span.start < pos) continue;
+    node.append(document.createTextNode(value.slice(pos, span.start)), link(span.label, span.url));
+    pos = span.end;
   }
   node.append(document.createTextNode(value.slice(pos)));
 }
