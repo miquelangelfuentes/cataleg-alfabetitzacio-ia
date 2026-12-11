@@ -74,280 +74,298 @@ Font: [Faktabaari, Learner AI competence descriptions 3.0, desembre 2026](https:
 
 ## Inventari de 269 descriptors
 
-Les files marcades «FP: visual V141» corresponen a les captures noves d'aquest lot. «Sense contrast visual nou V141» no invalida comprovacions anteriors; no acredita una nova revisió.
+La columna «Evidència acumulada V155» diferencia les etapes amb contrast visual previ (`LU` a V60, `KA` a V77, `AM` de formació professional a V141) de les etapes revisades a V155 sobre la capa textual del PDF oficial sense captura visual nova (`VA`, `EO`, `12`, `36`, `79`).
 
-| ID | Nivell | Pàgina | Categoria | Domini | AILit | Evidència V141 |
+| ID | Nivell | Pàgina | Categoria | Domini | AILit | Evidència acumulada V155 |
 | --- | --- | ---: | --- | --- | --- | --- |
-| VA.1.1 | 0 | 17 | Coneixements | Interactuar amb la IA | E1 | Sense contrast visual nou V141 |
-| VA.1.2 | 0 | 17 | Coneixements | Crear amb la IA | C2 | Sense contrast visual nou V141 |
-| VA.1.3 | 0 | 17 | Coneixements | Donar forma a la IA | S3 | Sense contrast visual nou V141 |
-| VA.1.4 | 0 | 17 | Coneixements | Gestionar l’ús de la IA | M1 | Sense contrast visual nou V141 |
-| VA.1.5 | 0 | 17 | Actituds | Interactuar amb la IA | E2 | Sense contrast visual nou V141 |
-| VA.1.6 | 0 | 17 | Actituds | Donar forma a la IA | S1 | Sense contrast visual nou V141 |
-| VA.2.2 | 0 | 18 | Habilitats | Interactuar amb la IA | C3 | Sense contrast visual nou V141 |
-| VA.2.3 | 0 | 18 | Habilitats | Crear amb la IA | C3 | Sense contrast visual nou V141 |
-| VA.2.4 | 0 | 18 | Habilitats | Donar forma a la IA | S3 | Sense contrast visual nou V141 |
-| VA.2.5 | 0 | 18 | Habilitats | Gestionar l’ús de la IA | M1 | Sense contrast visual nou V141 |
-| VA.2.6 | 0 | 18 | Habilitats - Col·laboració | Interactuar amb la IA | E3 | Sense contrast visual nou V141 |
-| VA.3.1 | 0 | 19 | Coneixements | Interactuar amb la IA | E3 | Sense contrast visual nou V141 |
-| VA.3.2 | 0 | 19 | Coneixements | Crear amb la IA | C4 | Sense contrast visual nou V141 |
-| VA.3.3 | 0 | 19 | Coneixements | Gestionar l’ús de la IA | E7 | Sense contrast visual nou V141 |
-| VA.4.1 | 0 | 20 | Actituds | Crear amb la IA | C4 | Sense contrast visual nou V141 |
-| VA.4.2 | 0 | 20 | Actituds | Gestionar l’ús de la IA | M1 | Sense contrast visual nou V141 |
-| VA.4.3 | 0 | 20 | Actituds - Col·laboració | Gestionar l’ús de la IA | E7 | Sense contrast visual nou V141 |
-| VA.4.4 | 0 | 20 | Actituds | Gestionar l’ús de la IA | M4 | Sense contrast visual nou V141 |
-| EO.1.1 | 1 | 22 | Coneixements | Interactuar amb la IA | E1, E2 | Sense contrast visual nou V141 |
-| EO.1.2 | 1 | 22 | Coneixements | Crear amb la IA | C2 | Sense contrast visual nou V141 |
-| EO.1.3 | 1 | 22 | Coneixements | Donar forma a la IA | S3 | Sense contrast visual nou V141 |
-| EO.1.4 | 1 | 22 | Coneixements | Gestionar l’ús de la IA | M1 | Sense contrast visual nou V141 |
-| EO.1.5 | 1 | 22 | Coneixements | Gestionar l’ús de la IA | E2 | Sense contrast visual nou V141 |
-| EO.1.6 | 1 | 22 | Actituds | Interactuar amb la IA | E2 | Sense contrast visual nou V141 |
-| EO.1.7 | 1 | 22 | Actituds | Donar forma a la IA | E2 | Sense contrast visual nou V141 |
-| EO.2.1 | 1 | 23 | Coneixements | Interactuar amb la IA | C3 | Sense contrast visual nou V141 |
-| EO.2.2 | 1 | 23 | Habilitats | Interactuar amb la IA | C3, E3 | Sense contrast visual nou V141 |
-| EO.2.3 | 1 | 23 | Habilitats | Crear amb la IA | C3 | Sense contrast visual nou V141 |
-| EO.2.4 | 1 | 23 | Habilitats | Donar forma a la IA | S3, E2 | Sense contrast visual nou V141 |
-| EO.2.5 | 1 | 23 | Habilitats | Gestionar l’ús de la IA | M1 | Sense contrast visual nou V141 |
-| EO.2.6 | 1 | 23 | Habilitats - Col·laboració | Crear amb la IA | C3 | Sense contrast visual nou V141 |
-| EO.3.1 | 1 | 24 | Coneixements | Interactuar amb la IA | E3 | Sense contrast visual nou V141 |
-| EO.3.2 | 1 | 24 | Coneixements | Crear amb la IA | C4 | Sense contrast visual nou V141 |
-| EO.3.3 | 1 | 24 | Coneixements | Donar forma a la IA | E2 | Sense contrast visual nou V141 |
-| EO.3.4 | 1 | 24 | Coneixements | Gestionar l’ús de la IA | E7 | Sense contrast visual nou V141 |
-| EO.3.5 | 1 | 24 | Coneixements | Gestionar l’ús de la IA | E2 | Sense contrast visual nou V141 |
-| EO.3.6 | 1 | 24 | Habilitats | Crear amb la IA | C4 | Sense contrast visual nou V141 |
-| EO.3.7 | 1 | 24 | Habilitats | Gestionar l’ús de la IA | M1 | Sense contrast visual nou V141 |
-| EO.4.1 | 1 | 25 | Actituds | Interactuar amb la IA | E3 | Sense contrast visual nou V141 |
-| EO.4.2 | 1 | 25 | Actituds | Crear amb la IA | C4 | Sense contrast visual nou V141 |
-| EO.4.3 | 1 | 25 | Actituds | Gestionar l’ús de la IA | M1 | Sense contrast visual nou V141 |
-| EO.4.4 | 1 | 25 | Actituds - Col·laboració | Gestionar l’ús de la IA | E7 | Sense contrast visual nou V141 |
-| EO.4.5 | 1 | 25 | Actituds | Gestionar l’ús de la IA | M4 | Sense contrast visual nou V141 |
-| 12.1.1 | 2 | 27 | Coneixements | Interactuar amb la IA | E2 | Sense contrast visual nou V141 |
-| 12.1.2 | 2 | 27 | Coneixements | Crear amb la IA | C2 | Sense contrast visual nou V141 |
-| 12.1.3 | 2 | 27 | Coneixements | Donar forma a la IA | S3 | Sense contrast visual nou V141 |
-| 12.1.4 | 2 | 27 | Coneixements | Gestionar l’ús de la IA | M1 | Sense contrast visual nou V141 |
-| 12.1.5 | 2 | 27 | Coneixements | Gestionar l’ús de la IA | E7 | Sense contrast visual nou V141 |
-| 12.1.6 | 2 | 27 | Coneixements | Gestionar l’ús de la IA | E2 | Sense contrast visual nou V141 |
-| 12.1.7 | 2 | 27 | Actituds | Interactuar amb la IA | E2 | Sense contrast visual nou V141 |
-| 12.1.8 | 2 | 27 | Actituds | Donar forma a la IA | E2, S4 | Sense contrast visual nou V141 |
-| 12.2.1 | 2 | 28 | Coneixements | Interactuar amb la IA | C3 | Sense contrast visual nou V141 |
-| 12.2.2 | 2 | 28 | Coneixements | Interactuar amb la IA | E2 | Sense contrast visual nou V141 |
-| 12.2.3 | 2 | 28 | Habilitats | Interactuar amb la IA | C3 | Sense contrast visual nou V141 |
-| 12.2.4 | 2 | 28 | Habilitats | Crear amb la IA | C3 | Sense contrast visual nou V141 |
-| 12.2.5 | 2 | 28 | Habilitats | Donar forma a la IA | S3, S4 | Sense contrast visual nou V141 |
-| 12.2.6 | 2 | 28 | Habilitats | Gestionar l’ús de la IA | M1 | Sense contrast visual nou V141 |
-| 12.2.7 | 2 | 28 | Habilitats - Col·laboració | Crear amb la IA | C1 | Sense contrast visual nou V141 |
-| 12.2.8 | 2 | 28 | Habilitats - Col·laboració | Gestionar l’ús de la IA | M4 | Sense contrast visual nou V141 |
-| 12.3.1 | 2 | 29 | Coneixements | Interactuar amb la IA | E3 | Sense contrast visual nou V141 |
-| 12.3.2 | 2 | 29 | Coneixements | Crear amb la IA | C4 | Sense contrast visual nou V141 |
-| 12.3.3 | 2 | 29 | Coneixements | Donar forma a la IA | E2 | Sense contrast visual nou V141 |
-| 12.3.4 | 2 | 29 | Coneixements | Gestionar l’ús de la IA | E7 | Sense contrast visual nou V141 |
-| 12.3.5 | 2 | 29 | Coneixements | Gestionar l’ús de la IA | M2 | Sense contrast visual nou V141 |
-| 12.3.6 | 2 | 29 | Habilitats | Interactuar amb la IA | E1 | Sense contrast visual nou V141 |
-| 12.3.7 | 2 | 29 | Habilitats | Interactuar amb la IA | E3 | Sense contrast visual nou V141 |
-| 12.3.8 | 2 | 29 | Habilitats | Crear amb la IA | C4 | Sense contrast visual nou V141 |
-| 12.3.9 | 2 | 29 | Habilitats | Gestionar l’ús de la IA | M1 | Sense contrast visual nou V141 |
-| 12.3.10 | 2 | 29 | Coneixements | Gestionar l’ús de la IA | E5 | Sense contrast visual nou V141 |
-| 12.4.1 | 2 | 30 | Actituds | Interactuar amb la IA | E3 | Sense contrast visual nou V141 |
-| 12.4.2 | 2 | 30 | Actituds | Crear amb la IA | C1, C4 | Sense contrast visual nou V141 |
-| 12.4.3 | 2 | 30 | Actituds | Gestionar l’ús de la IA | E2 | Sense contrast visual nou V141 |
-| 12.4.4 | 2 | 30 | Actituds - Col·laboració | Gestionar l’ús de la IA | E7 | Sense contrast visual nou V141 |
-| 12.4.5 | 2 | 30 | Actituds | Gestionar l’ús de la IA | M4 | Sense contrast visual nou V141 |
-| 36.1.1 | 2 | 32 | Coneixements | Interactuar amb la IA | E1 | Sense contrast visual nou V141 |
-| 36.1.2 | 2 | 32 | Coneixements | Crear amb la IA | E2, C2 | Sense contrast visual nou V141 |
-| 36.1.3 | 2 | 32 | Coneixements | Donar forma a la IA | S3 | Sense contrast visual nou V141 |
-| 36.1.4 | 2 | 32 | Coneixements | Gestionar l’ús de la IA | M1 | Sense contrast visual nou V141 |
-| 36.1.5 | 2 | 32 | Coneixements | Gestionar l’ús de la IA | E1, E2 | Sense contrast visual nou V141 |
-| 36.1.6 | 2 | 32 | Actituds | Interactuar amb la IA | E3 | Sense contrast visual nou V141 |
-| 36.1.7 | 2 | 32 | Actituds | Donar forma a la IA | S1 | Sense contrast visual nou V141 |
-| 36.1.8 | 2 | 32 | Coneixements | Interactuar amb la IA | E3 | Sense contrast visual nou V141 |
-| 36.1.9 | 2 | 32 | Actituds | Donar forma a la IA | S2, S4 | Sense contrast visual nou V141 |
-| 36.2.1 | 2 | 33 | Coneixements | Interactuar amb la IA | C3, E7 | Sense contrast visual nou V141 |
-| 36.2.2 | 2 | 33 | Coneixements | Interactuar amb la IA | E2 | Sense contrast visual nou V141 |
-| 36.2.3 | 2 | 33 | Habilitats | Interactuar amb la IA | C3 | Sense contrast visual nou V141 |
-| 36.2.4 | 2 | 33 | Habilitats | Crear amb la IA | C1 | Sense contrast visual nou V141 |
-| 36.2.5 | 2 | 33 | Habilitats | Donar forma a la IA | S2, S4 | Sense contrast visual nou V141 |
-| 36.2.6 | 2 | 33 | Habilitats | Gestionar l’ús de la IA | M1 | Sense contrast visual nou V141 |
-| 36.2.7 | 2 | 33 | Habilitats | Gestionar l’ús de la IA | M4, E7 | Sense contrast visual nou V141 |
-| 36.2.8 | 2 | 33 | Habilitats - Col·laboració | Crear amb la IA | C2 | Sense contrast visual nou V141 |
-| 36.2.9 | 2 | 33 | Habilitats - Col·laboració | Interactuar amb la IA | E3 | Sense contrast visual nou V141 |
-| 36.2.10 | 2 | 33 | Habilitats | Interactuar amb la IA | E3 | Sense contrast visual nou V141 |
-| 36.3.1 | 2 | 34 | Coneixements | Interactuar amb la IA | E3 | Sense contrast visual nou V141 |
-| 36.3.2 | 2 | 34 | Coneixements | Crear amb la IA | C4 | Sense contrast visual nou V141 |
-| 36.3.3 | 2 | 34 | Coneixements | Donar forma a la IA | E6 | Sense contrast visual nou V141 |
-| 36.3.4 | 2 | 34 | Coneixements | Gestionar l’ús de la IA | E1, E7 | Sense contrast visual nou V141 |
-| 36.3.5 | 2 | 34 | Coneixements | Gestionar l’ús de la IA | E5 | Sense contrast visual nou V141 |
-| 36.3.6 | 2 | 34 | Coneixements | Gestionar l’ús de la IA | E7 | Sense contrast visual nou V141 |
-| 36.3.7 | 2 | 34 | Habilitats | Interactuar amb la IA | E3 | Sense contrast visual nou V141 |
-| 36.3.8 | 2 | 34 | Habilitats | Interactuar amb la IA | E3 | Sense contrast visual nou V141 |
-| 36.3.9 | 2 | 34 | Habilitats | Crear amb la IA | C4 | Sense contrast visual nou V141 |
-| 36.3.10 | 2 | 34 | Coneixements | Gestionar l’ús de la IA | E4 | Sense contrast visual nou V141 |
-| 36.3.11 | 2 | 34 | Coneixements | Crear amb la IA | E6, C4 | Sense contrast visual nou V141 |
-| 36.4.1 | 2 | 35 | Actituds | Interactuar amb la IA | E3 | Sense contrast visual nou V141 |
-| 36.4.2 | 2 | 35 | Actituds | Crear amb la IA | C4 | Sense contrast visual nou V141 |
-| 36.4.3 | 2 | 35 | Actituds | Gestionar l’ús de la IA | M1 | Sense contrast visual nou V141 |
-| 36.4.4 | 2 | 35 | Actituds - Col·laboració | Gestionar l’ús de la IA | E3 | Sense contrast visual nou V141 |
-| 36.4.5 | 2 | 35 | Actituds | Interactuar amb la IA | E3 | Sense contrast visual nou V141 |
-| 36.4.6 | 2 | 35 | Actituds | Gestionar l’ús de la IA | M4 | Sense contrast visual nou V141 |
-| 79.1.1 | 3 | 37 | Coneixements | Interactuar amb la IA | E2 | Sense contrast visual nou V141 |
-| 79.1.2 | 3 | 37 | Coneixements | Crear amb la IA | E6, C4 | Sense contrast visual nou V141 |
-| 79.1.3 | 3 | 37 | Coneixements | Donar forma a la IA | S3 | Sense contrast visual nou V141 |
-| 79.1.4 | 3 | 37 | Coneixements | Gestionar l’ús de la IA | M1, E7 | Sense contrast visual nou V141 |
-| 79.1.5 | 3 | 37 | Coneixements | Gestionar l’ús de la IA | E1, E2 | Sense contrast visual nou V141 |
-| 79.1.6 | 3 | 37 | Actituds | Interactuar amb la IA | E2, E3 | Sense contrast visual nou V141 |
-| 79.1.7 | 3 | 37 | Actituds | Donar forma a la IA | S4 | Sense contrast visual nou V141 |
-| 79.1.8 | 3 | 37 | Coneixements | Interactuar amb la IA | E3 | Sense contrast visual nou V141 |
-| 79.1.9 | 3 | 37 | Coneixements | Interactuar amb la IA | E2, M3 | Sense contrast visual nou V141 |
-| 79.1.10 | 3 | 37 | Coneixements | Interactuar amb la IA | E3 | Sense contrast visual nou V141 |
-| 79.1.11 | 3 | 37 | Coneixements | Donar forma a la IA | S3 | Sense contrast visual nou V141 |
-| 79.1.12 | 3 | 37 | Actituds | Donar forma a la IA | S4 | Sense contrast visual nou V141 |
-| 79.2.1 | 3 | 38 | Coneixements | Interactuar amb la IA | C3, E7 | Sense contrast visual nou V141 |
-| 79.2.2 | 3 | 38 | Coneixements | Interactuar amb la IA | M2 | Sense contrast visual nou V141 |
-| 79.2.3 | 3 | 38 | Habilitats | Interactuar amb la IA | C3 | Sense contrast visual nou V141 |
-| 79.2.4 | 3 | 38 | Habilitats | Crear amb la IA | C1, C3 | Sense contrast visual nou V141 |
-| 79.2.5 | 3 | 38 | Habilitats | Donar forma a la IA | S3, S1 | Sense contrast visual nou V141 |
-| 79.2.6 | 3 | 38 | Habilitats | Gestionar l’ús de la IA | M3, M4 | Sense contrast visual nou V141 |
-| 79.2.7 | 3 | 38 | Habilitats | Gestionar l’ús de la IA | E7 | Sense contrast visual nou V141 |
-| 79.2.8 | 3 | 38 | Habilitats - Col·laboració | Crear amb la IA | C2 | Sense contrast visual nou V141 |
-| 79.2.9 | 3 | 38 | Habilitats - Col·laboració | Gestionar l’ús de la IA | E7 | Sense contrast visual nou V141 |
-| 79.2.10 | 3 | 38 | Habilitats | Interactuar amb la IA | C2, E3 | Sense contrast visual nou V141 |
-| 79.2.11 | 3 | 38 | Habilitats | Donar forma a la IA | S2, S4 | Sense contrast visual nou V141 |
-| 79.3.1 | 3 | 39 | Coneixements | Interactuar amb la IA | E3, E6 | Sense contrast visual nou V141 |
-| 79.3.2 | 3 | 39 | Coneixements | Crear amb la IA | C4 | Sense contrast visual nou V141 |
-| 79.3.3 | 3 | 39 | Coneixements | Donar forma a la IA | E6 | Sense contrast visual nou V141 |
-| 79.3.4 | 3 | 39 | Coneixements | Gestionar l’ús de la IA | E4 | Sense contrast visual nou V141 |
-| 79.3.5 | 3 | 39 | Coneixements | Gestionar l’ús de la IA | E5 | Sense contrast visual nou V141 |
-| 79.3.6 | 3 | 39 | Coneixements | Gestionar l’ús de la IA | E7 | Sense contrast visual nou V141 |
-| 79.3.7 | 3 | 39 | Coneixements | Gestionar l’ús de la IA | M1, E1 | Sense contrast visual nou V141 |
-| 79.3.8 | 3 | 39 | Habilitats | Interactuar amb la IA | E3 | Sense contrast visual nou V141 |
-| 79.3.9 | 3 | 39 | Habilitats | Interactuar amb la IA | E3, E6 | Sense contrast visual nou V141 |
-| 79.3.11 | 3 | 39 | Habilitats | Interactuar amb la IA | E3 | Sense contrast visual nou V141 |
-| 79.3.12 | 3 | 39 | Coneixements | Gestionar l’ús de la IA | E7 | Sense contrast visual nou V141 |
-| 79.4.1 | 3 | 40 | Actituds | Interactuar amb la IA | E3 | Sense contrast visual nou V141 |
-| 79.4.2 | 3 | 40 | Actituds | Crear amb la IA | C1, C4 | Sense contrast visual nou V141 |
-| 79.4.3 | 3 | 40 | Actituds | Gestionar l’ús de la IA | M1, E7 | Sense contrast visual nou V141 |
-| 79.4.4 | 3 | 40 | Actituds - Col·laboració | Gestionar l’ús de la IA | E7 | Sense contrast visual nou V141 |
-| 79.4.5 | 3 | 40 | Actituds | Interactuar amb la IA | E3 | Sense contrast visual nou V141 |
-| 79.4.6 | 3 | 40 | Actituds | Gestionar l’ús de la IA | M4 | Sense contrast visual nou V141 |
-| LU.1.1 | 4 | 42 | Coneixements | Interactuar amb la IA | E2 | Sense contrast visual nou V141 |
-| LU.1.2 | 4 | 42 | Coneixements | Crear amb la IA | E1, C4 | Sense contrast visual nou V141 |
-| LU.1.3 | 4 | 42 | Coneixements | Donar forma a la IA | S3 | Sense contrast visual nou V141 |
-| LU.1.4 | 4 | 42 | Coneixements | Gestionar l’ús de la IA | E1, E7 | Sense contrast visual nou V141 |
-| LU.1.5 | 4 | 42 | Coneixements | Gestionar l’ús de la IA | E1 | Sense contrast visual nou V141 |
-| LU.1.6 | 4 | 42 | Actituds | Interactuar amb la IA | E1 | Sense contrast visual nou V141 |
-| LU.1.7 | 4 | 42 | Actituds | Gestionar l’ús de la IA | E7 | Sense contrast visual nou V141 |
-| LU.1.8 | 4 | 42 | Coneixements | Interactuar amb la IA | M2 | Sense contrast visual nou V141 |
-| LU.1.9 | 4 | 42 | Coneixements | Interactuar amb la IA | E2, M3 | Sense contrast visual nou V141 |
-| LU.1.10 | 4 | 42 | Coneixements | Interactuar amb la IA | E3 | Sense contrast visual nou V141 |
-| LU.1.11 | 4 | 42 | Coneixements | Donar forma a la IA | S3 | Sense contrast visual nou V141 |
-| LU.1.12 | 4 | 42 | Actituds | Donar forma a la IA | S4 | Sense contrast visual nou V141 |
-| LU.2.1 | 4 | 43 | Coneixements | Interactuar amb la IA | M2 | Sense contrast visual nou V141 |
-| LU.2.2 | 4 | 43 | Coneixements | Interactuar amb la IA | C3 | Sense contrast visual nou V141 |
-| LU.2.3 | 4 | 43 | Habilitats | Interactuar amb la IA | C3, M4 | Sense contrast visual nou V141 |
-| LU.2.4 | 4 | 43 | Habilitats | Crear amb la IA | C1, C2 | Sense contrast visual nou V141 |
-| LU.2.5 | 4 | 43 | Habilitats | Donar forma a la IA | S1, M2 | Sense contrast visual nou V141 |
-| LU.2.6 | 4 | 43 | Habilitats | Gestionar l’ús de la IA | M3, M4 | Sense contrast visual nou V141 |
-| LU.2.7 | 4 | 43 | Habilitats | Gestionar l’ús de la IA | M4 | Sense contrast visual nou V141 |
-| LU.2.8 | 4 | 43 | Habilitats - Col·laboració | Crear amb la IA | C2 | Sense contrast visual nou V141 |
-| LU.2.9 | 4 | 43 | Habilitats - Col·laboració | Gestionar l’ús de la IA | E7 | Sense contrast visual nou V141 |
-| LU.2.10 | 4 | 43 | Habilitats | Interactuar amb la IA | M3 | Sense contrast visual nou V141 |
-| LU.2.11 | 4 | 43 | Habilitats | Gestionar l’ús de la IA | M3, M4 | Sense contrast visual nou V141 |
-| LU.2.12 | 4 | 43 | Habilitats | Gestionar l’ús de la IA | E7 | Sense contrast visual nou V141 |
-| LU.2.13 | 4 | 43 | Habilitats | Donar forma a la IA | S2, S4 | Sense contrast visual nou V141 |
-| LU.3.1 | 4 | 44 | Coneixements | Interactuar amb la IA | E3, E6 | Sense contrast visual nou V141 |
-| LU.3.2 | 4 | 44 | Coneixements | Crear amb la IA | C4 | Sense contrast visual nou V141 |
-| LU.3.3 | 4 | 44 | Coneixements | Donar forma a la IA | E6, S3 | Sense contrast visual nou V141 |
-| LU.3.6 | 4 | 44 | Coneixements | Gestionar l’ús de la IA | E5, E7 | Sense contrast visual nou V141 |
-| LU.3.7 | 4 | 44 | Coneixements | Gestionar l’ús de la IA | E7 | Sense contrast visual nou V141 |
-| LU.3.8 | 4 | 44 | Habilitats | Interactuar amb la IA | E3 | Sense contrast visual nou V141 |
-| LU.3.9 | 4 | 44 | Habilitats | Interactuar amb la IA | E3, E6 | Sense contrast visual nou V141 |
-| LU.3.10 | 4 | 44 | Habilitats | Crear amb la IA | C4 | Sense contrast visual nou V141 |
-| LU.4.1 | 4 | 45 | Actituds | Interactuar amb la IA | E3 | Sense contrast visual nou V141 |
-| LU.4.2 | 4 | 45 | Actituds | Crear amb la IA | C4 | Sense contrast visual nou V141 |
-| LU.4.3 | 4 | 45 | Actituds | Gestionar l’ús de la IA | M1, E7 | Sense contrast visual nou V141 |
-| LU.4.4 | 4 | 45 | Actituds - Col·laboració | Gestionar l’ús de la IA | E7 | Sense contrast visual nou V141 |
-| LU.4.5 | 4 | 45 | Actituds | Interactuar amb la IA | E3 | Sense contrast visual nou V141 |
-| LU.4.6 | 4 | 45 | Actituds | Gestionar l’ús de la IA | M4 | Sense contrast visual nou V141 |
-| AM.1.1 | 5 | 47 | Coneixements | Interactuar amb la IA | E1 | FP: visual V141 |
-| AM.1.2 | 5 | 47 | Coneixements | Crear amb la IA | C2 | FP: visual V141 |
-| AM.1.3 | 5 | 47 | Coneixements | Donar forma a la IA | S3 | FP: visual V141 |
-| AM.1.4 | 5 | 47 | Coneixements | Gestionar l’ús de la IA | M1, E1 | FP: visual V141 |
-| AM.1.5 | 5 | 47 | Actituds | Interactuar amb la IA | E2 | FP: visual V141 |
-| AM.1.6 | 5 | 47 | Actituds | Gestionar l’ús de la IA | S4 | FP: visual V141 |
-| AM.1.7 | 5 | 47 | Coneixements | Interactuar amb la IA | E3 | FP: visual V141 |
-| AM.1.8 | 5 | 47 | Coneixements | Interactuar amb la IA | E2, M3 | FP: visual V141 |
-| AM.1.9 | 5 | 47 | Actituds | Donar forma a la IA | S4 | FP: visual V141 |
-| AM.2.1 | 5 | 48 | Coneixements | Interactuar amb la IA | M2 | FP: visual V141 |
-| AM.2.2 | 5 | 48 | Coneixements | Interactuar amb la IA | C3, M2 | FP: visual V141 |
-| AM.2.3 | 5 | 48 | Habilitats | Interactuar amb la IA | C3, M4 | FP: visual V141 |
-| AM.2.4 | 5 | 48 | Habilitats | Crear amb la IA | C1, C3 | FP: visual V141 |
-| AM.2.5 | 5 | 48 | Habilitats | Donar forma a la IA | S1, M2 | FP: visual V141 |
-| AM.2.6 | 5 | 48 | Habilitats | Gestionar l’ús de la IA | M1, M3 | FP: visual V141 |
-| AM.2.7 | 5 | 48 | Habilitats | Gestionar l’ús de la IA | M4 | FP: visual V141 |
-| AM.2.8 | 5 | 48 | Habilitats - Col·laboració | Crear amb la IA | C2 | FP: visual V141 |
-| AM.2.9 | 5 | 48 | Habilitats - Col·laboració | Gestionar l’ús de la IA | M4 | FP: visual V141 |
-| AM.2.10 | 5 | 48 | Habilitats | Interactuar amb la IA | C2, E3 | FP: visual V141 |
-| AM.2.11 | 5 | 48 | Habilitats | Gestionar l’ús de la IA | M3, M4 | FP: visual V141 |
-| AM.2.12 | 5 | 48 | Habilitats | Donar forma a la IA | S2, S4 | FP: visual V141 |
-| AM.3.1 | 5 | 49 | Coneixements | Interactuar amb la IA | E3, E6 | FP: visual V141 |
-| AM.3.2 | 5 | 49 | Coneixements | Crear amb la IA | C4 | FP: visual V141 |
-| AM.3.3 | 5 | 49 | Coneixements | Donar forma a la IA | S1 | FP: visual V141 |
-| AM.3.5 | 5 | 49 | Coneixements | Gestionar l’ús de la IA | E7 | FP: visual V141 |
-| AM.3.6 | 5 | 49 | Coneixements | Gestionar l’ús de la IA | M1, E1 | FP: visual V141 |
-| AM.3.7 | 5 | 49 | Coneixements | Gestionar l’ús de la IA | E7 | FP: visual V141 |
-| AM.3.8 | 5 | 49 | Habilitats | Interactuar amb la IA | E3 | FP: visual V141 |
-| AM.3.9 | 5 | 49 | Habilitats | Interactuar amb la IA | E3 | FP: visual V141 |
-| AM.3.10 | 5 | 49 | Habilitats | Crear amb la IA | C4 | FP: visual V141 |
-| AM.3.12 | 5 | 49 | Coneixements | Gestionar l’ús de la IA | E7 | FP: visual V141 |
-| AM.3.13 | 5 | 49 | Coneixements | Gestionar l’ús de la IA | E5 | FP: visual V141 |
-| AM.3.14 | 5 | 49 | Coneixements | Gestionar l’ús de la IA | E4 | FP: visual V141 |
-| AM.4.1 | 5 | 50 | Actituds | Interactuar amb la IA | E7 | FP: visual V141 |
-| AM.4.2 | 5 | 50 | Actituds | Crear amb la IA | C4 | FP: visual V141 |
-| AM.4.3 | 5 | 50 | Actituds | Gestionar l’ús de la IA | E7 | FP: visual V141 |
-| AM.4.4 | 5 | 50 | Actituds - Col·laboració | Gestionar l’ús de la IA | E7 | FP: visual V141 |
-| AM.4.5 | 5 | 50 | Actituds | Interactuar amb la IA | E3 | FP: visual V141 |
-| AM.4.6 | 5 | 50 | Actituds | Gestionar l’ús de la IA | M4 | FP: visual V141 |
-| KA.1.1 | 6 | 52 | Coneixements | Interactuar amb la IA | E2 | Sense contrast visual nou V141 |
-| KA.1.2 | 6 | 52 | Coneixements | Crear amb la IA | E1 | Sense contrast visual nou V141 |
-| KA.1.3 | 6 | 52 | Coneixements | Donar forma a la IA | S3 | Sense contrast visual nou V141 |
-| KA.1.4 | 6 | 52 | Coneixements | Gestionar l’ús de la IA | M1, E7 | Sense contrast visual nou V141 |
-| KA.1.5 | 6 | 52 | Actituds | Interactuar amb la IA | E1 | Sense contrast visual nou V141 |
-| KA.1.6 | 6 | 52 | Actituds | Gestionar l’ús de la IA | S4 | Sense contrast visual nou V141 |
-| KA.1.7 | 6 | 52 | Coneixements | Interactuar amb la IA | E3 | Sense contrast visual nou V141 |
-| KA.1.8 | 6 | 52 | Coneixements | Interactuar amb la IA | E2, M3 | Sense contrast visual nou V141 |
-| KA.1.9 | 6 | 52 | Coneixements | Gestionar l’ús de la IA | M1, M4 | Sense contrast visual nou V141 |
-| KA.2.1 | 6 | 53 | Coneixements | Interactuar amb la IA | M2 | Sense contrast visual nou V141 |
-| KA.2.2 | 6 | 53 | Coneixements | Interactuar amb la IA | C3 | Sense contrast visual nou V141 |
-| KA.2.3 | 6 | 53 | Habilitats | Interactuar amb la IA | C3, M4 | Sense contrast visual nou V141 |
-| KA.2.4 | 6 | 53 | Habilitats | Crear amb la IA | C2 | Sense contrast visual nou V141 |
-| KA.2.5 | 6 | 53 | Habilitats | Donar forma a la IA | S1, M2 | Sense contrast visual nou V141 |
-| KA.2.6 | 6 | 53 | Habilitats | Gestionar l’ús de la IA | M3, M4 | Sense contrast visual nou V141 |
-| KA.2.7 | 6 | 53 | Habilitats | Gestionar l’ús de la IA | M4 | Sense contrast visual nou V141 |
-| KA.2.8 | 6 | 53 | Habilitats - Col·laboració | Crear amb la IA | C2 | Sense contrast visual nou V141 |
-| KA.2.9 | 6 | 53 | Habilitats - Col·laboració | Gestionar l’ús de la IA | M4 | Sense contrast visual nou V141 |
-| KA.2.10 | 6 | 53 | Habilitats | Interactuar amb la IA | M3 | Sense contrast visual nou V141 |
-| KA.2.11 | 6 | 53 | Habilitats | Gestionar l’ús de la IA | M3, M4 | Sense contrast visual nou V141 |
-| KA.2.12 | 6 | 53 | Habilitats | Donar forma a la IA | S4 | Sense contrast visual nou V141 |
-| KA.2.13 | 6 | 53 | Habilitats | Crear amb la IA | C1 | Sense contrast visual nou V141 |
-| KA.3.1 | 6 | 54 | Coneixements | Interactuar amb la IA | E3, E6 | Sense contrast visual nou V141 |
-| KA.3.2 | 6 | 54 | Coneixements | Crear amb la IA | C4 | Sense contrast visual nou V141 |
-| KA.3.3 | 6 | 54 | Coneixements | Donar forma a la IA | E6, S3 | Sense contrast visual nou V141 |
-| KA.3.5 | 6 | 54 | Coneixements | Gestionar l’ús de la IA | E5 | Sense contrast visual nou V141 |
-| KA.3.6 | 6 | 54 | Habilitats | Interactuar amb la IA | E3 | Sense contrast visual nou V141 |
-| KA.3.7 | 6 | 54 | Habilitats | Gestionar l’ús de la IA | E7 | Sense contrast visual nou V141 |
-| KA.3.8 | 6 | 54 | Habilitats | Donar forma a la IA | S3, S2 | Sense contrast visual nou V141 |
-| KA.3.10 | 6 | 54 | Coneixements | Gestionar l’ús de la IA | E7 | Sense contrast visual nou V141 |
-| KA.3.11 | 6 | 54 | Coneixements | Gestionar l’ús de la IA | E4 | Sense contrast visual nou V141 |
-| KA.4.1 | 6 | 55 | Actituds | Interactuar amb la IA | E3 | Sense contrast visual nou V141 |
-| KA.4.2 | 6 | 55 | Actituds | Crear amb la IA | C4 | Sense contrast visual nou V141 |
-| KA.4.3 | 6 | 55 | Actituds | Gestionar l’ús de la IA | E7 | Sense contrast visual nou V141 |
-| KA.4.4 | 6 | 55 | Actituds - Col·laboració | Gestionar l’ús de la IA | E7 | Sense contrast visual nou V141 |
-| KA.4.5 | 6 | 55 | Actituds | Interactuar amb la IA | E3 | Sense contrast visual nou V141 |
-| KA.4.6 | 6 | 55 | Actituds | Gestionar l’ús de la IA | M4 | Sense contrast visual nou V141 |
-| 79.3.10 | 3 | 39 | Habilitats | Crear amb la IA | C4 | Sense contrast visual nou V141 |
-| LU.3.12 | 4 | 44 | Coneixements | Gestionar l’ús de la IA | E4 | Sense contrast visual nou V141 |
-| KA.1.10 | 6 | 52 | Actituds | Donar forma a la IA | S4, S3 | Sense contrast visual nou V141 |
-| KA.3.9 | 6 | 54 | Habilitats | Crear amb la IA | C4 | Sense contrast visual nou V141 |
+| VA.1.1 | 0 | 17 | Coneixements | Interactuar amb la IA | E1 | Textual PDF + semàntica V155 (sense captura visual nova) |
+| VA.1.2 | 0 | 17 | Coneixements | Crear amb la IA | C2 | Textual PDF + semàntica V155 (sense captura visual nova) |
+| VA.1.3 | 0 | 17 | Coneixements | Donar forma a la IA | S3 | Textual PDF + semàntica V155 (sense captura visual nova) |
+| VA.1.4 | 0 | 17 | Coneixements | Gestionar l’ús de la IA | M1 | Textual PDF + semàntica V155 (sense captura visual nova) |
+| VA.1.5 | 0 | 17 | Actituds | Interactuar amb la IA | E2 | Textual PDF + semàntica V155 (sense captura visual nova) |
+| VA.1.6 | 0 | 17 | Actituds | Donar forma a la IA | S1 | Textual PDF + semàntica V155 (sense captura visual nova) |
+| VA.2.2 | 0 | 18 | Habilitats | Interactuar amb la IA | C3 | Textual PDF + semàntica V155 (sense captura visual nova) |
+| VA.2.3 | 0 | 18 | Habilitats | Crear amb la IA | C3 | Textual PDF + semàntica V155 (sense captura visual nova) |
+| VA.2.4 | 0 | 18 | Habilitats | Donar forma a la IA | S3 | Textual PDF + semàntica V155 (sense captura visual nova) |
+| VA.2.5 | 0 | 18 | Habilitats | Gestionar l’ús de la IA | M1 | Textual PDF + semàntica V155 (sense captura visual nova) |
+| VA.2.6 | 0 | 18 | Habilitats - Col·laboració | Interactuar amb la IA | E3 | Textual PDF + semàntica V155 (sense captura visual nova) |
+| VA.3.1 | 0 | 19 | Coneixements | Interactuar amb la IA | E3 | Textual PDF + semàntica V155 (sense captura visual nova) |
+| VA.3.2 | 0 | 19 | Coneixements | Crear amb la IA | C4 | Textual PDF + semàntica V155 (sense captura visual nova) |
+| VA.3.3 | 0 | 19 | Coneixements | Gestionar l’ús de la IA | E7 | Textual PDF + semàntica V155 (sense captura visual nova) |
+| VA.4.1 | 0 | 20 | Actituds | Crear amb la IA | C4 | Textual PDF + semàntica V155 (sense captura visual nova) |
+| VA.4.2 | 0 | 20 | Actituds | Gestionar l’ús de la IA | M1 | Textual PDF + semàntica V155 (sense captura visual nova) |
+| VA.4.3 | 0 | 20 | Actituds - Col·laboració | Gestionar l’ús de la IA | E7 | Textual PDF + semàntica V155 (sense captura visual nova) |
+| VA.4.4 | 0 | 20 | Actituds | Gestionar l’ús de la IA | M4 | Textual PDF + semàntica V155 (sense captura visual nova) |
+| EO.1.1 | 1 | 22 | Coneixements | Interactuar amb la IA | E1, E2 | Textual PDF + semàntica V155 (sense captura visual nova) |
+| EO.1.2 | 1 | 22 | Coneixements | Crear amb la IA | C2 | Textual PDF + semàntica V155 (sense captura visual nova) |
+| EO.1.3 | 1 | 22 | Coneixements | Donar forma a la IA | S3 | Textual PDF + semàntica V155 (sense captura visual nova) |
+| EO.1.4 | 1 | 22 | Coneixements | Gestionar l’ús de la IA | M1 | Textual PDF + semàntica V155 (sense captura visual nova) |
+| EO.1.5 | 1 | 22 | Coneixements | Gestionar l’ús de la IA | E2 | Textual PDF + semàntica V155 (sense captura visual nova) |
+| EO.1.6 | 1 | 22 | Actituds | Interactuar amb la IA | E2 | Textual PDF + semàntica V155 (sense captura visual nova) |
+| EO.1.7 | 1 | 22 | Actituds | Donar forma a la IA | E2 | Textual PDF + semàntica V155 (sense captura visual nova) |
+| EO.2.1 | 1 | 23 | Coneixements | Interactuar amb la IA | C3 | Textual PDF + semàntica V155 (sense captura visual nova) |
+| EO.2.2 | 1 | 23 | Habilitats | Interactuar amb la IA | C3, E3 | Textual PDF + semàntica V155 (sense captura visual nova) |
+| EO.2.3 | 1 | 23 | Habilitats | Crear amb la IA | C3 | Textual PDF + semàntica V155 (sense captura visual nova) |
+| EO.2.4 | 1 | 23 | Habilitats | Donar forma a la IA | S3, E2 | Textual PDF + semàntica V155 (sense captura visual nova) |
+| EO.2.5 | 1 | 23 | Habilitats | Gestionar l’ús de la IA | M1 | Textual PDF + semàntica V155 (sense captura visual nova) |
+| EO.2.6 | 1 | 23 | Habilitats - Col·laboració | Crear amb la IA | C3 | Textual PDF + semàntica V155 (sense captura visual nova) |
+| EO.3.1 | 1 | 24 | Coneixements | Interactuar amb la IA | E3 | Textual PDF + semàntica V155 (sense captura visual nova) |
+| EO.3.2 | 1 | 24 | Coneixements | Crear amb la IA | C4 | Textual PDF + semàntica V155 (sense captura visual nova) |
+| EO.3.3 | 1 | 24 | Coneixements | Donar forma a la IA | E2 | Textual PDF + semàntica V155 (sense captura visual nova) |
+| EO.3.4 | 1 | 24 | Coneixements | Gestionar l’ús de la IA | E7 | Textual PDF + semàntica V155 (sense captura visual nova) |
+| EO.3.5 | 1 | 24 | Coneixements | Gestionar l’ús de la IA | E2 | Textual PDF + semàntica V155 (sense captura visual nova) |
+| EO.3.6 | 1 | 24 | Habilitats | Crear amb la IA | C4 | Textual PDF + semàntica V155 (sense captura visual nova) |
+| EO.3.7 | 1 | 24 | Habilitats | Gestionar l’ús de la IA | M1 | Textual PDF + semàntica V155 (sense captura visual nova) |
+| EO.4.1 | 1 | 25 | Actituds | Interactuar amb la IA | E3 | Textual PDF + semàntica V155 (sense captura visual nova) |
+| EO.4.2 | 1 | 25 | Actituds | Crear amb la IA | C4 | Textual PDF + semàntica V155 (sense captura visual nova) |
+| EO.4.3 | 1 | 25 | Actituds | Gestionar l’ús de la IA | M1 | Textual PDF + semàntica V155 (sense captura visual nova) |
+| EO.4.4 | 1 | 25 | Actituds - Col·laboració | Gestionar l’ús de la IA | E7 | Textual PDF + semàntica V155 (sense captura visual nova) |
+| EO.4.5 | 1 | 25 | Actituds | Gestionar l’ús de la IA | M4 | Textual PDF + semàntica V155 (sense captura visual nova) |
+| 12.1.1 | 2 | 27 | Coneixements | Interactuar amb la IA | E2 | Textual PDF + semàntica V155 (sense captura visual nova) |
+| 12.1.2 | 2 | 27 | Coneixements | Crear amb la IA | C2 | Textual PDF + semàntica V155 (sense captura visual nova) |
+| 12.1.3 | 2 | 27 | Coneixements | Donar forma a la IA | S3 | Textual PDF + semàntica V155 (sense captura visual nova) |
+| 12.1.4 | 2 | 27 | Coneixements | Gestionar l’ús de la IA | M1 | Textual PDF + semàntica V155 (sense captura visual nova) |
+| 12.1.5 | 2 | 27 | Coneixements | Gestionar l’ús de la IA | E7 | Textual PDF + semàntica V155 (sense captura visual nova) |
+| 12.1.6 | 2 | 27 | Coneixements | Gestionar l’ús de la IA | E2 | Textual PDF + semàntica V155 (sense captura visual nova) |
+| 12.1.7 | 2 | 27 | Actituds | Interactuar amb la IA | E2 | Textual PDF + semàntica V155 (sense captura visual nova) |
+| 12.1.8 | 2 | 27 | Actituds | Donar forma a la IA | E2, S4 | Textual PDF + semàntica V155 (sense captura visual nova) |
+| 12.2.1 | 2 | 28 | Coneixements | Interactuar amb la IA | C3 | Textual PDF + semàntica V155 (sense captura visual nova) |
+| 12.2.2 | 2 | 28 | Coneixements | Interactuar amb la IA | E2 | Textual PDF + semàntica V155 (sense captura visual nova) |
+| 12.2.3 | 2 | 28 | Habilitats | Interactuar amb la IA | C3 | Textual PDF + semàntica V155 (sense captura visual nova) |
+| 12.2.4 | 2 | 28 | Habilitats | Crear amb la IA | C3 | Textual PDF + semàntica V155 (sense captura visual nova) |
+| 12.2.5 | 2 | 28 | Habilitats | Donar forma a la IA | S3, S4 | Textual PDF + semàntica V155 (sense captura visual nova) |
+| 12.2.6 | 2 | 28 | Habilitats | Gestionar l’ús de la IA | M1 | Textual PDF + semàntica V155 (sense captura visual nova) |
+| 12.2.7 | 2 | 28 | Habilitats - Col·laboració | Crear amb la IA | C1 | Textual PDF + semàntica V155 (sense captura visual nova) |
+| 12.2.8 | 2 | 28 | Habilitats - Col·laboració | Gestionar l’ús de la IA | M4 | Textual PDF + semàntica V155 (sense captura visual nova) |
+| 12.3.1 | 2 | 29 | Coneixements | Interactuar amb la IA | E3 | Textual PDF + semàntica V155 (sense captura visual nova) |
+| 12.3.2 | 2 | 29 | Coneixements | Crear amb la IA | C4 | Textual PDF + semàntica V155 (sense captura visual nova) |
+| 12.3.3 | 2 | 29 | Coneixements | Donar forma a la IA | E2 | Textual PDF + semàntica V155 (sense captura visual nova) |
+| 12.3.4 | 2 | 29 | Coneixements | Gestionar l’ús de la IA | E7 | Textual PDF + semàntica V155 (sense captura visual nova) |
+| 12.3.5 | 2 | 29 | Coneixements | Gestionar l’ús de la IA | M2 | Textual PDF + semàntica V155 (sense captura visual nova) |
+| 12.3.6 | 2 | 29 | Habilitats | Interactuar amb la IA | E1 | Textual PDF + semàntica V155 (sense captura visual nova) |
+| 12.3.7 | 2 | 29 | Habilitats | Interactuar amb la IA | E3 | Textual PDF + semàntica V155 (sense captura visual nova) |
+| 12.3.8 | 2 | 29 | Habilitats | Crear amb la IA | C4 | Textual PDF + semàntica V155 (sense captura visual nova) |
+| 12.3.9 | 2 | 29 | Habilitats | Gestionar l’ús de la IA | M1 | Textual PDF + semàntica V155 (sense captura visual nova) |
+| 12.3.10 | 2 | 29 | Coneixements | Gestionar l’ús de la IA | E5 | Textual PDF + semàntica V155 (sense captura visual nova) |
+| 12.4.1 | 2 | 30 | Actituds | Interactuar amb la IA | E3 | Textual PDF + semàntica V155 (sense captura visual nova) |
+| 12.4.2 | 2 | 30 | Actituds | Crear amb la IA | C1, C4 | Textual PDF + semàntica V155 (sense captura visual nova) |
+| 12.4.3 | 2 | 30 | Actituds | Gestionar l’ús de la IA | E2 | Textual PDF + semàntica V155 (sense captura visual nova) |
+| 12.4.4 | 2 | 30 | Actituds - Col·laboració | Gestionar l’ús de la IA | E7 | Textual PDF + semàntica V155 (sense captura visual nova) |
+| 12.4.5 | 2 | 30 | Actituds | Gestionar l’ús de la IA | M4 | Textual PDF + semàntica V155 (sense captura visual nova) |
+| 36.1.1 | 2 | 32 | Coneixements | Interactuar amb la IA | E1 | Textual PDF + semàntica V155 (sense captura visual nova) |
+| 36.1.2 | 2 | 32 | Coneixements | Crear amb la IA | E2, C2 | Textual PDF + semàntica V155 (sense captura visual nova) |
+| 36.1.3 | 2 | 32 | Coneixements | Donar forma a la IA | S3 | Textual PDF + semàntica V155 (sense captura visual nova) |
+| 36.1.4 | 2 | 32 | Coneixements | Gestionar l’ús de la IA | M1 | Textual PDF + semàntica V155 (sense captura visual nova) |
+| 36.1.5 | 2 | 32 | Coneixements | Gestionar l’ús de la IA | E1, E2 | Textual PDF + semàntica V155 (sense captura visual nova) |
+| 36.1.6 | 2 | 32 | Actituds | Interactuar amb la IA | E3 | Textual PDF + semàntica V155 (sense captura visual nova) |
+| 36.1.7 | 2 | 32 | Actituds | Donar forma a la IA | S1 | Textual PDF + semàntica V155 (sense captura visual nova) |
+| 36.1.8 | 2 | 32 | Coneixements | Interactuar amb la IA | E3 | Textual PDF + semàntica V155 (sense captura visual nova) |
+| 36.1.9 | 2 | 32 | Actituds | Donar forma a la IA | S2, S4 | Textual PDF + semàntica V155 (sense captura visual nova) |
+| 36.2.1 | 2 | 33 | Coneixements | Interactuar amb la IA | C3, E7 | Textual PDF + semàntica V155 (sense captura visual nova) |
+| 36.2.2 | 2 | 33 | Coneixements | Interactuar amb la IA | E2 | Textual PDF + semàntica V155 (sense captura visual nova) |
+| 36.2.3 | 2 | 33 | Habilitats | Interactuar amb la IA | C3 | Textual PDF + semàntica V155 (sense captura visual nova) |
+| 36.2.4 | 2 | 33 | Habilitats | Crear amb la IA | C1 | Textual PDF + semàntica V155 (sense captura visual nova) |
+| 36.2.5 | 2 | 33 | Habilitats | Donar forma a la IA | S2, S4 | Textual PDF + semàntica V155 (sense captura visual nova) |
+| 36.2.6 | 2 | 33 | Habilitats | Gestionar l’ús de la IA | M1 | Textual PDF + semàntica V155 (sense captura visual nova) |
+| 36.2.7 | 2 | 33 | Habilitats | Gestionar l’ús de la IA | M4, E7 | Textual PDF + semàntica V155 (sense captura visual nova) |
+| 36.2.8 | 2 | 33 | Habilitats - Col·laboració | Crear amb la IA | C2 | Textual PDF + semàntica V155 (sense captura visual nova) |
+| 36.2.9 | 2 | 33 | Habilitats - Col·laboració | Interactuar amb la IA | E3 | Textual PDF + semàntica V155 (sense captura visual nova) |
+| 36.2.10 | 2 | 33 | Habilitats | Interactuar amb la IA | E3 | Textual PDF + semàntica V155 (sense captura visual nova) |
+| 36.3.1 | 2 | 34 | Coneixements | Interactuar amb la IA | E3 | Textual PDF + semàntica V155 (sense captura visual nova) |
+| 36.3.2 | 2 | 34 | Coneixements | Crear amb la IA | C4 | Textual PDF + semàntica V155 (sense captura visual nova) |
+| 36.3.3 | 2 | 34 | Coneixements | Donar forma a la IA | E6 | Textual PDF + semàntica V155 (sense captura visual nova) |
+| 36.3.4 | 2 | 34 | Coneixements | Gestionar l’ús de la IA | E1, E7 | Textual PDF + semàntica V155 (sense captura visual nova) |
+| 36.3.5 | 2 | 34 | Coneixements | Gestionar l’ús de la IA | E5 | Textual PDF + semàntica V155 (sense captura visual nova) |
+| 36.3.6 | 2 | 34 | Coneixements | Gestionar l’ús de la IA | E7 | Textual PDF + semàntica V155 (sense captura visual nova) |
+| 36.3.7 | 2 | 34 | Habilitats | Interactuar amb la IA | E3 | Textual PDF + semàntica V155 (sense captura visual nova) |
+| 36.3.8 | 2 | 34 | Habilitats | Interactuar amb la IA | E3 | Textual PDF + semàntica V155 (sense captura visual nova) |
+| 36.3.9 | 2 | 34 | Habilitats | Crear amb la IA | C4 | Textual PDF + semàntica V155 (sense captura visual nova) |
+| 36.3.10 | 2 | 34 | Coneixements | Gestionar l’ús de la IA | E4 | Textual PDF + semàntica V155 (sense captura visual nova) |
+| 36.3.11 | 2 | 34 | Coneixements | Crear amb la IA | E6, C4 | Textual PDF + semàntica V155 (sense captura visual nova) |
+| 36.4.1 | 2 | 35 | Actituds | Interactuar amb la IA | E3 | Textual PDF + semàntica V155 (sense captura visual nova) |
+| 36.4.2 | 2 | 35 | Actituds | Crear amb la IA | C4 | Textual PDF + semàntica V155 (sense captura visual nova) |
+| 36.4.3 | 2 | 35 | Actituds | Gestionar l’ús de la IA | M1 | Textual PDF + semàntica V155 (sense captura visual nova) |
+| 36.4.4 | 2 | 35 | Actituds - Col·laboració | Gestionar l’ús de la IA | E3 | Textual PDF + semàntica V155 (sense captura visual nova) |
+| 36.4.5 | 2 | 35 | Actituds | Interactuar amb la IA | E3 | Textual PDF + semàntica V155 (sense captura visual nova) |
+| 36.4.6 | 2 | 35 | Actituds | Gestionar l’ús de la IA | M4 | Textual PDF + semàntica V155 (sense captura visual nova) |
+| 79.1.1 | 3 | 37 | Coneixements | Interactuar amb la IA | E2 | Textual PDF + semàntica V155 (sense captura visual nova) |
+| 79.1.2 | 3 | 37 | Coneixements | Crear amb la IA | E6, C4 | Textual PDF + semàntica V155 (sense captura visual nova) |
+| 79.1.3 | 3 | 37 | Coneixements | Donar forma a la IA | S3 | Textual PDF + semàntica V155 (sense captura visual nova) |
+| 79.1.4 | 3 | 37 | Coneixements | Gestionar l’ús de la IA | M1, E7 | Textual PDF + semàntica V155 (sense captura visual nova) |
+| 79.1.5 | 3 | 37 | Coneixements | Gestionar l’ús de la IA | E1, E2 | Textual PDF + semàntica V155 (sense captura visual nova) |
+| 79.1.6 | 3 | 37 | Actituds | Interactuar amb la IA | E2, E3 | Textual PDF + semàntica V155 (sense captura visual nova) |
+| 79.1.7 | 3 | 37 | Actituds | Donar forma a la IA | S4 | Textual PDF + semàntica V155 (sense captura visual nova) |
+| 79.1.8 | 3 | 37 | Coneixements | Interactuar amb la IA | E3 | Textual PDF + semàntica V155 (sense captura visual nova) |
+| 79.1.9 | 3 | 37 | Coneixements | Interactuar amb la IA | E2, M3 | Textual PDF + semàntica V155 (sense captura visual nova) |
+| 79.1.10 | 3 | 37 | Coneixements | Interactuar amb la IA | E3 | Textual PDF + semàntica V155 (sense captura visual nova) |
+| 79.1.11 | 3 | 37 | Coneixements | Donar forma a la IA | S3 | Textual PDF + semàntica V155 (sense captura visual nova) |
+| 79.1.12 | 3 | 37 | Actituds | Donar forma a la IA | S4 | Textual PDF + semàntica V155 (sense captura visual nova) |
+| 79.2.1 | 3 | 38 | Coneixements | Interactuar amb la IA | C3, E7 | Textual PDF + semàntica V155 (sense captura visual nova) |
+| 79.2.2 | 3 | 38 | Coneixements | Interactuar amb la IA | M2 | Textual PDF + semàntica V155 (sense captura visual nova) |
+| 79.2.3 | 3 | 38 | Habilitats | Interactuar amb la IA | C3 | Textual PDF + semàntica V155 (sense captura visual nova) |
+| 79.2.4 | 3 | 38 | Habilitats | Crear amb la IA | C1, C3 | Textual PDF + semàntica V155 (sense captura visual nova) |
+| 79.2.5 | 3 | 38 | Habilitats | Donar forma a la IA | S3, S1 | Textual PDF + semàntica V155 (sense captura visual nova) |
+| 79.2.6 | 3 | 38 | Habilitats | Gestionar l’ús de la IA | M3, M4 | Textual PDF + semàntica V155 (sense captura visual nova) |
+| 79.2.7 | 3 | 38 | Habilitats | Gestionar l’ús de la IA | E7 | Textual PDF + semàntica V155 (sense captura visual nova) |
+| 79.2.8 | 3 | 38 | Habilitats - Col·laboració | Crear amb la IA | C2 | Textual PDF + semàntica V155 (sense captura visual nova) |
+| 79.2.9 | 3 | 38 | Habilitats - Col·laboració | Gestionar l’ús de la IA | E7 | Textual PDF + semàntica V155 (sense captura visual nova) |
+| 79.2.10 | 3 | 38 | Habilitats | Interactuar amb la IA | C2, E3 | Textual PDF + semàntica V155 (sense captura visual nova) |
+| 79.2.11 | 3 | 38 | Habilitats | Donar forma a la IA | S2, S4 | Textual PDF + semàntica V155 (sense captura visual nova) |
+| 79.3.1 | 3 | 39 | Coneixements | Interactuar amb la IA | E3, E6 | Textual PDF + semàntica V155 (sense captura visual nova) |
+| 79.3.2 | 3 | 39 | Coneixements | Crear amb la IA | C4 | Textual PDF + semàntica V155 (sense captura visual nova) |
+| 79.3.3 | 3 | 39 | Coneixements | Donar forma a la IA | E6 | Textual PDF + semàntica V155 (sense captura visual nova) |
+| 79.3.4 | 3 | 39 | Coneixements | Gestionar l’ús de la IA | E4 | Textual PDF + semàntica V155 (sense captura visual nova) |
+| 79.3.5 | 3 | 39 | Coneixements | Gestionar l’ús de la IA | E5 | Textual PDF + semàntica V155 (sense captura visual nova) |
+| 79.3.6 | 3 | 39 | Coneixements | Gestionar l’ús de la IA | E7 | Textual PDF + semàntica V155 (sense captura visual nova) |
+| 79.3.7 | 3 | 39 | Coneixements | Gestionar l’ús de la IA | M1, E1 | Textual PDF + semàntica V155 (sense captura visual nova) |
+| 79.3.8 | 3 | 39 | Habilitats | Interactuar amb la IA | E3 | Textual PDF + semàntica V155 (sense captura visual nova) |
+| 79.3.9 | 3 | 39 | Habilitats | Interactuar amb la IA | E3, E6 | Textual PDF + semàntica V155 (sense captura visual nova) |
+| 79.3.11 | 3 | 39 | Habilitats | Interactuar amb la IA | E3 | Textual PDF + semàntica V155 (sense captura visual nova) |
+| 79.3.12 | 3 | 39 | Coneixements | Gestionar l’ús de la IA | E7 | Textual PDF + semàntica V155 (sense captura visual nova) |
+| 79.4.1 | 3 | 40 | Actituds | Interactuar amb la IA | E3 | Textual PDF + semàntica V155 (sense captura visual nova) |
+| 79.4.2 | 3 | 40 | Actituds | Crear amb la IA | C1, C4 | Textual PDF + semàntica V155 (sense captura visual nova) |
+| 79.4.3 | 3 | 40 | Actituds | Gestionar l’ús de la IA | M1, E7 | Textual PDF + semàntica V155 (sense captura visual nova) |
+| 79.4.4 | 3 | 40 | Actituds - Col·laboració | Gestionar l’ús de la IA | E7 | Textual PDF + semàntica V155 (sense captura visual nova) |
+| 79.4.5 | 3 | 40 | Actituds | Interactuar amb la IA | E3 | Textual PDF + semàntica V155 (sense captura visual nova) |
+| 79.4.6 | 3 | 40 | Actituds | Gestionar l’ús de la IA | M4 | Textual PDF + semàntica V155 (sense captura visual nova) |
+| LU.1.1 | 4 | 42 | Coneixements | Interactuar amb la IA | E2 | Visual V60 + textual/semàntica V155 |
+| LU.1.2 | 4 | 42 | Coneixements | Crear amb la IA | E1, C4 | Visual V60 + textual/semàntica V155 |
+| LU.1.3 | 4 | 42 | Coneixements | Donar forma a la IA | S3 | Visual V60 + textual/semàntica V155 |
+| LU.1.4 | 4 | 42 | Coneixements | Gestionar l’ús de la IA | E1, E7 | Visual V60 + textual/semàntica V155 |
+| LU.1.5 | 4 | 42 | Coneixements | Gestionar l’ús de la IA | E1 | Visual V60 + textual/semàntica V155 |
+| LU.1.6 | 4 | 42 | Actituds | Interactuar amb la IA | E1 | Visual V60 + textual/semàntica V155 |
+| LU.1.7 | 4 | 42 | Actituds | Gestionar l’ús de la IA | E7 | Visual V60 + textual/semàntica V155 |
+| LU.1.8 | 4 | 42 | Coneixements | Interactuar amb la IA | M2 | Visual V60 + textual/semàntica V155 |
+| LU.1.9 | 4 | 42 | Coneixements | Interactuar amb la IA | E2, M3 | Visual V60 + textual/semàntica V155 |
+| LU.1.10 | 4 | 42 | Coneixements | Interactuar amb la IA | E3 | Visual V60 + textual/semàntica V155 |
+| LU.1.11 | 4 | 42 | Coneixements | Donar forma a la IA | S3 | Visual V60 + textual/semàntica V155 |
+| LU.1.12 | 4 | 42 | Actituds | Donar forma a la IA | S4 | Visual V60 + textual/semàntica V155 |
+| LU.2.1 | 4 | 43 | Coneixements | Interactuar amb la IA | M2 | Visual V60 + textual/semàntica V155 |
+| LU.2.2 | 4 | 43 | Coneixements | Interactuar amb la IA | C3 | Visual V60 + textual/semàntica V155 |
+| LU.2.3 | 4 | 43 | Habilitats | Interactuar amb la IA | C3, M4 | Visual V60 + textual/semàntica V155 |
+| LU.2.4 | 4 | 43 | Habilitats | Crear amb la IA | C1, C2 | Visual V60 + textual/semàntica V155 |
+| LU.2.5 | 4 | 43 | Habilitats | Donar forma a la IA | S1, M2 | Visual V60 + textual/semàntica V155 |
+| LU.2.6 | 4 | 43 | Habilitats | Gestionar l’ús de la IA | M3, M4 | Visual V60 + textual/semàntica V155 |
+| LU.2.7 | 4 | 43 | Habilitats | Gestionar l’ús de la IA | M4 | Visual V60 + textual/semàntica V155 |
+| LU.2.8 | 4 | 43 | Habilitats - Col·laboració | Crear amb la IA | C2 | Visual V60 + textual/semàntica V155 |
+| LU.2.9 | 4 | 43 | Habilitats - Col·laboració | Gestionar l’ús de la IA | E7 | Visual V60 + textual/semàntica V155 |
+| LU.2.10 | 4 | 43 | Habilitats | Interactuar amb la IA | M3 | Visual V60 + textual/semàntica V155 |
+| LU.2.11 | 4 | 43 | Habilitats | Gestionar l’ús de la IA | M3, M4 | Visual V60 + textual/semàntica V155 |
+| LU.2.12 | 4 | 43 | Habilitats | Gestionar l’ús de la IA | E7 | Visual V60 + textual/semàntica V155 |
+| LU.2.13 | 4 | 43 | Habilitats | Donar forma a la IA | S2, S4 | Visual V60 + textual/semàntica V155 |
+| LU.3.1 | 4 | 44 | Coneixements | Interactuar amb la IA | E3, E6 | Visual V60 + textual/semàntica V155 |
+| LU.3.2 | 4 | 44 | Coneixements | Crear amb la IA | C4 | Visual V60 + textual/semàntica V155 |
+| LU.3.3 | 4 | 44 | Coneixements | Donar forma a la IA | E6, S3 | Visual V60 + textual/semàntica V155 |
+| LU.3.6 | 4 | 44 | Coneixements | Gestionar l’ús de la IA | E5, E7 | Visual V60 + textual/semàntica V155 |
+| LU.3.7 | 4 | 44 | Coneixements | Gestionar l’ús de la IA | E7 | Visual V60 + textual/semàntica V155 |
+| LU.3.8 | 4 | 44 | Habilitats | Interactuar amb la IA | E3 | Visual V60 + textual/semàntica V155 |
+| LU.3.9 | 4 | 44 | Habilitats | Interactuar amb la IA | E3, E6 | Visual V60 + textual/semàntica V155 |
+| LU.3.10 | 4 | 44 | Habilitats | Crear amb la IA | C4 | Visual V60 + textual/semàntica V155 |
+| LU.4.1 | 4 | 45 | Actituds | Interactuar amb la IA | E3 | Visual V60 + textual/semàntica V155 |
+| LU.4.2 | 4 | 45 | Actituds | Crear amb la IA | C4 | Visual V60 + textual/semàntica V155 |
+| LU.4.3 | 4 | 45 | Actituds | Gestionar l’ús de la IA | M1, E7 | Visual V60 + textual/semàntica V155 |
+| LU.4.4 | 4 | 45 | Actituds - Col·laboració | Gestionar l’ús de la IA | E7 | Visual V60 + textual/semàntica V155 |
+| LU.4.5 | 4 | 45 | Actituds | Interactuar amb la IA | E3 | Visual V60 + textual/semàntica V155 |
+| LU.4.6 | 4 | 45 | Actituds | Gestionar l’ús de la IA | M4 | Visual V60 + textual/semàntica V155 |
+| AM.1.1 | 5 | 47 | Coneixements | Interactuar amb la IA | E1 | Visual V141 + textual/semàntica V155 |
+| AM.1.2 | 5 | 47 | Coneixements | Crear amb la IA | C2 | Visual V141 + textual/semàntica V155 |
+| AM.1.3 | 5 | 47 | Coneixements | Donar forma a la IA | S3 | Visual V141 + textual/semàntica V155 |
+| AM.1.4 | 5 | 47 | Coneixements | Gestionar l’ús de la IA | M1, E1 | Visual V141 + textual/semàntica V155 |
+| AM.1.5 | 5 | 47 | Actituds | Interactuar amb la IA | E2 | Visual V141 + textual/semàntica V155 |
+| AM.1.6 | 5 | 47 | Actituds | Gestionar l’ús de la IA | S4 | Visual V141 + textual/semàntica V155 |
+| AM.1.7 | 5 | 47 | Coneixements | Interactuar amb la IA | E3 | Visual V141 + textual/semàntica V155 |
+| AM.1.8 | 5 | 47 | Coneixements | Interactuar amb la IA | E2, M3 | Visual V141 + textual/semàntica V155 |
+| AM.1.9 | 5 | 47 | Actituds | Donar forma a la IA | S4 | Visual V141 + textual/semàntica V155 |
+| AM.2.1 | 5 | 48 | Coneixements | Interactuar amb la IA | M2 | Visual V141 + textual/semàntica V155 |
+| AM.2.2 | 5 | 48 | Coneixements | Interactuar amb la IA | C3, M2 | Visual V141 + textual/semàntica V155 |
+| AM.2.3 | 5 | 48 | Habilitats | Interactuar amb la IA | C3, M4 | Visual V141 + textual/semàntica V155 |
+| AM.2.4 | 5 | 48 | Habilitats | Crear amb la IA | C1, C3 | Visual V141 + textual/semàntica V155 |
+| AM.2.5 | 5 | 48 | Habilitats | Donar forma a la IA | S1, M2 | Visual V141 + textual/semàntica V155 |
+| AM.2.6 | 5 | 48 | Habilitats | Gestionar l’ús de la IA | M1, M3 | Visual V141 + textual/semàntica V155 |
+| AM.2.7 | 5 | 48 | Habilitats | Gestionar l’ús de la IA | M4 | Visual V141 + textual/semàntica V155 |
+| AM.2.8 | 5 | 48 | Habilitats - Col·laboració | Crear amb la IA | C2 | Visual V141 + textual/semàntica V155 |
+| AM.2.9 | 5 | 48 | Habilitats - Col·laboració | Gestionar l’ús de la IA | M4 | Visual V141 + textual/semàntica V155 |
+| AM.2.10 | 5 | 48 | Habilitats | Interactuar amb la IA | C2, E3 | Visual V141 + textual/semàntica V155 |
+| AM.2.11 | 5 | 48 | Habilitats | Gestionar l’ús de la IA | M3, M4 | Visual V141 + textual/semàntica V155 |
+| AM.2.12 | 5 | 48 | Habilitats | Donar forma a la IA | S2, S4 | Visual V141 + textual/semàntica V155 |
+| AM.3.1 | 5 | 49 | Coneixements | Interactuar amb la IA | E3, E6 | Visual V141 + textual/semàntica V155 |
+| AM.3.2 | 5 | 49 | Coneixements | Crear amb la IA | C4 | Visual V141 + textual/semàntica V155 |
+| AM.3.3 | 5 | 49 | Coneixements | Donar forma a la IA | S1 | Visual V141 + textual/semàntica V155 |
+| AM.3.5 | 5 | 49 | Coneixements | Gestionar l’ús de la IA | E7 | Visual V141 + textual/semàntica V155 |
+| AM.3.6 | 5 | 49 | Coneixements | Gestionar l’ús de la IA | M1, E1 | Visual V141 + textual/semàntica V155 |
+| AM.3.7 | 5 | 49 | Coneixements | Gestionar l’ús de la IA | E7 | Visual V141 + textual/semàntica V155 |
+| AM.3.8 | 5 | 49 | Habilitats | Interactuar amb la IA | E3 | Visual V141 + textual/semàntica V155 |
+| AM.3.9 | 5 | 49 | Habilitats | Interactuar amb la IA | E3 | Visual V141 + textual/semàntica V155 |
+| AM.3.10 | 5 | 49 | Habilitats | Crear amb la IA | C4 | Visual V141 + textual/semàntica V155 |
+| AM.3.12 | 5 | 49 | Coneixements | Gestionar l’ús de la IA | E7 | Visual V141 + textual/semàntica V155 |
+| AM.3.13 | 5 | 49 | Coneixements | Gestionar l’ús de la IA | E5 | Visual V141 + textual/semàntica V155 |
+| AM.3.14 | 5 | 49 | Coneixements | Gestionar l’ús de la IA | E4 | Visual V141 + textual/semàntica V155 |
+| AM.4.1 | 5 | 50 | Actituds | Interactuar amb la IA | E7 | Visual V141 + textual/semàntica V155 |
+| AM.4.2 | 5 | 50 | Actituds | Crear amb la IA | C4 | Visual V141 + textual/semàntica V155 |
+| AM.4.3 | 5 | 50 | Actituds | Gestionar l’ús de la IA | E7 | Visual V141 + textual/semàntica V155 |
+| AM.4.4 | 5 | 50 | Actituds - Col·laboració | Gestionar l’ús de la IA | E7 | Visual V141 + textual/semàntica V155 |
+| AM.4.5 | 5 | 50 | Actituds | Interactuar amb la IA | E3 | Visual V141 + textual/semàntica V155 |
+| AM.4.6 | 5 | 50 | Actituds | Gestionar l’ús de la IA | M4 | Visual V141 + textual/semàntica V155 |
+| KA.1.1 | 6 | 52 | Coneixements | Interactuar amb la IA | E2 | Visual V77 + textual/semàntica V155 |
+| KA.1.2 | 6 | 52 | Coneixements | Crear amb la IA | E1 | Visual V77 + textual/semàntica V155 |
+| KA.1.3 | 6 | 52 | Coneixements | Donar forma a la IA | S3 | Visual V77 + textual/semàntica V155 |
+| KA.1.4 | 6 | 52 | Coneixements | Gestionar l’ús de la IA | M1, E7 | Visual V77 + textual/semàntica V155 |
+| KA.1.5 | 6 | 52 | Actituds | Interactuar amb la IA | E1 | Visual V77 + textual/semàntica V155 |
+| KA.1.6 | 6 | 52 | Actituds | Gestionar l’ús de la IA | S4 | Visual V77 + textual/semàntica V155 |
+| KA.1.7 | 6 | 52 | Coneixements | Interactuar amb la IA | E3 | Visual V77 + textual/semàntica V155 |
+| KA.1.8 | 6 | 52 | Coneixements | Interactuar amb la IA | E2, M3 | Visual V77 + textual/semàntica V155 |
+| KA.1.9 | 6 | 52 | Coneixements | Gestionar l’ús de la IA | M1, M4 | Visual V77 + textual/semàntica V155 |
+| KA.2.1 | 6 | 53 | Coneixements | Interactuar amb la IA | M2 | Visual V77 + textual/semàntica V155 |
+| KA.2.2 | 6 | 53 | Coneixements | Interactuar amb la IA | C3 | Visual V77 + textual/semàntica V155 |
+| KA.2.3 | 6 | 53 | Habilitats | Interactuar amb la IA | C3, M4 | Visual V77 + textual/semàntica V155 |
+| KA.2.4 | 6 | 53 | Habilitats | Crear amb la IA | C2 | Visual V77 + textual/semàntica V155 |
+| KA.2.5 | 6 | 53 | Habilitats | Donar forma a la IA | S1, M2 | Visual V77 + textual/semàntica V155 |
+| KA.2.6 | 6 | 53 | Habilitats | Gestionar l’ús de la IA | M3, M4 | Visual V77 + textual/semàntica V155 |
+| KA.2.7 | 6 | 53 | Habilitats | Gestionar l’ús de la IA | M4 | Visual V77 + textual/semàntica V155 |
+| KA.2.8 | 6 | 53 | Habilitats - Col·laboració | Crear amb la IA | C2 | Visual V77 + textual/semàntica V155 |
+| KA.2.9 | 6 | 53 | Habilitats - Col·laboració | Gestionar l’ús de la IA | M4 | Visual V77 + textual/semàntica V155 |
+| KA.2.10 | 6 | 53 | Habilitats | Interactuar amb la IA | M3 | Visual V77 + textual/semàntica V155 |
+| KA.2.11 | 6 | 53 | Habilitats | Gestionar l’ús de la IA | M3, M4 | Visual V77 + textual/semàntica V155 |
+| KA.2.12 | 6 | 53 | Habilitats | Donar forma a la IA | S4 | Visual V77 + textual/semàntica V155 |
+| KA.2.13 | 6 | 53 | Habilitats | Crear amb la IA | C1 | Visual V77 + textual/semàntica V155 |
+| KA.3.1 | 6 | 54 | Coneixements | Interactuar amb la IA | E3, E6 | Visual V77 + textual/semàntica V155 |
+| KA.3.2 | 6 | 54 | Coneixements | Crear amb la IA | C4 | Visual V77 + textual/semàntica V155 |
+| KA.3.3 | 6 | 54 | Coneixements | Donar forma a la IA | E6, S3 | Visual V77 + textual/semàntica V155 |
+| KA.3.5 | 6 | 54 | Coneixements | Gestionar l’ús de la IA | E5 | Visual V77 + textual/semàntica V155 |
+| KA.3.6 | 6 | 54 | Habilitats | Interactuar amb la IA | E3 | Visual V77 + textual/semàntica V155 |
+| KA.3.7 | 6 | 54 | Habilitats | Gestionar l’ús de la IA | E7 | Visual V77 + textual/semàntica V155 |
+| KA.3.8 | 6 | 54 | Habilitats | Donar forma a la IA | S3, S2 | Visual V77 + textual/semàntica V155 |
+| KA.3.10 | 6 | 54 | Coneixements | Gestionar l’ús de la IA | E7 | Visual V77 + textual/semàntica V155 |
+| KA.3.11 | 6 | 54 | Coneixements | Gestionar l’ús de la IA | E4 | Visual V77 + textual/semàntica V155 |
+| KA.4.1 | 6 | 55 | Actituds | Interactuar amb la IA | E3 | Visual V77 + textual/semàntica V155 |
+| KA.4.2 | 6 | 55 | Actituds | Crear amb la IA | C4 | Visual V77 + textual/semàntica V155 |
+| KA.4.3 | 6 | 55 | Actituds | Gestionar l’ús de la IA | E7 | Visual V77 + textual/semàntica V155 |
+| KA.4.4 | 6 | 55 | Actituds - Col·laboració | Gestionar l’ús de la IA | E7 | Visual V77 + textual/semàntica V155 |
+| KA.4.5 | 6 | 55 | Actituds | Interactuar amb la IA | E3 | Visual V77 + textual/semàntica V155 |
+| KA.4.6 | 6 | 55 | Actituds | Gestionar l’ús de la IA | M4 | Visual V77 + textual/semàntica V155 |
+| 79.3.10 | 3 | 39 | Habilitats | Crear amb la IA | C4 | Textual PDF + semàntica V155 (sense captura visual nova) |
+| LU.3.12 | 4 | 44 | Coneixements | Gestionar l’ús de la IA | E4 | Visual V60 + textual/semàntica V155 |
+| KA.1.10 | 6 | 52 | Actituds | Donar forma a la IA | S4, S3 | Visual V77 + textual/semàntica V155 |
+| KA.3.9 | 6 | 54 | Habilitats | Crear amb la IA | C4 | Visual V77 + textual/semàntica V155 |
 
 ## Límits i integritat
 
 14 entrades modificades (t256, t258, t334, t336, t337, t338, t339, t362, t364, t412, t416, t555, AM.2.6, AM.4.6); 753 intactes. 767 IDs únics; 269 descriptors, 351 activitats, 147 materials; JSON vàlid; ordre, camps, originals anglesos, relacions i metadades preservats; cap nova referència literal tN absent. INC-032 parcial: resta lectura frase per frase, DIEC i frases fetes, terminologia musical i altres variants no incloses. INC-033 parcial: 39 descriptors FP amb contrast visual nou; 230 restants sense contrast visual nou en aquest lot. No s'ha comparat el text finlandès ni comprovat binàriament còpies locals. La tria de variants curriculars és editorial, no una traducció oficial.
+## V155 — Contrast íntegre de 269 descriptors i equivalència binària (11/12/2026)
+
+Base: `d903d9c8ceafff4cddf33ca539410eedfd96948c` (preservant el complement V154 d’Aprenentatge guiat de Google Classroom). Cobertura de les incidències `INC-033` (fidelitat dels 269 descriptors) i `INC-035` (correspondències curriculars i codis del marc AILit).
+
+- **Equivalència binària verificada (`SHA-256`)**: el fitxer local `assets/ai_literacy_competence_descriptions_3.0_en.pdf` (696.787 bytes) té la suma criptogràfica `d998effa474add2d9165fbfbb35ac5251fb62d1aa420a201fa58359f69bf675b`, idèntica byte a byte a la còpia pública descarregada de `https://faktabaari.fi/images/ai_literacy_competence_descriptions_3.0_en.pdf`.
+- **Cobertura per etapa i pàgina (269/269)**: contrast programàtic complet de la capa textual de les 32 pàgines de taules del PDF oficial (`pp. 17–20`, `22–25`, `27–30`, `32–35`, `37–40`, `42–45`, `47–50`, `52–55`). Coincidència exacta de 269/269 identificadors, número de pàgina, etapa, pregunta clau (1–4), categoria (`Coneixements`, `Habilitats`, `Actituds` i variants de col·laboració), domini (`Interactuar amb la IA`, `Crear amb la IA`, `Donar forma a la IA`, `Gestionar l’ús de la IA`), codis AILit (marc europeu i de l’OCDE d’alfabetització en IA) i text original anglès. 118 descriptors mantenen contrast visual previ (`LU`, `KA`, `AM`) i 151 disposen de contrast textual i lectura semàntica nova (`VA`, `EO`, `12`, `36`, `79`).
+- **Preservació de precisions existents**: es mantenen deliberadament les adaptacions editorials, jurídiques i de seguretat incorporades en lots anteriors (per exemple a `EO.3.3`, `36.2.3`, `36.2.4`, `36.2.8`, `36.2.10`, `36.3.3`, `36.3.5`, `79.1.2`, `79.1.9`, `79.1.11`, `79.3.2`, `79.3.12`, `LU.1.11` i els descriptors `AM`).
+
+### Correccions semàntiques aplicades (4 descriptors)
+
+| ID | Canvi aplicat al títol català | Motiu respecte de l’original anglès |
+| --- | --- | --- |
+| `VA.1.4` | «...decideix quan s’utilitza el dispositiu i quan no, i s’utilitza sempre conjuntament amb els infants.» | Recupera *and when not* i *always used together*. |
+| `VA.1.6` | «...qui ha construït el dispositiu i qui l’ha entrenat.» | Recupera l’agent humà (*who has taught it*, coherent amb `S1`), distingit de `VA.1.3`. |
+| `EO.3.2` | «Reflexiona sobre el fet que una imatge generada per una màquina no s’ha captat amb una càmera i, per tant, no demostra que l’escena representada hagi passat realment.» | Corregeix l’atenuació «no és necessàriament una fotografia» (*not taken with a camera*). |
+| `79.1.12` | «...equitativa per a totes les persones usuàries i reconeix que pot influir, com a membre de la ciutadania, en el desenvolupament de la IA.» | Recupera *for all users* i *influence the development of AI*. |
+
+**Límits i estat**: no s’ha contrastat la versió original en finlandès ni s’han fet captures visuals noves de les 20 pàgines de taules de `VA`, `EO`, `12`, `36` i `79`. `INC-033` es manté en estat `Parcial`.
