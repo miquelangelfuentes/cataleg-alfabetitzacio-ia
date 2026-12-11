@@ -369,3 +369,11 @@ Base: `d903d9c8ceafff4cddf33ca539410eedfd96948c` (preservant el complement V154 
 | `79.1.12` | «...equitativa per a totes les persones usuàries i reconeix que pot influir, com a membre de la ciutadania, en el desenvolupament de la IA.» | Recupera *for all users* i *influence the development of AI*. |
 
 **Límits i estat**: no s’ha contrastat la versió original en finlandès ni s’han fet captures visuals noves de les 20 pàgines de taules de `VA`, `EO`, `12`, `36` i `79`. `INC-033` es manté en estat `Parcial`.
+
+## V158 — Harmonització terminològica i editorial (11/12/2026)
+
+Base: `7cd4b83b5674fcf539c75c139a3e081064c9e0b3`. Vegeu l’informe complet de cobertura a [COHERENCIA_LINGUISTICA_V158.md](COHERENCIA_LINGUISTICA_V158.md):
+
+- **Harmonització terminològica**: unificat el descriptor `LU.3.3` amb la forma del Centre de Terminologia (TERMCAT) *biaixos algorísmics* (en lloc de *biaixos algorítmics*); harmonitzat *calibració* → *calibratge* a `t475`, `t555` i `t556` (`17/17` aparicions uniformes); i corregit *arredonits*/*arredoneix* → *arrodonits*/*arrodoneix* a `t365` i `t366` segons el Diccionari de l’Institut d’Estudis Catalans (DIEC). Cerca confirmada sense aparicions residuals d’*algorisme*, *prompt*, *chatbot*, *xatbot*, *feedback*, *retroalimentació* ni *l’IA* tant al catàleg (`767` entrades) com als cinc fitxers d’interfície.
+- **Neteja editorial i ortotipogràfica**: eliminada la repetició «avaluació avaluació» a `t92`, `t224`, `t228` i `t233` (`Currículum finlandès (OPS)`); ajustat el singular `Fitxa relacionada:` a `t21`, `t23` i `t45`; i unificat l’apòstrof tipogràfic `’` en text català a `13` entrades (`t298`, `t299`, `t305`–`t307`, `t393`–`t395`, `t520`, `t528`, `t546`–`t548`, preservant la cita anglesa *hasn't*).
+- **Límits i estat**: `26` entrades modificades, `741` intactes; el mostreig estratificat (`14` entrades no modificades en Fase 5) i la cerca de variants no equivalen a una lectura humana frase per frase ni al contrast amb el finlandès. `INC-032`, `INC-033` i `INC-035` continuen `Parcial`.
