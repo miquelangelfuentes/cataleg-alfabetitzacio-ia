@@ -1,4 +1,4 @@
-# Alfabetització en IA
+# La IA al servei de l’aprenentatge
 
 Catàleg en català per a docents, a partir dels materials que Faktabaari EDU va publicar el desembre de 2026 dins el projecte *From AI to Supporting Intelligence*. Inclou 351 activitats, 269 descriptors i 147 materials de suport o projecció.
 

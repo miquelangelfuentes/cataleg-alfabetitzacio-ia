@@ -7,13 +7,13 @@
 
 :root {
   color-scheme: light;
-  --paper: #f6f7ff;
-  --ink: #151d41;
-  --muted: #454e72;
-  --line: #bfc9ec;
-  --control: #6674a4;
-  --forest: #243ea0;
-  --tint: #e2e8ff;
+  --paper: #f5f8fa;
+  --ink: #173653;
+  --muted: #38576c;
+  --line: #c3d3de;
+  --control: #607b90;
+  --forest: #254b73;
+  --tint: #e4edf4;
   --sm: .875rem;
   --body: 1rem;
   --heading: 1.375rem;
@@ -39,10 +39,10 @@ a:hover { text-decoration-thickness: .14em; }
   white-space: nowrap;
 }
 .skip:focus { position: absolute; z-index: 1; background: white; padding: .5rem; }
-.masthead { border-bottom: 1px solid var(--line); background: #e8edff; }
+.masthead { border-bottom: 1px solid var(--line); background: #edf4fa; }
 .bar, .footer { display: flex; justify-content: space-between; align-items: center; gap: .75rem 1.5rem; flex-wrap: wrap; padding-block: 1rem; }
 .brand { display: inline-flex; gap: .65rem; align-items: center; font-size: 1.125rem; font-weight: 790; text-decoration: none; }
-.mark { width: 17px; height: 17px; border: 2px solid currentColor; border-radius: 50%; box-shadow: inset 0 0 0 3px #e8edff; background: currentColor; }
+.mark { width: 17px; height: 17px; border: 2px solid currentColor; border-radius: 50%; box-shadow: inset 0 0 0 3px #edf4fa; background: currentColor; }
 nav { display: flex; flex-wrap: wrap; gap: .5rem 1.5rem; font-size: var(--sm); }
 .intro { padding-block: clamp(2.1rem, 5vw, 4.25rem) 2rem; }
 h1 { margin: 0; font-size: clamp(2.6rem, 7vw, 5rem); letter-spacing: -.052em; line-height: 1.03; font-weight: 790; }
@@ -92,7 +92,7 @@ form button { margin-top: .65rem; justify-self: start; color: var(--forest); }
 .reading { margin-top: 3rem; padding-top: 1rem; border-top: 1px solid var(--line); }
 .context-entry { padding-block: .55rem; border-top: 1px solid var(--line); }
 .context-entry summary { cursor: pointer; font-weight: 680; padding: .4rem 0; }
-footer { margin-top: 2rem; border-top: 1px solid var(--line); background: #e8edff; font-size: var(--sm); }
+footer { margin-top: 2rem; border-top: 1px solid var(--line); background: #edf4fa; font-size: var(--sm); }
 
 @media (max-width: 720px) {
   .wrap { width: calc(100% - 1.75rem); }
@@ -129,6 +129,11 @@ h1 { font-weight: 820; max-width: 22ch; text-wrap: balance; }
 .library { gap: 1.8rem; }
 .library aside { align-self: start; padding: 1.15rem; margin-top: 1.2rem; background: var(--tint); }
 .entry > summary { border-inline-start-width: 2px; padding-block: .9rem; }
-.entry:nth-child(odd):not([open]) > summary { background: #eef1ff; }
+.entry:nth-child(odd):not([open]) > summary { background: #eef4f8; }
 .stage-match { border-inline-start: 2px solid var(--line); padding-inline-start: 1rem; }
 @media (max-width: 720px) { .library { gap: .3rem; } .library aside { padding: .8rem; } }
+
+/* Identitat del projecte */
+.intro .project-source { margin: 0 0 .65rem; font-size: var(--sm); font-weight: 680; color: var(--forest); }
+.mark { flex: 0 0 25px; width: 25px; height: 25px; border: 0; border-radius: 0; box-shadow: none; background: url("favicon.svg") center / contain no-repeat; }
+.intro h1 { overflow-wrap: anywhere; }
