@@ -1420,7 +1420,7 @@ const CATALOG = [
     "level": 2,
     "fields": {
       "Objectiu d’aprenentatge": "Investigar la procedència dels textos i desenvolupar la lectura crítica.",
-      "Durada": "1 lliçó (45 min)",
+      "Durada": "1 sessió (45 min)",
       "Què es pot observar o avaluar": "L’alumnat justifica una hipòtesi i identifica evidències que permeten comprovar la procedència d’un text.",
       "Currículum finlandès (OPS)": "S2 Interpretació de textos",
       "Competències transversals a Finlàndia": "L1 Pensar i aprendre a aprendre; L4 Multialfabetització",
@@ -1485,7 +1485,7 @@ const CATALOG = [
     "level": 2,
     "fields": {
       "Objectiu d’aprenentatge": "Desenvolupar l’escriptura creativa i justificar decisions narratives.",
-      "Durada": "1 lliçó (45 min)",
+      "Durada": "1 sessió (45 min)",
       "Què es pot observar o avaluar": "L’alumnat presenta una continuació pròpia i identifica quina aportació prové de la IA.",
       "Currículum finlandès (OPS)": "S2 Interpretació de textos",
       "Competències transversals a Finlàndia": "L1 Pensar i aprendre a aprendre; L4 Multialfabetització",
@@ -1519,7 +1519,7 @@ const CATALOG = [
     "level": 2,
     "fields": {
       "Objectiu d’aprenentatge": "Identificar estereotips i omissions en continguts generats i reflexionar sobre l’equitat.",
-      "Durada": "1 lliçó (45 min)",
+      "Durada": "1 sessió (45 min)",
       "Què es pot observar o avaluar": "L’alumnat identifica un estereotip o una omissió i proposa una alternativa justificada.",
       "Currículum finlandès (OPS)": "S2 Interpretació de textos",
       "Competències transversals a Finlàndia": "L1 Pensar i aprendre a aprendre; L2 Competència cultural, interacció i autoexpressió; L4 Multialfabetització",
@@ -1551,7 +1551,7 @@ const CATALOG = [
     "level": 2,
     "fields": {
       "Objectiu d’aprenentatge": "Ampliar el vocabulari i interpretar els matisos de significat.",
-      "Durada": "1 lliçó (45 min)",
+      "Durada": "1 sessió (45 min)",
       "Què es pot observar o avaluar": "L’alumnat dedueix el significat d’una paraula a partir del context i la fa servir en una frase pròpia.",
       "Currículum finlandès (OPS)": "S4 Comprendre la llengua, la literatura i la cultura",
       "Competències transversals a Finlàndia": "L1 Pensar i aprendre a aprendre; L4 Multialfabetització",
@@ -1584,7 +1584,7 @@ const CATALOG = [
     "level": 2,
     "fields": {
       "Objectiu d’aprenentatge": "Analitzar com la llengua de la indicació pot afectar la qualitat i la fiabilitat de la resposta.",
-      "Durada": "1 lliçó (45 min)",
+      "Durada": "1 sessió (45 min)",
       "Què es pot observar o avaluar": "L’alumnat identifica diferències entre les respostes i justifica la valoració amb evidències.",
       "Currículum finlandès (OPS)": "S4 Comprendre la llengua, la literatura i la cultura",
       "Competències transversals a Finlàndia": "L1 Pensar i aprendre a aprendre; L4 Multialfabetització; L5 Competència TIC",
@@ -1719,7 +1719,7 @@ const CATALOG = [
     "level": 2,
     "fields": {
       "Objectiu d’aprenentatge": "Comparar mètodes alternatius de resolució i justificar-ne l’elecció.",
-      "Durada": "1 lliçó (45 min)",
+      "Durada": "1 sessió (45 min)",
       "Què es pot observar o avaluar": "L’alumnat compara dos mètodes i explica quin li facilita la comprensió i per què.",
       "Currículum finlandès (OPS)": "S1 Habilitats de pensament",
       "Competències transversals a Finlàndia": "L1 Pensar i aprendre a aprendre; L5 Competència TIC",
@@ -1753,7 +1753,7 @@ const CATALOG = [
     "level": 2,
     "fields": {
       "Objectiu d’aprenentatge": "Analitzar errors i desenvolupar el raonament matemàtic i la metacognició.",
-      "Durada": "1 lliçó (45 min)",
+      "Durada": "1 sessió (45 min)",
       "Què es pot observar o avaluar": "L’alumnat localitza un error, el corregeix i explica per què s’ha produït.",
       "Currículum finlandès (OPS)": "S1 Habilitats de pensament",
       "Competències transversals a Finlàndia": "L1 Pensar i aprendre a aprendre; L4 Multialfabetització",
@@ -2077,7 +2077,7 @@ const CATALOG = [
     "level": 2,
     "fields": {
       "Objectiu d’aprenentatge": "Comprendre un fenomen natural i contrastar-ne els fets amb fonts fiables.",
-      "Durada": "1 lliçó (45 min)",
+      "Durada": "1 sessió (45 min)",
       "Què es pot observar o avaluar": "L’alumnat identifica una imprecisió, la corregeix i continua la història respectant el fenomen científic.",
       "Currículum finlandès (OPS)": "S5 Les estructures, principis i cicles de la natura",
       "Competències transversals a Finlàndia": "L1 Pensar i aprendre a aprendre; L4 Multialfabetització; L5 Competència TIC",
@@ -2111,7 +2111,7 @@ const CATALOG = [
     "level": 2,
     "fields": {
       "Objectiu d’aprenentatge": "Conèixer les espècies i comprovar informació amb fonts fiables.",
-      "Durada": "1 lliçó (45 min)",
+      "Durada": "1 sessió (45 min)",
       "Què es pot observar o avaluar": "L’alumnat contrasta una afirmació sobre una espècie i identifica la font utilitzada.",
       "Currículum finlandès (OPS)": "S5 Les estructures, principis i cicles de la natura",
       "Competències transversals a Finlàndia": "L1 Pensar i aprendre a aprendre; L3 Cuidar-se i gestionar la vida quotidiana; L4 Multialfabetització",
@@ -2144,7 +2144,7 @@ const CATALOG = [
     "level": 2,
     "fields": {
       "Objectiu d’aprenentatge": "Comprendre conceptes i analitzar com s’adapta una explicació al destinatari.",
-      "Durada": "1 lliçó (45 min)",
+      "Durada": "1 sessió (45 min)",
       "Què es pot observar o avaluar": "L’alumnat identifica un concepte afegit a la versió més avançada i l’explica amb paraules pròpies.",
       "Currículum finlandès (OPS)": "S4 Investigar el medi ambient",
       "Competències transversals a Finlàndia": "L1 Pensar i aprendre a aprendre; L4 Multialfabetització",
@@ -2178,7 +2178,7 @@ const CATALOG = [
     "level": 2,
     "fields": {
       "Objectiu d’aprenentatge": "Analitzar relacions causals i justificar explicacions a partir d’evidències.",
-      "Durada": "1 lliçó (45 min)",
+      "Durada": "1 sessió (45 min)",
       "Què es pot observar o avaluar": "L’alumnat identifica l’explicació més ben fonamentada i detecta deficiències en les altres.",
       "Currículum finlandès (OPS)": "S5 Les estructures, principis i cicles de la natura",
       "Competències transversals a Finlàndia": "L1 Pensar i aprendre a aprendre; L4 Multialfabetització; L7 Participació, implicació i construcció d’un futur sostenible",
@@ -2213,7 +2213,7 @@ const CATALOG = [
     "level": 2,
     "fields": {
       "Objectiu d’aprenentatge": "Explorar l’aprenentatge automàtic, la qualitat de les dades i el reconeixement d’espècies.",
-      "Durada": "1 lliçó (45 min)",
+      "Durada": "1 sessió (45 min)",
       "Què es pot observar o avaluar": "L’alumnat explica com la quantitat i la varietat dels exemples influeixen en els resultats.",
       "Currículum finlandès (OPS)": "S4 Investigar el medi ambient (espècie, classificació)",
       "Competències transversals a Finlàndia": "L1 Pensar i aprendre a aprendre; L5 Competència TIC; L7 Participació, implicació i construcció d’un futur sostenible",
@@ -2484,7 +2484,7 @@ const CATALOG = [
     "level": 2,
     "fields": {
       "Objectiu d’aprenentatge": "Analitzar l’evolució de les formes de cerca d’informació i l’avaluació de fonts.",
-      "Durada": "1 lliçó + deures",
+      "Durada": "1 sessió + deures",
       "Què es pot observar o avaluar": "L’alumnat situa tres formes de cerca en una línia del temps i explica com se’n pot valorar la fiabilitat.",
       "Currículum finlandès (OPS)": "Història, 4t-6è graus, àrea d’objectiu: Ús del coneixement històric",
       "Competències transversals a Finlàndia": "L1 Pensar i aprendre a aprendre; L4 Multialfabetització; L5 Competència TIC",
@@ -2547,7 +2547,7 @@ const CATALOG = [
     "level": 2,
     "fields": {
       "Objectiu d’aprenentatge": "Desenvolupar l’empatia històrica i contextualitzar una representació d’una època.",
-      "Durada": "1 lliçó (45 min)",
+      "Durada": "1 sessió (45 min)",
       "Què es pot observar o avaluar": "L’alumnat elabora una producció pròpia, identifica l’aportació de la IA i comprova elements històrics.",
       "Currículum finlandès (OPS)": "Història, 4t-6è graus, àrea d’objectiu: Ús del coneixement històric",
       "Competències transversals a Finlàndia": "L1 Pensar i aprendre a aprendre; L4 Multialfabetització",
@@ -2580,7 +2580,7 @@ const CATALOG = [
     "level": 2,
     "fields": {
       "Objectiu d’aprenentatge": "Contextualitzar una època històrica mitjançant la lectura i la revisió d’un diàleg fictici.",
-      "Durada": "1 lliçó (45 min)",
+      "Durada": "1 sessió (45 min)",
       "Què es pot observar o avaluar": "L’alumnat corregeix un anacronisme i identifica quines parts ha elaborat.",
       "Currículum finlandès (OPS)": "Història, 4t-6è graus, àrea d’objectiu: Ús del coneixement històric",
       "Competències transversals a Finlàndia": "L1 Pensar i aprendre a aprendre; L4 Multialfabetització",
@@ -2614,7 +2614,7 @@ const CATALOG = [
     "level": 2,
     "fields": {
       "Objectiu d’aprenentatge": "Aplicar l’avaluació crítica de les fonts a una cronologia.",
-      "Durada": "1 lliçó (45 min)",
+      "Durada": "1 sessió (45 min)",
       "Què es pot observar o avaluar": "L’alumnat identifica i corregeix un error cronològic i cita la font consultada.",
       "Currículum finlandès (OPS)": "Història, 4t-6è graus, àrea d’objectius: Adquisició d’informació sobre el passat (avaluació crítica de les fonts)",
       "Competències transversals a Finlàndia": "L1 Pensar i aprendre a aprendre; L4 Multialfabetització",
@@ -2761,7 +2761,7 @@ const CATALOG = [
     "level": 2,
     "fields": {
       "Objectiu d’aprenentatge": "Analitzar representacions visuals, identificar estereotips i desenvolupar l’expressió pròpia.",
-      "Durada": "1–2 lliçons, preparació d’uns 20 min",
+      "Durada": "1–2 sessions, preparació d’uns 20 min",
       "Què es pot observar o avaluar": "L’alumnat identifica un patró recurrent en les imatges generades i justifica les decisions de la seva producció.",
       "Currículum finlandès (OPS)": "Arts visuals, 3r-6è graus: S2 Cultures visuals de l’entorn; S1 Cultures visuals pròpies",
       "Competències transversals a Finlàndia": "L2 Competència cultural, interacció i autoexpressió; L4 Multialfabetització",
@@ -2839,7 +2839,7 @@ const CATALOG = [
     "level": 2,
     "fields": {
       "Objectiu d’aprenentatge": "Desenvolupar la ideació i materialitzar una proposta creativa pròpia.",
-      "Durada": "1 lliçó (45 min)",
+      "Durada": "1 sessió (45 min)",
       "Què es pot observar o avaluar": "L’alumnat presenta una producció pròpia i identifica l’aportació de les propostes generades.",
       "Currículum finlandès (OPS)": "Manualitats, cursos 3–6: S1 Ideació, S2 Disseny, S4 Elaboració (un procés complet de manualitats)",
       "Competències transversals a Finlàndia": "L1 Pensar i aprendre a aprendre; L2 Competència cultural, interacció i autoexpressió; L5 Competència TIC",
@@ -2954,7 +2954,7 @@ const CATALOG = [
     "level": 2,
     "fields": {
       "Objectiu d’aprenentatge": "Mesurar, provar un patró i documentar les modificacions.",
-      "Durada": "1–2 lliçons, preparació d’uns 15 min",
+      "Durada": "1–2 sessions, preparació d’uns 15 min",
       "Què es pot observar o avaluar": "L’alumnat justifica una modificació de les mides i identifica les seves aportacions al patró.",
       "Currículum finlandès (OPS)": "Manualitats, cursos 3–6: Disseny S2; S3 Experimentant; S6 Documentació i avaluació",
       "Competències transversals a Finlàndia": "L1 Pensar i aprendre a aprendre; L3 Cuidar-se i gestionar la vida quotidiana; L5 Competència TIC",
@@ -3784,7 +3784,7 @@ const CATALOG = [
     "level": 2,
     "fields": {
       "Objectiu d’aprenentatge": "Comprendre el procés d’entrenament i avaluació d’un classificador.",
-      "Durada": "1 lliçó (45 min)",
+      "Durada": "1 sessió (45 min)",
       "Què es pot observar o avaluar": "L’alumnat registra proves i explica com les modificacions dels exemples afecten el resultat.",
       "Currículum finlandès (OPS)": "L5 Competència TIC: comprendre com funcionen les TIC",
       "Competències transversals a Finlàndia": "L1 Pensar i aprendre a aprendre; L5 Competència TIC",
@@ -3934,7 +3934,7 @@ const CATALOG = [
     "level": 2,
     "fields": {
       "Objectiu d’aprenentatge": "Avaluar traduccions i valorar la pràctica de les llengües.",
-      "Durada": "1 lliçó (45 min)",
+      "Durada": "1 sessió (45 min)",
       "Què es pot observar o avaluar": "L’alumnat identifica un error o justifica una traducció correcta a partir del context i dels seus coneixements.",
       "Currículum finlandès (OPS)": "Idioma A1, cursos 3–6: S2 Habilitats d’aprenentatge de llengües; S3 Evolució de la competència lingüística, habilitats d’interpretació de textos",
       "Competències transversals a Finlàndia": "L1 Pensar i aprendre a aprendre; L4 Multialfabetització",
@@ -4326,7 +4326,7 @@ const CATALOG = [
     "level": 2,
     "fields": {
       "Objectiu d’aprenentatge": "Identificar tipus de contingut generat i diferències entre les funcions dels sistemes.",
-      "Durada": "1 lliçó (45 min)",
+      "Durada": "1 sessió (45 min)",
       "Què es pot observar o avaluar": "L’alumnat relaciona cada exemple amb una funció del sistema i identifica una limitació.",
       "Competències transversals a Finlàndia": "L1, L5",
       "Activitat": "El docent mostra tres resultats sobre un mateix tema, per exemple una imatge, un fragment musical i un poema sobre un ninot de neu. Classifiqueu els exemples segons el tipus de contingut. Comenteu que alguns sistemes generen un sol tipus de contingut i d’altres en combinen diversos.",
@@ -4389,7 +4389,7 @@ const CATALOG = [
     "level": 2,
     "fields": {
       "Objectiu d’aprenentatge": "Expressar una idea amb precisió i acordar una proposta amb una altra persona.",
-      "Durada": "1 lliçó (45 min)",
+      "Durada": "1 sessió (45 min)",
       "Què es pot observar o avaluar": "L’alumnat formula una proposta compartida i distingeix la seva aportació de la generada amb IA. Competència transversal: L1 Pensar i aprendre a aprendre; L2 Competència cultural, interacció i autoexpressió",
       "Competències transversals a Finlàndia": "L1, L2",
       "Activitat": "Per parelles, imagineu una il·lustració o un conte i acordeu com descriure’l. El docent introdueix la indicació en una eina autoritzada o mostra un resultat preparat. Compareu-lo amb la idea inicial.",
@@ -4427,7 +4427,7 @@ const CATALOG = [
     "level": 2,
     "fields": {
       "Objectiu d’aprenentatge": "Identificar errors en continguts generats amb IA i preguntar per la seva procedència.",
-      "Durada": "1 lliçó (45 min)",
+      "Durada": "1 sessió (45 min)",
       "Què es pot observar o avaluar": "L’alumnat identifica un error concret i pregunta qui ha creat una imatge i d’on prové. Competència transversal: L1 Pensar i aprendre a aprendre; L4 Multialfabetització; L5 Competència TIC",
       "Competències transversals a Finlàndia": "L1, L4, L5",
       "Activitat": "Mostreu respostes errònies i imatges generades amb IA. Compareu-les amb una fotografia documentada del mateix tema. Una imatge generada no és una prova que l’escena representada hagi passat. Practiqueu com esbrinar-ne l’origen.",
@@ -4489,7 +4489,7 @@ const CATALOG = [
     "level": 2,
     "fields": {
       "Objectiu d’aprenentatge": "Valorar quan és adequat utilitzar la IA i comprendre el sentit de les normes.",
-      "Durada": "1 lliçó (45 min)",
+      "Durada": "1 sessió (45 min)",
       "Què es pot observar o avaluar": "L’alumnat justifica una situació en què l’ajuda és adequada i una altra en què convé prescindir-ne. Competència transversal: L1 Pensar i aprendre a aprendre; L3 Cuidar-se i gestionar la vida quotidiana; L5 Competència TIC",
       "Competències transversals a Finlàndia": "L1, L3, L5",
       "Activitat": "Comenteu situacions quotidianes en què una eina pot ajudar i d’altres en què convé fer la tasca sense ajuda. Expliqueu que el docent decideix quan s’utilitza a classe i que les respostes s’han de contrastar. Practiqueu com demanar ajuda a un adult.",
@@ -4556,7 +4556,7 @@ const CATALOG = [
     "level": 2,
     "fields": {
       "Objectiu d’aprenentatge": "Contrastar dades i resums generats amb IA amb fonts fiables.",
-      "Durada": "1 lliçó (45 min)",
+      "Durada": "1 sessió (45 min)",
       "Què es pot observar o avaluar": "L’alumnat comprova una dada numèrica i identifica la font consultada. Competència transversal: L1 Pensar i aprendre a aprendre; L4 Multialfabetització; L5 Competència TIC",
       "Competències transversals a Finlàndia": "L1, L4, L5",
       "Activitat": "El docent mostra com una eina d’IA pot ajudar a localitzar o resumir informació. Compareu una de les afirmacions amb una font fiable i anoteu el resultat de la comprovació.",
@@ -4624,7 +4624,7 @@ const CATALOG = [
     "level": 2,
     "fields": {
       "Objectiu d’aprenentatge": "Reconèixer capacitats i limitacions de diferents sistemes d’IA.",
-      "Durada": "1 lliçó (45 min)",
+      "Durada": "1 sessió (45 min)",
       "Què es pot observar o avaluar": "L’alumnat identifica una capacitat i una limitació a partir dels exemples. Competència transversal: L1 Pensar i aprendre a aprendre; L4 Multialfabetització; L5 Competència TIC",
       "Competències transversals a Finlàndia": "L1, L4, L5",
       "Activitat": "El docent mostra exemples de sistemes que generen imatges, sons o textos. Compareu quines tasques resol cadascun i proposeu situacions en què el resultat podria ser inadequat.",
@@ -4660,7 +4660,7 @@ const CATALOG = [
     "level": 2,
     "fields": {
       "Objectiu d’aprenentatge": "Distingir les respostes simulades d’una relació humana i identificar persones de confiança.",
-      "Durada": "1 lliçó (45 min)",
+      "Durada": "1 sessió (45 min)",
       "Què es pot observar o avaluar": "L’alumnat explica que un sistema no experimenta sentiments i identifica una persona a qui demanar ajuda. Competència transversal: L3 Cuidar-se i gestionar la vida quotidiana; L1 Pensar i aprendre a aprendre",
       "Competències transversals a Finlàndia": "L3, L1",
       "Activitat": "Parleu de com una eina pot produir respostes que semblen afectuoses sense experimentar sentiments. Valoreu la importància de compartir preocupacions amb persones de confiança. Recordeu que les respostes generades poden ser errònies.",
@@ -4693,7 +4693,7 @@ const CATALOG = [
     "level": 2,
     "fields": {
       "Objectiu d’aprenentatge": "Formular indicacions precises i observar les diferències entre llengües.",
-      "Durada": "1 lliçó (45 min)",
+      "Durada": "1 sessió (45 min)",
       "Què es pot observar o avaluar": "L’alumnat acorda una indicació amb la parella i explica com varia el resultat segons la formulació o la llengua. Competència transversal: L1 Pensar i aprendre a aprendre; L2 Competència cultural, interacció i autoexpressió",
       "Competències transversals a Finlàndia": "L1, L2",
       "Activitat": "Per parelles, descriviu la il·lustració o història que voldríeu obtenir. El docent introdueix la indicació. Compareu respostes en llengües diferents i observeu-ne les variacions.",
@@ -4729,7 +4729,7 @@ const CATALOG = [
     "level": 2,
     "fields": {
       "Objectiu d’aprenentatge": "Classificar objectes segons un criteri i valorar quan és pertinent l’ajuda tecnològica.",
-      "Durada": "1 lliçó (45 min)",
+      "Durada": "1 sessió (45 min)",
       "Què es pot observar o avaluar": "L’alumnat explica el criteri de classificació i justifica una decisió sobre l’ús de la IA. Competència transversal: L1 Pensar i aprendre a aprendre; L5 Competència TIC",
       "Competències transversals a Finlàndia": "L1, L5",
       "Activitat": "Classifiqueu objectes segons regles acordades i imagineu com ho faria un sistema de classificació. Compareu els criteris i proposeu tasques en què seria útil o inadequat recórrer a una màquina.",
@@ -4763,7 +4763,7 @@ const CATALOG = [
     "level": 2,
     "fields": {
       "Objectiu d’aprenentatge": "Identificar errors i contrastar la procedència de textos i imatges.",
-      "Durada": "1 lliçó (45 min)",
+      "Durada": "1 sessió (45 min)",
       "Què es pot observar o avaluar": "L’alumnat detecta un error i proposa una comprovació de la procedència. Competència transversal: L1 Pensar i aprendre a aprendre; L4 Multialfabetització",
       "Competències transversals a Finlàndia": "L1, L4",
       "Activitat": "Mostreu exemples d’errors i continguts generats amb IA. Practiqueu com identificar la procedència d’un text o d’una imatge. L’aparença d’una imatge no demostra que l’escena hagi passat ni permet determinar-ne sempre l’autoria.",
@@ -4799,7 +4799,7 @@ const CATALOG = [
     "level": 2,
     "fields": {
       "Objectiu d’aprenentatge": "Identificar dades personals i comprendre les normes d’ús i la diversitat d’accés a la tecnologia.",
-      "Durada": "1 lliçó (45 min)",
+      "Durada": "1 sessió (45 min)",
       "Què es pot observar o avaluar": "L’alumnat identifica una dada que no ha de compartir amb una eina i explica el motiu d’una norma. Competència transversal: L3 Cuidar-se i gestionar la vida diària; L5 Competència TIC",
       "Competències transversals a Finlàndia": "L3, L5",
       "Activitat": "Amb exemples ficticis, identifiqueu quines dades no s’han d’introduir en una eina d’IA. Expliqueu el sentit de les normes a una altra persona. Parleu també de la diversitat de dispositius disponibles a les llars sense comparar situacions familiars concretes.",
@@ -4864,7 +4864,7 @@ const CATALOG = [
     "level": 2,
     "fields": {
       "Objectiu d’aprenentatge": "Adoptar una actitud crítica i saludable davant els bots de conversa.",
-      "Durada": "1 lliçó (45 min)",
+      "Durada": "1 sessió (45 min)",
       "Què es pot observar o avaluar": "L’alumnat identifica una situació en què convé parlar amb una persona de confiança i explica per què cal contrastar les respostes del bot. Competència transversal: L3 Cuidar-se i gestionar la vida diària; L1 Pensar i aprendre a aprendre",
       "Competències transversals a Finlàndia": "L3, L1",
       "Activitat": "Parleu de com un bot de conversa pot simular una resposta empàtica sense experimentar sentiments. Identifiqueu situacions en què cal recórrer a una persona. Analitzeu per què convé qüestionar les respostes i conèixer les decisions de disseny del sistema.",
@@ -4896,7 +4896,7 @@ const CATALOG = [
     "level": 2,
     "fields": {
       "Objectiu d’aprenentatge": "Comprendre l’efecte de la formulació de les indicacions i de la llengua en els resultats.",
-      "Durada": "1 lliçó (45 min)",
+      "Durada": "1 sessió (45 min)",
       "Què es pot observar o avaluar": "L’alumnat explica què és una indicació i en proposa una de més precisa. Competència transversal: L1 Pensar i aprendre a aprendre; L4 Multialfabetització; L5 Competència TIC",
       "Competències transversals a Finlàndia": "L1, L4, L5",
       "Activitat": "L’alumnat explica amb les seves paraules què és una indicació. El docent mostra com varia la resposta si es modifica la redacció o la llengua, per exemple en català i anglès.",
@@ -4966,7 +4966,7 @@ const CATALOG = [
     "level": 2,
     "fields": {
       "Objectiu d’aprenentatge": "Contrastar informació i identificar possibles biaixos en els resultats.",
-      "Durada": "1 lliçó (45 min)",
+      "Durada": "1 sessió (45 min)",
       "Què es pot observar o avaluar": "L’alumnat comprova una dada amb una font fiable i identifica una possible absència o manca de representativitat en una llista generada. Competència transversal: L1 Pensar i aprendre a aprendre; L4 Multialfabetització; L5 Competència TIC",
       "Competències transversals a Finlàndia": "L1, L4, L5",
       "Activitat": "El docent mostra una cerca o un resum generat amb IA. Contrasteu-ne les dades amb una font fiable. Analitzeu com unes dades d’entrenament poc representatives poden contribuir als biaixos, juntament amb altres decisions de disseny.",
@@ -5000,7 +5000,7 @@ const CATALOG = [
     "level": 2,
     "fields": {
       "Objectiu d’aprenentatge": "Comprendre la vulnerabilitat dels classificadors d’imatges i distingir confiança i encert.",
-      "Durada": "1 lliçó (45 min)",
+      "Durada": "1 sessió (45 min)",
       "Què es pot observar o avaluar": "L’alumnat descriu com un canvi en la imatge altera la classificació i explica per què una confiança elevada no garanteix l’encert. Competència transversal: L1 Pensar i aprendre a aprendre; L4 Multialfabetització",
       "Competències transversals a Finlàndia": "L1, L4",
       "Activitat": "Si el centre ha validat Breakable Machine, proveu de provocar una classificació errònia d’un model ja entrenat canviant una condició cada vegada, com l’angle, el fons o la il·luminació d’un objecte. Compareu la puntuació de confiança i l’encert. Interpreteu el mapa de calor com un indici de les regions influents, no com una explicació causal completa. Si no s’ha validat l’eina, compareu exemples preparats.",
@@ -5132,7 +5132,7 @@ const CATALOG = [
     "level": 2,
     "fields": {
       "Objectiu d’aprenentatge": "Comparar pràctiques d’ús de la IA i compartir els aprenentatges amb la família.",
-      "Durada": "1 lliçó + deures (entrevista)",
+      "Durada": "1 sessió + deures (entrevista)",
       "Què es pot observar o avaluar": "L’alumnat compara normes d’ús i proposa una pauta aplicable a l’escola i a casa, sense exposar dades familiars. Competència transversal: L3 Cuidar-se i gestionar la vida quotidiana; L7 Participació, implicació i construcció d’un futur sostenible",
       "Competències transversals a Finlàndia": "L3, L7",
       "Activitat": "Proposeu una entrevista voluntària a una persona adulta de la família sobre possibles usos de la IA i normes quotidianes. A classe, compareu pautes generals sense identificar les llars. Compartiu les normes d’aula i proposeu una pauta familiar, si escau.",
@@ -5163,7 +5163,7 @@ const CATALOG = [
     "level": 2,
     "fields": {
       "Objectiu d’aprenentatge": "Comprovar la procedència i el context de publicació d’una imatge.",
-      "Durada": "1 lliçó (45 min)",
+      "Durada": "1 sessió (45 min)",
       "Què es pot observar o avaluar": "L’alumnat documenta una comprovació de la procedència i justifica la conclusió o reconeix que no disposa de proves suficients. Competència transversal: L1 Pensar i aprendre a aprendre; L4 Multialfabetització",
       "Competències transversals a Finlàndia": "L1, L4",
       "Activitat": "Compareu una fotografia de premsa documentada, una imatge compartida fora de context i una imatge generada amb IA. Amb una demostració docent de cerca inversa, examineu publicacions anteriors i comproveu si el context coincideix amb l’afirmació que acompanya la imatge. La cerca inversa no determina per si sola si una imatge és generada. Acordeu una rutina de verificació abans de compartir-la.",
@@ -5221,7 +5221,7 @@ const CATALOG = [
     "level": 2,
     "fields": {
       "Objectiu d’aprenentatge": "Comprendre la recollida de dades, l’elaboració de perfils i els sistemes de recomanació.",
-      "Durada": "1 lliçó (45 min)",
+      "Durada": "1 sessió (45 min)",
       "Què es pot observar o avaluar": "L’alumnat explica com les interaccions simulades influeixen en el flux de continguts recomanats. Competència transversal: L4 Multialfabetització; L5 Competència TIC",
       "Competències transversals a Finlàndia": "L4, L5",
       "Activitat": "Amb Somekone, un simulador que no utilitza algoritmes d’IA, o amb targetes preparades, simuleu interaccions amb continguts d’una xarxa social, com ara mirar, indicar que agraden o passar de llarg. Observeu com aquestes accions generen dades que contribueixen a elaborar un perfil i modificar les recomanacions. Compareu els fluxos de continguts i analitzeu-ne les diferències.",
@@ -5384,7 +5384,7 @@ const CATALOG = [
     "level": 3,
     "fields": {
       "Objectiu d’aprenentatge": "Revisar de manera autònoma l’estructura i la cohesió d’un text a partir de retroacció.",
-      "Durada": "1 lliçó (45 min)",
+      "Durada": "1 sessió (45 min)",
       "Què es pot observar o avaluar": "L’alumnat compara l’esborrany amb la versió revisada i justifica quins suggeriments ha acceptat o descartat.",
       "Currículum finlandès (OPS)": "S3 Elaboració de textos",
       "Competències transversals a Finlàndia": "L1 Pensar i aprendre a aprendre; L4 Multialfabetització; L5 Competència TIC",
@@ -5418,7 +5418,7 @@ const CATALOG = [
     "level": 3,
     "fields": {
       "Objectiu d’aprenentatge": "Distingir afirmacions verificables, opinions i errors d’argumentació, i contrastar informació generada amb IA.",
-      "Durada": "1 lliçó (45 min)",
+      "Durada": "1 sessió (45 min)",
       "Què es pot observar o avaluar": "L’alumnat diferencia una afirmació factual d’una opinió, identifica un error concret i documenta com l’ha comprovat.",
       "Currículum finlandès (OPS)": "S2 Interpretació de textos",
       "Competències transversals a Finlàndia": "L1 Pensar i aprendre a aprendre; L4 Multialfabetització; L5 Competència TIC",
@@ -5452,7 +5452,7 @@ const CATALOG = [
     "level": 3,
     "fields": {
       "Objectiu d’aprenentatge": "Analitzar els trets dels gèneres textuals i els canvis lingüístics que comporta una transformació.",
-      "Durada": "1 lliçó (45 min)",
+      "Durada": "1 sessió (45 min)",
       "Què es pot observar o avaluar": "L’alumnat identifica i justifica canvis de registre, estructura o finalitat entre dos textos i en valora l’adequació.",
       "Currículum finlandès (OPS)": "S3 Elaboració de textos",
       "Competències transversals a Finlàndia": "L1 Pensar i aprendre a aprendre; L2 Competència cultural, interacció i autoexpressió; L4 Multialfabetització",
@@ -5485,7 +5485,7 @@ const CATALOG = [
     "level": 3,
     "fields": {
       "Objectiu d’aprenentatge": "Desenvolupar la capacitat d’argumentar, formular contraarguments i avaluar-ne la solidesa.",
-      "Durada": "1 lliçó (45 min)",
+      "Durada": "1 sessió (45 min)",
       "Què es pot observar o avaluar": "L’alumnat defensa una posició, respon a un contraargument i identifica una limitació o una fortalesa en el raonament.",
       "Currículum finlandès (OPS)": "S2 Interpretació de textos",
       "Competències transversals a Finlàndia": "L1 Pensar i aprendre a aprendre; L2 Competència cultural, interacció i autoexpressió; L7 Participació, implicació i construcció d’un futur sostenible",
@@ -5518,7 +5518,7 @@ const CATALOG = [
     "level": 3,
     "fields": {
       "Objectiu d’aprenentatge": "Identificar l’antropomorfisme i comprendre els fonaments de la generació de text amb models de llenguatge.",
-      "Durada": "1 lliçó (45 min)",
+      "Durada": "1 sessió (45 min)",
       "Què es pot observar o avaluar": "L’alumnat explica com un model genera text i reformula expressions antropomòrfiques sense atribuir-li intencions o sentiments humans.",
       "Currículum finlandès (OPS)": "Llengua materna: interpretació i producció de textos (llengua i influència)",
       "Competències transversals a Finlàndia": "L1 Pensar i aprendre a aprendre; L4 Multialfabetització",
@@ -5583,7 +5583,7 @@ const CATALOG = [
     "level": 3,
     "fields": {
       "Objectiu d’aprenentatge": "Practicar la interacció comunicativa en una llengua estrangera i avaluar el propi progrés.",
-      "Durada": "1 lliçó (45 min)",
+      "Durada": "1 sessió (45 min)",
       "Què es pot observar o avaluar": "L’alumnat manté un diàleg adequat a la situació, identifica un aspecte lingüístic millorable i proposa una acció de pràctica.",
       "Currículum finlandès (OPS)": "S4 Comprendre la llengua, la literatura i la cultura",
       "Competències transversals a Finlàndia": "L2 Competència cultural, interacció i autoexpressió; L4 Multialfabetització; L5 Competència TIC",
@@ -5616,7 +5616,7 @@ const CATALOG = [
     "level": 3,
     "fields": {
       "Objectiu d’aprenentatge": "Documentar i justificar el procés de treball i les aportacions humanes i de la IA.",
-      "Durada": "1 lliçó (45 min)",
+      "Durada": "1 sessió (45 min)",
       "Què es pot observar o avaluar": "L’alumnat presenta durant dos minuts les indicacions, els resultats, les decisions de revisió i les aportacions pròpies, amb exemples.",
       "Currículum finlandès (OPS)": "S3 Elaboració de textos",
       "Competències transversals a Finlàndia": "L1 Pensar i aprendre a aprendre; L4 Multialfabetització; L5 Competència TIC",
@@ -5740,7 +5740,7 @@ const CATALOG = [
     "level": 3,
     "fields": {
       "Objectiu d’aprenentatge": "Analitzar les diferències entre respostes generades en diverses llengües i contrastar-ne la fiabilitat.",
-      "Durada": "1 lliçó (45 min)",
+      "Durada": "1 sessió (45 min)",
       "Què es pot observar o avaluar": "L’alumnat registra les condicions de comparació, identifica una discrepància i la contrasta amb una font independent.",
       "Currículum finlandès (OPS)": "S4 Comprendre la llengua, la literatura i la cultura",
       "Competències transversals a Finlàndia": "L1 Pensar i aprendre a aprendre; L2 Competència cultural, interacció i autoexpressió; L4 Multialfabetització; L5 Competència TIC",
@@ -5807,7 +5807,7 @@ const CATALOG = [
     "level": 3,
     "fields": {
       "Objectiu d’aprenentatge": "Analitzar com la IA pot transformar tasques matemàtiques de diferents professions i identificar els coneixements necessaris.",
-      "Durada": "1 lliçó + deures",
+      "Durada": "1 sessió + deures",
       "Què es pot observar o avaluar": "Cada grup documenta un exemple professional i argumenta quines habilitats matemàtiques continuen sent necessàries.",
       "Currículum finlandès (OPS)": "Matemàtiques, cursos 7–9: S1 Habilitats i mètodes de pensament",
       "Competències transversals a Finlàndia": "L1 Pensar i aprendre a aprendre; L6 Competència per a la vida laboral i emprenedoria; L7 Participació, implicació i construcció d’un futur sostenible",
@@ -5839,7 +5839,7 @@ const CATALOG = [
     "level": 3,
     "fields": {
       "Objectiu d’aprenentatge": "Analitzar estratègies de resolució de problemes i reflexionar sobre el raonament propi.",
-      "Durada": "1 lliçó (45 min)",
+      "Durada": "1 sessió (45 min)",
       "Què es pot observar o avaluar": "L’alumnat resol un problema, justifica els passos i explica quina ajuda ha estat útil.",
       "Currículum finlandès (OPS)": "Matemàtiques, cursos 7–9: S1 Habilitats i mètodes de pensament",
       "Competències transversals a Finlàndia": "L1 Pensar i aprendre a aprendre; L5 Competència TIC",
@@ -5872,7 +5872,7 @@ const CATALOG = [
     "level": 3,
     "fields": {
       "Objectiu d’aprenentatge": "Identificar, explicar i corregir errors en una resolució matemàtica.",
-      "Durada": "1 lliçó (45 min)",
+      "Durada": "1 sessió (45 min)",
       "Què es pot observar o avaluar": "L’alumnat localitza els passos erronis, justifica la correcció i verifica la resolució completa.",
       "Currículum finlandès (OPS)": "Matemàtiques, cursos 7–9: S1 Habilitats i mètodes de pensament",
       "Competències transversals a Finlàndia": "L1 Pensar i aprendre a aprendre; L4 Multialfabetització; L5 Competència TIC",
@@ -5905,7 +5905,7 @@ const CATALOG = [
     "level": 3,
     "fields": {
       "Objectiu d’aprenentatge": "Comparar explicacions matemàtiques en diferents llengües i verificar-ne la correcció.",
-      "Durada": "1 lliçó (45 min)",
+      "Durada": "1 sessió (45 min)",
       "Què es pot observar o avaluar": "L’alumnat compara els mètodes, identifica discrepàncies i comprova les solucions amb càlculs propis.",
       "Currículum finlandès (OPS)": "Matemàtiques, cursos 7–9: S1 Habilitats i mètodes de pensament",
       "Competències transversals a Finlàndia": "L1 Pensar i aprendre a aprendre; L4 Multialfabetització; L5 Competència TIC",
@@ -5940,7 +5940,7 @@ const CATALOG = [
     "level": 3,
     "fields": {
       "Objectiu d’aprenentatge": "Estimar el consum elèctric i les emissions associades a escenaris d’ús de la IA i interpretar-ne la incertesa.",
-      "Durada": "1 lliçó (45 min)",
+      "Durada": "1 sessió (45 min)",
       "Què es pot observar o avaluar": "L’alumnat calcula el consum d’un escenari, diferencia energia i emissions i documenta la font i les hipòtesis.",
       "Currículum finlandès (OPS)": "Matemàtiques, cursos 7–9: S6 Processament de dades, estadística i probabilitat",
       "Competències transversals a Finlàndia": "L1 Pensar i aprendre a aprendre; L3 Cuidar-se i gestionar la vida quotidiana; L7 Participació, implicació i construcció d’un futur sostenible",
@@ -6251,7 +6251,7 @@ const CATALOG = [
     "level": 3,
     "fields": {
       "Objectiu d’aprenentatge": "Detectar errors factuals, anacronismes i expressions valoratives en relats històrics.",
-      "Durada": "1 lliçó (45 min)",
+      "Durada": "1 sessió (45 min)",
       "Què es pot observar o avaluar": "L’alumnat identifica un error, el classifica, justifica la correcció i documenta la font consultada.",
       "Currículum finlandès (OPS)": "Història, cursos 7–9, àrea d’objectius: Adquisició d’informació sobre el passat (avaluació crítica de les fonts)",
       "Competències transversals a Finlàndia": "L1 Pensar i aprendre a aprendre; L4 Multialfabetització; L5 Competència TIC",
@@ -6286,7 +6286,7 @@ const CATALOG = [
     "level": 3,
     "fields": {
       "Objectiu d’aprenentatge": "Avaluar la precisió i l’adequació de les explicacions de conceptes socials i econòmics.",
-      "Durada": "1 lliçó (45 min)",
+      "Durada": "1 sessió (45 min)",
       "Què es pot observar o avaluar": "L’alumnat identifica una aportació útil, una omissió o un error i redacta una definició contrastada.",
       "Currículum finlandès (OPS)": "Ciències socials S1 Vida quotidiana i gestió de la pròpia vida",
       "Competències transversals a Finlàndia": "L1 Pensar i aprendre a aprendre; L4 Multialfabetització",
@@ -6319,7 +6319,7 @@ const CATALOG = [
     "level": 3,
     "fields": {
       "Objectiu d’aprenentatge": "Analitzar com la formulació de les indicacions condiciona les perspectives en recreacions històriques generades.",
-      "Durada": "1 lliçó (45 min)",
+      "Durada": "1 sessió (45 min)",
       "Què es pot observar o avaluar": "L’alumnat identifica elements de perspectiva i els relaciona amb les indicacions i amb evidències de fonts històriques.",
       "Currículum finlandès (OPS)": "Història, cursos 7–9, àrea d’objectiu: comprensió dels fenòmens històrics (perspectives)",
       "Competències transversals a Finlàndia": "L1 Pensar i aprendre a aprendre; L4 Multialfabetització; L7 Participació, implicació i construcció d’un futur sostenible",
@@ -6354,7 +6354,7 @@ const CATALOG = [
     "level": 3,
     "fields": {
       "Objectiu d’aprenentatge": "Aplicar conceptes econòmics a situacions concretes i contrastar la precisió dels exemples.",
-      "Durada": "1 lliçó (45 min)",
+      "Durada": "1 sessió (45 min)",
       "Què es pot observar o avaluar": "L’alumnat explica un concepte amb un exemple propi i documenta la comprovació de les dades i les definicions.",
       "Currículum finlandès (OPS)": "Ciències socials S4 Activitat econòmica",
       "Competències transversals a Finlàndia": "L1 Pensar i aprendre a aprendre; L4 Multialfabetització",
@@ -6443,7 +6443,7 @@ const CATALOG = [
     "level": 3,
     "fields": {
       "Objectiu d’aprenentatge": "Elaborar una recreació històrica versemblant a partir del coneixement documentat d’un període.",
-      "Durada": "1 lliçó (45 min)",
+      "Durada": "1 sessió (45 min)",
       "Què es pot observar o avaluar": "L’alumnat redacta una carta fictícia, justifica decisions amb fonts històriques i identifica o corregeix anacronismes.",
       "Currículum finlandès (OPS)": "Història, cursos 7–9, àrea d’objectiu: Ús del coneixement històric",
       "Competències transversals a Finlàndia": "L1 Pensar i aprendre a aprendre; L4 Multialfabetització",
@@ -6476,7 +6476,7 @@ const CATALOG = [
     "level": 3,
     "fields": {
       "Objectiu d’aprenentatge": "Interpretar una font històrica i contrastar-ne una anàlisi generada amb evidències del document.",
-      "Durada": "1 lliçó (45 min)",
+      "Durada": "1 sessió (45 min)",
       "Què es pot observar o avaluar": "L’alumnat justifica una interpretació amb fragments de la font i identifica una aportació o una limitació de l’anàlisi generada.",
       "Currículum finlandès (OPS)": "Història, cursos 7–9, àrea d’objectius: Adquisició d’informació sobre el passat (interpretació d’una font)",
       "Competències transversals a Finlàndia": "L1 Pensar i aprendre a aprendre; L4 Multialfabetització; L5 Competència TIC",
@@ -6508,7 +6508,7 @@ const CATALOG = [
     "level": 3,
     "fields": {
       "Objectiu d’aprenentatge": "Analitzar relacions de causalitat històrica mitjançant un escenari contrafactual i distingir evidències i conjectures.",
-      "Durada": "1 lliçó (45 min)",
+      "Durada": "1 sessió (45 min)",
       "Què es pot observar o avaluar": "L’alumnat identifica una premissa contrafactual, argumenta possibles conseqüències i n’explicita les incerteses.",
       "Currículum finlandès (OPS)": "Història, cursos 7–9, àrea d’objectiu: Comprensió dels fenòmens històrics",
       "Competències transversals a Finlàndia": "L1 Pensar i aprendre a aprendre; L4 Multialfabetització",
@@ -6541,7 +6541,7 @@ const CATALOG = [
     "level": 3,
     "fields": {
       "Objectiu d’aprenentatge": "Distingir la informació errònia de la desinformació i analitzar les evidències disponibles sobre la intencionalitat.",
-      "Durada": "1 lliçó (45 min)",
+      "Durada": "1 sessió (45 min)",
       "Què es pot observar o avaluar": "L’alumnat contrasta afirmacions i justifica si hi ha indicis suficients d’intenció d’enganyar o si la intenció continua sent desconeguda.",
       "Currículum finlandès (OPS)": "Història i estudis socials: una societat democràtica i influència (mitjans de comunicació, avaluació crítica de les fonts)",
       "Competències transversals a Finlàndia": "L4 Multialfabetització; L7 Participació, implicació i construcció d’un futur sostenible",
@@ -6599,7 +6599,7 @@ const CATALOG = [
     "level": 3,
     "fields": {
       "Objectiu d’aprenentatge": "Comparar perspectives històriques i analitzar com condicionen la selecció i la interpretació de la informació.",
-      "Durada": "1 lliçó (45 min)",
+      "Durada": "1 sessió (45 min)",
       "Què es pot observar o avaluar": "L’alumnat identifica diferències entre relats, les contrasta amb fonts i justifica quins elements cal incorporar per ampliar la interpretació.",
       "Currículum finlandès (OPS)": "Història, cursos 7–9, àrea d’objectiu: comprensió dels fenòmens històrics (perspectives)",
       "Competències transversals a Finlàndia": "L1 Pensar i aprendre a aprendre; L4 Multialfabetització; L7 Participació, implicació i construcció d’un futur sostenible",
@@ -6732,7 +6732,7 @@ const CATALOG = [
     "level": 3,
     "fields": {
       "Objectiu d’aprenentatge": "Planificar i documentar l’ús de la IA en un projecte cooperatiu d’acord amb els objectius d’aprenentatge.",
-      "Durada": "diverses lliçons (projecte)",
+      "Durada": "diverses sessions (projecte)",
       "Què es pot observar o avaluar": "El grup presenta un acord previ, evidències de les aportacions individuals i una declaració justificada de l’ús de la IA.",
       "Currículum finlandès (OPS)": "Ciències socials S3 Ciutadania activa i influència",
       "Competències transversals a Finlàndia": "L2 Competència cultural, interacció i autoexpressió; L6 Competència per a la vida laboral i emprenedoria; L7 Participació, implicació i construcció d’un futur sostenible",
@@ -6984,7 +6984,7 @@ const CATALOG = [
     "level": 3,
     "fields": {
       "Objectiu d’aprenentatge": "Analitzar com el registre i el destinatari condicionen les explicacions científiques i comprovar-ne la precisió.",
-      "Durada": "1 lliçó (45 min)",
+      "Durada": "1 sessió (45 min)",
       "Què es pot observar o avaluar": "L’alumnat identifica un canvi de registre i explica si una simplificació manté el significat científic o introdueix un error.",
       "Currículum finlandès (OPS)": "Biologia S1 Recerca biològica (comunicació científica)",
       "Competències transversals a Finlàndia": "L1 Pensar i aprendre a aprendre; L4 Multialfabetització; L5 Competència TIC",
@@ -7018,16 +7018,16 @@ const CATALOG = [
     "level": 3,
     "fields": {
       "Objectiu d’aprenentatge": "Verificar afirmacions científiques i justificar-ne les correccions amb fonts fiables.",
-      "Durada": "1 lliçó (45 min)",
+      "Durada": "1 sessió (45 min)",
       "Què es pot observar o avaluar": "L’alumnat identifica una afirmació incorrecta, la corregeix i documenta la font i el raonament.",
       "Currículum finlandès (OPS)": "Química S1 Investigació científica (avaluació crítica de les fonts)",
       "Competències transversals a Finlàndia": "L1 Pensar i aprendre a aprendre; L4 Multialfabetització; L5 Competència TIC",
       "Activitat": "Analitzeu cinc afirmacions preparades pel docent sobre un concepte científic, dues de les quals contenen errors deliberats. Contrasteu-les amb fonts fiables i justifiqueu les correccions. Compareu les estratègies de verificació i examineu què fa que una afirmació incorrecta pugui semblar convincent.",
       "Preguntes per conversar": "● Quines afirmacions són incorrectes? ● Quina evidència ho demostra? ● Com heu seleccionat les fonts? ● Per què una afirmació incorrecta podia semblar plausible?",
-      "Orientacions per al docent": "Prepareu les afirmacions i una clau validada. Si utilitzeu IA, verifiqueu que hi hagi el nombre d’errors previst i expliqueu que s’han introduït expressament. Recurs complementari: Experience AI, Media literacy in the age of AI, activitat Trusted Sources (https://experience-ai.org/en/units/ai-safety-11-14/lessons/10). També disponible en castellà (https://experience-ai.org/es/units/ai-safety-11-14/lessons/10). La pàgina és pública, però cal un compte gratuït de Raspberry Pi Foundation per descarregar els materials; el docent els prepara. És un complement d’alfabetització mediàtica, no una lliçó específica de química. No cal un compte de l’alumnat per fer l’activitat desconnectada.",
+      "Orientacions per al docent": "Prepareu les afirmacions i una clau validada. Si utilitzeu IA, verifiqueu que hi hagi el nombre d’errors previst i expliqueu que s’han introduït expressament. Recurs complementari: Experience AI, Media literacy in the age of AI, activitat Trusted Sources (https://experience-ai.org/en/units/ai-safety-11-14/lessons/10). També disponible en castellà (https://experience-ai.org/es/units/ai-safety-11-14/lessons/10). La pàgina és pública, però cal un compte gratuït de Raspberry Pi Foundation per descarregar els materials; el docent els prepara. És un complement d’alfabetització mediàtica, no una proposta didàctica específica de química. No cal un compte de l’alumnat per fer l’activitat desconnectada.",
       "On encaixa": "Avaluació de fonts, informació científica i verificació de fets.",
       "Condicions d’ús de Duck.ai": "Duck.ai (condicions del 16/11/2026): destinat a persones adultes; els menors de 18 anys necessiten supervisió dels pares o tutors legals, no només del docent. En aquest catàleg no es prescriu l’accés de menors a Duck.ai: feu una demostració docent autoritzada o utilitzeu una altra modalitat validada adequada a l’edat. No l’utilitzeu per a usos regulats o prohibits pel contracte, incloses decisions d’admissió o proves educatives, assessorament professional regulat i decisions d’ocupació. El proveïdor declara que els proveïdors dels models no entrenen amb les indicacions i sortides i que eliminen les dades rebudes com a màxim en 30 dies, amb excepcions limitades de seguretat i compliment legal; les garanties específiques varien segons el model i la sessió. No introduïu dades personals o confidencials, no compartiu converses ni activeu veu o altres funcions no validades. Font: https://duckduckgo.com/duckai/privacy-terms.",
-      "Condicions i orientacions dels recursos": "Experience AI: Media literacy in the age of AI, per a 11–14 anys, https://experience-ai.org/en/units/ai-safety-11-14/lessons/10; versió en castellà https://experience-ai.org/es/units/ai-safety-11-14/lessons/10. Les dues pàgines públiques descriuen Trusted Sources (Fuentes de confianza) com una activitat sense connexió. Per descarregar la planificació, les diapositives i les activitats cal un compte gratuït de Raspberry Pi Foundation; el portal indica que demanarà informació sobre l’ús previst dels recursos. El docent prepara els materials, sense exigir comptes a l’alumnat per a l’activitat sense connexió. No s’ha iniciat sessió ni descarregat la lliçó: contingut íntegre, llicència específica i eventuals eines externes pendents. No pressuposeu que la llicència general d’altres recursos s’aplica a tots els materials d’Experience AI. La guia docent de la unitat Foundations of AI (https://experience-ai.org/en/drive_resources/136.pdf) i el document de presentació (https://experience-ai.org/en/drive_resources/42.pdf) indiquen CC BY-NC-ND 4.0. Aquesta llicència permet compartir el material no adaptat en els termes de la llicència, però no distribuir-ne traduccions o altres adaptacions sense permís addicional. No s’ha verificat que la lliçó Trusted Sources tingui la mateixa llicència: cal comprovar la indicació de cada fitxer després d’accedir-hi. Les condicions de Raspberry Pi Accounts, actualitzades el 08/12/2026 (versió 6, https://my.raspberrypi.org/terms-conditions/), inclouen Experience AI i remeten als requisits d’edat i altres regles aplicables a cada jurisdicció; no estableixen un llindar general de 13 anys en aquesta versió. Poden demanar dades de contacte, edat i país; la política de privacitat https://www.raspberrypi.org/privacy/ preveu conservació del compte mentre sigui actiu i durant un període posterior, i possibles transferències internacionals amb garanties. Les condicions generals distingeixen els materials reservats dels identificats expressament amb llicència oberta. Això no acredita la llicència concreta de Trusted Sources: el docent ha de comprovar-la després d’accedir-hi. No cal crear comptes de l’alumnat per a l’activitat desconnectada.",
+      "Condicions i orientacions dels recursos": "Experience AI: Media literacy in the age of AI, per a 11–14 anys, https://experience-ai.org/en/units/ai-safety-11-14/lessons/10; versió en castellà https://experience-ai.org/es/units/ai-safety-11-14/lessons/10. Les dues pàgines públiques descriuen Trusted Sources (Fuentes de confianza) com una activitat sense connexió. Per descarregar la planificació, les diapositives i les activitats cal un compte gratuït de Raspberry Pi Foundation; el portal indica que demanarà informació sobre l’ús previst dels recursos. El docent prepara els materials, sense exigir comptes a l’alumnat per a l’activitat sense connexió. No s’ha iniciat sessió ni descarregat la proposta didàctica: contingut íntegre, llicència específica i eventuals eines externes pendents. No pressuposeu que la llicència general d’altres recursos s’aplica a tots els materials d’Experience AI. La guia docent de la unitat Foundations of AI (https://experience-ai.org/en/drive_resources/136.pdf) i el document de presentació (https://experience-ai.org/en/drive_resources/42.pdf) indiquen CC BY-NC-ND 4.0. Aquesta llicència permet compartir el material no adaptat en els termes de la llicència, però no distribuir-ne traduccions o altres adaptacions sense permís addicional. No s’ha verificat que la proposta didàctica Trusted Sources tingui la mateixa llicència: cal comprovar la indicació de cada fitxer després d’accedir-hi. Les condicions de Raspberry Pi Accounts, actualitzades el 08/12/2026 (versió 6, https://my.raspberrypi.org/terms-conditions/), inclouen Experience AI i remeten als requisits d’edat i altres regles aplicables a cada jurisdicció; no estableixen un llindar general de 13 anys en aquesta versió. Poden demanar dades de contacte, edat i país; la política de privacitat https://www.raspberrypi.org/privacy/ preveu conservació del compte mentre sigui actiu i durant un període posterior, i possibles transferències internacionals amb garanties. Les condicions generals distingeixen els materials reservats dels identificats expressament amb llicència oberta. Això no acredita la llicència concreta de Trusted Sources: el docent ha de comprovar-la després d’accedir-hi. No cal crear comptes de l’alumnat per a l’activitat desconnectada.",
       "La IA al servei del pensament humà": "El llenguatge científic aparent no garanteix la correcció d’una afirmació. Cal contrastar-la amb evidències.",
       "Edat i protecció de dades": "La interacció amb l’eina correspon exclusivament al docent o al personal educatiu autoritzat; l’alumnat pot proposar indicacions i analitzar els resultats, però no hi ha d’obrir comptes, operar-la directament ni introduir-hi dades personals. Comproveu la modalitat, els permisos, les condicions del servei i els drets dels materials. Si no es compleixen els requisits, feu servir exemples preparats o una simulació equivalent, identificada com a tal. Font: OIA-01–03, OIA-16, OIA-22–23 i annex 5, Orientacions per a l’ús de la intel·ligència artificial als centres educatius (setembre 2026), https://repositori.educacio.gencat.cat/handle/20.500.12694/8382."
     },
@@ -7052,7 +7052,7 @@ const CATALOG = [
     "level": 3,
     "fields": {
       "Objectiu d’aprenentatge": "Dissenyar una investigació experimental viable i valorar-ne les condicions de seguretat.",
-      "Durada": "1 lliçó (45 min)",
+      "Durada": "1 sessió (45 min)",
       "Què es pot observar o avaluar": "L’alumnat presenta una pregunta investigable, un pla amb variables i controls, una valoració de riscos i les revisions efectuades.",
       "Currículum finlandès (OPS)": "Física S1 Investigació científica (el mètode experimental)",
       "Competències transversals a Finlàndia": "L1 Pensar i aprendre a aprendre; L3 Cuidar-se i gestionar la vida quotidiana; L5 Competència TIC",
@@ -7085,7 +7085,7 @@ const CATALOG = [
     "level": 3,
     "fields": {
       "Objectiu d’aprenentatge": "Comparar estratègies de resolució en física o química i justificar-ne l’elecció mitjançant el raonament propi.",
-      "Durada": "1 lliçó (45 min)",
+      "Durada": "1 sessió (45 min)",
       "Què es pot observar o avaluar": "L’alumnat resol un problema, justifica l’estratègia escollida i comprova les unitats i la plausibilitat del resultat.",
       "Currículum finlandès (OPS)": "Física S1 Investigació científica (resolució de problemes)",
       "Competències transversals a Finlàndia": "L1 Pensar i aprendre a aprendre; L5 Competència TIC",
@@ -7181,7 +7181,7 @@ const CATALOG = [
     "level": 3,
     "fields": {
       "Objectiu d’aprenentatge": "Interpretar dades de consum elèctric i d’aigua de centres de dades i valorar-ne els impactes amb unitats i límits coherents.",
-      "Durada": "1 lliçó (45 min)",
+      "Durada": "1 sessió (45 min)",
       "Què es pot observar o avaluar": "L’alumnat calcula una proporció o equivalència, documenta les dades i diferencia el consum dels centres de dades de l’atribuïble específicament a la IA.",
       "Currículum finlandès (OPS)": "Química S3 La química en la societat (energia, medi ambient)",
       "Competències transversals a Finlàndia": "L1 Pensar i aprendre a aprendre; L3 Cuidar-se i gestionar la vida quotidiana; L7 Participació, implicació i construcció d’un futur sostenible",
@@ -7844,7 +7844,7 @@ const CATALOG = [
     "level": 3,
     "fields": {
       "Objectiu d’aprenentatge": "Desenvolupar propostes de disseny amb materials reutilitzats i justificar les decisions durant el procés artesanal.",
-      "Durada": "1–2 lliçons a l’inici del procés manual, preparació d’uns 15 min",
+      "Durada": "1–2 sessions a l’inici del procés manual, preparació d’uns 15 min",
       "Què es pot observar o avaluar": "L’alumnat documenta les idees inicials, els suggeriments seleccionats o descartats, les proves amb materials i les decisions pròpies.",
       "Currículum finlandès (OPS)": "Manualitats, cursos 7–9: S1 Innovació; S2 Disseny; S4 Documentació i avaluació",
       "Competències transversals a Finlàndia": "L1 Pensar i aprendre a aprendre; L5 Competència TIC; L6 Competència per a la vida laboral i emprenedoria",
@@ -8035,7 +8035,7 @@ const CATALOG = [
     "level": 3,
     "fields": {
       "Objectiu d’aprenentatge": "Comprendre el funcionament d’un programa i valorar propostes de refactorització mitjançant proves.",
-      "Durada": "1 lliçó (45 min)",
+      "Durada": "1 sessió (45 min)",
       "Què es pot observar o avaluar": "L’alumnat explica un fragment de codi, compara el comportament abans i després d’un canvi i justifica si l’accepta o el descarta.",
       "Currículum finlandès (OPS)": "L5 Competència TIC: Programació i treball basat en la indagació",
       "Competències transversals a Finlàndia": "L1 Pensar i aprendre a aprendre; L5 Competència TIC; L6 Competència per a la vida laboral i emprenedoria",
@@ -8067,7 +8067,7 @@ const CATALOG = [
     "level": 3,
     "fields": {
       "Objectiu d’aprenentatge": "Aplicar estratègies sistemàtiques de depuració i explicar la causa d’un error.",
-      "Durada": "1 lliçó (45 min)",
+      "Durada": "1 sessió (45 min)",
       "Què es pot observar o avaluar": "L’alumnat documenta una hipòtesi, les proves efectuades, la causa identificada i la correcció verificada.",
       "Currículum finlandès (OPS)": "L5 Competència TIC: Programació i treball basat en la indagació",
       "Competències transversals a Finlàndia": "L1 Pensar i aprendre a aprendre; L5 Competència TIC",
@@ -8100,7 +8100,7 @@ const CATALOG = [
     "level": 3,
     "fields": {
       "Objectiu d’aprenentatge": "Comparar un classificador basat en regles amb un model entrenat amb dades, utilitzant exemples de prova comuns.",
-      "Durada": "1 lliçó (45 min)",
+      "Durada": "1 sessió (45 min)",
       "Què es pot observar o avaluar": "L’alumnat explica els dos enfocaments, calcula els encerts en un mateix conjunt de prova i justifica les limitacions observades.",
       "Currículum finlandès (OPS)": "L5 Competència TIC: Programació i com funcionen les TIC",
       "Competències transversals a Finlàndia": "L1 Pensar i aprendre a aprendre; L5 Competència TIC",
@@ -8137,7 +8137,7 @@ const CATALOG = [
     "level": 3,
     "fields": {
       "Objectiu d’aprenentatge": "Dissenyar una estratègia de recollida i preparació de dades adequada a una tasca, considerant la representativitat i l’ètica.",
-      "Durada": "1 lliçó (45 min)",
+      "Durada": "1 sessió (45 min)",
       "Què es pot observar o avaluar": "L’alumnat justifica quines dades necessita un model, identifica riscos de biaix i proposa un conjunt de prova separat.",
       "Currículum finlandès (OPS)": "L5 Competència TIC: Com funcionen les TIC i treball basat en la indagació",
       "Competències transversals a Finlàndia": "L1 Pensar i aprendre a aprendre; L5 Competència TIC; L7 Participació, implicació i construcció d’un futur sostenible",
@@ -8173,7 +8173,7 @@ const CATALOG = [
     "level": 3,
     "fields": {
       "Objectiu d’aprenentatge": "Interpretar les condicions d’ús i els avisos de privacitat i distingir els requisits d’accés de les orientacions pedagògiques.",
-      "Durada": "1 lliçó (45 min)",
+      "Durada": "1 sessió (45 min)",
       "Què es pot observar o avaluar": "L’alumnat elabora una comparació documentada de serveis i justifica quines condicions cal comprovar abans d’un ús educatiu.",
       "Currículum finlandès (OPS)": "L5 Competència TIC: Ús responsable i segur de les TIC",
       "Competències transversals a Finlàndia": "L1 Pensar i aprendre a aprendre; L3 Cuidar-se i gestionar la vida quotidiana; L5 Competència TIC",
@@ -8206,7 +8206,7 @@ const CATALOG = [
     "level": 3,
     "fields": {
       "Objectiu d’aprenentatge": "Analitzar la personalització dels continguts i distingir funcions predictives i generatives.",
-      "Durada": "1 lliçó (45 min)",
+      "Durada": "1 sessió (45 min)",
       "Què es pot observar o avaluar": "L’alumnat explica com un patró d’interacció pot modificar les recomanacions i diferencia la simulació d’un sistema d’IA real.",
       "Currículum finlandès (OPS)": "Ensenyament de les TIC: algoritmes i com funcionen els serveis",
       "Competències transversals a Finlàndia": "L4 Multialfabetització; L5 Competència TIC",
@@ -8244,7 +8244,7 @@ const CATALOG = [
     "level": 3,
     "fields": {
       "Objectiu d’aprenentatge": "Identificar les accions que pot executar un agent d’IA i justificar els punts de supervisió i aprovació humana.",
-      "Durada": "1 lliçó (45 min), preparació uns 10 min",
+      "Durada": "1 sessió (45 min), preparació uns 10 min",
       "Què es pot observar o avaluar": "L’alumnat identifica almenys dos punts d’aprovació, una acció amb conseqüències difícils de revertir i les dades que no s’han de facilitar.",
       "Currículum finlandès (OPS)": "Ensenyament de les TIC: com funcionen els serveis; Ciències socials S1 Vida quotidiana i gestió de la pròpia vida (actuar com a consumidor)",
       "Competències transversals a Finlàndia": "L3 Cuidar-se i gestionar la vida quotidiana; L5 Competència TIC",
@@ -8495,7 +8495,7 @@ const CATALOG = [
     "level": 3,
     "fields": {
       "Objectiu d’aprenentatge": "Avaluar traduccions automàtiques i desenvolupar l’expressió pròpia en una altra llengua.",
-      "Durada": "1 lliçó (45 min)",
+      "Durada": "1 sessió (45 min)",
       "Què es pot observar o avaluar": "L’alumnat identifica un matís perdut o una decisió de traducció discutible i justifica una reformulació pròpia.",
       "Currículum finlandès (OPS)": "Llengua A1 o suec B1, cursos 7–9: S1 Creixement en diversitat cultural i consciència lingüística; S3 Desenvolupament de la competència lingüística, habilitats de producció de textos",
       "Competències transversals a Finlàndia": "L2 Competència cultural, interacció i autoexpressió; L4 Multialfabetització",
@@ -8784,7 +8784,7 @@ const CATALOG = [
     "level": 3,
     "fields": {
       "Objectiu d’aprenentatge": "Identificar riscos dels bots de conversa concebuts per fer companyia i proposar límits d’ús i vies d’ajuda.",
-      "Durada": "1 lliçó (45 min)",
+      "Durada": "1 sessió (45 min)",
       "Què es pot observar o avaluar": "L’alumnat identifica un patró de disseny que pot afavorir un ús excessiu i proposa un límit i una via de suport.",
       "Currículum finlandès (OPS)": "Educació per a la salut: salut i benestar (benestar mental, ús dels mitjans)",
       "Competències transversals a Finlàndia": "L3 Cuidar-se i gestionar la vida quotidiana; L4 Multialfabetització",
@@ -8817,7 +8817,7 @@ const CATALOG = [
     "level": 3,
     "fields": {
       "Objectiu d’aprenentatge": "Interpretar críticament dades d’activitat física i reconèixer les limitacions dels indicadors de benestar.",
-      "Durada": "1 lliçó (45 min)",
+      "Durada": "1 sessió (45 min)",
       "Què es pot observar o avaluar": "L’alumnat identifica un valor anòmal en un conjunt fictici, proposa una comprovació i explica què no es pot inferir sobre el benestar.",
       "Currículum finlandès (OPS)": "Educació física, cursos 7–9: S1 Capacitat física funcional (objectiu 5: avaluació i desenvolupament de les qualitats físiques)",
       "Competències transversals a Finlàndia": "L3 Cuidar-se i gestionar la vida quotidiana; L4 Multialfabetització",
@@ -8933,7 +8933,7 @@ const CATALOG = [
     "level": 3,
     "fields": {
       "Objectiu d’aprenentatge": "Avaluar críticament les dades geogràfiques i les representacions cartogràfiques.",
-      "Durada": "1 lliçó (45 min)",
+      "Durada": "1 sessió (45 min)",
       "Què es pot observar o avaluar": "L’alumnat justifica l’ús de la IA i contrasta les xifres i el mapa amb una font fiable; identifica una distorsió o limitació de la representació.",
       "Currículum finlandès (OPS)": "Geografia: informació geoespacial i medi ambient",
       "Competències transversals a Finlàndia": "L4 Multialfabetització; L5 Competència TIC",
@@ -8968,7 +8968,7 @@ const CATALOG = [
     "level": 3,
     "fields": {
       "Objectiu d’aprenentatge": "Avaluar críticament les receptes suggerides per la IA abans d’aplicar-les.",
-      "Durada": "1 lliçó (45 min)",
+      "Durada": "1 sessió (45 min)",
       "Què es pot observar o avaluar": "L’alumnat identifica una errada o omissió relativa a les quantitats, els al·lèrgens o la seguretat alimentària i la corregeix amb una font fiable.",
       "Currículum finlandès (OPS)": "Economia domèstica, cursos 7–9: S1 Competència alimentària i cultura alimentària (objectiu 10: recuperació d’informació i informació fiable)",
       "Competències transversals a Finlàndia": "L3 Cuidar-se i gestionar la vida quotidiana; L4 Multialfabetització",
@@ -9038,7 +9038,7 @@ const CATALOG = [
     "level": 3,
     "fields": {
       "Objectiu d’aprenentatge": "Analitzar les tasques professionals i l’impacte potencial de la IA per identificar les pròpies fortaleses i necessitats formatives.",
-      "Durada": "1 lliçó i una entrevista com a deures, preparació d’uns 10 min",
+      "Durada": "1 sessió i una entrevista com a deures, preparació d’uns 10 min",
       "Què es pot observar o avaluar": "L’alumnat justifica, per a una ocupació, quines tasques requereixen intervenció humana i quines habilitats cal desenvolupar.",
       "Currículum finlandès (OPS)": "Orientació de l’alumnat, cursos 7–9: S2 Autoconeixement i planificació de la trajectòria professional al llarg de la vida; S3 Competències necessàries en els estudis i la vida laboral; S4 Coneixement del món laboral.",
       "Competències transversals a Finlàndia": "L6 Competència per a la vida laboral i emprenedoria; L1 Pensar i aprendre a aprendre; L7 Participació, implicació i construcció d’un futur sostenible",
@@ -9118,7 +9118,7 @@ const CATALOG = [
     "level": 3,
     "fields": {
       "Objectiu d’aprenentatge": "Cercar informació sobre estudis postobligatoris i avaluar la fiabilitat de les fonts.",
-      "Durada": "1 lliçó (45 min), preparació uns 10 min",
+      "Durada": "1 sessió (45 min), preparació uns 10 min",
       "Què es pot observar o avaluar": "L’alumnat assenyala discrepàncies entre la resposta generada i la informació oficial i justifica quina font utilitzaria per prendre una decisió.",
       "Currículum finlandès (OPS)": "Orientació de l’alumnat, cursos 7–9: S5 Estudis posteriors i sol·licitud d’accés (objectius 8 i 9: fiabilitat de les fonts d’informació).",
       "Competències transversals a Finlàndia": "L4 Multialfabetització; L5 Competència TIC; L6 Competència per a la vida laboral i emprenedoria",
@@ -9200,7 +9200,7 @@ const CATALOG = [
     "level": 3,
     "fields": {
       "Objectiu d’aprenentatge": "Organitzar i visualitzar dades i identificar representacions estadístiques que poden induir a error.",
-      "Durada": "1 lliçó (45 min)",
+      "Durada": "1 sessió (45 min)",
       "Què es pot observar o avaluar": "L’alumnat contrasta el gràfic amb les dades originals, detecta discrepàncies i explica com una decisió gràfica pot alterar la interpretació.",
       "Competències transversals a Finlàndia": "L1 Pensar i aprendre a aprendre; L4 Multialfabetització; L5 Competència TIC",
       "Activitat": "L’alumnat organitza un conjunt de dades i analitza una proposta de visualització preparada pel docent o obtinguda amb una eina d’IA autoritzada. Comprova xifres, unitats, escala, etiquetes i correspondència amb les dades d’origen. Compara dos gràfics amb les mateixes dades i explica com una escala truncada pot exagerar diferències, segons el tipus de gràfic.",
@@ -9260,7 +9260,7 @@ const CATALOG = [
     "level": 3,
     "fields": {
       "Objectiu d’aprenentatge": "Comprendre les limitacions de la IA generativa i exercir el judici propi durant el procés de creació.",
-      "Durada": "1 lliçó (45 min)",
+      "Durada": "1 sessió (45 min)",
       "Què es pot observar o avaluar": "L’alumnat justifica els canvis en les indicacions i identifica les modificacions que ha introduït en el contingut final.",
       "Competències transversals a Finlàndia": "L1 Pensar i aprendre a aprendre; L4 Multialfabetització; L7 Participació, implicació i construcció d’un futur sostenible",
       "Activitat": "L’alumnat explora què aporta la IA generativa a la producció de continguts mitjançant respostes preparades pel docent o obtingudes amb una eina autoritzada. Defineix un propòsit, reformula les indicacions segons els resultats i argumenta les decisions d’ús. Revisa i edita el text abans d’utilitzar-lo, i formula una opinió pròpia sobre les repercussions socials de la IA.",
@@ -9293,7 +9293,7 @@ const CATALOG = [
     "level": 3,
     "fields": {
       "Objectiu d’aprenentatge": "Distingir la fluïdesa lingüística de la fiabilitat del contingut generat.",
-      "Durada": "1 lliçó (45 min)",
+      "Durada": "1 sessió (45 min)",
       "Què es pot observar o avaluar": "L’alumnat identifica afirmacions o referències no avalades i explica per què una formulació convincent no garanteix la veracitat.",
       "Competències transversals a Finlàndia": "L4 Multialfabetització; L1 Pensar i aprendre a aprendre",
       "Activitat": "L’alumnat analitza un text generat amb una expressió fluida que inclou afirmacions incorrectes o fonts no verificades. Comprova les afirmacions i explica com la formulació pot influir en la percepció de credibilitat. Proposa correccions fonamentades.",
@@ -9328,7 +9328,7 @@ const CATALOG = [
     "level": 3,
     "fields": {
       "Objectiu d’aprenentatge": "Analitzar com la formulació de les indicacions, el context i les restriccions influeixen en el resultat generat.",
-      "Durada": "1 lliçó (45 min)",
+      "Durada": "1 sessió (45 min)",
       "Què es pot observar o avaluar": "L’alumnat mostra, amb exemples comparables, com el context i les restriccions han modificat el resultat.",
       "Competències transversals a Finlàndia": "L1 Pensar i aprendre a aprendre; L5 Competència TIC",
       "Activitat": "L’alumnat formula una indicació inicial i n’elabora versions successives. Compara respostes preparades pel docent o obtingudes amb una eina autoritzada i determina si els canvis les apropen al propòsit definit. Justifica quina versió utilitza i edita el contingut final segons criteris propis.",
@@ -9363,7 +9363,7 @@ const CATALOG = [
     "level": 3,
     "fields": {
       "Objectiu d’aprenentatge": "Distingir les dades d’una anàlisi de les dades necessàries per entrenar un model i avaluar críticament les visualitzacions.",
-      "Durada": "1 lliçó (45 min)",
+      "Durada": "1 sessió (45 min)",
       "Què es pot observar o avaluar": "L’alumnat comprova una visualització amb les dades originals i justifica quines dades caldrien per entrenar un sistema per a un objectiu determinat.",
       "Competències transversals a Finlàndia": "L1 Pensar i aprendre a aprendre; L4 Multialfabetització; L5 Competència TIC",
       "Activitat": "L’alumnat organitza i resumeix dades a partir de propostes preparades pel docent o obtingudes amb una eina d’IA autoritzada i comprova les xifres i els gràfics amb les dades originals. Dissenya una proposta de dades d’entrenament per a un sistema hipotètic: especifica què voldria predir o classificar i quines dades representatives caldrien. Identifica també una representació estadística que pot induir a error. No cal entrenar cap model.",
@@ -9397,7 +9397,7 @@ const CATALOG = [
     "level": 3,
     "fields": {
       "Objectiu d’aprenentatge": "Acordar el paper de la IA en un projecte i avaluar la cooperació.",
-      "Durada": "diverses lliçons (projecte)",
+      "Durada": "diverses sessions (projecte)",
       "Què es pot observar o avaluar": "Cada membre documenta la seva contribució i el grup justifica els acords i avalua el seu compliment.",
       "Competències transversals a Finlàndia": "L2, L6, L7",
       "Activitat": "Planifiqueu un projecte en grup. Acordeu per escrit les tasques, responsabilitats i usos permesos de la IA, inclosa l’opció de prescindir-ne. Debateu els impactes i resoleu discrepàncies amb arguments. Documenteu les aportacions i reviseu els acords al final.",
@@ -9464,7 +9464,7 @@ const CATALOG = [
     "level": 3,
     "fields": {
       "Objectiu d’aprenentatge": "Analitzar errors de classificació i interpretar amb prudència les puntuacions de confiança i els mapes de calor.",
-      "Durada": "1 lliçó (45 min)",
+      "Durada": "1 sessió (45 min)",
       "Què es pot observar o avaluar": "L’alumnat documenta un error, una variable modificada i els límits de la interpretació del mapa de calor.",
       "Competències transversals a Finlàndia": "L1, L4, L5",
       "Activitat": "Si el centre ha validat Breakable Machine, compareu classificacions d’objectes en variar una condició cada vegada, com el fons o la il·luminació. Registreu la classe prevista, la puntuació i l’encert. Observeu el mapa de calor com a indici de les regions influents, no com a explicació causal completa. Si no s’ha validat, analitzeu captures i resultats preparats.",
@@ -9501,7 +9501,7 @@ const CATALOG = [
     "level": 3,
     "fields": {
       "Objectiu d’aprenentatge": "Comprendre la predicció probabilística i la influència de les dades en un model de llenguatge.",
-      "Durada": "1 lliçó (45 min)",
+      "Durada": "1 sessió (45 min)",
       "Què es pot observar o avaluar": "L’alumnat compara resultats de dos entrenaments i explica una diferència observada i una limitació.",
       "Competències transversals a Finlàndia": "L1, L4",
       "Activitat": "Si el centre ha validat Little Language Machine, entreneu dos models amb dos conjunts de textos ficticis o amb drets d’ús adequats. Mantingueu les altres condicions comparables i observeu les continuacions generades. Analitzeu com les freqüències i els patrons poden influir en el resultat. Distingiu la selecció probabilística de l’elecció obligatòria de la paraula més probable. Si no s’ha validat l’eina, compareu continuacions preparades i simuleu el sorteig ponderat.",
@@ -9604,7 +9604,7 @@ const CATALOG = [
     "level": 3,
     "fields": {
       "Objectiu d’aprenentatge": "Reconèixer errors en l’ús de la IA, adoptar mesures de reparació i ajustar les pràctiques futures.",
-      "Durada": "1 lliçó (45 min)",
+      "Durada": "1 sessió (45 min)",
       "Què es pot observar o avaluar": "L’alumnat identifica l’error, proposa una actuació adequada i explica a quin adult de confiança pot recórrer. Competències transversals: L1 Pensar i aprendre a aprendre; L3 Cura personal i gestió de la vida quotidiana; L7 Participació i implicació.",
       "Competències transversals a Finlàndia": "L1, L3, L7",
       "Activitat": "Analitzeu situacions fictícies: s’han compartit dades personals amb un servei d’IA; s’ha delegat una tasca sense aprendre’n el contingut; s’ha donat per bona una resposta errònia; s’ha tractat un bot de conversa com un amic. En grups, identifiqueu què ha passat, proposeu mesures de reparació i decidiu com evitar que es repeteixi. Si s’han compartit dades, informeu un adult de confiança i seguiu el protocol del centre; esborrar una conversa no garanteix la supressió de totes les dades. Prepareu una llista de pautes d’actuació.",
@@ -9636,7 +9636,7 @@ const CATALOG = [
     "level": 3,
     "fields": {
       "Objectiu d’aprenentatge": "Identificar estratègies de disseny que fomenten la implicació i l’ús continuat, i preservar l’autonomia personal.",
-      "Durada": "1 lliçó (45 min)",
+      "Durada": "1 sessió (45 min)",
       "Què es pot observar o avaluar": "L’alumnat identifica característiques de disseny i possibles incentius comercials, i assenyala una persona o un servei de suport al qual pot recórrer. Competències transversals: L3 Cura personal i gestió de la vida quotidiana; L4 Multialfabetització; L7 Participació i implicació.",
       "Competències transversals a Finlàndia": "L3, L4, L7",
       "Activitat": "Analitzeu exemples ficticis d’interaccions amb bots de conversa: disponibilitat, to afable, respostes complaents o recuperació de context. Examineu com aquestes característiques poden fomentar l’ús continuat i com es poden relacionar amb models de negoci basats en subscripcions o publicitat. Reflexioneu sobre els moments en què una persona podria preferir conversar amb un bot i identifiqueu alternatives de suport humà.",
@@ -9702,7 +9702,7 @@ const CATALOG = [
     "level": 3,
     "fields": {
       "Objectiu d’aprenentatge": "Aplicar la rutina de tres preguntes i investigar la procedència d’una font mitjançant la lectura lateral.",
-      "Durada": "1 lliçó (45 min)",
+      "Durada": "1 sessió (45 min)",
       "Què es pot observar o avaluar": "L’alumnat documenta les respostes a les tres preguntes, identifica les fonts consultades i justifica si ha canviat la valoració inicial. Competències transversals: L1 Pensar i aprendre a aprendre; L4 Multialfabetització.",
       "Competències transversals a Finlàndia": "L1, L4",
       "Activitat": "Presenteu una publicació o pàgina desconeguda. Abans d’acceptar-ne les afirmacions, investigueu qui hi ha darrere de la informació, en quines proves es basa i què en diuen altres fonts independents. Obriu altres pestanyes per investigar l’autoria, la reputació i les proves disponibles. Compareu la valoració inicial amb la final i documenteu els dubtes que persisteixen.",
@@ -9794,7 +9794,7 @@ const CATALOG = [
     "level": 4,
     "fields": {
       "Objectiu d’aprenentatge": "Analitzar sistemàticament com la llengua, el context i els exemples d’una indicació condicionen els resultats.",
-      "Durada": "1 lliçó (45 min)",
+      "Durada": "1 sessió (45 min)",
       "Què es pot observar o avaluar": "L’alumnat documenta una comparació controlada, avalua les respostes amb criteris explícits i justifica les conclusions sense generalitzar a tots els models.",
       "Currículum finlandès (LOPS)": "Llengües estrangeres (ENA anglès, RAB francès, RUA suec): comunicació oral i escrita",
       "Competències transversals a Finlàndia": "Competència multidisciplinària i creativa; Competència d’interacció",
@@ -9889,7 +9889,7 @@ const CATALOG = [
     "level": 4,
     "fields": {
       "Objectiu d’aprenentatge": "Revisar un text argumentatiu propi mitjançant l’avaluació crítica de contraarguments i retroacció.",
-      "Durada": "1 lliçó (45 min)",
+      "Durada": "1 sessió (45 min)",
       "Què es pot observar o avaluar": "L’alumnat documenta almenys dues decisions de revisió, n’explica les evidències i manté l’autoria del text.",
       "Currículum finlandès (LOPS)": "Llengua materna i literatura (ÄI): Elaboració de textos i argumentació",
       "Competències transversals a Finlàndia": "Competència d’interacció; Competència multidisciplinària i creativa",
@@ -9922,7 +9922,7 @@ const CATALOG = [
     "level": 4,
     "fields": {
       "Objectiu d’aprenentatge": "Identificar convencions de diferents gèneres textuals i avaluar la qualitat d’una anàlisi generada amb IA.",
-      "Durada": "1 lliçó (45 min)",
+      "Durada": "1 sessió (45 min)",
       "Què es pot observar o avaluar": "L’alumnat justifica les característiques de cada gènere amb exemples del text i identifica almenys una aportació o limitació de l’anàlisi generada.",
       "Currículum finlandès (LOPS)": "Llengua materna i literatura (ÄI): Anàlisi de gènere i producció de textos",
       "Competències transversals a Finlàndia": "Competència multidisciplinària i creativa; Competència d’interacció",
@@ -9956,7 +9956,7 @@ const CATALOG = [
     "level": 4,
     "fields": {
       "Objectiu d’aprenentatge": "Avaluar críticament representacions estadístiques i justificar-ne l’adequació a les dades i a la finalitat comunicativa.",
-      "Durada": "1 lliçó (45 min)",
+      "Durada": "1 sessió (45 min)",
       "Què es pot observar o avaluar": "L’alumnat comprova els valors, les unitats i les escales de dos gràfics i justifica una representació adequada.",
       "Currículum finlandès (LOPS)": "MAB5 Estadística i probabilitat; MAA8 Estadística i probabilitat",
       "Competències transversals a Finlàndia": "Competència multidisciplinària i creativa; Competència social",
@@ -9989,7 +9989,7 @@ const CATALOG = [
     "level": 4,
     "fields": {
       "Objectiu d’aprenentatge": "Avaluar la validesa d’una resolució matemàtica i comparar estratègies de raonament.",
-      "Durada": "diverses lliçons (projecte)",
+      "Durada": "diverses sessions (projecte)",
       "Què es pot observar o avaluar": "L’alumnat justifica els passos d’una resolució, identifica errors si n’hi ha i contrasta una estratègia pròpia amb l’alternativa generada.",
       "Currículum finlandès (LOPS)": "MAY1 Nombres i equacions; objectius generals de les matemàtiques",
       "Competències transversals a Finlàndia": "Competència multidisciplinària i creativa",
@@ -10059,7 +10059,7 @@ const CATALOG = [
     "level": 4,
     "fields": {
       "Objectiu d’aprenentatge": "Construir i comparar models matemàtics d’un fenomen i justificar els supòsits i les limitacions.",
-      "Durada": "1 lliçó (45 min)",
+      "Durada": "1 sessió (45 min)",
       "Què es pot observar o avaluar": "L’alumnat formula un model propi, compara una alternativa i valida el resultat amb dades o condicions del problema.",
       "Currículum finlandès (LOPS)": "MAB4 Models matemàtics; MAA11 algoritmes i teoria de nombres",
       "Competències transversals a Finlàndia": "Competència multidisciplinària i creativa",
@@ -10173,7 +10173,7 @@ const CATALOG = [
     "level": 4,
     "fields": {
       "Objectiu d’aprenentatge": "Aplicar els criteris de classificació del Reglament europeu d’IA a casos contextualitzats i justificar les garanties pertinents.",
-      "Durada": "1 lliçó (45 min)",
+      "Durada": "1 sessió (45 min)",
       "Què es pot observar o avaluar": "L’alumnat identifica la finalitat prevista d’un sistema, cita la disposició aplicable i diferencia classificació jurídica, riscos i obligacions.",
       "Currículum finlandès (LOPS)": "Estudis socials (YH1–YH3): anàlisi social (regulació, drets)",
       "Competències transversals a Finlàndia": "Competència social; Competència ètica i mediambiental",
@@ -10209,7 +10209,7 @@ const CATALOG = [
     "level": 4,
     "fields": {
       "Objectiu d’aprenentatge": "Comparar estratègies internacionals d’IA i analitzar la posició de Catalunya i de l’Estat espanyol en el marc europeu.",
-      "Durada": "1 lliçó (45 min)",
+      "Durada": "1 sessió (45 min)",
       "Què es pot observar o avaluar": "L’alumnat compara documents datats amb criteris comuns, contrasta una afirmació amb fonts independents i justifica una conclusió.",
       "Currículum finlandès (LOPS)": "Estudis socials (YH1–YH3): anàlisi social (política internacional)",
       "Competències transversals a Finlàndia": "Competència global i cultural; Competència social",
@@ -10278,7 +10278,7 @@ const CATALOG = [
     "level": 4,
     "fields": {
       "Objectiu d’aprenentatge": "Identificar com l’enquadrament i les indicacions poden condicionar els relats generats i contrastar-ne la veracitat.",
-      "Durada": "1 lliçó (45 min)",
+      "Durada": "1 sessió (45 min)",
       "Què es pot observar o avaluar": "L’alumnat identifica omissions, recursos retòrics o diferències d’èmfasi i comprova les afirmacions amb fonts.",
       "Currículum finlandès (LOPS)": "Estudis socials/Història Alfabetització mediàtica i anàlisi social",
       "Competències transversals a Finlàndia": "Competència social; Competència global i cultural",
@@ -10319,7 +10319,7 @@ const CATALOG = [
       "Currículum finlandès (LOPS)": "Història (HI1–HI3): ús i interpretació de la història",
       "Competències transversals a Finlàndia": "Competència social; Competència multidisciplinària i creativa",
       "Activitat": "Compareu el desenvolupament de la IA amb transformacions com la difusió de la impremta, la industrialització o Internet. Utilitzeu una taula comuna: context, canvis, grups beneficiats o perjudicats, respostes institucionals i evidències. Distingiu efectes documentats, interpretacions i previsions. Formuleu una conclusió sobre què permet explicar l’analogia i què en queda fora.",
-      "Preguntes per conversar": "● Quines continuïtats observeu? ● Quines diferències limiten la comparació? ● Com van intervenir les institucions i els grups socials? ● Quines lliçons es poden considerar sense pressupostar el futur?",
+      "Preguntes per conversar": "● Quines continuïtats observeu? ● Quines diferències limiten la comparació? ● Com van intervenir les institucions i els grups socials? ● Quins aprenentatges se’n poden extreure sense donar per fet què passarà en el futur?",
       "Orientacions per al docent": "Utilitzeu fonts històriques adequades i la plantilla de HY 6. Eviteu presentar els canvis com a inevitables o equiparar contextos diferents sense justificació. No cal utilitzar IA.",
       "On encaixa": "Interpretació històrica, transformacions tecnològiques i anàlisi social.",
       "La IA al servei del pensament humà": "L’alumnat situa la IA en un context històric i examina com les decisions socials i institucionals poden condicionar-ne el desenvolupament."
@@ -10407,7 +10407,7 @@ const CATALOG = [
     "level": 4,
     "fields": {
       "Objectiu d’aprenentatge": "Analitzar els impactes ambientals de la infraestructura d’IA i comparar estimacions amb límits metodològics explícits.",
-      "Durada": "1 lliçó (45 min)",
+      "Durada": "1 sessió (45 min)",
       "Què es pot observar o avaluar": "L’alumnat documenta fonts, unitats i límits de sistema i explica per què dues estimacions poden no ser comparables.",
       "Currículum finlandès (LOPS)": "Química (KE): futur sostenible (anàlisi del cicle de vida)",
       "Competències transversals a Finlàndia": "Competència ètica i mediambiental; Competència multidisciplinària i creativa",
@@ -10474,7 +10474,7 @@ const CATALOG = [
     "level": 4,
     "fields": {
       "Objectiu d’aprenentatge": "Dissenyar una investigació experimental i avaluar alternatives amb criteris metodològics i de seguretat.",
-      "Durada": "1 lliçó (45 min)",
+      "Durada": "1 sessió (45 min)",
       "Què es pot observar o avaluar": "L’alumnat identifica variables, controls i fonts d’error, i justifica els suggeriments acceptats o rebutjats.",
       "Currículum finlandès (LOPS)": "Física i biologia (FY/BI): Investigació científica (disseny experimental)",
       "Competències transversals a Finlàndia": "Competència multidisciplinària i creativa",
@@ -11289,7 +11289,7 @@ const CATALOG = [
     "level": 4,
     "fields": {
       "Objectiu d’aprenentatge": "Comprendre la funció d’una API, les instruccions de sistema i els paràmetres de generació.",
-      "Durada": "1 lliçó (45 min)",
+      "Durada": "1 sessió (45 min)",
       "Què es pot observar o avaluar": "L’alumnat interpreta una petició simulada i compara resultats modificant una variable cada vegada.",
       "Currículum finlandès (LOPS)": "Estudis optatius TIC específics de l’escola: comprensió tècnica",
       "Competències transversals a Finlàndia": "Competència multidisciplinària i creativa",
@@ -11323,7 +11323,7 @@ const CATALOG = [
     "level": 4,
     "fields": {
       "Objectiu d’aprenentatge": "Desenvolupar i revisar codi amb criteris de correcció, comprensió i seguretat.",
-      "Durada": "1 lliçó (45 min)",
+      "Durada": "1 sessió (45 min)",
       "Què es pot observar o avaluar": "L’alumnat explica els canvis, comprova els resultats amb proves i justifica quins suggeriments incorpora.",
       "Currículum finlandès (LOPS)": "Estudis optatius TIC específics de l’escola: programació",
       "Competències transversals a Finlàndia": "Competència multidisciplinària i creativa",
@@ -12485,7 +12485,7 @@ const CATALOG = [
     "level": 5,
     "fields": {
       "Objectiu d’aprenentatge": "Practicar la comunicació professional, utilitzar la IA de manera responsable i declarar-ne l’ús.",
-      "Durada": "1 lliçó (45 min)",
+      "Durada": "1 sessió (45 min)",
       "Què es pot observar o avaluar": "L’alumnat elabora un esborrany propi, valora la retroacció rebuda, justifica els canvis introduïts i declara l’ús de la IA.",
       "Unitats comunes de la FP finlandesa (YTO)": "Competència de comunicació i interacció: comunicació i interacció en llengua materna",
       "Competències transversals a Finlàndia": "Multialfabetització; competències digitals",
@@ -12520,7 +12520,7 @@ const CATALOG = [
     "level": 5,
     "fields": {
       "Objectiu d’aprenentatge": "Desenvolupar l’avaluació crítica de les fonts i la cerca responsable d’informació professional.",
-      "Durada": "1 lliçó (45 min)",
+      "Durada": "1 sessió (45 min)",
       "Què es pot observar o avaluar": "L’alumnat contrasta afirmacions concretes amb fonts fiables, identifica discrepàncies i justifica quina informació faria servir en un context professional.",
       "Unitats comunes de la FP finlandesa (YTO)": "Competència de comunicació i interacció: comunicació i interacció en llengua materna (avaluació crítica de la informació)",
       "Competències transversals a Finlàndia": "Multialfabetització; competències digitals",
@@ -12554,7 +12554,7 @@ const CATALOG = [
     "level": 5,
     "fields": {
       "Objectiu d’aprenentatge": "Analitzar les repercussions de la IA en les tasques professionals i desenvolupar la capacitat de prendre decisions sobre el seu ús.",
-      "Durada": "1 lliçó + deures",
+      "Durada": "1 sessió + deures",
       "Què es pot observar o avaluar": "L’alumnat identifica usos possibles de la IA en el sector i argumenta quan convé utilitzar-la i quines decisions han de quedar sota responsabilitat humana.",
       "Unitats comunes de la FP finlandesa (YTO)": "Competència ciutadana i laboral: actuació en l’àmbit laboral (desenvolupament professional)",
       "Competències transversals a Finlàndia": "Competències digitals; habilitats de desenvolupament personal",
@@ -12587,7 +12587,7 @@ const CATALOG = [
     "level": 5,
     "fields": {
       "Objectiu d’aprenentatge": "Aplicar el càlcul a situacions professionals, verificar-ne els resultats i valorar l’ús responsable de la IA.",
-      "Durada": "1 lliçó (45 min)",
+      "Durada": "1 sessió (45 min)",
       "Què es pot observar o avaluar": "L’alumnat resol un càlcul per un procediment propi, compara els resultats amb els de la IA i justifica la verificació d’unitats, operacions i resultat.",
       "Unitats comunes de la FP finlandesa (YTO)": "Competència matemàtica i científica: matemàtiques i la seva aplicació",
       "Competències transversals a Finlàndia": "Competències matemàtiques, científiques i tecnològiques; competències digitals",
@@ -12621,7 +12621,7 @@ const CATALOG = [
     "level": 5,
     "fields": {
       "Objectiu d’aprenentatge": "Desenvolupar el tractament de dades, l’alfabetització estadística i l’avaluació crítica de les visualitzacions.",
-      "Durada": "1 lliçó (45 min)",
+      "Durada": "1 sessió (45 min)",
       "Què es pot observar o avaluar": "L’alumnat elabora una visualització de dades, en comprova els valors, les unitats i la representació, i corregeix les interpretacions no justificades.",
       "Unitats comunes de la FP finlandesa (YTO)": "Competència matemàtica i científica: matemàtiques i la seva aplicació; Competència de comunicació i interacció: actuació en un entorn digital",
       "Competències transversals a Finlàndia": "Competències matemàtiques, científiques i tecnològiques; competències digitals",
@@ -12721,7 +12721,7 @@ const CATALOG = [
     "level": 5,
     "fields": {
       "Objectiu d’aprenentatge": "Desenvolupar la cerca d’informació científica i tècnica, l’avaluació crítica de les fonts i l’ús responsable de la IA.",
-      "Durada": "1 lliçó (45 min)",
+      "Durada": "1 sessió (45 min)",
       "Què es pot observar o avaluar": "L’alumnat identifica afirmacions verificables, les contrasta amb documentació tècnica pertinent i justifica si són fiables i aplicables al cas.",
       "Unitats comunes de la FP finlandesa (YTO)": "Competència matemàtica i científica (avaluació crítica de la informació)",
       "Competències transversals a Finlàndia": "Competències matemàtiques, científiques i tecnològiques; multialfabetització",
@@ -12755,7 +12755,7 @@ const CATALOG = [
     "level": 5,
     "fields": {
       "Objectiu d’aprenentatge": "Interpretar dades d’observació i mesurament mitjançant un enfocament d’indagació i amb responsabilitat professional.",
-      "Durada": "1 lliçó (45 min)",
+      "Durada": "1 sessió (45 min)",
       "Què es pot observar o avaluar": "L’alumnat contrasta la interpretació generada amb els registres originals, identifica omissions o errors i justifica conclusions a partir de les dades.",
       "Unitats comunes de la FP finlandesa (YTO)": "Competència matemàtica i científica (treball basat en la indagació)",
       "Competències transversals a Finlàndia": "Competències matemàtiques, científiques i tecnològiques; competències digitals",
@@ -12824,7 +12824,7 @@ const CATALOG = [
     "level": 5,
     "fields": {
       "Objectiu d’aprenentatge": "Desenvolupar l’avaluació crítica de les fonts i la cerca responsable d’informació sobre qüestions socials relacionades amb el sector professional.",
-      "Durada": "1 lliçó (45 min)",
+      "Durada": "1 sessió (45 min)",
       "Què es pot observar o avaluar": "L’alumnat identifica les afirmacions verificables, distingeix fets i opinions i argumenta la fiabilitat i la pertinència de les fonts consultades.",
       "Unitats comunes de la FP finlandesa (YTO)": "Competència ciutadana i laboral: participació social i ciutadana (avaluar la informació)",
       "Competències transversals a Finlàndia": "Competència social i ciutadana; multialfabetització",
@@ -12858,7 +12858,7 @@ const CATALOG = [
     "level": 5,
     "fields": {
       "Objectiu d’aprenentatge": "Analitzar els canvis en les tasques professionals associats a la IA i desenvolupar la capacitat de prendre decisions sobre el propi desenvolupament professional.",
-      "Durada": "1 lliçó + deures",
+      "Durada": "1 sessió + deures",
       "Què es pot observar o avaluar": "L’alumnat diferencia usos documentats i possibles escenaris futurs, identifica competències que convé desenvolupar i justifica un pla de preparació professional.",
       "Unitats comunes de la FP finlandesa (YTO)": "Competència ciutadana i laboral: actuació en l’àmbit laboral",
       "Competències transversals a Finlàndia": "Habilitats de desenvolupament personal; competència social i ciutadana",
@@ -12890,7 +12890,7 @@ const CATALOG = [
     "level": 5,
     "fields": {
       "Objectiu d’aprenentatge": "Interpretar dades de mesurament i comprovar la validesa de les conclusions suggerides per IA.",
-      "Durada": "1 lliçó (45 min)",
+      "Durada": "1 sessió (45 min)",
       "Què es pot observar o avaluar": "L’alumnat comprova unitats, càlculs i incerteses i justifica una conclusió amb les dades originals.",
       "Unitats comunes de la FP finlandesa (YTO)": "Competència matemàtica i científica: fenòmens físics i químics i la seva aplicació",
       "Competències transversals a Finlàndia": "Competències matemàtiques, científiques i tecnològiques; Competències digitals",
@@ -12990,7 +12990,7 @@ const CATALOG = [
     "level": 5,
     "fields": {
       "Objectiu d’aprenentatge": "Desenvolupar una proposta creativa, avaluar les aportacions generades i documentar-ne l’ús i els drets.",
-      "Durada": "1 lliçó (45 min)",
+      "Durada": "1 sessió (45 min)",
       "Què es pot observar o avaluar": "L’alumnat presenta una producció pròpia, justifica les decisions de revisió i identifica les aportacions generades i les condicions d’ús dels recursos.",
       "Unitats comunes de la FP finlandesa (YTO)": "Competència de comunicació i interacció: art i expressió creativa",
       "Competències transversals a Finlàndia": "Consciència cultural; competències digitals",
@@ -13094,7 +13094,7 @@ const CATALOG = [
     "level": 5,
     "fields": {
       "Objectiu d’aprenentatge": "Seleccionar una eina d’IA adequada a una tasca professional i valorar-ne les prestacions, les limitacions i les condicions d’ús.",
-      "Durada": "1 lliçó (45 min)",
+      "Durada": "1 sessió (45 min)",
       "Què es pot observar o avaluar": "L’alumnat justifica l’elecció de l’eina, identifica les dades que pot tractar, comprova el resultat i descriu les aportacions pròpies.",
       "Unitats comunes de la FP finlandesa (YTO)": "Competència de comunicació i interacció: actuació en un entorn digital",
       "Competències transversals a Finlàndia": "Competències digitals; habilitats de desenvolupament personal",
@@ -13193,7 +13193,7 @@ const CATALOG = [
     "level": 5,
     "fields": {
       "Objectiu d’aprenentatge": "Desenvolupar estratègies d’aprenentatge autònom amb IA que afavoreixin la comprensió i la pràctica de les competències professionals.",
-      "Durada": "1 lliçó (45 min)",
+      "Durada": "1 sessió (45 min)",
       "Què es pot observar o avaluar": "L’alumnat compara la comprensió inicial i final, verifica les explicacions de la IA i justifica una estratègia d’estudi que pugui aplicar de manera autònoma.",
       "Unitats comunes de la FP finlandesa (YTO)": "Competència ciutadana i laboral: habilitats d’estudi i planificació professional",
       "Competències transversals a Finlàndia": "Habilitats de desenvolupament personal; competències digitals",
@@ -13293,7 +13293,7 @@ const CATALOG = [
     "level": 5,
     "fields": {
       "Objectiu d’aprenentatge": "Identificar aplicacions d’IA del sector professional i comprendre quina funció tenen en el procés de treball.",
-      "Durada": "1 lliçó + deures",
+      "Durada": "1 sessió + deures",
       "Què es pot observar o avaluar": "El grup identifica tres aplicacions documentades, explica quina funció tenen i indica les fonts consultades. Vinculació professional: domini del procés de treball i de les eines.",
       "Competències transversals a Finlàndia": "Competències digitals; habilitats de desenvolupament personal",
       "Activitat": "En grups reduïts, l’alumnat elabora un mapa de tasques, dispositius i programes del seu sector que incorporen funcions d’IA. Identifica la finalitat de cada aplicació a partir de documentació tècnica o exemples verificables. Distingeix els usos documentats dels usos possibles i de l’automatització convencional. Presenta les conclusions al grup.",
@@ -13388,7 +13388,7 @@ const CATALOG = [
     "level": 5,
     "fields": {
       "Objectiu d’aprenentatge": "Seleccionar una eina d’IA i formular indicacions adequades a la finalitat de la tasca, tenint en compte les condicions d’ús.",
-      "Durada": "1 lliçó (45 min)",
+      "Durada": "1 sessió (45 min)",
       "Què es pot observar o avaluar": "L’alumnat justifica l’elecció de l’eina, compara dues formulacions d’una indicació, verifica els resultats i explica els canvis introduïts. Vinculació professional: domini d’eines i mètodes.",
       "Competències transversals a Finlàndia": "Competències digitals; multialfabetització",
       "Activitat": "L’alumnat consulta les funcions i les condicions d’ús de les eines d’IA del sector. Selecciona una eina autoritzada o compara la documentació i les mostres preparades de diverses eines, i defineix una tasca professional fictícia. Formula una indicació inicial i la revisa incorporant el context, la finalitat o els requisits del resultat. Compara les respostes, comprova si s’ajusten als criteris establerts i documenta les limitacions. Una resposta més convincent no implica necessàriament una resposta més fiable.",
@@ -13423,7 +13423,7 @@ const CATALOG = [
     "level": 5,
     "fields": {
       "Objectiu d’aprenentatge": "Desenvolupar la cerca i el tractament de dades i l’avaluació crítica de les fonts i els resultats generats per IA.",
-      "Durada": "1 lliçó (45 min)",
+      "Durada": "1 sessió (45 min)",
       "Què es pot observar o avaluar": "L’alumnat identifica afirmacions o dades verificables, les contrasta amb fonts o registres originals i justifica quins resultats es poden utilitzar. Vinculació professional: domini dels coneixements que sustenten el treball.",
       "Competències transversals a Finlàndia": "Multialfabetització; competències digitals",
       "Activitat": "L’alumnat tria una tasca simulada del sector que impliqui cercar informació, resumir documentació o organitzar i visualitzar dades fictícies. Utilitza una eina autoritzada o una resposta preparada pel docent i contrasta les afirmacions amb fonts independents pertinents o els resultats amb les dades originals. Comprova la vigència de les fonts, les unitats i les omissions quan pertoqui. Registra les discrepàncies i justifica quina informació es pot considerar verificada.",
@@ -13456,7 +13456,7 @@ const CATALOG = [
     "level": 5,
     "fields": {
       "Objectiu d’aprenentatge": "Desenvolupar idees i esborranys amb suport de la IA, aplicar les competències professionals i reconèixer-ne les limitacions.",
-      "Durada": "1 lliçó (45 min)",
+      "Durada": "1 sessió (45 min)",
       "Què es pot observar o avaluar": "L’alumnat presenta una proposta inicial, documenta les aportacions de la IA, justifica les decisions pròpies i explica les limitacions detectades. Vinculació professional: planificació i realització del treball.",
       "Competències transversals a Finlàndia": "Habilitats d’emprenedoria; competències digitals",
       "Activitat": "Cada estudiant defineix una necessitat del sector i elabora una primera proposta pròpia, com ara un pla, un text o un model conceptual. Explora alternatives o obté retroacció mitjançant una eina autoritzada, exemples preparats pel docent o revisió entre iguals. Selecciona les aportacions pertinents, comprova que compleixin els requisits del projecte i desenvolupa la proposta final. Documenta les decisions, els materials incorporats i l’ús de la IA.",
@@ -13558,7 +13558,7 @@ const CATALOG = [
       "Competències transversals a Finlàndia": "Competències matemàtiques, científiques i tecnològiques; competències digitals",
       "Activitat": "En grups, l’alumnat analitza un exemple fictici de classificació o recomanació del seu sector. Compara dos conjunts de dades amb distribucions o etiquetes diferents i preveu com podrien afectar els resultats. Distingeix els biaixos de les dades dels derivats del disseny, dels criteris d’avaluació o del context d’ús. Identifica quines persones en podrien resultar perjudicades i proposa comprovacions. Si les dades d’entrenament d’un sistema comercial no són públiques, indica què no es pot confirmar.",
       "Preguntes per conversar": "● Quines dades i etiquetes s’han utilitzat en l’exemple? ● Com pot afectar el resultat una representació insuficient? ● Quins altres factors poden generar biaixos? ● Com detectaríeu un patró d’errors en el vostre sector?",
-      "Orientacions per al docent": "Prepareu exemples impresos o ficticis. Com a recurs complementari, consulteu AI for Oceans (https://studio.code.org/courses/oceans/units/1) i How AI Works, disponibles al portal de CodeAI (abans Code.org, https://code.org/en-US/artificial-intelligence). El primer mostra l’entrenament d’un classificador; el segon ofereix lliçons associades a vídeos explicatius. No cal utilitzar IA directament per fer aquesta activitat. Si s’assignen recursos interactius, valoreu les condicions d’accés, l’edat i les directrius del centre. Terminologia: biaix algorísmic, TERMCAT (https://www.termcat.cat/Thor/files/diccionaris/intelligenciaartificial.html). L’article 53.1(d) del Reglament europeu d’IA exigeix als proveïdors de models d’IA d’ús general publicar un resum prou detallat dels continguts d’entrenament segons la plantilla de l’Oficina Europea d’IA. No equival a publicar tots els exemples. L’excepció de l’article 53.2 per a determinats models oberts afecta els apartats 1(a) i (b), no el resum ni la política de drets d’autor. Per als models introduïts al mercat abans del 02/08/2025, l’article 111.3 fixa el termini del 02/08/2027. Fonts: https://ai-act-service-desk.ec.europa.eu/en/ai-act/article-53 ; https://ai-act-service-desk.ec.europa.eu/en/ai-act/article-111 ; https://digital-strategy.ec.europa.eu/en/library/explanatory-notice-and-template-public-summary-training-content-general-purpose-ai-models . Compareu allò documentat amb allò desconegut; un resum no garanteix representativitat ni absència de biaixos.",
+      "Orientacions per al docent": "Prepareu exemples impresos o ficticis. Com a recurs complementari, consulteu AI for Oceans (https://studio.code.org/courses/oceans/units/1) i How AI Works, disponibles al portal de CodeAI (abans Code.org, https://code.org/en-US/artificial-intelligence). El primer mostra l’entrenament d’un classificador; el segon ofereix propostes didàctiques associades a vídeos explicatius. No cal utilitzar IA directament per fer aquesta activitat. Si s’assignen recursos interactius, valoreu les condicions d’accés, l’edat i les directrius del centre. Terminologia: biaix algorísmic, TERMCAT (https://www.termcat.cat/Thor/files/diccionaris/intelligenciaartificial.html). L’article 53.1(d) del Reglament europeu d’IA exigeix als proveïdors de models d’IA d’ús general publicar un resum prou detallat dels continguts d’entrenament segons la plantilla de l’Oficina Europea d’IA. No equival a publicar tots els exemples. L’excepció de l’article 53.2 per a determinats models oberts afecta els apartats 1(a) i (b), no el resum ni la política de drets d’autor. Per als models introduïts al mercat abans del 02/08/2025, l’article 111.3 fixa el termini del 02/08/2027. Fonts: https://ai-act-service-desk.ec.europa.eu/en/ai-act/article-53 ; https://ai-act-service-desk.ec.europa.eu/en/ai-act/article-111 ; https://digital-strategy.ec.europa.eu/en/library/explanatory-notice-and-template-public-summary-training-content-general-purpose-ai-models . Compareu allò documentat amb allò desconegut; un resum no garanteix representativitat ni absència de biaixos.",
       "On encaixa": "Aplicable a tots els sectors. Vinculeu-la a l’avaluació crítica dels sistemes i al domini dels coneixements tècnics del cicle.",
       "La IA al servei del pensament humà": "Les dades influeixen en els resultats dels models, però els biaixos també poden originar-se en altres decisions del procés. El professional examina els patrons d’error i les conseqüències abans d’utilitzar els resultats.",
       "Condicions i orientacions dels recursos": "CodeAI (abans Code.org): condicions https://code.org/en-US/terms-of-service i privacitat https://code.org/en-US/privacy, revisades el 02/06/2026. La majoria de cursos es poden provar sense compte, però el proveïdor declara recollida d’IP i no desa el progrés sense compte. Per registrar menors de 13 anys, el docent ha de tenir autorització institucional, revisar l’avís infantil i obtenir els permisos i el consentiment parental necessaris segons la jurisdicció. Les eines particulars poden tenir altres requisits. El currículum i tutorials propis (excloses determinades obres de tercers) tenen llicència CC BY-NC-SA 4.0; els vídeos, CC BY-NC-ND 4.0 amb condicions addicionals. El codi font té una llicència diferenciada. No incorporeu aquests materials a l’adaptació CC BY 4.0 com si compartissin llicència. AI for Oceans: https://studio.code.org/courses/oceans/units/1; How AI Works: https://code.org/en-US/artificial-intelligence. Les pàgines s’han obert, però no s’ha executat el tutorial ni comprovat la versió catalana. Valideu l’accés i els permisos; l’alternativa en paper és suficient. Les condicions de CodeAI (https://code.org/en-US/terms-of-service, apartat de llicències) distingeixen el codi del repositori (Apache 2.0 amb avís de materials propietaris), els materials curriculars i tutorials propis (CC BY-NC-SA 4.0, amb excepcions i condicions d’ús educatiu no comercial) i els vídeos (CC BY-NC-ND 4.0 amb condicions addicionals de redistribució íntegra, atribució, absència de muntatges i accés gratuït). Els elements gràfics de tercers, les marques i les imatges de les persones que hi apareixen no es poden reutilitzar separadament per defecte. Una adaptació dels materials CC BY-NC-SA no es pot redistribuir com a CC BY 4.0; mantingueu separats els materials externs. Les eines de conversa amb IA tenen condicions diferenciades: https://support.code.org/hc/en-us/articles/42550900593677-AI-Settings-Managing-Student-Access-to-AI-Tools indica que no estan disponibles per a menors d’11 anys, requereixen grups dirigits per docents verificats i autorització escolar per a menors de 13 anys. Els permisos més permissius entre grups prevalen; algunes funcions només estan disponibles als EUA. L’avís específic https://support.code.org/hc/en-us/articles/37172111941389-CodeAI-Artificial-Intelligence-Privacy-Policy declara tractament i emmagatzematge als EUA. Aquestes condicions no constitueixen una autorització per a Catalunya ni són necessàriament aplicables a AI for Oceans; no activeu funcions conversacionals en aquesta pràctica."
@@ -14226,7 +14226,7 @@ const CATALOG = [
     "level": 6,
     "fields": {
       "Objectiu d’aprenentatge": "Reflexionar sobre la IA al servei del pensament humà i la responsabilitat ètica i social.",
-      "Durada": "1 lliçó (45 min)",
+      "Durada": "1 sessió (45 min)",
       "Què es pot observar o avaluar": "L’estudiant justifica en quines circumstàncies convé utilitzar la IA i en quines és preferible prescindir-ne, tenint en compte les persones afectades.",
       "Vinculació als estudis superiors": "Universitats de ciències aplicades i universitats: ètica professional i responsabilitat social",
       "Activitat": "Els estudiants reflexionen sobre el paper de la IA al servei del pensament humà i els seus impactes socials, ètics i professionals en la disciplina pròpia. En grups, examinen les responsabilitats associades al seu futur exercici professional i proposen criteris per desenvolupar pràctiques responsables.",
@@ -14257,7 +14257,7 @@ const CATALOG = [
     "level": 6,
     "fields": {
       "Objectiu d’aprenentatge": "Cercar informació científica, valorar els límits del mètode i avaluar críticament les fonts.",
-      "Durada": "1 lliçó (45 min)",
+      "Durada": "1 sessió (45 min)",
       "Què es pot observar o avaluar": "L’estudiant compara els resultats d’una cerca assistida per IA amb els d’un mètode establert i acredita la verificació de les fonts citades.",
       "Vinculació als estudis superiors": "Universitats de ciències aplicades i universitats: cerca d’informació científica",
       "Activitat": "L’estudiant cerca informació o dades científiques amb una eina d’IA autoritzada o analitza una cerca preparada pel docent. Analitza la cobertura de la cerca, la fiabilitat de les fonts i la presència de referències inventades. Compara els resultats amb els d’un catàleg o una base de dades bibliogràfica de la disciplina i consulta les fonts originals.",
@@ -14288,7 +14288,7 @@ const CATALOG = [
     "level": 6,
     "fields": {
       "Objectiu d’aprenentatge": "Formular indicacions, gestionar el context i escollir un mètode adequat a la tasca.",
-      "Durada": "1 lliçó (45 min)",
+      "Durada": "1 sessió (45 min)",
       "Què es pot observar o avaluar": "L’estudiant compara resultats obtinguts amb indicacions o contextos diferents, justifica el mètode triat i documenta com ha verificat els resultats.",
       "Vinculació als estudis superiors": "Universitats de ciències aplicades i universitats: competència metodològica",
       "Activitat": "L’estudiant practica la formulació d’indicacions i la gestió del context i escull un mètode o una eina adequats a la tasca. Compara respostes preparades pel docent o obtingudes amb una eina autoritzada en modificar la indicació o el context i documenta els motius de les seves decisions.",
@@ -14319,7 +14319,7 @@ const CATALOG = [
     "level": 6,
     "fields": {
       "Objectiu d’aprenentatge": "Utilitzar la IA per posar a prova el pensament propi i desenvolupar l’argumentació crítica.",
-      "Durada": "1 lliçó (45 min)",
+      "Durada": "1 sessió (45 min)",
       "Què es pot observar o avaluar": "L’estudiant presenta una argumentació inicial, valora els contraarguments rebuts i justifica els canvis introduïts en la seva posició.",
       "Vinculació als estudis superiors": "Universitats de ciències aplicades i universitats: pensament crític i argumentació",
       "Activitat": "L’estudiant redacta primer una argumentació pròpia. Obté perspectives alternatives i objeccions sobre els seus arguments mitjançant una eina autoritzada, una revisió entre iguals o exemples preparats pel docent. Examina les aportacions, en comprova els fonaments quan calgui i reelabora la seva argumentació.",
