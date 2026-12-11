@@ -1,6 +1,6 @@
 # Matriu de serveis de propòsit general — V130–V131
 
-Contrast documental complementari 10/12/2026. Base: `7961d9a3deeff90872fc36074f202987f0314efc`. No s’han creat comptes ni certificat contractes, permisos o fluxos. Cal aplicar també les OIA-01–03/08/16/22–23 i annex 5: https://repositori.educacio.gencat.cat/handle/20.500.12694/8043.
+Contrast documental complementari 10/12/2026. Base: `7961d9a3deeff90872fc36074f202987f0314efc`. No s’han creat comptes ni certificat contractes, permisos o fluxos. Cal aplicar també les OIA-01–03/08/16/22–23 i annex 5: https://repositori.educacio.gencat.cat/handle/20.500.12694/8382.
 
 | Modalitat | Edat i condicions | Garanties i límits | Fonts primàries |
 | --- | --- | --- | --- |
@@ -23,3 +23,13 @@ Fitxes modificades (67): t6, t7, t8, t10, t15, t16, t18, t26, t27, t31, t32, t33
 ## V132 — Google Lens i cerca visual
 
 Vegeu [PROVES_EINES_EDUCATIVES.md](PROVES_EINES_EDUCATIVES.md). Search Services History i Save Media en desplegament gradual; Google declara que els comptes d’institucions educatives no entrenen models generatius amb aquest historial. No equival a absència de tractament, retenció o necessitat d’autorització. Fonts: https://support.google.com/websearch/answer/17028154?hl=en i https://support.google.com/websearch/answer/17024959?hl=en.
+
+## V154 — Revalidació documental, calendari crític i separació de rols (11/12/2026)
+
+Reconsulta HTTP focal executada l’11/12/2026 sobre la base `6807c7ceec5151878c9c9d8a484a7fe30c21e263`, sense crear comptes ni enviar dades personals:
+
+- **Duck.ai** (`https://duckduckgo.com/duckai/privacy-terms`): HTTP 200. Es manté l’actualització del 16/11/2026, el requisit per a menors de 18 anys d’utilitzar el servei sota supervisió del pare, mare o tutor legal (no substituïble només per supervisió docent) i les restriccions en àmbits regulats, proves educatives i admissió.
+- **Gemini / Gems** (`https://support.google.com/gemini/answer/18560919`): HTTP 200. Es confirma la transició de Gems a *skills* (iniciada el novembre de 2026 en comptes personals i prevista per al 2027 en comptes de treball i educació). Calendari crític retingut: retirada de Gems en comptes personals adults el **17/12/2026**; en Workspace Education, no abans de l’**01/06/2027**.
+- **Copilot Chat Education / EDP** (`https://learn.microsoft.com/en-us/microsoft-365/education/guide/1-reference/enable-copilot-chat-for-learners` i `https://learn.microsoft.com/copilot/plan/enterprise-data-protection`): HTTP 200 a totes dues rutes. Es manté el bloqueig K-12 per defecte entre 13 i 17 anys subjecte a classificació administrativa del tenant i consentiment.
+- **Perplexity** (`https://www.perplexity.ai/es/hub/legal/terms-of-service`): HTTP 403 en la petició directa des d’aquest entorn (idèntic al bloqueig HTTP observat a V149). No s’infereix caiguda ni canvi de condicions; es manté el contrast documental previ i la revalidació obligatòria a partir de l’**01/01/2027** (canvi anunciat a 18+ i majoria legal en consum).
+- **Separació de rols (INC-001, INC-002, INC-003, INC-004, INC-006)**: el **centre / equip directiu** valida la modalitat institucional, els límits d’edat efectius, la configuració de permisos i la comunicació o autorització familiar (recomanada entre 14 i 17 anys segons OIA-01–03/23); el **responsable del tractament i el DPD** validen la base jurídica, el contracte o DPA, les transferències i subprocessadors, la retenció i la minimització; el **proveïdor** respon de les condicions contractuals vigents i el docent no les pot suplir; el **docent** aplica el límit més restrictiu i manté l’alternativa en paper o demostració sense dades personals. Detall consolidat a [MODALITATS_I_DRETS_V154.md](MODALITATS_I_DRETS_V154.md).
