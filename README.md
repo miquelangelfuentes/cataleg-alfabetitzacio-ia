@@ -37,6 +37,8 @@ S’han emprat eines d’IA per extreure i traduir el text, ajustar-ne el regist
 - [Orientacions per a l’ús de la intel·ligència artificial als centres educatius (setembre de 2026)](https://repositori.educacio.gencat.cat/handle/20.500.12694/8382) i [condicions de Duck.ai](https://duckduckgo.com/duckai/privacy-terms).
 - [Reglament europeu d’IA](https://eur-lex.europa.eu/eli/reg/2024/1689), [APDCAT](https://www.apdcat.cat/) i [XTEC](https://projectes.xtec.cat/ia/).
 
-## Registre de revisió i condicions d’ús
+## Registre de revisió, versió estable i manteniment
 
-Consulteu [el registre de verificació del 9 de desembre de 2026](REVISIO.md), amb les fonts consultades, les condicions localitzades i els recursos que encara necessiten comprovació específica.
+- [Informe final i tancament de la fase 5 (V162)](INFORME_FINAL_FASE5_V162.md): consolidació de la cobertura documental, curricular, lingüística i tècnica (`15/15` lots), i declaració d’estat com a **versió estable condicionada** amb restriccions i dependències externes documentades.
+- [Registre de manteniment (MANTENIMENT.md)](MANTENIMENT.md): calendari de revalidació (`2026`–`2028`), responsabilitats proposades per als `40` paquets residuals (`INC-001`–`INC-040`) i protocol mínim de regressió.
+- [Registre de verificació (REVISIO.md)](REVISIO.md): registre cronològic amb les fonts consultades, les condicions localitzades i els recursos que encara necessiten comprovació específica.
