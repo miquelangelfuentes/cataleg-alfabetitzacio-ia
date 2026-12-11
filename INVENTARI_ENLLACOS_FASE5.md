@@ -202,7 +202,7 @@ Base: `df8269136587f40e3c4478f3aa2f810f01040e6b`. Data de consulta: 10/12/2026. 
 | https://lm.gen-ai.fi/ | t56, t198, t199, t205, t211, t214, t215, t242, t337, t343, t354, t362, t413 | index.html, app.js | Portada o HTML (V149) | GET: 200. Little Language Machine. Fitxa del projecte: https://www.gen-ai.fi/en/tools/lm; l’avís també consta al codi font fixat a l’inventari |
 | https://lm.gen-ai.fi/about | t56, t198, t199, t205, t211, t214, t215, t242, t337, t343, t354, t362, t413 |  | Portada o HTML (V149) | GET: 200. Little Language Machine. Fitxa del projecte: https://www.gen-ai.fi/en/tools/lm; l’avís també consta al codi font fixat a l’inventari |
 | https://machinelearningforkids.co.uk/ | t411 |  | Portada o HTML (V149) | GET: 200. Machine Learning for Kids. Codi i documentació: https://github.com/IBM/taxinomitis; la ruta amb fragment de privacitat necessita una comprovació al navegador |
-| https://machinelearningforkids.co.uk/#!/privacy | t411 |  | Portada o HTML (V149) | GET: 200. Machine Learning for Kids. Codi i documentació: https://github.com/IBM/taxinomitis; la ruta amb fragment de privacitat necessita una comprovació al navegador |
+| https://machinelearningforkids.co.uk/#!/help | t411 |  | Privacitat i retenció visibles (V153) | Apartat interactiu de l’ajuda confirmat al navegador. L’avís d’entrada i l’ajuda discrepen en la formulació de les quatre hores |
 | https://misinforeview.hks.harvard.edu/article/llms-grooming-or-data-voids-llm-powered-chatbot-references-to-kremlin-disinformation-reflect-information-gaps-not-manipulation/ | t229 |  | Text web recuperat (V150) | GET: sense resposta HTTP del recurs (temps d’espera esgotat). LLMs grooming or data voids? LLM-powered chatbot references to Kremlin disinformation reflect information gaps, not manipulation &#124; HKS Misinformation Review |
 | https://mitmedialab.github.io/aied/daily/index.html | t409 |  | Avís de llicència consultat (V151) | L’avís públic del currículum indica CC BY-NC i atribució als grups del MIT. El número de versió no hi consta i no exigeix compartir les adaptacions sota la mateixa llicència |
 | https://mitscratch.freshdesk.com/en/support/solutions/articles/4000219182-scratch-terms-of-service | t288, t289, t411 |  | Text web recuperat (V149) | GET: 200. Consulta web: Scratch Terms of Service : Scratch Help Center |
@@ -445,6 +445,7 @@ Base: `df8269136587f40e3c4478f3aa2f810f01040e6b`. Data de consulta: 10/12/2026. 
 
 | URL | Estat | Evidència i decisió |
 | --- | --- | --- |
+| https://machinelearningforkids.co.uk/#!/privacy | Retirada (V153) | El fragment mostra «Page not found». Destinació vigent: https://machinelearningforkids.co.uk/#!/help |
 | https://acsa.gencat.cat/ca/Publicacions/allergies-i-intoleracies/informacio-dallergens-en-els-establiments-de-restauracio/ | Indexat; obertura bloquejada | Cerca oficial: Informació d’al·lèrgens en els establiments de restauració. Obertura directa no accessible. Substituir a t510/t511 per https://acsa.gencat.cat/ca/seguretat-alimentaria/temes/etiquetatge/aliments-no-envasats |
 | https://acsa.gencat.cat/ca/a-z/c/Contaminacio-encreuada | Bloquejat | Obertura directa no accessible. Substituir a t511 per https://acsa.gencat.cat/ca/seguretat-alimentaria/consells/generals/contaminacio-encreuada |
 | https://acsa.gencat.cat/ca/detall/article/Informacio-sobre-allergies-i-intolerancies | Indexat; obertura bloquejada | Font candidata localitzada en cerca oficial, però obertura directa inaccessible. No incorporar; alternativa actual accessible. |
@@ -479,3 +480,7 @@ Base: `df8269136587f40e3c4478f3aa2f810f01040e6b`. Data de consulta: 10/12/2026. 
 ## Integritat i continuació de V151
 
 Validats els 767 identificadors, les 898 referències a descriptors i les 360 relacions recíproques. 209 fitxes modificades i 558 intactes. L’adreça de les orientacions s’ha corregit en 207 fitxes i a l’índex web. Les proves interactives continuen a V152 amb Generation AI i Google Teachable Machine.
+
+## Actualització V153
+
+Una alta i una baixa a Machine Learning for Kids. L’inventari manté les 411 destinacions vigents amb resultat registrat.
