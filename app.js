@@ -5,7 +5,7 @@ const accents = {
   arts: "#703b78", benestar: "#8e3655", transversal: "#43546d", fp: "#65521e",
 };
 const views = {tasca: "activitats", competencia: "descriptors", material: "materials"};
-const questions = ["", "Què és la IA?", "Com es fa servir?", "Quins riscos i límits té?", "Per què importen el pensament crític i l’autonomia?"];
+const questions = ["", "Què és la IA?", "Com es fa servir?", "Quins riscos i límits té?", "Quin paper tenen el pensament crític i l’autonomia?"];
 const byId = new Map(CATALEG_CAT.map(entry => [entry.id, entry]));
 const size = 20;
 const get = id => document.getElementById(id);
@@ -235,7 +235,7 @@ function makeEntry(entry) {
     const codes = codesFor(entry);
     if (codes.length) addField(list, "Competències AILit vinculades", ailitList(codes));
     addField(list, "Aplicació al currículum català", enfocamentCatala(entry));
-    addField(list, "Correspondències", link("Consulteu l’encaix de l’etapa", `correspondencies.html#etapa-${entry.level}`));
+    addField(list, "Correspondències", link("Consulteu la correspondència de l’etapa", `correspondencies.html#etapa-${entry.level}`));
     const provenance = element("details", "", "context-entry");
     provenance.append(element("summary", "Referència original de Faktabaari"));
     const original = element("dl");

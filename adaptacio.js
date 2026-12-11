@@ -50,7 +50,7 @@ function ambitCatala(entry) {
 
 function enfocamentCatala(entry) {
   const {level, type, category} = entry;
-  if (level < 2) return "Observeu les explicacions, els gestos i les preguntes dels infants. A infantil, valoreu l’encaix amb els eixos del Decret 21/2023, com Un infant que descobreix l’entorn amb curiositat. A 1r de primària, seleccioneu el criteri de l’àrea corresponent.";
+  if (level < 2) return "Observeu les explicacions, els gestos i les preguntes dels infants. A infantil, valoreu l’encaix amb els eixos del Decret 21/2023, com ara «Un infant que descobreix l’entorn amb curiositat». A 1r de primària, seleccioneu el criteri de l’àrea corresponent.";
   if (level === 5) return "Relacioneu la proposta amb un resultat d’aprenentatge del mòdul. Demaneu una justificació de les decisions que requereixen supervisió professional.";
   if (level === 6) return "Vinculeu la proposta a un resultat d’aprenentatge de l’assignatura i demaneu que es documenti el procés de verificació.";
   if (type !== "tasca") return etapes[level][3];
