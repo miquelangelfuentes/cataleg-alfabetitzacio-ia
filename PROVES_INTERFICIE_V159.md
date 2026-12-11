@@ -7,8 +7,8 @@ Base: `0ab1b327a05e03bf302116733960265175598c1d`. Data: 11/12/2026 (lot 12 de 15
 | Entorn | Lot | Abast executat i evidència | Límits |
 | --- | --- | --- | --- |
 | DOM simulat (`V8`) | V144 | Compilació sintàctica, inicialització i recomptes simulats sobre Node/V8 (`SEGURETAT_I_INTERFICIE.md`) | No prova motor de renderització, xarxa ni interacció real en navegador |
-| Navegador real local (`http://127.0.0.1:8765/`) | V159 | `15` casos funcionals (`UI-01`–`UI-12`) sobre servidor HTTP local en Chromium sense errors de consola (`0`) ni fallades de xarxa (`0` codis HTTP ≥ 400) | Servidor local de desenvolupament; no inclou navegació només per teclat, lector de pantalla ni contrast WCAG (reservats a V160) |
-| Desplegament públic a GitHub Pages (`https://miquelangelfuentes.github.io/cataleg-alfabetitzacio-ia/`) | V159 | Càrrega real i comprovació dels casos `UI-13`–`UI-15` (catàleg principal, correspondències, enllaços directes `#fitxa=t366` i `#fitxa=LU.3.3` i PDF del banc) amb HTTP `200`, `0` errors de consola i `0` fallades de xarxa | Confirma publicació vigent de `0ab1b32` (V158); no inclou auditoria d’accessibilitat ni proves en dispositius mòbils (V160) |
+| Navegador real local (`http://127.0.0.1:8765/`) | V159 | `12` casos funcionals (`UI-01`–`UI-12`) sobre servidor HTTP local en Chromium (`py -m http.server 8765`) sense errors de consola (`0`) ni fallades de xarxa (`0` codis HTTP ≥ 400) | Servidor local de desenvolupament; no inclou navegació només per teclat, lector de pantalla ni contrast WCAG (reservats a V160) |
+| Desplegament públic a GitHub Pages (`https://miquelangelfuentes.github.io/cataleg-alfabetitzacio-ia/`) | V159 | `3` casos de càrrega real (`UI-13`–`UI-15`: catàleg principal, correspondències, enllaços directes `#fitxa=t366` i `#fitxa=LU.3.3` i PDF del banc) amb HTTP `200`, `0` errors de consola i `0` fallades de xarxa | Confirma publicació vigent de `0ab1b32` (V158, previ al commit V159); no inclou auditoria d’accessibilitat ni proves en dispositius mòbils (V160) |
 
 ## 2. Casos de prova reproduïbles (`UI-01`–`UI-15`)
 
@@ -33,7 +33,7 @@ Base: `0ab1b327a05e03bf302116733960265175598c1d`. Data: 11/12/2026 (lot 12 de 15
 ## 3. Auditoria estàtica d’enllaços i estructura d’interfície (`INC-038`, `INC-040`)
 
 - **Actius relatius locals (`12/12`)**: confirmada al disc l’existència de `style.css`, `favicon.ico`, `assets/catalog.js`, `adaptacio.js`, `app.js`, `correspondencies.js`, `correspondencies.html`, `index.html`, `LICENSE.txt`, `fonts/OFL.txt` i els dos PDF oficials dins `assets/`.
-- **Adreces literals HTTP(S) de la interfície**: totes les `23` adreces úniques presents a `index.html` (`16`), `correspondencies.html` (`2`), `app.js` (`8`) i `adaptacio.js` (`5`) consten registrades dins l’inventari actiu de `INVENTARI_ENLLACOS_FASE5.md` (`0` adreces absents).
+- **Adreces literals HTTP(S) de la interfície**: totes les `23` adreces úniques (deduplicades amb solapaments entre `index.html` `16`, `correspondencies.html` `2`, `app.js` `8` i `adaptacio.js` `5`) consten registrades dins l’inventari actiu de `INVENTARI_ENLLACOS_FASE5.md` (`0` adreces absents).
 - **Coherència codi–DOM i mapeig català**: tots els identificadors consultats per `app.js` i `correspondencies.js` existeixen a les plantilles HTML; les `767` entrades del catàleg generen `767` codis catalans únics amb `accent` vàlid, `level` dins `0`–`6` i `question` dins `1`–`4` en tasques i descriptors.
 
 ## 4. Límits i continuïtat
